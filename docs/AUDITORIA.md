@@ -201,3 +201,37 @@ O painel mostra:
 - **Comentários de Hodge, Owen (Hebreus) e Poole com texto por versículo:** só OCR. Num teste, o OCR do Hodge ligava comentário ao versículo errado (Rm 7:7 caiu em 8:31). Sem revisão humana, só dá para manter o link.
 - **Confissões em português:** as traduções correntes (Cultura Cristã, CEP, Os Puritanos etc.) têm direitos. Em domínio público e estruturado há o inglês; a saída é a tradução automática sob demanda, sinalizada.
 - **Pronúncia gravada:** não há áudio aberto de lemas gregos e hebraicos. A voz sintetizada depende do aparelho.
+
+---
+
+## 11. Correções aplicadas (10/12/2026)
+
+Commit `ae965a8` e seguinte, em `main`; publicado em https://biblia-reformada.dockplusai.workers.dev. Retestado no app publicado em viewport de celular (390×844, Playwright, sem service worker). Prints em `docs/auditoria/correcoes/`, resultados brutos em `retest.json` e `retest2.json`. Nenhum erro 4xx/5xx nem erro de JavaScript durante o reteste.
+
+| # | Item | O que foi feito | Verificação no app publicado |
+|---|------|-----------------|------------------------------|
+| 1 | "Jo" = João | `Jo` é João no topo e na /busca; só `Jó`/`Job` é Jó. Livros de um capítulo aceitam "Jd 3" como versículo. 43 abreviações testadas (Jo, Jó, Job, Jz, Js, Jr, Jl, Jn, Jd, 1Jo–3Jo, Tg etc.). | `Jo 19` → `/estudo/joao/19`; `Jó 1` → Jó; `Jz 4` → Juízes; `Jd 3` → `/estudo/judas/1?v=3`. |
+| 2 | Campo do topo | O que não é referência vai para `/busca?q=`. Placeholder: "Passagem ou palavra". | `graça` e `G5055` → `/busca?q=…`. |
+| 4 | Licença da Bíblia Livre | Removido "domínio público"/"Almeida revista". Rodapé: "Bíblia Livre © 2018 Diego Santos, Mario Sérgio e Marco Teles, CC BY 3.0 BR". README corrigido. | Rodapé nas 5 passagens (`01-*`, `04-rodape-leitura.png`). |
+| 5 | Fonte do original | Rodapé da aba Original: TAHOT (Leningrado/OSHB) e TAGNT (NA27/28 + TR), Tyndale House/STEPBible, CC BY 4.0. | `02-*-original-fonte.png` (5 passagens). |
+| 6 | "001" nas definições UBS | O conversor descarta os marcadores de nota `{N:…}` e converte `{D:…}` em "L-N …". Dados regenerados nos 3 idiomas. | τελέω sem "001" (`05c-ubs-sem-001.png`). |
+| 7 | Busca no original | Índice `orig-index.json` (154.316 formas, 18.062 lemas) gerado dos dados TAHOT/TAGNT, do léxico e das transliterações. Aceita lema, forma com ou sem acentos/pontos e transliteração. Liga ao verbete com todas as ocorrências. | `tetelestai` e `τελεω` → τελέω G5055; `בראשית` → H7225 (`07-busca-*.png`). |
+| 9 | Textos desatualizados | Assistente: `npx wrangler secret put ANTHROPIC_API_KEY`. Home: número lido de `docs.json` (31 documentos). "NA28 · TAGNT". Perfeito e mais-que-perfeito M/P: "média ou passiva". | τετέλεσται: "Voz: média ou passiva" (`05-*`). Home: "mais 26 documentos (31 ao todo)". `14-assistente.png`. |
+| 10 | Cronologia × Contexto | A aba Tempo mostra "Data da narrativa (Ussher)" ou, nas cartas, "Data da escrita segundo Ussher". Mostra também "Data da escrita (estimativas modernas)", com uma nota de que são fontes diferentes. Intervalos muito longos (Jo 1) não recebem nome de era. No Contexto, o campo passou a "Data da escrita e período". | `03-rm8-28-tempo.png` (Ussher 60 d.C. × c. 57 d.C., rotulados) e `03-jo1-1-tempo.png`. |
+| 11 | UX do painel | "sem cor" no lugar do ✕; rótulo "PDF"; um só botão fechar (×). Botão "?" com uma frase em português para TR × Crítico, LXX, Strong, L-N, morfologia, TVTMS, Abbott-Smith e dStrong. | `01-*-painel.png`, `05b-morfologia-glossario.png`, `06-variantes-glossario.png`. |
+| 12 | Nomes em português | Mapa de formas portuguesas. Cada uma foi conferida no texto da Bíblia Livre/BPM (`scripts/check-names-pt.py`: 307 de 307 encontradas; "Calvário" virou "Caveira", a forma da Almeida). Qualificadores do Theographic traduzidos por regra fixa ("son of X" → "filho de X"). Tipos de lugar em português (Cidade, Região, Monte, Rio, Porta…). "filho/filha de" mostra o nome do pai com maiúscula e na forma PT. Nomes sem forma conhecida ficam como na fonte. | `08-lugares.png`, `09-pessoas.png` ("Jesus Cristo · filho de José", "Jacó · filho de Isaque"). |
+| 13 | Belga e Dort com textos-prova | **Belga:** 700 referências, extraídas das notas marginais do texto francês de 1580/1619 em Philip Schaff, *The Creeds of Christendom*, vol. III (1882, domínio público), CCEL: https://ccel.org/ccel/schaff/creeds3/creeds3.iv.viii.html (`scripts/build-belgic-proofs.mjs`). Ligadas a 34 dos 37 artigos; os arts. 4–6 (cânon) não têm notas. **Dort:** Schaff traz os Cânones em latim e inglês sem notas marginais. Não achei edição aberta confiável com textos-prova, então ficam só as passagens citadas no próprio texto, e a página diz isso. | `10-belga.png` (fonte citada); Rm 8:28 → Confissões inclui a Belga (`11-*`). |
+| 14 | Selo de revisão | "texto do projeto, revisão pendente" no Contexto (livro e episódios) e nos Temas (índice e cada tema). Nenhum texto teológico foi alterado. | `12-contexto-selo.png`, `13-tema-selo.png`. |
+| 15 | Berkhof | Retirado. A cópia da CCEL é a edição revisada (prefácio de 1/8/1949, *print basis* Banner of Truth 1969), derivada da edição Eerdmans de 1941. Berkhof morreu em 1957: no Brasil (vida + 70 anos) a obra só entra em domínio público em 2028. Nos EUA, a edição de 1941 pode ter tido o registro renovado, e a Eerdmans continua a publicá-la com aviso de copyright. O rótulo "Public Domain" da CCEL não basta para considerá-la claramente livre. | A biblioteca tem 27 obras, sem Berkhof; `/biblioteca/teologia-berkhof` retorna 404. |
+| — | 404 de /data/comm | Em produção os comentários vão direto à API HelloAO. A cópia local só é tentada em desenvolvimento, porque o deploy a exclui. | Aba Comentários das 5 passagens sem nenhum 404. |
+| — | "em inglês" | Marcado em: glosas (lista palavra por palavra, interlinear, busca), Strong, Abbott-Smith, BDB, Dodson, LSJ, Easton, notas de lugares, apelidos de pessoas e descrições de eventos da cronologia. Confissões e comentários já diziam "texto em inglês". | Prints `02-*`, `03-*`, `05-*`. |
+
+### O que continua faltando, e por quê
+
+- **Tradução das glosas e dos léxicos (item 3).** Ficou fora do escopo, porque depende de chave de tradução/LLM ou de revisão humana. Até lá, tudo está marcado "em inglês".
+- **Supabase (item 8).** Depende do Thiago: Site URL e Redirect URLs no painel do Supabase.
+- **Assistente.** Depende do Thiago: `npx wrangler secret put ANTHROPIC_API_KEY`.
+- **Nomes de pessoas e lugares raros.** Ficam na forma inglesa do Theographic porque não há forma PT conferida, e a regra era não inventar. Qualificadores fora dos padrões fixos também ficam em inglês (ex.: "José (Mary's Husband)").
+- **Dort sem textos-prova marginais.** Não existe edição aberta confiável com essas notas (veja o item 13).
+- **Contexto e Temas.** Continuam como "revisão pendente" até a revisão de um teólogo.
+- **Datas de Ussher e datas modernas.** Divergem por natureza. Agora estão rotuladas como fontes distintas, mas não foram harmonizadas.

@@ -82,7 +82,7 @@ export function PersonDetail({ id }: { id: string }) {
         <h1 className="font-serif text-4xl font-semibold">{ptName(p.n)}</h1>
         <p className="text-muted">
           {p.n !== ptName(p.n) && <>{p.n} · </>}
-          {p.also && <>também chamado(a) {p.also} · </>}
+          {p.also && <>também chamado(a), em inglês: {p.also.split(",").join(", ")} · </>}
           {p.v.length} versículos{life && ` · ${life}`}
           {p.bp.length > 0 && <> · nasceu em <Link className="text-accent" href={`/lugares/${p.bp[0]}`}>{ptName(place(p.bp[0])?.n || p.bp[0])}</Link></>}
           {p.dp.length > 0 && <> · morreu em <Link className="text-accent" href={`/lugares/${p.dp[0]}`}>{ptName(place(p.dp[0])?.n || p.dp[0])}</Link></>}

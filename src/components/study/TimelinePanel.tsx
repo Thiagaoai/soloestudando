@@ -73,13 +73,13 @@ export function TimelinePanel({ bookId, chapter }: { bookId: string; chapter: nu
       </section>
       {here.length > 0 && (
         <section>
-          <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">Eventos neste capítulo</h3>
+          <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">Eventos neste capítulo <span className="normal-case tracking-normal">(descrições em inglês)</span></h3>
           <EventList events={here} strong />
         </section>
       )}
       {(around.before.length > 0 || around.after.length > 0) && (
         <section>
-          <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">Antes e depois</h3>
+          <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">Antes e depois <span className="normal-case tracking-normal">(descrições em inglês)</span></h3>
           <EventList events={around.before} />
           <div className="my-1 border-t border-dashed border-accent/50 text-center text-[10px] text-accent">
             {book.abbr} {chapter}
