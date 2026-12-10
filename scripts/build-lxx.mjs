@@ -143,6 +143,18 @@ function build() {
     ((native[bk] ??= {})[c] ??= []).push([+m[3], greek.src.get(k), eng.src.get(k) || '']);
   }
   for (const [bk, chs] of Object.entries(native)) fs.writeFileSync(path.join(OUT, 'nativo', `${bk}.json`), JSON.stringify(chs));
+  // Livros com ordem muito diferente na LXX: realinha cada versículo hebraico (KJV) ao versículo do Brenton
+  // mais parecido, escolhendo entre os candidatos do TVTMS (todas as regras gregas, sem os testes de
+  // identificação de esquema, que não batem com a numeração do Brenton) e validando pela tradução inglesa.
+  const report = {};
+  for (const bk of ALIGN_BOOKS) {
+    const res = align(bk, rules, greek, eng, out[bk]);
+    out[bk] = res.B;
+    report[bk] = res.stats;
+  }
+  fs.writeFileSync(path.join(OUT, '_alinhamento.json'), JSON.stringify(report, null, 1));
+  console.log('alinhamento LXX:', JSON.stringify(report));
+
   let n = 0;
   for (const [bk, B] of Object.entries(out)) {
     const b = byId[bk];
@@ -151,6 +163,86 @@ function build() {
     n++;
   }
   console.log('LXX: livros gerados', n);
+}
+
+const ALIGN_BOOKS = ['Jer', 'Exo', '1Ki', 'Pro'];
+const STOP = new Set('the and that unto shall with will thou thee thy them they their this have hath were from which upon there then when what into also your thine said saith lord shalt hast every said them whom before after against because these those even them over shall made make like neither nor than through about among under came come went thus behold'.split(' '));
+const skel = (w) => {
+  let x = w.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/æ/g, 'e').replace(/œ/g, 'e').replace(/ph/g, 'f').replace(/[zc]/g, (m) => (m === 'z' ? 's' : 'k')).replace(/h/g, '');
+  x = x.replace(/[aeiouy]/g, '');
+  return x.slice(0, 3);
+};
+const toks = (t) => new Set((t || '').replace(/\[[^\]]*\]/g, ' ').toLowerCase().match(/[a-zæœ]+/g)?.filter((w) => w.length >= 4 && !STOP.has(w)).map(skel).filter((x) => x.length >= 2) || []);
+const sim = (a, b) => {
+  if (!a.size || !b.size) return 0;
+  let i = 0;
+  for (const x of a) if (b.has(x)) i++;
+  return (2 * i) / (a.size + b.size);
+};
+
+function align(bk, rules, greek, eng, prev) {
+  const b = byId[bk];
+  const kjv = JSON.parse(fs.readFileSync(path.join(ROOT, `public/data/text/kjv/${bk}.json`), 'utf8'));
+  const srcBk = bk === 'Est' ? 'Esg' : bk;
+  const engKeys = eng.order.filter((k) => k.startsWith(srcBk + '.'));
+  const engTok = new Map(engKeys.map((k) => [k, toks(eng.src.get(k))]));
+  // candidatos do TVTMS: destino (hebraico) -> origens (grego)
+  const cand = new Map();
+  for (const r of rules) {
+    if (!r.from.startsWith(bk + '.') || r.to.startsWith('Absent')) continue;
+    const to = r.to.replace(/!.*$/, '').replace(/\.\d+$/, '');
+    const from = r.from.replace(/!.*$/, '').replace(/\.\d+$/, '');
+    if (!cand.has(to)) cand.set(to, new Set());
+    cand.get(to).add(from);
+  }
+  const B = { g: [], e: [], map: {} };
+  let total = 0, viaRule = 0, viaSearch = 0, same = 0, kept = 0;
+  const missing = [];
+  for (let c = 1; c <= b.chapters; c++) {
+    for (let v = 1; v <= b.verses[c - 1]; v++) {
+      total++;
+      const target = `${bk}.${c}:${v}`;
+      const t = toks(kjv[c - 1]?.[v - 1]);
+      const opts = new Set([target, ...(cand.get(target) || [])]);
+      let best = null, bs = 0;
+      for (const o of opts) {
+        const k = o.replace(/^Est\./, 'Esg.');
+        if (!engTok.has(k)) continue;
+        const s2 = sim(t, engTok.get(k));
+        if (s2 > bs) { bs = s2; best = k; }
+      }
+      let how = best && best.split('.')[1] === `${c}:${v}` ? 'same' : 'rule';
+      if (bs < 0.34) {
+        // busca no livro todo (ordem diferente da LXX, ex.: Jeremias 25–51, Provérbios 24–31)
+        let b2 = null, s2b = 0;
+        for (const [k, tk] of engTok) {
+          // Provérbios: só os blocos realmente deslocados na LXX (24–31), onde há muitos ditos parecidos
+          if (bk === 'Pro' && (c < 24 || +k.split('.')[1].split(':')[0] < 24)) continue;
+          const s3 = sim(t, tk);
+          if (s3 > s2b) { s2b = s3; b2 = k; }
+        }
+        if (s2b >= 0.45 && s2b > bs + 0.1) { best = b2; bs = s2b; how = 'search'; }
+      }
+      if (!best || bs < 0.25) {
+        // sem confirmação pela tradução: mantém o mapeamento padrão do TVTMS, se houver
+        const pg = prev?.g[c - 1]?.[v];
+        if (pg) {
+          ((B.g[c - 1] ??= [])[v]) = pg;
+          ((B.e[c - 1] ??= [])[v]) = prev.e[c - 1]?.[v] || '';
+          if (prev.map[`${c}:${v}`]) B.map[`${c}:${v}`] = prev.map[`${c}:${v}`];
+          kept++;
+        } else missing.push(`${c}:${v}`);
+        continue;
+      }
+      if (how === 'same') same++; else if (how === 'rule') viaRule++; else viaSearch++;
+      const g = greek.src.get(best) || '';
+      ((B.g[c - 1] ??= [])[v]) = g;
+      ((B.e[c - 1] ??= [])[v]) = eng.src.get(best) || '';
+      const lcv = best.split('.')[1];
+      if (lcv !== `${c}:${v}`) B.map[`${c}:${v}`] = lcv;
+    }
+  }
+  return { B, stats: { versiculos: total, mesma_numeracao: same, pelo_TVTMS: viaRule, por_semelhanca: viaSearch, padrao_sem_confirmacao: kept, sem_par: missing.length, sem_par_lista: missing } };
 }
 
 build();
