@@ -1,0 +1,24 @@
+{
+ "1644": {
+  "artigos": 51,
+  "artigos_fordham": 52,
+  "com_provas": 50,
+  "conferidos_fordham": 50,
+  "concordancia_media_provas": 0.82
+ },
+ "filadelfia": {
+  "capitulos": 34,
+  "paragrafos": 162,
+  "com_provas": 160,
+  "paragrafos_conferidos_bhh": 141
+ },
+ "1689_provas": {
+  "paragrafos_com_provas": 159,
+  "conferidos_filadelfia": 159,
+  "concordancia_media": 0.89,
+  "divergentes": [
+   "1.2",
+   "11.6"
+  ]
+ }
+}

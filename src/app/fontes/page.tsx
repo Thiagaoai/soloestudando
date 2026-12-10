@@ -143,6 +143,12 @@ const GROUPS: { title: string; items: Src[] }[] = [
         url: "https://ccel.org/ccel/schaff/creeds3",
       },
       {
+        name: "Confissões batistas: Londres 1644, Filadélfia 1742 e textos-prova da 1689",
+        what: "1644: texto e notas de margem da The Reformed Reader (W. Pugh), conferidos com o Modern History Sourcebook da Fordham University (concordância de 82% nas provas; a Fordham segue uma edição modernizada). Filadélfia (1742): The Reformed Reader, texto conferido com a Baptist History Homepage. Provas da 1689: Wikisource, conferidas com as da Filadélfia (89% de concordância). Relatório em /data/conf/_batistas.json.",
+        license: "Domínio público pela idade (1644, 1689, 1742)",
+        url: "https://www.reformedreader.org/ccc/pctoc.htm",
+      },
+      {
         name: "Breve Catecismo de Westminster com textos-prova (1648)",
         what: "Perguntas, respostas e textos-prova originais.",
         license: "Domínio público (transcrição de thewestminsterstandard.org)",

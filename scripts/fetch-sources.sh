@@ -48,4 +48,12 @@ t=html.unescape(re.sub(r'<[^>]+>','',t)); print(re.sub(r'\n\s*\n+','\n\n',t))" >
 # Breve Catecismo com os textos-prova de 1648 (domínio público)
 curl -sSL -A 'Mozilla/5.0' -o $R/misc/tws_wsc.html https://thewestminsterstandard.org/westminster-shorter-catechism/
 node scripts/parse-wsc.mjs
+# Confissões batistas (1644, Filadélfia 1742, provas da 1689) — domínio público
+mkdir -p $R/baptist
+UA='Mozilla/5.0 (research script)'
+curl -sSL -A "$UA" -o $R/baptist/rr1644.html https://www.reformedreader.org/history/pugh/appendice01.htm
+curl -sSL -A "$UA" -o $R/baptist/fordham1644.html https://sourcebooks.web.fordham.edu/mod/1644baptists.asp
+curl -sSL -A "$UA" -o $R/baptist/bhh_phila.html https://baptisthistoryhomepage.com/phila.confession.of.faith.html
+for i in $(seq -w 1 34); do curl -sSL -A "$UA" -o $R/baptist/pc$i.html https://www.reformedreader.org/ccc/pc$i.htm; sleep 0.5; done
+curl -sSL -A "$UA" -o $R/baptist/ws1689.txt "https://en.wikisource.org/w/index.php?title=1689_Baptist_Confession_of_Faith&action=raw"
 echo "Fontes baixadas. Agora: npm run data"

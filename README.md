@@ -20,7 +20,7 @@ Digite uma passagem — `João 3:16`, `Rm 8:28-30`, `Gn 22`, `1 Co 13.4-7`, `Joh
 - **Léxico aprofundado**: Strong, Abbott-Smith, Dodson, BDB (com troncos verbais), TWOT, sentidos desambiguados, campo semântico (como a palavra é traduzida em cada ocorrência), raiz hebraica e família de palavras, derivados e gráfico de frequência.
 - **Mapas** (Leaflet/OpenStreetMap) com os lugares do trecho; **cronologia** situando cada capítulo; **pessoas** (3.068, com genealogia) e **lugares** (1.296) com todas as aparições.
 - **Biblioteca reformada**: 28 obras integrais de domínio público (Institutas de Calvino, Lutero, Owen, Watson, Bunyan, Baxter, Rutherford, Flavel, Edwards, Gill, Hodge, Kuyper, Bavinck, Berkhof, Spurgeon, Ryle, Pink, Agostinho) com ~37 mil citações bíblicas ligadas aos versículos; Treasury of David de Spurgeon nos Salmos; índice de autores modernos só com referências e links oficiais.
-- **29 confissões e catecismos** (incl. 39 Artigos, Artigos Irlandeses, Lambeth, Savoy), com busca.
+- **31 confissões e catecismos** (incl. 39 Artigos, Artigos Irlandeses, Lambeth, Savoy, Londres 1644 e Filadélfia 1742), com busca.
 - **Temas** da teologia reformada (TULIP, teologia do pacto, loci, solas) com passagens-chave.
 - **Assistente de estudo com IA** (Claude, opcional): responde só com base no material carregado e cita as fontes [S#].
 - **Planos de leitura**, devocional diário (Spurgeon, Manhã e Noite), **destaques** coloridos, **notas** (navegador ou Supabase), **busca** em Bíblia/confissões/biblioteca e **exportação do estudo em PDF**.
@@ -118,6 +118,7 @@ public/data/             dados gerados (texto, original, léxico, ocorrências, 
 | Dicionário de Easton (1897) | via Theographic | Domínio público |
 | Obras da biblioteca | Christian Classics Ethereal Library | Domínio público; uso pessoal/educacional |
 | Treasury of David | lyteword/chspurgeon-tod | CC0 |
+| Confissões batistas de 1644 e Filadélfia (1742), provas da 1689 | The Reformed Reader, Fordham Sourcebook, Baptist History Homepage, Wikisource (conferidos entre si) | Domínio público |
 | 39 Artigos / Irlandeses / Lambeth / Savoy | Wikisource; P. Schaff, Creeds of Christendom (1877) | Domínio público |
 | Contexto histórico | escrito para este projeto, com referências citadas | — |
 

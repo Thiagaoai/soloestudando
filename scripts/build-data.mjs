@@ -371,6 +371,8 @@ const CONFESSIONS = [
   ['belgic_confession_of_faith', 'cb', 'Confissão Belga', 'CB', 1561, 'Reformada continental'],
   ['canons_of_dort', 'cd', 'Cânones de Dort', 'CD', 1619, 'Reformada continental'],
   ['london_baptist_1689', 'cfb', 'Confissão de Fé Batista de Londres (1689)', 'CFB 1689', 1689, 'Batista reformada'],
+  ['london_baptist_1644', 'cfl', 'Primeira Confissão de Fé Batista de Londres (1644)', 'CFL 1644', 1644, 'Batista reformada'],
+  ['philadelphia_1742', 'cfph', 'Confissão de Fé de Filadélfia (1742)', 'CF Filadélfia', 1742, 'Batista reformada'],
   ['1695_baptist_catechism', 'cbat', 'Catecismo Batista (1695)', 'CB 1695', 1695, 'Batista reformada'],
   ['keachs_catechism', 'keach', 'Catecismo de Keach', 'Keach', 1693, 'Batista reformada'],
   ['puritan_catechism', 'pur', 'Catecismo Puritano (Spurgeon)', 'CP', 1855, 'Batista reformada'],
