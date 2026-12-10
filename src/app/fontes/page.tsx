@@ -68,6 +68,18 @@ const GROUPS: { title: string; items: Src[] }[] = [
         url: "https://github.com/openscriptures/strongs",
       },
       {
+        name: "Brown-Driver-Briggs (1906) e índice lexical OSHB",
+        what: "Verbetes do léxico hebraico BDB, números do TWOT e famílias de raízes (índice lexical que liga Strong, BDB e TWOT).",
+        license: "Texto do BDB em domínio público; digitização e índice Open Scriptures Hebrew Bible (CC BY 4.0)",
+        url: "https://github.com/openscriptures/HebrewLexicon",
+      },
+      {
+        name: "Léxico grego de Dodson",
+        what: "Definições breves e longas de todo o vocabulário do NT.",
+        license: "Domínio público (CC0) — John Jeffrey Dodson",
+        url: "https://github.com/biblicalhumanities/Dodson-Greek-Lexicon",
+      },
+      {
         name: "Análise morfológica em português",
         what: "Explicação dos códigos de Robinson (grego) e OpenScriptures (hebraico/aramaico) escrita para este app.",
         license: "Código do próprio projeto",

@@ -30,6 +30,9 @@ done
 for f in books chapters people places events peopleGroups easton; do
   curl -sSL -o $R/theo/$f.json https://raw.githubusercontent.com/robertrouse/theographic-bible-metadata/master/json/$f.json
 done
+mkdir -p $R/lex
+for f in BrownDriverBriggs.xml LexicalIndex.xml HebrewStrong.xml; do curl -sSL -o $R/lex/$f https://raw.githubusercontent.com/openscriptures/HebrewLexicon/master/$f; done
+curl -sSL -o $R/lex/dodson.csv https://raw.githubusercontent.com/biblicalhumanities/Dodson-Greek-Lexicon/master/dodson.csv
 # Breve Catecismo com os textos-prova de 1648 (domínio público)
 curl -sSL -A 'Mozilla/5.0' -o $R/misc/tws_wsc.html https://thewestminsterstandard.org/westminster-shorter-catechism/
 node scripts/parse-wsc.mjs

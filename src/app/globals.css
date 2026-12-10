@@ -104,3 +104,11 @@ body {
     position: static !important;
   }
 }
+.lex-def .heb {
+  font-family: var(--font-hebrew), "SBL Hebrew", serif;
+  font-size: 1.1em;
+  unicode-bidi: isolate;
+}
+.lex-def .stem {
+  color: var(--accent);
+}

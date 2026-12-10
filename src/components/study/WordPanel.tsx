@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { BOOKS, BOOK_BY_ID, parseStepRef, passageHref } from "@/lib/books";
-import { getLex, getOcc, getText, type LexEntry } from "@/lib/data";
+import { getLex, getLexFamily, getOcc, getText, normStrong, type FamWord, type LexEntry } from "@/lib/data";
 import { parseGreekMorph, parseHebrewMorph } from "@/lib/morph";
 import { lexHtml } from "@/lib/html";
 import type { Word } from "@/lib/words";
@@ -160,6 +160,28 @@ function LexiconEntry({ strong, onStrong }: { strong: string; onStrong: (s: stri
         </section>
       )}
 
+      <Senses strongKey={lex.key} onStrong={onStrong} />
+
+      {e.sr && e.sr.length > 0 && <SemanticRange sr={e.sr} />}
+
+      {e.dod && (
+        <section>
+          <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">Léxico de Dodson (2010, domínio público)</h3>
+          <p className="text-sm">
+            <b>{e.dod[0]}</b> — {e.dod[1]}
+          </p>
+        </section>
+      )}
+
+      {e.bdb && (
+        <section>
+          <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">
+            Brown-Driver-Briggs (1906){e.twot && <span className="ml-2 normal-case">· TWOT {e.twot}</span>}
+          </h3>
+          <div className="lex-def bdb text-sm leading-relaxed" dangerouslySetInnerHTML={{ __html: lexHtml(e.bdb) }} />
+        </section>
+      )}
+
       {e.d && (
         <section>
           <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">
@@ -169,8 +191,131 @@ function LexiconEntry({ strong, onStrong }: { strong: string; onStrong: (s: stri
         </section>
       )}
 
+      {(e.fam || e.par || e.kid) && <Family e={e} isHeb={isHeb} current={lex.key} onStrong={onStrong} />}
+
       <Occurrences refs={occ} />
     </div>
+  );
+}
+
+function Senses({ strongKey, onStrong }: { strongKey: string; onStrong: (s: string) => void }) {
+  const [fam, setFam] = useState<[string, LexEntry][]>([]);
+  useEffect(() => {
+    getLexFamily(strongKey).then(setFam);
+  }, [strongKey]);
+  if (fam.length < 2) return null;
+  const total = fam.reduce((a, [, x]) => a + (x.n || 0), 0) || 1;
+  return (
+    <section>
+      <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">Sentidos distintos deste número Strong</h3>
+      <ul className="space-y-0.5">
+        {fam.map(([k, x]) => (
+          <li key={k}>
+            <button onClick={() => onStrong(k)} className={`flex w-full items-center gap-2 rounded px-1 text-left text-sm hover:bg-accent-soft/60 ${k === strongKey ? "font-semibold text-accent" : ""}`}>
+              <span className="w-16 shrink-0 font-mono text-xs">{k}</span>
+              <span className="min-w-0 flex-1 truncate">{x.g}</span>
+              <span className="h-2 shrink-0 rounded bg-gold/70" style={{ width: `${Math.max(3, (x.n / total) * 35)}%` }} />
+              <span className="w-10 text-right text-xs text-muted">{x.n}</span>
+            </button>
+          </li>
+        ))}
+      </ul>
+      <p className="mt-0.5 text-[11px] text-muted">Desambiguação de Tyndale House/STEPBible (sentidos e indivíduos homônimos).</p>
+    </section>
+  );
+}
+
+function SemanticRange({ sr }: { sr: [string, number][] }) {
+  const max = sr[0][1];
+  const total = sr.reduce((a, [, n]) => a + n, 0);
+  return (
+    <section>
+      <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">Campo semântico — como é traduzida no contexto</h3>
+      <ul className="space-y-0.5">
+        {sr.map(([g, n]) => (
+          <li key={g} className="flex items-center gap-2 text-sm">
+            <span className="w-32 shrink-0 truncate" title={g}>{g}</span>
+            <span className="h-2 shrink-0 rounded bg-accent/60" style={{ width: `${Math.max(3, (n / max) * 40)}%` }} />
+            <span className="whitespace-nowrap text-xs text-muted">
+              {n} <span className="text-[10px]">({Math.round((n / total) * 100)}%)</span>
+            </span>
+          </li>
+        ))}
+      </ul>
+      <p className="mt-0.5 text-[11px] text-muted">Glosas contextuais (inglês) de cada ocorrência no TAHOT/TAGNT, agrupadas.</p>
+    </section>
+  );
+}
+
+function Family({ e, isHeb, current, onStrong }: { e: LexEntry; isHeb: boolean; current: string; onStrong: (s: string) => void }) {
+  const fam = e.fam;
+  return (
+    <section>
+      <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">{isHeb ? "Raiz e família de palavras" : "Família de palavras (etimologia)"}</h3>
+      {fam && (
+        <div className="rounded-lg border border-line p-2">
+          <FamNode w={fam.root} isHeb={isHeb} current={current} onStrong={onStrong} root />
+          {fam.root.r && <div className="text-[11px] text-muted">raiz √{fam.root.r}</div>}
+          {fam.m.length > 0 && (
+            <ul className="ml-3 mt-1 space-y-0.5 border-l border-line pl-2">
+              {fam.m.map((m, i) => (
+                <li key={i}>
+                  <FamNode w={m} isHeb={isHeb} current={current} onStrong={onStrong} />
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+      )}
+      {e.par && e.par.length > 0 && (
+        <div className="mt-2 text-xs">
+          <span className="text-muted">Deriva de: </span>
+          {e.par.map((p) => (
+            <StrongChip key={p} code={p} onStrong={onStrong} />
+          ))}
+        </div>
+      )}
+      {e.kid && e.kid.length > 0 && (
+        <div className="mt-1 text-xs">
+          <span className="text-muted">Palavras derivadas: </span>
+          {e.kid.map((p) => (
+            <StrongChip key={p} code={p} onStrong={onStrong} />
+          ))}
+        </div>
+      )}
+    </section>
+  );
+}
+
+function FamNode({ w, isHeb, current, onStrong, root }: { w: FamWord; isHeb: boolean; current: string; onStrong: (s: string) => void; root?: boolean }) {
+  const active = w.s && normStrong(w.s) === normStrong(current);
+  return (
+    <button
+      disabled={!w.s}
+      onClick={() => w.s && onStrong(w.s)}
+      className={`flex w-full flex-wrap items-baseline gap-2 rounded px-1 text-left hover:bg-accent-soft/60 disabled:hover:bg-transparent ${active ? "bg-accent-soft" : ""}`}
+    >
+      <span className={isHeb ? "hebrew !text-lg !leading-snug" : "greek !text-base"}>{w.w}</span>
+      <span className="text-xs italic">{w.x}</span>
+      <span className="text-xs">{w.def}</span>
+      <span className="text-[10px] text-muted">{w.pos}</span>
+      {w.s && <span className="font-mono text-[10px] text-accent">{w.s}</span>}
+      {root && <span className="text-[10px] uppercase text-gold">raiz</span>}
+    </button>
+  );
+}
+
+function StrongChip({ code, onStrong }: { code: string; onStrong: (s: string) => void }) {
+  const [x, setX] = useState<LexEntry | null>(null);
+  useEffect(() => {
+    getLex(code).then((d) => setX(d?.entry || null));
+  }, [code]);
+  return (
+    <button onClick={() => onStrong(code)} className="mb-1 mr-1 inline-flex items-baseline gap-1 rounded-full border border-line px-2 py-0.5 hover:border-accent">
+      <span className={code.startsWith("H") ? "hebrew !text-sm !leading-none" : "greek !text-sm !leading-none"}>{x?.l || ""}</span>
+      <span>{x?.g || code}</span>
+      <span className="font-mono text-[10px] text-muted">{code}</span>
+    </button>
   );
 }
 

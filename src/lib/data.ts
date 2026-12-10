@@ -40,7 +40,15 @@ export type LexEntry = {
   r?: string; // relação (ex.: "a Name of H3068G")
   s?: { lemma: string; xlit: string; pron: string; def: string; kjv: string; der: string }; // Strong (domínio público)
   n: number; // nº de ocorrências
+  sr?: [string, number][]; // campo semântico: como a palavra é traduzida no contexto (glosas normalizadas)
+  dod?: [string, string]; // Dodson (grego, CC0): breve e longa
+  bdb?: string; // Brown-Driver-Briggs (hebraico, 1906)
+  twot?: string; // nº do Theological Wordbook of the OT
+  fam?: { root: FamWord & { r?: string }; m: FamWord[] }; // família da raiz (OSHB)
+  par?: string[]; // étimos segundo Strong
+  kid?: string[]; // palavras derivadas segundo Strong
 };
+export type FamWord = { w: string; x: string; def: string; pos: string; s: string };
 
 function bucket(strong: string) {
   const L = strong[0];

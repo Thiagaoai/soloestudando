@@ -58,6 +58,20 @@ function buildVersions() {
 // ---------------------------------------------------------------- original
 const REF_RE = /^([1-3]?[A-Z][a-z]{1,2})\.(\d+)\.(\d+)(?:[([{][^#]*)?#(\d+)=(\S+)$/;
 const occ = { H: {}, G: {} };
+const glossCount = { H: {}, G: {} }; // campo semântico: glosas contextuais por dStrong
+const STOP = new Set('he she it i you we they who whom which that to having was were will shall may might would should can could do did does am is are be been being has have had not let o the a an of for in and them him her us me my your his their our its this these those there all when as with on by from'.split(' '));
+function normGloss(raw) {
+  let w = (raw || '').toLowerCase().replace(/<[^>]*>/g, ' ').replace(/[\[\]().,;:!?¶"“”'’]/g, ' ').replace(/\s+/g, ' ').trim().split(' ').filter(Boolean);
+  while (w.length > 1 && STOP.has(w[0])) w.shift();
+  while (w.length > 1 && STOP.has(w[w.length - 1])) w.pop();
+  return w.join(' ');
+}
+function addGloss(L, strong, gloss) {
+  const g = normGloss(gloss);
+  if (!g || !strong) return;
+  const m = (glossCount[L][strong] ??= {});
+  m[g] = (m[g] || 0) + 1;
+}
 const counts = { H: {}, G: {} };
 function addOcc(strong, ref) {
   const L = strong[0];
@@ -93,7 +107,12 @@ function buildHebrew() {
       (ch[v] ??= []).push(w);
       const ref = `${bk}.${c}.${v}`;
       for (const s of dstrong.match(/H\d{4}[A-Za-z]?/g) || []) addOcc(s, ref);
-      void root; void rootStrong;
+      if (rootStrong) {
+        const segs = dstrong.split('/');
+        const gi = segs.findIndex((x) => x.includes('{'));
+        addGloss('H', 'H' + rootStrong.replace(/^[HA]/, ''), gloss.split('/')[gi] || gloss);
+      }
+      void root;
     }
   }
   for (const [key, ch] of Object.entries(chapters)) write(`orig/${key}.json`, { lang: 'he', v: ch });
@@ -125,6 +144,7 @@ function buildGreek() {
       const ch = (chapters[key] ??= {});
       (ch[v] ??= []).push(w);
       if (dstrong) addOcc(dstrong, `${bk}.${c}.${v}`);
+      if (dstrong && /[NK]/.test(type.replace(/\([^)]*\)/g, ''))) addGloss('G', dstrong.trim(), gloss);
     }
   }
   for (const [key, ch] of Object.entries(chapters)) write(`orig/${key}.json`, { lang: 'gr', v: ch });
@@ -137,6 +157,61 @@ function loadStrongsJs(file, varName) {
   const ctx = { module: { exports: {} } };
   vm.runInNewContext(src + `\n;this.__d = ${varName};`, ctx);
   return ctx.__d;
+}
+
+// BDB (Brown-Driver-Briggs, 1906, domínio público; digitização Open Scriptures) -> HTML simples
+function loadBDB() {
+  const f = path.join(RAW, 'lex/BrownDriverBriggs.xml');
+  if (!fs.existsSync(f)) return {};
+  const xml = fs.readFileSync(f, 'utf8');
+  const out = {};
+  for (const m of xml.matchAll(/<entry id="([^"]+)"[^>]*>([\s\S]*?)<\/entry>/g)) {
+    let h = m[2].replace(/<status[^>]*>[\s\S]*?<\/status>/g, '').replace(/<page[^>]*\/>/g, '');
+    h = h
+      .replace(/<sense n="([^"]*)">/g, '<br/><b>$1.</b> ').replace(/<sense>/g, '<br/>').replace(/<\/sense>/g, '')
+      .replace(/<stem>([\s\S]*?)<\/stem>/g, '<b class="stem">$1</b>')
+      .replace(/<asp>([\s\S]*?)<\/asp>/g, '<i>$1</i>')
+      .replace(/<def>([\s\S]*?)<\/def>/g, '<b>$1</b>')
+      .replace(/<pos>([\s\S]*?)<\/pos>/g, '<i>$1</i>')
+      .replace(/<em>([\s\S]*?)<\/em>/g, '<i>$1</i>')
+      .replace(/<w[^>]*>([\s\S]*?)<\/w>/g, '<span class="heb">$1</span>')
+      .replace(/<foreign[^>]*>([\s\S]*?)<\/foreign>/g, '<i>$1</i>')
+      .replace(/<ref r="([^"]+)"[^>]*>([\s\S]*?)<\/ref>/g, "<ref='$1'>$2</ref>")
+      .replace(/<\/?(entry|section|part|lexicon)[^>]*>/g, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+    out[m[1]] = h;
+  }
+  return out;
+}
+
+// Índice lexical OSHB: Strong (+ letra aumentada) -> verbete BDB e famílias de raízes
+function loadLexicalIndex() {
+  const f = path.join(RAW, 'lex/LexicalIndex.xml');
+  if (!fs.existsSync(f)) return { byStrong: {}, entries: {} };
+  const xml = fs.readFileSync(f, 'utf8');
+  const entries = {};
+  const byStrong = {};
+  for (const m of xml.matchAll(/<entry id="([^"]+)">([\s\S]*?)<\/entry>/g)) {
+    const id = m[1], b = m[2];
+    const w = (b.match(/<w(?: xlit="([^"]*)")?>([^<]*)<\/w>/) || []);
+    const xr = b.match(/<xref([^/]*)\/>/);
+    const attr = (n) => (xr && (xr[1].match(new RegExp(n + '="([^"]*)"')) || [])[1]) || '';
+    const et = b.match(/<etym(?: root="([^"]*)")? type="(main|sub)"[^>]*>([^<]*)<\/etym>|<etym type="(main|sub)"\/>/);
+    const e = {
+      id, w: w[2] || '', x: w[1] || '', pos: (b.match(/<pos>([^<]*)<\/pos>/) || [])[1] || '',
+      def: (b.match(/<def>([^<]*)<\/def>/) || [])[1] || '',
+      bdb: attr('bdb'), strong: attr('strong'), aug: attr('aug'), twot: attr('twot'),
+      etymType: et ? (et[2] || et[4]) : '', root: et ? et[1] || '' : '', etym: et ? (et[3] || '').split(',').map((x) => x.trim()).filter(Boolean) : [],
+    };
+    entries[id] = e;
+    if (e.strong) {
+      const key = `H${e.strong.padStart(4, '0')}${(e.aug || '').toUpperCase()}`;
+      byStrong[key] ??= e;
+      byStrong[`H${e.strong.padStart(4, '0')}`] ??= e;
+    }
+  }
+  return { byStrong, entries };
 }
 
 function buildLexicon() {
@@ -154,6 +229,32 @@ function buildLexicon() {
     if (!d) return undefined;
     return { lemma: d.lemma, xlit: d.xlit || d.translit, pron: d.pron, def: d.strongs_def, kjv: d.kjv_def, der: d.derivation };
   };
+  const bdb = loadBDB();
+  const LI = loadLexicalIndex();
+  const dodson = {};
+  const dodF = path.join(RAW, 'lex/dodson.csv');
+  if (fs.existsSync(dodF)) {
+    for (const line of readLines(dodF).slice(1)) {
+      const c = line.split('\t').map((x) => x.replace(/^"|"$/g, ''));
+      if (c[0]) dodson['G' + c[0].padStart(4, '0')] = [c[3], c[4]];
+    }
+  }
+  // famílias gregas pela etimologia de Strong ("from G25")
+  const gParents = {}, gKids = {};
+  for (const [k, d] of Object.entries(sg)) {
+    const me = 'G' + k.slice(1).padStart(4, '0');
+    const ps = [...new Set(((d.derivation || '').match(/G\d+/g) || []).map((x) => 'G' + x.slice(1).padStart(4, '0')))].filter((x) => x !== me);
+    gParents[me] = ps;
+    for (const p of ps) (gKids[p] ??= []).push(me);
+  }
+  const hParents = {}, hKids = {};
+  for (const [k, d] of Object.entries(sh)) {
+    const me = 'H' + k.slice(1).padStart(4, '0');
+    const ps = [...new Set(((d.derivation || '').match(/H\d+/g) || []).map((x) => 'H' + x.slice(1).padStart(4, '0')))].filter((x) => x !== me);
+    hParents[me] = ps;
+    for (const p of ps) (hKids[p] ??= []).push(me);
+  }
+  const liStrong = (e) => (e && e.strong ? `H${e.strong.padStart(4, '0')}${(e.aug || '').toUpperCase()}` : '');
   for (const [file, L] of [['TBESH', 'H'], ['TBESG', 'G']]) {
     let n = 0;
     for (const line of readLines(path.join(RAW, `step/${file}.txt`))) {
@@ -173,6 +274,33 @@ function buildLexicon() {
       const s = num < 9000 ? strongPD(L, num) : undefined;
       if (s) e.s = s;
       e.n = counts[L][key] || 0;
+      // campo semântico (glosas contextuais mais frequentes)
+      const gc = glossCount[L][key];
+      if (gc) e.sr = Object.entries(gc).sort((a, b) => b[1] - a[1]).slice(0, 14);
+      const base = key.slice(0, 5);
+      if (L === 'G') {
+        if (dodson[base]) e.dod = dodson[base];
+        if (gParents[base]?.length) e.par = gParents[base];
+        if (gKids[base]?.length) e.kid = gKids[base].slice(0, 40);
+      } else if (num < 9000) {
+        const li = LI.byStrong[key] || LI.byStrong[base];
+        if (li) {
+          if (li.bdb && bdb[li.bdb]) e.bdb = bdb[li.bdb];
+          if (li.twot) e.twot = li.twot;
+          // família da raiz (OSHB): sobe até a entrada principal e lista seus derivados
+          let root = li;
+          if (li.etymType === 'sub' && li.etym[0] && LI.entries[li.etym[0]]) root = LI.entries[li.etym[0]];
+          const members = root.etymType === 'main' ? root.etym.map((id) => LI.entries[id]).filter(Boolean) : [];
+          if (members.length || root !== li) {
+            e.fam = {
+              root: { w: root.w, x: root.x, def: root.def, pos: root.pos, s: liStrong(root), r: root.root },
+              m: members.map((x) => ({ w: x.w, x: x.x, def: x.def, pos: x.pos, s: liStrong(x) })),
+            };
+          }
+        }
+        if (hParents[base]?.length) e.par = hParents[base];
+        if (hKids[base]?.length) e.kid = hKids[base].slice(0, 40);
+      }
       put(key, e);
       n++;
     }
