@@ -19,6 +19,9 @@ const FEATURES = [
   { t: "Leitura reformada", d: "Calvino, Matthew Henry, John Gill, Keil-Delitzsch e as notas de Genebra; e as confissões que citam o texto." },
   { t: "Confissões", d: "Westminster, Heidelberg, Belga, Dort, Batista de 1689 e mais 20 documentos, ligados a cada versículo citado." },
   { t: "Notas e referências", d: "Suas notas por passagem (no navegador ou sincronizadas) e referências cruzadas do TSK/OpenBible." },
+  { t: "Septuaginta e variantes", d: "LXX alinhada ao hebraico e diferenças entre o Textus Receptus e o texto crítico em cada versículo." },
+  { t: "Mapas, cronologia e pessoas", d: "Lugares no mapa, a época de cada capítulo e 3.068 pessoas com genealogia e todas as aparições." },
+  { t: "Biblioteca reformada", d: "Institutas de Calvino, Owen, Watson, Bunyan, Edwards, Gill, Hodge, Spurgeon e mais — com quem cita cada versículo." },
 ];
 
 export default function Home() {
@@ -53,6 +56,10 @@ export default function Home() {
       <p className="mt-10 text-center text-sm text-muted">
         <Link href="/livros" className="text-accent hover:underline">
           Navegar pelos 66 livros
+        </Link>{" "}
+        ·{" "}
+        <Link href="/temas" className="text-accent hover:underline">
+          Temas da teologia reformada
         </Link>{" "}
         ·{" "}
         <Link href="/confissoes" className="text-accent hover:underline">

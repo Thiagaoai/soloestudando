@@ -5,13 +5,13 @@ import { PassageSearch } from "./PassageSearch";
 
 const NAV = [
   { href: "/livros", label: "Livros" },
+  { href: "/temas", label: "Temas" },
   { href: "/confissoes", label: "Confissões" },
   { href: "/biblioteca", label: "Biblioteca" },
   { href: "/pessoas", label: "Pessoas" },
   { href: "/lugares", label: "Lugares" },
   { href: "/linha-do-tempo", label: "Cronologia" },
   { href: "/notas", label: "Notas" },
-  { href: "/fontes", label: "Fontes" },
 ];
 
 export function Header() {
