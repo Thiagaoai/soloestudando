@@ -4,6 +4,7 @@ import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { PwaRegister } from "@/components/Pwa";
+import { AuthCallback } from "@/components/AuthCallback";
 import { fontSizeScript, langScript } from "@/lib/early";
 
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
@@ -42,6 +43,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body className="min-h-full flex flex-col">
         <Header />
+        <AuthCallback />
         <div className="flex-1">{children}</div>
         <Footer />
         <PwaRegister />

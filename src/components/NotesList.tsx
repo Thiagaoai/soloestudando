@@ -18,13 +18,16 @@ export function NotesList() {
   };
   useEffect(() => {
     load();
+    // login concluído pelo link de e-mail (AuthCallback) ou saída em outra aba
+    window.addEventListener("br-auth", load);
+    return () => window.removeEventListener("br-auth", load);
   }, []);
 
   async function login(e: React.FormEvent) {
     e.preventDefault();
     const sb = await getSupabase();
     if (!sb) return;
-    const { error } = await sb.auth.signInWithOtp({ email, options: { emailRedirectTo: window.location.href } });
+    const { error } = await sb.auth.signInWithOtp({ email, options: { emailRedirectTo: `${window.location.origin}/notas` } });
     setMsg(error ? `Erro: ${error.message}` : "Enviamos um link de acesso para o seu e-mail.");
   }
   async function logout() {
