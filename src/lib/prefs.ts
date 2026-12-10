@@ -7,6 +7,7 @@ export type Prefs = {
   showBpm: boolean;
   showKjv: boolean;
   showOrig: boolean;
+  showLxx: boolean;
   edition: "na" | "tr";
   cantillation: boolean;
 };
@@ -17,6 +18,7 @@ const DEFAULTS: Prefs = {
   showBpm: false,
   showKjv: true,
   showOrig: true,
+  showLxx: false,
   edition: "na",
   cantillation: true,
 };

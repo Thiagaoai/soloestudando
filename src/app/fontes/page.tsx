@@ -38,6 +38,18 @@ const GROUPS: { title: string; items: Src[] }[] = [
         license: "CC BY 4.0 — Tyndale House, Cambridge / STEPBible.org (glosas em inglês adaptadas da Berean Study Bible, com permissão; espanhol do Marvel Bible/OpenGNT)",
         url: "https://github.com/STEPBible/STEPBible-Data",
       },
+      {
+        name: "Septuaginta (LXX) — texto grego e tradução inglesa de Brenton",
+        what: "Texto grego da LXX editado por Sir Lancelot C. L. Brenton (1844) e sua tradução inglesa (1851), via eBible.org.",
+        license: "Domínio público",
+        url: "https://ebible.org/grcbrent/",
+      },
+      {
+        name: "TVTMS — versificação (Tyndale House / STEPBible)",
+        what: "Regras de correspondência entre as numerações hebraica, grega (LXX), latina e inglesa, usadas para alinhar a LXX aos versículos da Almeida/KJV. Correções manuais pontuais (Ml 4:4-6) documentadas em scripts/build-lxx.mjs.",
+        license: "CC BY 4.0",
+        url: "https://github.com/STEPBible/STEPBible-Data/tree/master/Versification",
+      },
     ],
   },
   {

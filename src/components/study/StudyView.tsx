@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { BOOK_BY_ID, formatPassage, nextChapter, passageHref, prevChapter, type Passage } from "@/lib/books";
-import { getOrig, getText, VERSIONS, type OrigChapter, type VersionKey } from "@/lib/data";
+import { getLxx, getOrig, getText, VERSIONS, type LxxBook, type OrigChapter, type VersionKey } from "@/lib/data";
 import { toWords, stripCantillation, type Word } from "@/lib/words";
 import { usePrefs } from "@/lib/prefs";
 import { WordPanel } from "./WordPanel";
@@ -13,8 +13,9 @@ import { ConfessionPanel } from "./ConfessionPanel";
 import { XrefPanel } from "./XrefPanel";
 import { NotesPanel } from "./NotesPanel";
 import { VariantsPanel } from "./VariantsPanel";
+import { LxxPanel } from "./LxxPanel";
 
-type Tab = "palavra" | "contexto" | "comentarios" | "confissoes" | "referencias" | "variantes" | "notas";
+type Tab = "palavra" | "contexto" | "comentarios" | "confissoes" | "referencias" | "variantes" | "lxx" | "notas";
 
 export function StudyView({ bookId, chapter, vStart, vEnd }: { bookId: string; chapter: number; vStart?: number; vEnd?: number }) {
   const book = BOOK_BY_ID[bookId];
@@ -22,6 +23,7 @@ export function StudyView({ bookId, chapter, vStart, vEnd }: { bookId: string; c
   const [prefs, setPrefs] = usePrefs();
   const [texts, setTexts] = useState<Partial<Record<VersionKey, string[]>>>({});
   const [orig, setOrig] = useState<OrigChapter | null>(null);
+  const [lxx, setLxx] = useState<LxxBook | null>(null);
   const [selWord, setSelWord] = useState<{ word: Word; verse: number } | null>(null);
   const [tab, setTab] = useState<Tab>("contexto");
   const [sheet, setSheet] = useState(false); // painel em tela cheia no celular
@@ -42,13 +44,14 @@ export function StudyView({ bookId, chapter, vStart, vEnd }: { bookId: string; c
         .then((d) => alive && setTexts((t) => ({ ...t, [v.key]: d[chapter - 1] || [] })))
         .catch(() => {});
     }
+    if (book.testament === "AT" && prefs.showLxx) getLxx(bookId).then((d) => alive && setLxx(d)).catch(() => {});
     getOrig(bookId, chapter)
       .then((d) => alive && setOrig(d))
       .catch(() => alive && setOrig({ lang: book.testament === "AT" ? "he" : "gr", v: {} }));
     return () => {
       alive = false;
     };
-  }, [bookId, chapter, book.testament]);
+  }, [bookId, chapter, book.testament, prefs.showLxx]);
 
   // rola até o versículo em foco
   useEffect(() => {
@@ -107,6 +110,7 @@ export function StudyView({ bookId, chapter, vStart, vEnd }: { bookId: string; c
   if (prefs.showBpm) cols.push({ key: "bpm", label: "BPM" });
   if (prefs.showKjv) cols.push({ key: "kjv", label: "KJV" });
   if (prefs.showOrig && prefs.mode === "paralelo") cols.push({ key: "orig", label: lang === "he" ? "Hebraico (WLC)" : edition === "tr" ? "Grego (TR 1894)" : "Grego (NA28/SBL)" });
+  if (lang === "he" && prefs.showLxx && prefs.mode === "paralelo") cols.push({ key: "lxx", label: "Septuaginta (LXX)" });
 
   const TABS: { id: Tab; label: string }[] = [
     { id: "palavra", label: "Palavra" },
@@ -114,7 +118,7 @@ export function StudyView({ bookId, chapter, vStart, vEnd }: { bookId: string; c
     { id: "comentarios", label: "Comentários" },
     { id: "confissoes", label: "Confissões" },
     { id: "referencias", label: "Referências" },
-    ...(lang === "gr" ? [{ id: "variantes" as Tab, label: "TR × Crítico" }] : []),
+    ...(lang === "gr" ? [{ id: "variantes" as Tab, label: "TR × Crítico" }] : [{ id: "lxx" as Tab, label: "LXX" }]),
     { id: "notas", label: "Notas" },
   ];
 
@@ -164,6 +168,11 @@ export function StudyView({ bookId, chapter, vStart, vEnd }: { bookId: string; c
             </select>
           )}
           {lang === "he" && (
+            <Toggle on={prefs.showLxx} onClick={() => setPrefs({ showLxx: !prefs.showLxx })}>
+              LXX
+            </Toggle>
+          )}
+          {lang === "he" && (
             <Toggle on={prefs.cantillation} onClick={() => setPrefs({ cantillation: !prefs.cantillation })}>
               Acentos
             </Toggle>
@@ -204,8 +213,12 @@ export function StudyView({ bookId, chapter, vStart, vEnd }: { bookId: string; c
                     {prefs.mode === "paralelo" ? (
                       <div className="grid gap-x-4 gap-y-1.5 md:grid-cols-[2rem_repeat(var(--n),minmax(0,1fr))]" style={{ ["--n" as string]: cols.length }}>
                         <VerseNum v={v} onClick={(e) => selectVerse(v, e.shiftKey)} differs={verseDiffers(v)} />
-                        {cols.filter((c) => v > 0 || c.key === "orig").map((c) =>
-                          c.key === "orig" ? (
+                        {cols.map((c) =>
+                          v === 0 && c.key !== "orig" && c.key !== "lxx" ? (
+                            <span key={c.key} className="hidden md:block" />
+                          ) : c.key === "lxx" ? (
+                            <LxxCell key="lxx" g={lxx?.g[chapter - 1]?.[v]} e={lxx?.e[chapter - 1]?.[v]} lab={lxx?.map[`${chapter}:${v}`]} loaded={!!lxx} />
+                          ) : c.key === "orig" ? (
                             <OrigLine
                               key={c.key}
                               lang={lang}
@@ -292,6 +305,7 @@ export function StudyView({ bookId, chapter, vStart, vEnd }: { bookId: string; c
               {tab === "comentarios" && <CommentaryPanel bookId={bookId} chapter={chapter} vStart={focusStart} vEnd={focusEnd} />}
               {tab === "confissoes" && <ConfessionPanel bookId={bookId} chapter={chapter} vStart={focusStart} vEnd={focusEnd} />}
               {tab === "referencias" && <XrefPanel bookId={bookId} chapter={chapter} vStart={focusStart} vEnd={focusEnd} />}
+              {tab === "lxx" && <LxxPanel bookId={bookId} chapter={chapter} vStart={focusStart} vEnd={focusEnd} />}
               {tab === "variantes" && <VariantsPanel words={words} vStart={focusStart} vEnd={focusEnd} onWord={(w, v) => openWord(w, v)} />}
               {tab === "notas" && <NotesPanel passage={{ book, chapter, vStart, vEnd }} />}
             </div>
@@ -353,6 +367,17 @@ function VerseText({ text, lang, label }: { text?: string; lang: "pt" | "en"; la
       {label && <span className="mr-1 text-[10px] font-sans uppercase tracking-wide text-muted md:hidden">{label}</span>}
       {parts.map((p, i) => (p.startsWith("‹") ? <i key={i} className="text-muted">{p.slice(1, -1)}</i> : <span key={i}>{p}</span>))}
       {!clean && <span className="text-muted">—</span>}
+    </p>
+  );
+}
+
+function LxxCell({ g, e, lab, loaded }: { g?: string; e?: string; lab?: string; loaded: boolean }) {
+  if (!loaded) return <p className="text-sm text-muted">…</p>;
+  if (!g) return <p className="text-xs text-muted">— (sem paralelo direto na LXX)</p>;
+  return (
+    <p className="greek !text-[1.05rem]" lang="grc" title={e}>
+      {lab && <span className="mr-1 font-sans text-[10px] text-gold">LXX {lab}</span>}
+      {g}
     </p>
   );
 }

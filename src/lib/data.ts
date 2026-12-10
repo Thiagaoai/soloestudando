@@ -115,3 +115,10 @@ export async function getCommentary(id: string, bookId: string, ch: number): Pro
     }
   }
 }
+
+// ---------------------------------------------------------------- Septuaginta (Brenton)
+export type LxxBook = { g: string[][]; e: string[][]; map: Record<string, string> };
+/** LXX alinhada à versificação KJV/Almeida: g[cap-1][versículo] (índice 0 = título do salmo) */
+export const getLxx = (book: string) => fetchJson<LxxBook>(`/data/lxx/${book}.json`);
+/** LXX na numeração própria: { "25": [[v, grego, inglês], ...] } */
+export const getLxxNative = (book: string) => fetchJson<Record<string, [number, string, string][]>>(`/data/lxx/nativo/${book}.json`);
