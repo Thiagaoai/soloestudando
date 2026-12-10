@@ -143,6 +143,30 @@ const GROUPS: { title: string; items: Src[] }[] = [
         url: "https://ccel.org/ccel/schaff/creeds3",
       },
       {
+        name: "UBS Dictionary of the Greek New Testament e UBS Dictionary of Biblical Hebrew (SDBH)",
+        what: "Dicionários semânticos da UBS em português, inglês e espanhol, com domínios e todas as referências. Grego: UBS Dictionary of New Testament Greek, © United Bible Societies, 2023, adaptado do Semantic Dictionary of Biblical Greek (© UBS 2018-2023), por sua vez adaptado de Louw & Nida, Greek-English Lexicon of the New Testament: Based on Semantic Domains (© UBS 1988, 1989). Hebraico: UBS Dictionary of Biblical Hebrew, © United Bible Societies, 2023, adaptado do Semantic Dictionary of Biblical Hebrew (© 2000-2023 UBS). Algumas definições em português do hebraico foram traduzidas por IA pela própria UBS e vêm marcadas.",
+        license: "CC BY-SA 4.0",
+        url: "https://github.com/ubsicap/ubs-open-license",
+      },
+      {
+        name: "Berean Standard Bible (BSB) e Reina-Valera 1909",
+        what: "Textos em inglês (BSB, 2023) e espanhol (Reina-Valera 1909) via eBible.org.",
+        license: "Domínio público",
+        url: "https://ebible.org/",
+      },
+      {
+        name: "English Standard Version (ESV), sob demanda",
+        what: "Quando o servidor tem uma chave, o texto vem da API oficial da Crossway, um capítulo por vez, sem cópia guardada (os termos limitam o cache a 500 versículos e exigem uso não comercial, o aviso de copyright e o link para esv.org). Sem a chave, o app usa a BSB.",
+        license: "© Crossway — uso pela API oficial",
+        url: "https://api.esv.org/",
+      },
+      {
+        name: "Logos Bible Software (links)",
+        what: "Botões que abrem BDAG, HALOT, Louw-Nida e TDNT no app do Logos, e referências a Turretin, Brakel e Bavinck com link para a loja. Nenhum texto dessas obras está no app.",
+        license: "Apenas links (recursos do usuário no Logos)",
+        url: "https://www.logos.com/",
+      },
+      {
         name: "Confissões batistas: Londres 1644, Filadélfia 1742 e textos-prova da 1689",
         what: "1644: texto e notas de margem da The Reformed Reader (W. Pugh), conferidos com o Modern History Sourcebook da Fordham University (concordância de 82% nas provas; a Fordham segue uma edição modernizada). Filadélfia (1742): The Reformed Reader, texto conferido com a Baptist History Homepage. Provas da 1689: Wikisource, conferidas com as da Filadélfia (89% de concordância). Relatório em /data/conf/_batistas.json.",
         license: "Domínio público pela idade (1644, 1689, 1742)",

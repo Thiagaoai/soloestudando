@@ -9,6 +9,7 @@ import { lexHtml } from "@/lib/html";
 import type { Word } from "@/lib/words";
 import { tMorph, useLang, useT } from "@/lib/i18n";
 import { LogosLexButtons, Pronounce } from "./Extras";
+import { UbsEntry } from "./UbsEntry";
 
 export function WordPanel({ word, refLabel, bookId, chapter }: { word: Word; refLabel: string; bookId?: string; chapter?: number }) {
   const [strong, setStrong] = useState(word.strong);
@@ -185,6 +186,8 @@ export function LexiconEntry({ strong, onStrong, bookId, chapter }: { strong: st
           )}
         </section>
       )}
+
+      <UbsEntry strong={lex.key} />
 
       <LogosLexButtons lemma={e.l} lang={isHeb ? "he" : "gr"} />
 

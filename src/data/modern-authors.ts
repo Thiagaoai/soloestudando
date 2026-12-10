@@ -16,7 +16,29 @@ export type ModernAuthor = {
 const google = (site: string) => (b: Book, ch: number) => `https://www.google.com/search?q=${encodeURIComponent(`site:${site} "${b.en} ${ch}"`)}`;
 const ALL_NT = ["Mat","Mrk","Luk","Jhn","Act","Rom","1Co","2Co","Gal","Eph","Php","Col","1Th","2Th","1Ti","2Ti","Tit","Phm","Heb","Jas","1Pe","2Pe","1Jn","2Jn","3Jn","Jud","Rev"];
 
+const LOGOS = "https://www.logos.com";
 export const MODERN_AUTHORS: ModernAuthor[] = [
+  {
+    id: "turretin", name: "Francis Turretin", life: "1623–1687",
+    about: "Teólogo reformado de Genebra. O original latino (Institutio Theologiae Elencticae, 1679–1685) é de domínio público; a tradução inglesa (G. M. Giger, ed. J. T. Dennison) é protegida. Só referência e link — nenhum texto no app.",
+    site: { name: "Institutes of Elenctic Theology na loja do Logos", url: `${LOGOS}/product/30296/institutes-of-elenctic-theology` },
+    works: [{ title: "Institutes of Elenctic Theology (3 vols.)", ref: "P&R, 1992–1997; trad. G. M. Giger, ed. J. T. Dennison Jr.", topics: ["teologia sistemática", "escolástica reformada"] }],
+  },
+  {
+    id: "brakel", name: "Wilhelmus à Brakel", life: "1635–1711",
+    about: "Pastor da Segunda Reforma Holandesa. Original holandês (Redelijke Godsdienst, 1700) em domínio público; tradução inglesa de B. Elshout protegida. Só referência e link.",
+    site: { name: "The Christian's Reasonable Service na loja do Logos", url: `${LOGOS}/product/26936/the-christians-reasonable-service` },
+    works: [{ title: "The Christian's Reasonable Service (4 vols.)", ref: "Reformation Heritage Books, 1992–1995; trad. Bartel Elshout", topics: ["teologia sistemática", "piedade reformada"] }],
+  },
+  {
+    id: "bavinck-rd", name: "Herman Bavinck (Dogmática Reformada)", life: "1854–1921",
+    about: "Original holandês (Gereformeerde Dogmatiek, 1895–1901) em domínio público; as edições inglesa (J. Bolt) e portuguesa (Cultura Cristã) são protegidas. Só referência e link.",
+    site: { name: "Dogmática Reformada (português) na loja do Logos", url: `${LOGOS}/product/166194/dogmatica-reformada` },
+    works: [
+      { title: "Dogmática Reformada (4 vols.)", ref: "Cultura Cristã, 2012", topics: ["teologia sistemática"] },
+      { title: "Reformed Dogmatics (4 vols.)", ref: "Baker Academic, 2003–2008; ed. John Bolt, trad. John Vriend — " + `${LOGOS}/product/5309/reformed-dogmatics`, topics: ["teologia sistemática"] },
+    ],
+  },
   {
     id: "sproul", name: "R. C. Sproul", life: "1939–2017", about: "Teólogo presbiteriano, fundador do Ministério Ligonier.",
     site: { name: "Ligonier Ministries (artigos, devocionais e séries)", url: "https://learn.ligonier.org/" },
