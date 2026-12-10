@@ -10,6 +10,8 @@ import type { Word } from "@/lib/words";
 import { tMorph, useLang, useT } from "@/lib/i18n";
 import { LogosLexButtons, Pronounce } from "./Extras";
 import { UbsEntry } from "./UbsEntry";
+import { GrammarNote, useGrammarTerms } from "./GrammarNote";
+import { LsjEntry } from "./LsjEntry";
 
 export function WordPanel({ word, refLabel, bookId, chapter }: { word: Word; refLabel: string; bookId?: string; chapter?: number }) {
   const [strong, setStrong] = useState(word.strong);
@@ -19,6 +21,8 @@ export function WordPanel({ word, refLabel, bookId, chapter }: { word: Word; ref
   const morph = useMemo(() => (word.lang === "he" ? parseHebrewMorph(word.morph) : parseGreekMorph(word.morph)), [word]);
   const t = useT();
   const [uiLang] = useLang();
+  const gTerms = useGrammarTerms(word.lang);
+  const [gTerm, setGTerm] = useState<string | null>(null);
 
   return (
     <div className="space-y-4">
@@ -70,10 +74,19 @@ export function WordPanel({ word, refLabel, bookId, chapter }: { word: Word; ref
           {morph.parts.map((p, i) => (
             <div key={i} className="contents">
               <dt className="text-muted">{tMorph(p.label, uiLang)}</dt>
-              <dd>{tMorph(p.value, uiLang)}</dd>
+              <dd>
+                {gTerms.has(p.value) ? (
+                  <button onClick={() => setGTerm(gTerm === p.value ? null : p.value)} className="underline decoration-dotted underline-offset-2 hover:text-accent">
+                    {tMorph(p.value, uiLang)}
+                  </button>
+                ) : (
+                  tMorph(p.value, uiLang)
+                )}
+              </dd>
             </div>
           ))}
         </dl>
+        {gTerm && <GrammarNote term={gTerm} lang={word.lang} onClose={() => setGTerm(null)} />}
         {word.lang === "he" && word.segs.length > 1 && (
           <p className="mt-1 text-xs text-muted">{tMorph(morph.summary, uiLang)}</p>
         )}
@@ -221,6 +234,8 @@ export function LexiconEntry({ strong, onStrong, bookId, chapter }: { strong: st
           <div className="lex-def text-sm leading-relaxed" dangerouslySetInnerHTML={{ __html: lexHtml(v.d) }} />
         </section>
       )}
+
+      {!isHeb && <LsjEntry strong={lex.key} />}
 
       {(e.fam || e.par || e.kid) && <Family e={e} isHeb={isHeb} current={lex.key} onStrong={onStrong} />}
 

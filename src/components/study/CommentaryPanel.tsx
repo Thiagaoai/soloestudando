@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import { TranslateButton } from "@/components/TranslateButton";
 import { BOOK_BY_ID } from "@/lib/books";
 import { getCommentary, getTod, type CommentaryChapter, type TodPsalm } from "@/lib/data";
-import { COMMENTARIES } from "@/data/commentaries";
+import { COMMENTARIES, SCAN_COMMENTARIES } from "@/data/commentaries";
 import { miniMarkdown, paragraphs } from "@/lib/html";
 
 function TodView({ tod, vStart, vEnd, abbr }: { tod: TodPsalm; vStart: number; vEnd: number; abbr: string }) {
@@ -125,6 +125,28 @@ export function CommentaryPanel({ bookId, chapter, vStart, vEnd }: { bookId: str
             </article>
           );
         })}
+      <ScanLinks bookId={bookId} />
+    </div>
+  );
+}
+
+function ScanLinks({ bookId }: { bookId: string }) {
+  const book = BOOK_BY_ID[bookId];
+  const list = SCAN_COMMENTARIES.filter((c) => c.books === "todos" || (Array.isArray(c.books) ? c.books.includes(bookId) : c.books === book.testament));
+  if (!list.length) return null;
+  return (
+    <div className="border-t border-line pt-2 text-xs">
+      <p className="mb-1 font-semibold uppercase tracking-wide text-muted">Outros comentários reformados (fac-símile)</p>
+      <ul className="space-y-1">
+        {list.map((c) => (
+          <li key={c.url}>
+            <a href={c.url} target="_blank" rel="noreferrer" className="text-accent hover:underline">
+              {c.author.split(" (")[0]} — {c.name} ↗
+            </a>
+          </li>
+        ))}
+      </ul>
+      <p className="mt-1 text-muted">Domínio público; só existem como imagem digitalizada (OCR sem divisão confiável por versículo), por isso abrem no Internet Archive.</p>
     </div>
   );
 }

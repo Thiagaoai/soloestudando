@@ -87,3 +87,18 @@ export const COMMENTARIES: CommentaryMeta[] = [
     link: sl("jfb"),
   },
 ];
+
+// Comentários antigos de domínio público que só existem como fac-símile (scan com OCR) — o texto do OCR não tem
+// estrutura confiável por versículo, então o app não o reproduz: oferece o link para a obra no Internet Archive.
+export type ScanCommentary = { name: string; author: string; books: string[] | "AT" | "NT" | "todos"; url: string };
+const IA = "https://archive.org/details/";
+const IAS = (q: string) => `https://archive.org/search?query=${encodeURIComponent(q)}`;
+export const SCAN_COMMENTARIES: ScanCommentary[] = [
+  { name: "Commentary on the Epistle to the Romans (ed. 1882)", author: "Charles Hodge (1797–1878)", books: ["Rom"], url: `${IA}commentaryonthee00hodguoft` },
+  { name: "A Commentary on the Epistle to the Ephesians (1856)", author: "Charles Hodge", books: ["Eph"], url: `${IA}commentaryon00hodg` },
+  { name: "An Exposition of the First Epistle to the Corinthians (1874)", author: "Charles Hodge", books: ["1Co"], url: `${IA}expositionoffi00hodg` },
+  { name: "An Exposition of the Second Epistle to the Corinthians", author: "Charles Hodge", books: ["2Co"], url: IAS('creator:"Hodge, Charles" AND title:"second epistle to the Corinthians"') },
+  { name: "An Exposition of the Epistle to the Hebrews (ed. 1811–1812, 4 vols.)", author: "John Owen (1616–1683)", books: ["Heb"], url: IAS('creator:"Owen, John" AND title:"Epistle to the Hebrews" AND year:[1790 TO 1860]') },
+  { name: "Annotations upon the Holy Bible, vol. 1 (1700)", author: "Matthew Poole (1624–1679)", books: "AT", url: `${IA}bim_early-english-books-1641-1700_annotations-upon-the-hol_poole-matthew_1700_1` },
+  { name: "Annotations upon the Holy Bible, vol. 2 (1700)", author: "Matthew Poole e colaboradores", books: "NT", url: `${IA}bim_early-english-books-1641-1700_annotations-upon-the-hol_poole-matthew_1700_2` },
+];

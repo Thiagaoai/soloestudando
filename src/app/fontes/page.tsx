@@ -149,6 +149,24 @@ const GROUPS: { title: string; items: Src[] }[] = [
         url: "https://github.com/ubsicap/ubs-open-license",
       },
       {
+        name: "Liddell–Scott–Jones, A Greek-English Lexicon (1940)",
+        what: "Verbetes do LSJ ligados aos lemas gregos do app (8.225 números de Strong). Edição digital da Perseus Digital Library (www.perseus.tufts.edu), repositório PerseusDL/lexica (CTS_XML_TEI/perseus/pdllex/grc/lsj).",
+        license: "CC BY-SA 4.0 (Perseus Digital Library)",
+        url: "https://github.com/PerseusDL/lexica",
+      },
+      {
+        name: "Gramáticas: Gesenius–Kautzsch (1910) e A. T. Robertson (1914)",
+        what: "Tocar num termo da morfologia abre a gramática: no hebraico, o texto do § de Gesenius' Hebrew Grammar (ed. Kautzsch, trad. Cowley, Wikisource); no grego, a página de Robertson, A Grammar of the Greek New Testament in the Light of Historical Research, no Internet Archive (o texto digital dessa obra é OCR com o grego corrompido).",
+        license: "Domínio público",
+        url: "https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar",
+      },
+      {
+        name: "Comentários em fac-símile: Hodge, Owen, Poole",
+        what: "Charles Hodge (Romanos, Efésios, 1–2 Coríntios), John Owen (Hebreus) e Matthew Poole (Annotations, 1700) só existem como imagens digitalizadas com OCR sem divisão confiável por versículo; o painel de comentários traz o link para cada obra no Internet Archive.",
+        license: "Domínio público",
+        url: "https://archive.org/",
+      },
+      {
         name: "Berean Standard Bible (BSB) e Reina-Valera 1909",
         what: "Textos em inglês (BSB, 2023) e espanhol (Reina-Valera 1909) via eBible.org.",
         license: "Domínio público",
