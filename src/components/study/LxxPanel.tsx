@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import { Gloss } from "@/components/Glossary";
 import { BOOK_BY_ID } from "@/lib/books";
 import { getLxx, getLxxNative, type LxxBook } from "@/lib/data";
 
@@ -45,6 +46,7 @@ export function LxxPanel({ bookId, chapter, vStart, vEnd }: { bookId: string; ch
       <p className="text-xs text-muted">
         Septuaginta (tradução grega do AT, séc. III–I a.C.), texto grego e tradução inglesa de L. C. L. Brenton (1844/1851, domínio público),
         alinhados à numeração da Almeida/KJV pelas regras de versificação TVTMS (Tyndale House). Os apóstolos citam o AT frequentemente pela LXX.
+        <Gloss k="lxx" /> <Gloss k="tvtms" />
       </p>
       {NOTES[bookId] && <p className="rounded border border-gold/50 bg-hl/30 p-2 text-xs">{NOTES[bookId]}</p>}
       {rows.map((r) => (

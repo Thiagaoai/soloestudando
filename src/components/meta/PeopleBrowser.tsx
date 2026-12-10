@@ -20,7 +20,10 @@ export function PeopleIndex() {
       .filter((p) => (!g || p.g === g) && (!k || norm(p.n).includes(k) || norm(ptName(p.n)).includes(k) || norm(p.also || "").includes(k)))
       .sort((a, b) => b.v.length - a.v.length);
   }, [people, q, g]);
+  const byId = useMemo(() => new Map((people || []).map((x) => [x.id, x.n])), [people]);
   if (!people) return <p className="text-muted">Carregando…</p>;
+  // pai/mãe pelo nome registrado na fonte (Theographic), em forma portuguesa quando conhecida
+  const parentName = (id: string) => ptName(byId.get(id) || id.split("_")[0]);
   return (
     <div className="space-y-4">
       <div className="flex flex-wrap gap-2">
@@ -38,7 +41,7 @@ export function PeopleIndex() {
             <Link href={`/pessoas/${p.id}`} className="block rounded border border-line bg-panel px-2 py-1 hover:border-accent">
               <span className="font-semibold">{ptName(p.n)}</span>{" "}
               <span className="text-xs text-muted">
-                {p.v.length} vv.{p.f.length ? ` · filho(a) de ${p.f.map((x) => x.split("_")[0]).join(", ")}` : ""}
+                {p.v.length} vv.{p.f.length ? ` · ${p.g === "F" ? "filha" : p.g === "M" ? "filho" : "filho(a)"} de ${p.f.map(parentName).join(", ")}` : ""}
               </span>
             </Link>
           </li>
@@ -129,7 +132,7 @@ export function PersonDetail({ id }: { id: string }) {
 
       {dict && (
         <section>
-          <h2 className="mb-2 font-serif text-xl font-semibold">Dicionário Bíblico de Easton (1897)</h2>
+          <h2 className="mb-2 font-serif text-xl font-semibold">Dicionário Bíblico de Easton (1897) <span className="text-sm font-normal text-muted">— em inglês</span></h2>
           <p className="whitespace-pre-line font-reading !text-[0.95rem]">{dict}</p>
           <p className="mt-1 text-xs text-muted">Texto em inglês, domínio público.</p>
         </section>

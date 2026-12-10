@@ -62,7 +62,9 @@ export function parseGreekMorph(code: string): MorphResult {
     const v = second ? tvm[2] : tvm[1];
     const m = second ? tvm[3] : tvm[2];
     if (G_TENSE[t]) parts.push({ label: "Tempo", value: (second ? "segundo " : "") + G_TENSE[t] });
-    if (G_VOICE[v]) parts.push({ label: "Voz", value: G_VOICE[v] });
+    // no perfeito e no mais-que-perfeito as formas médias e passivas são idênticas
+    const mp = (t === "R" || t === "L") && (v === "M" || v === "P");
+    if (G_VOICE[v]) parts.push({ label: "Voz", value: mp ? "média ou passiva" : G_VOICE[v] });
     if (G_MOOD[m]) parts.push({ label: "Modo", value: G_MOOD[m] });
     const rest = segs[2] || "";
     if (/^[123][SP]$/.test(rest)) {

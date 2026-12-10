@@ -75,6 +75,13 @@ export default async function ConfDocPage({ params }: { params: Promise<{ id: st
         )}{" "}
         · dados: Creeds.json (NonlinearFruit)
       </p>
+      {d.proofsSource && <p className="mt-1 text-xs text-muted">{d.proofsSource}</p>}
+      {d.id === "cd" && (
+        <p className="mt-1 text-xs text-muted">
+          Os Cânones de Dort não têm textos-prova marginais nas edições abertas consultadas (Schaff, Creeds of Christendom III, 1882); só
+          estão ligadas as passagens citadas no próprio texto.
+        </p>
+      )}
       <div className="mt-6 space-y-4">
         {d.sections.map((s, i) => {
           const showTitle = showTitles[i];

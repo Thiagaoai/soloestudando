@@ -18,7 +18,7 @@ import { MapPanel } from "./MapPanel";
 import { LibraryPanel } from "./LibraryPanel";
 import { AssistantPanel } from "./AssistantPanel";
 import { TimelinePanel } from "./TimelinePanel";
-import { passageLabel, tMorph, useLang, useT, type Lang } from "@/lib/i18n";
+import { ORIGINAL_CREDIT, passageLabel, tMorph, useLang, useT, type Lang } from "@/lib/i18n";
 import { LogosLexButtons, Pronounce, logosPassage } from "./Extras";
 
 export type PanelTab = "original" | "contexto" | "comentarios" | "confissoes" | "referencias" | "variantes" | "lxx" | "mapa" | "tempo" | "biblioteca" | "ia" | "notas";
@@ -102,12 +102,12 @@ export function VersePanel(p: Props) {
               style={{ background: c }}
             />
           ))}
-          <button aria-label={t("removeHighlight")} onClick={() => setHighlight(bookId, chapter, range(vStart, vEnd), null)} className="px-1 text-xs text-muted">
-            ✕
+          <button aria-label={t("removeHighlight")} onClick={() => setHighlight(bookId, chapter, range(vStart, vEnd), null)} className="ml-0.5 rounded border border-line px-1 text-[10px] leading-4 text-muted hover:text-accent">
+            sem cor
           </button>
         </span>
-        <Link href={`/imprimir?ref=${bookId}.${chapter}.${vStart}-${vEnd}`} className="pt-0.5 text-sm text-muted hover:text-accent" title={t("exportPdf")}>
-          ⎙
+        <Link href={`/imprimir?ref=${bookId}.${chapter}.${vStart}-${vEnd}`} className="mt-0.5 rounded border border-line px-1 text-[10px] font-semibold leading-4 text-muted hover:text-accent" title={t("exportPdf")}>
+          PDF
         </Link>
         <button onClick={p.onClose} className="-mr-1 rounded px-2 text-xl leading-none text-muted hover:bg-accent-soft" aria-label={t("closePanel")}>
           ×
@@ -153,6 +153,7 @@ export function VersePanel(p: Props) {
                 />
               ))}
               {vEnd > vStart + 11 && <p className="text-xs text-muted">{t("first12")}</p>}
+              <p className="border-t border-line pt-2 text-[11px] leading-snug text-muted">{ORIGINAL_CREDIT}. Glosas e morfologia: STEPBible; glosas em inglês.</p>
             </div>
           ))}
         {tab === "contexto" && <ContextPanel bookId={bookId} chapter={chapter} />}

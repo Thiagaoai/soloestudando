@@ -2,8 +2,8 @@
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useState } from "react";
-import { parseReference, passageHref } from "@/lib/books";
-import { search, type Hit } from "@/lib/search";
+import { formatPassage, parseReference, passageHref } from "@/lib/books";
+import { search, searchOriginal, type Hit, type OrigHit } from "@/lib/search";
 import { useT } from "@/lib/i18n";
 
 const SCOPES = [
@@ -24,6 +24,15 @@ export function SearchView() {
   const [loading, setLoading] = useState(false);
   const [prog, setProg] = useState<[number, number] | null>(null);
   const query = sp.get("q") || "";
+  const [orig, setOrig] = useState<OrigHit[]>([]);
+  useEffect(() => {
+    let alive = true;
+    setOrig([]);
+    if (query.trim().length >= 2) searchOriginal(query).then((r) => alive && setOrig(r)).catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, [query]);
 
   useEffect(() => {
     if (query.length < 3) return;
@@ -88,7 +97,25 @@ export function SearchView() {
         )}
       </div>
       {strong && <p className="text-sm">Número Strong detectado: <Link className="text-accent underline" href={`/lexico/${strong}`}>abrir o verbete {strong} com todas as ocorrências</Link></p>}
-      {ref?.ok && <p className="text-sm">Referência detectada: <Link className="text-accent underline" href={passageHref(ref.passage)}>abrir {query}</Link></p>}
+      {orig.length > 0 && (
+        <div className="rounded-lg border border-line bg-panel p-3">
+          <p className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">No texto original (hebraico/grego)</p>
+          <ul className="space-y-1">
+            {orig.map((o) => (
+              <li key={o.strong} className="text-sm">
+                <Link href={`/lexico/${o.strong}`} className="text-accent hover:underline">
+                  <span className={o.strong.startsWith("H") ? "hebrew !text-lg" : "greek !text-lg"}>{o.lemma}</span>
+                </Link>{" "}
+                <i>{o.translit}</i> — {o.gloss} <span className="text-xs text-muted">(glosa em inglês) · {o.strong} · {o.n} ocorrências</span>{" "}
+                <Link href={`/lexico/${o.strong}`} className="text-xs text-accent underline">
+                  verbete e ocorrências
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+      {ref?.ok && <p className="text-sm">Referência detectada: <Link className="text-accent underline" href={passageHref(ref.passage)}>abrir {formatPassage(ref.passage)}</Link></p>}
       {scope !== "biblia" && <p className="text-xs text-muted">Confissões e obras da biblioteca estão em inglês: busque termos em inglês (justification, covenant, elect…).</p>}
       {loading && <p className="text-muted">{tr("searching")}{prog ? ` (${prog[0]} de ${prog[1]})` : ""}</p>}
       {res && !loading && query.length >= 3 && (

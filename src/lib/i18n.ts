@@ -52,14 +52,14 @@ const pt: Dict = {
   language: "Idioma", theme: "Tema claro/escuro", menu: "Menu",
   footer: "Textos e dados de fontes abertas e de domínio público — veja", footerLink: "Fontes e licenças",
   // leitura
-  version: "Versão", mode: "Modo de exibição", modeRead: "Leitura", modeParallel: "Paralelo", modeInterlinear: "Interlinear", chapter: "cap.",
+  version: "Versão", mode: "Modo de exibição", modeRead: "Leitura", modeParallel: "Paralelo", modeInterlinear: "Interlinear (glosas em inglês)", chapter: "cap.",
   prevChapter: "Capítulo anterior", nextChapter: "Próximo capítulo", loading: "Carregando…", tapVerse: "Toque num versículo para ver o texto original, a raiz das palavras e o estudo.",
   accents: "Acentos", fontSize: "Tamanho da letra", fontSmaller: "Diminuir a letra", fontLarger: "Aumentar a letra", loadingStudy: "Carregando o estudo…",
   // painel
   tabOriginal: "Original", tabContext: "Contexto", tabComments: "Comentários", tabConfessions: "Confissões", tabXrefs: "Referências", tabLibrary: "Biblioteca",
   tabMap: "Mapa", tabTime: "Tempo", tabVariants: "TR × Crítico", tabLxx: "LXX", tabAssistant: "Assistente", tabNotes: "Notas",
   closePanel: "Fechar painel", highlight: "Destacar", removeHighlight: "Remover destaque", exportPdf: "Exportar o estudo em PDF", backTo: "voltar a",
-  wordByWord: "Palavra por palavra · toque para aprofundar", compact: "compacto", detailed: "detalhado", noOriginal: "Texto original indisponível para este versículo.",
+  wordByWord: "Palavra por palavra (glosas em inglês) · toque para aprofundar", compact: "compacto", detailed: "detalhado", noOriginal: "Texto original indisponível para este versículo.",
   first12: "Mostrando os 12 primeiros versículos da seleção.", listen: "Ouvir a pronúncia", openInLogos: "Abrir no Logos", openPassageLogos: "Abrir passagem no Logos",
   langHebrew: "Hebraico", langAramaic: "Aramaico", langHebAram: "Hebraico e aramaico", langGreekNA: "Grego · texto crítico (NA28)", langGreekTR: "Grego · Textus Receptus (1894)",
   leningrad: "Códice de Leningrado",
@@ -106,7 +106,7 @@ const es: Dict = {
   tabOriginal: "Original", tabContext: "Contexto", tabComments: "Comentarios", tabConfessions: "Confesiones", tabXrefs: "Referencias", tabLibrary: "Biblioteca",
   tabMap: "Mapa", tabTime: "Cronología", tabVariants: "TR × Crítico", tabLxx: "LXX", tabAssistant: "Asistente", tabNotes: "Notas",
   closePanel: "Cerrar panel", highlight: "Resaltar", removeHighlight: "Quitar resaltado", exportPdf: "Exportar el estudio en PDF", backTo: "volver a",
-  wordByWord: "Palabra por palabra · toque para profundizar", compact: "compacto", detailed: "detallado", noOriginal: "Texto original no disponible para este versículo.",
+  wordByWord: "Palabra por palabra (glosas en inglés) · toque para profundizar", compact: "compacto", detailed: "detallado", noOriginal: "Texto original no disponible para este versículo.",
   first12: "Mostrando los primeros 12 versículos de la selección.", listen: "Escuchar la pronunciación", openInLogos: "Abrir en Logos", openPassageLogos: "Abrir pasaje en Logos",
   langHebrew: "Hebreo", langAramaic: "Arameo", langHebAram: "Hebreo y arameo", langGreekNA: "Griego · texto crítico (NA28)", langGreekTR: "Griego · Textus Receptus (1894)",
   leningrad: "Códice de Leningrado",
@@ -182,3 +182,14 @@ export function bookName(b: { n: number; pt: string; en: string }, lang: Lang) {
 export function passageLabel(b: { n: number; pt: string; en: string }, lang: Lang, ch: number, v1?: number, v2?: number) {
   return `${bookName(b, lang)} ${ch}${v1 ? `:${v1}${v2 && v2 !== v1 ? `-${v2}` : ""}` : ""}`;
 }
+
+/** crédito e licença de cada texto (rodapé da leitura) */
+export const VERSION_CREDIT: Record<string, string> = {
+  blivre: "Bíblia Livre © 2018 Diego Santos, Mario Sérgio e Marco Teles, CC BY 3.0 BR (atualizada a partir da Almeida de 1819) · eBible.org",
+  bpm: "Bíblia Portuguesa Mundial · domínio público · eBible.org",
+  kjv: "King James Version (1769) · domínio público · eBible.org",
+  bsb: "Berean Standard Bible · domínio público · eBible.org",
+  rv: "Reina-Valera 1909 · domínio público · eBible.org",
+  esv: "",
+};
+export const ORIGINAL_CREDIT = "Original: hebraico TAHOT (Códice de Leningrado/OSHB) e grego TAGNT (NA27/28 + Textus Receptus) — Tyndale House/STEPBible, CC BY 4.0";

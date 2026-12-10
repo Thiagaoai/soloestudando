@@ -31,6 +31,8 @@ const clean = (s) =>
   (s || '')
     .replace(/\{L:([^<}]*)<[^>]*>\}/g, '$1')
     .replace(/\{S:([^}]*)\}/g, (_m, codes) => codes.trim().split(/\s+/).map(refOf).filter(Boolean).map(refLabel).join('; '))
+    .replace(/\{N:[^}]*\}/g, '') // marcador de nota (ex.: {N:001}) — não é texto
+    .replace(/\{D:([^}]*)\}/g, 'L-N $1') // remissão a outro verbete do Louw-Nida
     .replace(/\{[A-Z]:([^}]*)\}/g, '$1')
     .replace(/\[[a-z]\]/g, '')
     .replace(/\s+/g, ' ')

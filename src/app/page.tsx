@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { PassageSearch } from "@/components/PassageSearch";
+import confDocs from "../../public/data/conf/docs.json";
 
 const EXAMPLES = [
   { label: "João 3:16", href: "/estudo/joao/3?v=16" },
@@ -12,12 +13,15 @@ const EXAMPLES = [
   { label: "Habacuque 2:4", href: "/estudo/habacuque/2?v=4" },
 ];
 
+// número real de documentos confessionais (lido do índice no build)
+const CONF_COUNT = (confDocs as unknown[]).length;
+
 const FEATURES = [
   { t: "Texto original", d: "Hebraico (Códice de Leningrado) e grego (NA28 e Textus Receptus) palavra por palavra, com interlinear." },
   { t: "Estudo de palavras", d: "Lema, transliteração, Strong, morfologia explicada em português, Abbott-Smith e Strong, e todas as ocorrências por livro." },
   { t: "Contexto histórico", d: "Autor, data, destinatários, cenário político e cultural dos 66 livros e de episódios notáveis." },
   { t: "Leitura reformada", d: "Calvino, Matthew Henry, John Gill, Keil-Delitzsch e as notas de Genebra; e as confissões que citam o texto." },
-  { t: "Confissões", d: "Westminster, Heidelberg, Belga, Dort, Batista de 1689 e mais 20 documentos, ligados a cada versículo citado." },
+  { t: "Confissões", d: `Westminster, Heidelberg, Belga, Dort, Batista de 1689 e mais ${CONF_COUNT - 5} documentos (${CONF_COUNT} ao todo), ligados aos versículos citados.` },
   { t: "Notas e referências", d: "Suas notas por passagem (no navegador ou sincronizadas) e referências cruzadas do TSK/OpenBible." },
   { t: "Septuaginta e variantes", d: "LXX alinhada ao hebraico e diferenças entre o Textus Receptus e o texto crítico em cada versículo." },
   { t: "Mapas, cronologia e pessoas", d: "Lugares no mapa, a época de cada capítulo e 3.068 pessoas com genealogia e todas as aparições." },

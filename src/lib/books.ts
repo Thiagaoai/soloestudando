@@ -51,8 +51,8 @@ const NAME_INDEX: Map<string, Book> = (() => {
     add(b.slug, b, true);
   }
   // casos específicos do português que precisam vencer
+  // "Jo" = João (abreviação brasileira); "Jó" (com acento) é tratado antes da normalização, em findBook
   add("Jo", BOOK_BY_ID["Jhn"], true);
-  add("Jó", BOOK_BY_ID["Job"], true);
   add("Jn", BOOK_BY_ID["Jon"], true);
   // 2º: aliases e inglês
   for (const b of BOOKS) {
@@ -65,7 +65,12 @@ const NAME_INDEX: Map<string, Book> = (() => {
   return m;
 })();
 
+// formas cujo acento distingue o livro (a normalização remove acentos): "Jó" ≠ "Jo"
+const ACCENTED: Record<string, string> = { "jó": "Job", "jô": "Job" };
+
 export function findBook(q: string): Book | null {
+  const raw = q.normalize("NFC").toLowerCase().replace(/[.\s]+/g, "");
+  if (ACCENTED[raw]) return BOOK_BY_ID[ACCENTED[raw]];
   const key = norm(q);
   if (!key) return null;
   const exact = NAME_INDEX.get(key);
@@ -100,7 +105,12 @@ export function parseReference(input: string): ParseResult {
   if (!m) return { ok: false, error: `Não entendi "${input}". Tente "Rm 8:28-30" ou "Gn 22".` };
   const book = findBook(m[1]);
   if (!book) return { ok: false, error: `Livro não reconhecido: "${m[1]}"` };
-  const chapter = m[2] ? parseInt(m[2], 10) : 1;
+  let chapter = m[2] ? parseInt(m[2], 10) : 1;
+  // livros de um capítulo (Ob, Fm, 2Jo, 3Jo, Jd): "Jd 3" = Judas 1:3
+  if (book.chapters === 1 && chapter > 1 && !m[3]) {
+    m[3] = String(chapter);
+    chapter = 1;
+  }
   if (chapter < 1 || chapter > book.chapters)
     return { ok: false, error: `${book.pt} tem ${book.chapters} capítulo${book.chapters > 1 ? "s" : ""}.` };
   const maxV = book.verses[chapter - 1];

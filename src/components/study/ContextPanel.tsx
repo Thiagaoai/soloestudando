@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ReviewBadge } from "@/components/ReviewBadge";
 import { BOOK_BY_ID } from "@/lib/books";
 import { BOOK_CONTEXT, episodesFor } from "@/data/context";
 
@@ -10,7 +11,7 @@ export function ContextPanel({ bookId, chapter }: { bookId: string; chapter: num
     <div className="space-y-4 text-sm">
       {eps.map((e) => (
         <section key={e.title} className="rounded-lg border border-gold/50 bg-hl/30 p-3">
-          <div className="text-[11px] font-semibold uppercase tracking-wide text-gold">Episódio</div>
+          <div className="text-[11px] font-semibold uppercase tracking-wide text-gold">Episódio <ReviewBadge className="ml-1" /></div>
           <h3 className="font-serif text-base font-semibold">{e.title}</h3>
           <div className="text-xs text-muted">{e.data}</div>
           <p className="mt-1 leading-relaxed">{e.texto}</p>
@@ -30,7 +31,7 @@ export function BookContextView({ bookId }: { bookId: string }) {
   if (!c) return null;
   const rows: [string, string][] = [
     ["Autor", c.autor],
-    ["Data", c.data],
+    ["Data da escrita e período", c.data],
     ["Destinatários", c.destinatarios],
     ["Cenário", c.cenario],
     ["Contexto histórico e cultural", c.contexto],
@@ -39,6 +40,7 @@ export function BookContextView({ bookId }: { bookId: string }) {
   ];
   return (
     <div className="space-y-3 text-sm">
+      <ReviewBadge />
       {rows.map(([k, v]) => (
         <section key={k}>
           <h3 className="text-[11px] font-semibold uppercase tracking-wide text-muted">{k}</h3>

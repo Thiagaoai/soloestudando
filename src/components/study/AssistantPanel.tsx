@@ -167,7 +167,7 @@ export function AssistantPanel({ bookId, chapter, vStart, vEnd }: { bookId: stri
           servidor.
         </p>
         <p className="text-muted">
-          Para ativar: crie <code>.env.local</code> com <code>ANTHROPIC_API_KEY=…</code> (ou configure a variável na Vercel) e reinicie. O assistente
+          Para ativar no app publicado (Cloudflare): <code>npx wrangler secret put ANTHROPIC_API_KEY</code>. Em desenvolvimento local: <code>.env.local</code> com <code>ANTHROPIC_API_KEY=…</code>. O assistente
           responde apenas com base no texto, original, léxico, contexto, comentários e confissões carregados, citando cada fonte.
         </p>
       </div>

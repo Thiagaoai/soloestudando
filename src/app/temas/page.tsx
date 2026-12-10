@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ReviewBadge } from "@/components/ReviewBadge";
 import type { Metadata } from "next";
 import { TOPICS } from "@/data/topics";
 
@@ -9,6 +10,7 @@ export default function Temas() {
   return (
     <main className="mx-auto max-w-5xl px-4 py-8">
       <h1 className="font-serif text-3xl font-semibold">Temas da teologia reformada</h1>
+      <ReviewBadge className="mt-1" />
       <p className="mt-1 max-w-3xl text-muted">
         Doutrinas da graça, teologia do pacto e os grandes loci da fé, cada um com as passagens-chave (que abrem no estudo), as confissões que o
         definem e leituras da biblioteca.

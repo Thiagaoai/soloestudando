@@ -27,7 +27,7 @@ export function LsjEntry({ strong }: { strong: string }) {
   const short = full.length > 1400 && !open;
   return (
     <section>
-      <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">Liddell–Scott–Jones (LSJ, 1940)</h3>
+      <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">Liddell–Scott–Jones (LSJ, 1940) — em inglês</h3>
       <div
         className="lsj text-sm leading-relaxed [&_.lsj-bibl]:text-xs [&_.lsj-bibl]:text-muted [&_.lsj-n]:font-semibold [&_.lsj-n]:text-accent"
         dangerouslySetInnerHTML={{ __html: short ? full.slice(0, 1400).replace(/<[^>]*$/, "") + "…" : full }}

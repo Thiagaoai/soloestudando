@@ -1,5 +1,6 @@
 "use client";
 import type { Word } from "@/lib/words";
+import { Gloss } from "@/components/Glossary";
 
 /** Diferenças entre o Textus Receptus (Scrivener 1894) e o texto crítico (NA27/28) por versículo, a partir do TAGNT. */
 export function VariantsPanel({ words, vStart, vEnd, onWord }: { words: Record<number, Word[]>; vStart: number; vEnd: number; onWord: (w: Word, v: number) => void }) {
@@ -16,6 +17,7 @@ export function VariantsPanel({ words, vStart, vEnd, onWord }: { words: Record<n
       <p className="text-xs text-muted">
         Compara o <b>Textus Receptus</b> (Scrivener 1894, base da KJV e da Almeida antiga) com o <b>texto crítico</b> (Nestle-Aland 27/28). Só
         aparecem diferenças que afetam a tradução, segundo o TAGNT (Tyndale House/STEPBible). Diferenças de grafia ou ordem não são listadas.
+        <Gloss k="tr" />
       </p>
       {rows.length === 0 && <p className="text-muted">Nenhuma diferença significativa neste trecho.</p>}
       {rows.map((r) => (

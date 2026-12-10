@@ -3,7 +3,7 @@ import Link from "next/link";
 import dynamic from "next/dynamic";
 import { useEffect, useMemo, useState } from "react";
 import { getChMeta, getPeople, getPlaces, type ChMeta, type Person, type Place } from "@/lib/data";
-import { ptName } from "@/data/names-pt";
+import { ptName, ptPlaceType } from "@/data/names-pt";
 
 const BibleMap = dynamic(() => import("@/components/meta/BibleMap").then((m) => m.BibleMap), {
   ssr: false,
@@ -47,7 +47,7 @@ export function MapPanel({ bookId, chapter, vStart, vEnd }: { bookId: string; ch
   const show = focused.length ? focused : pl;
   const markers = show
     .filter((x) => x.p.lat !== null && x.p.lon !== null)
-    .map((x) => ({ id: x.p.id, lat: x.p.lat!, lon: x.p.lon!, label: ptName(x.p.n), sub: x.p.t, href: `/lugares/${x.p.id}`, strong: x.here.length > 0 }));
+    .map((x) => ({ id: x.p.id, lat: x.p.lat!, lon: x.p.lon!, label: ptName(x.p.n), sub: ptPlaceType(x.p.t), href: `/lugares/${x.p.id}`, strong: x.here.length > 0 }));
   return (
     <div className="space-y-4 text-sm">
       {markers.length > 0 ? (
@@ -67,7 +67,7 @@ export function MapPanel({ bookId, chapter, vStart, vEnd }: { bookId: string; ch
                   {ptName(p.n)}
                 </Link>
                 {ptName(p.n) !== p.n && <span className="text-xs text-muted">{p.n}</span>}
-                <span className="text-xs text-muted">{p.t}{p.c ? ` · ${p.c}` : ""}</span>
+                <span className="text-xs text-muted">{ptPlaceType(p.t)}{p.c ? ` · ${p.c} (nota em inglês)` : ""}</span>
                 <span className="text-xs text-muted">· {p.v.length} menções na Bíblia</span>
                 {here.length > 0 && <span className="text-xs text-gold">v. {here.map((r) => r.split(".")[2]).join(", ")}</span>}
               </li>

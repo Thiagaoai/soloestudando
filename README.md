@@ -5,7 +5,7 @@ história e como a tradição reformada o lê.
 
 Digite uma passagem — `João 3:16`, `Rm 8:28-30`, `Gn 22`, `1 Co 13.4-7`, `John 3 16` — e estude:
 
-- **Texto paralelo**: Bíblia Livre (Almeida 1819 revista, Textus Receptus), Bíblia Portuguesa Mundial, King James (1769) e o original.
+- **Texto paralelo**: Bíblia Livre (2018, de Diego Santos, Mario Sérgio e Marco Teles, atualizada a partir da Almeida de 1819; licença CC BY 3.0 BR, não é domínio público), Bíblia Portuguesa Mundial, King James (1769) e o original.
 - **Original**: hebraico do Códice de Leningrado (WLC) com vogais e acentos (direita→esquerda) e grego do NT em duas edições — texto
   crítico (NA28) ou Textus Receptus (Scrivener 1894) — com as diferenças TR × crítico marcadas por versículo.
 - **Interlinear e estudo de palavras**: clique em qualquer palavra para ver lema, transliteração, número de Strong, morfologia explicada em
@@ -19,7 +19,7 @@ Digite uma passagem — `João 3:16`, `Rm 8:28-30`, `Gn 22`, `1 Co 13.4-7`, `Joh
 - **Septuaginta** (texto grego e tradução inglesa de Brenton) alinhada aos versículos hebraicos pelas regras TVTMS, com leitura na numeração da LXX.
 - **Léxico aprofundado**: Strong, Abbott-Smith, Dodson, BDB (com troncos verbais), TWOT, sentidos desambiguados, campo semântico (como a palavra é traduzida em cada ocorrência), raiz hebraica e família de palavras, derivados e gráfico de frequência.
 - **Mapas** (Leaflet/OpenStreetMap) com os lugares do trecho; **cronologia** situando cada capítulo; **pessoas** (3.068, com genealogia) e **lugares** (1.296) com todas as aparições.
-- **Biblioteca reformada**: 28 obras integrais de domínio público (Institutas de Calvino, Lutero, Owen, Watson, Bunyan, Baxter, Rutherford, Flavel, Edwards, Gill, Hodge, Kuyper, Bavinck, Berkhof, Spurgeon, Ryle, Pink, Agostinho) com ~37 mil citações bíblicas ligadas aos versículos; Treasury of David de Spurgeon nos Salmos; índice de autores modernos só com referências e links oficiais.
+- **Biblioteca reformada**: 27 obras integrais de domínio público (Institutas de Calvino, Lutero, Owen, Watson, Bunyan, Baxter, Rutherford, Flavel, Edwards, Gill, Hodge, Kuyper, Bavinck, Spurgeon, Ryle, Pink, Agostinho) com ~37 mil citações bíblicas ligadas aos versículos; Treasury of David de Spurgeon nos Salmos; índice de autores modernos só com referências e links oficiais.
 - **31 confissões e catecismos** (incl. 39 Artigos, Artigos Irlandeses, Lambeth, Savoy, Londres 1644 e Filadélfia 1742), com busca.
 - **Temas** da teologia reformada (TULIP, teologia do pacto, loci, solas) com passagens-chave.
 - **Assistente de estudo com IA** (Claude, opcional): responde só com base no material carregado e cita as fontes [S#].

@@ -33,7 +33,10 @@ export function TimelinePanel({ bookId, chapter }: { bookId: string; chapter: nu
   }, [events, yr, here]);
 
   if (!meta || !events) return <p className="text-sm text-muted">Carregando…</p>;
-  const era = yr ? eraOf(Math.round((yr[0] + yr[1]) / 2)) : undefined;
+  // um intervalo muito longo (ex.: Jo 1, "no princípio" até a encarnação) não pertence a uma era só
+  const era = yr && yr[1] - yr[0] <= 300 ? eraOf(Math.round((yr[0] + yr[1]) / 2)) : undefined;
+  // nas cartas e no Apocalipse o ano de Ussher é o da composição, não de um evento narrado
+  const epistolar = (book?.n ?? 0) >= 45;
   const eps = episodesFor(bookId, chapter);
   return (
     <div className="space-y-4 text-sm">
@@ -42,13 +45,26 @@ export function TimelinePanel({ bookId, chapter }: { bookId: string; chapter: nu
         <TimelineBar range={yr} />
         {yr ? (
           <p className="mt-2">
-            <b>{era?.nome}</b> — {yr[0] === yr[1] ? fmtYear(yr[0]) : `${fmtYear(yr[0])} a ${fmtYear(yr[1])}`}{" "}
-            <span className="text-xs text-muted">(cronologia de Ussher)</span>
+            <span className="text-xs font-semibold text-muted">
+              {epistolar ? "Data da escrita segundo Ussher" : "Data da narrativa (Ussher)"}:
+            </span>{" "}
+            {era && <b>{era.nome} — </b>}
+            {yr[0] === yr[1] ? fmtYear(yr[0]) : `${fmtYear(yr[0])} a ${fmtYear(yr[1])}`}
           </p>
         ) : (
           <p className="mt-2 text-muted">Sem data narrativa para este capítulo (texto poético, sapiencial ou epistolar sem marcador cronológico direto).</p>
         )}
-        {BOOK_CONTEXT[bookId] && <p className="mt-1 text-xs text-muted">Data do livro (contexto histórico): {BOOK_CONTEXT[bookId].data}</p>}
+        {BOOK_CONTEXT[bookId] && (
+          <p className="mt-1 text-xs">
+            <span className="font-semibold text-muted">Data da escrita (estimativas modernas, aba Contexto):</span> {BOOK_CONTEXT[bookId].data}
+          </p>
+        )}
+        {yr && BOOK_CONTEXT[bookId] && (
+          <p className="mt-1 text-[11px] text-muted">
+            São duas fontes diferentes: Ussher (1650) atribui um ano a cada capítulo; o contexto resume as estimativas atuais. Por isso os anos
+            podem não coincidir.
+          </p>
+        )}
         {eps.map((e) => (
           <p key={e.title} className="mt-1 text-xs">
             <span className="text-gold">Episódio:</span> {e.title} — {e.data}

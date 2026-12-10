@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ReviewBadge } from "@/components/ReviewBadge";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { TOPICS } from "@/data/topics";
@@ -37,6 +38,7 @@ export default async function Tema({ params }: { params: Promise<{ id: string }>
     <main className="mx-auto max-w-3xl px-4 py-8">
       <p className="text-sm text-muted"><Link href="/temas" className="hover:underline">Temas</Link> · {t.grupo}</p>
       <h1 className="font-serif text-3xl font-semibold">{t.titulo}</h1>
+      <ReviewBadge className="mt-1" />
       <p className="mt-3 font-reading">{t.resumo}</p>
       <h2 className="mb-2 mt-8 font-serif text-xl font-semibold">Passagens-chave</h2>
       <TopicPassages passagens={t.passagens} />

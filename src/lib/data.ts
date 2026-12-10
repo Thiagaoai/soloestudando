@@ -19,7 +19,7 @@ export function fetchJson<T>(url: string): Promise<T> {
 
 export type VersionKey = "blivre" | "bpm" | "kjv" | "bsb" | "rv";
 export const VERSIONS: { key: VersionKey; name: string; short: string; lang: string }[] = [
-  { key: "blivre", name: "Bíblia Livre (Almeida 1819 revista, TR)", short: "BLIVRE", lang: "pt" },
+  { key: "blivre", name: "Bíblia Livre (2018, atualizada da Almeida de 1819; CC BY 3.0 BR)", short: "BLIVRE", lang: "pt" },
   { key: "bpm", name: "Bíblia Portuguesa Mundial", short: "BPM", lang: "pt" },
   { key: "kjv", name: "King James Version (1769)", short: "KJV", lang: "en" },
 ];
@@ -109,7 +109,7 @@ export type ConfSection = {
   k: string; label: string; title?: string; q?: string; a?: string; text?: string; proofsText?: string;
   proofs?: { id: number; refs: string[] }[];
 };
-export type ConfDoc = ConfDocMeta & { authors?: string[]; source?: string; attribution?: string; sections: ConfSection[] };
+export type ConfDoc = ConfDocMeta & { authors?: string[]; source?: string; attribution?: string; proofsSource?: string; sections: ConfSection[] };
 
 export const getConfDocs = () => fetchJson<ConfDocMeta[]>(`/data/conf/docs.json`);
 export const getConfDoc = (id: string) => fetchJson<ConfDoc>(`/data/conf/doc/${id}.json`);
@@ -122,11 +122,16 @@ export type CommentaryChapter = {
   content: { type: string; number: number; content: (string | { text?: string })[] }[];
 };
 
-/** Busca o comentário local (npm run data:commentaries) e, se ausente, na Free Use Bible API (domínio público). */
+// A cópia local (public/data/comm) só existe em desenvolvimento: o deploy da Cloudflare a exclui (public/.assetsignore),
+// então em produção vamos direto à API, sem a requisição 404.
+const LOCAL_COMM = process.env.NODE_ENV !== "production";
+
+/** Busca o comentário local (npm run data:commentaries, só em desenvolvimento) e, se ausente, na Free Use Bible API (domínio público). */
 export async function getCommentary(id: string, bookId: string, ch: number): Promise<CommentaryChapter | null> {
   const usfm = BOOK_BY_ID[bookId]?.usfm;
   if (!usfm) return null;
   try {
+    if (!LOCAL_COMM) throw new Error("sem cópia local");
     return await fetchJson<CommentaryChapter>(`/data/comm/${id}/${bookId}/${ch}.json`);
   } catch {
     try {

@@ -109,7 +109,7 @@ const GROUPS: { title: string; items: Src[] }[] = [
     items: [
       {
         name: "Christian Classics Ethereal Library (CCEL)",
-        what: "Textos integrais de domínio público: Institutas de Calvino (trad. Beveridge), Lutero, Owen, Watson, Bunyan, Baxter, Rutherford, Flavel, Edwards, Gill, Hodge, Kuyper, Bavinck, Berkhof, Spurgeon, Ryle, Pink e Agostinho. Divididos em seções, com as citações bíblicas indexadas por versículo.",
+        what: "Textos integrais de domínio público: Institutas de Calvino (trad. Beveridge), Lutero, Owen, Watson, Bunyan, Baxter, Rutherford, Flavel, Edwards, Gill, Hodge, Kuyper, Bavinck, Spurgeon, Ryle, Pink e Agostinho. Divididos em seções, com as citações bíblicas indexadas por versículo.",
         license: "Obras em domínio público nos EUA; a CCEL autoriza uso pessoal, educacional e sem fins lucrativos (republicação comercial exige permissão).",
         url: "https://ccel.org/about/copyright.html",
       },

@@ -75,3 +75,23 @@ export async function search(
   }
   return { hits, total };
 }
+
+// ---------------------------------------------------------------- busca no original (lema, forma, transliteração)
+export type OrigHit = { strong: string; lemma: string; translit: string; gloss: string; n: number };
+const normOrig = (s: string) =>
+  s
+    .normalize("NFD")
+    .replace(/[̀-֑ͯ-ׇ]/g, "")
+    .replace(/ς/g, "σ")
+    .toLowerCase()
+    .replace(/[^a-zα-ωא-ת]/g, "");
+/** procura no índice do texto original (TAHOT/TAGNT); devolve os lemas (Strong) que casam */
+export async function searchOriginal(q: string): Promise<OrigHit[]> {
+  const k = normOrig(q.trim());
+  if (k.length < 2 || /\s/.test(q.trim())) return [];
+  const idx = await fetchJson<{ f: Record<string, string[]>; l: Record<string, [string, string, string, number]> }>(`/data/orig-index.json`);
+  return (idx.f[k] || []).map((s) => {
+    const [lemma, translit, gloss, n] = idx.l[s] || [s, "", "", 0];
+    return { strong: s, lemma, translit, gloss, n };
+  });
+}

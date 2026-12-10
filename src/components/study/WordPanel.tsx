@@ -1,9 +1,10 @@
 "use client";
 import Link from "next/link";
+import { Gloss } from "@/components/Glossary";
 import { useEffect, useMemo, useState } from "react";
 import { BOOKS, BOOK_BY_ID, parseStepRef, passageHref } from "@/lib/books";
 import { getChMeta, getLex, getLexFamily, getOcc, getPeople, getPlaces, getText, normStrong, type FamWord, type LexEntry, type Person, type Place } from "@/lib/data";
-import { ptName } from "@/data/names-pt";
+import { ptName, ptPlaceType } from "@/data/names-pt";
 import { parseGreekMorph, parseHebrewMorph } from "@/lib/morph";
 import { lexHtml } from "@/lib/html";
 import type { Word } from "@/lib/words";
@@ -68,7 +69,7 @@ export function WordPanel({ word, refLabel, bookId, chapter }: { word: Word; ref
       )}
 
       <div>
-        <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">Morfologia</h3>
+        <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">Morfologia<Gloss k="morph" /></h3>
         <div className="text-xs text-muted mb-1 font-mono">{word.morph}</div>
         <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-0.5 text-sm">
           {morph.parts.map((p, i) => (
@@ -178,7 +179,7 @@ export function LexiconEntry({ strong, onStrong, bookId, chapter }: { strong: st
 
       {e.s && (
         <section>
-          <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">Dicionário de Strong (1890/1894)</h3>
+          <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">Dicionário de Strong (1890/1894) — em inglês<Gloss k="strong" /></h3>
           <p className="text-sm">{v.def}</p>
           {e.s.kjv && (
             <p className="mt-1 text-xs text-muted">
@@ -210,7 +211,7 @@ export function LexiconEntry({ strong, onStrong, bookId, chapter }: { strong: st
 
       {v.dod && (
         <section>
-          <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">Léxico de Dodson (2010, domínio público)</h3>
+          <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">Léxico de Dodson (2010, domínio público) — em inglês</h3>
           <p className="text-sm">
             <b>{v.dod[0]}</b> — {v.dod[1]}
           </p>
@@ -220,7 +221,7 @@ export function LexiconEntry({ strong, onStrong, bookId, chapter }: { strong: st
       {v.bdb && (
         <section>
           <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">
-            Brown-Driver-Briggs (1906){e.twot && <span className="ml-2 normal-case">· TWOT {e.twot}</span>}
+            Brown-Driver-Briggs (1906) — em inglês{e.twot && <span className="ml-2 normal-case">· TWOT {e.twot}</span>}
           </h3>
           <div className="lex-def bdb text-sm leading-relaxed" dangerouslySetInnerHTML={{ __html: lexHtml(v.bdb) }} />
         </section>
@@ -229,7 +230,7 @@ export function LexiconEntry({ strong, onStrong, bookId, chapter }: { strong: st
       {v.d && (
         <section>
           <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">
-            {isHeb ? "Definição" : "Léxico de Abbott-Smith (1922)"}
+            {isHeb ? "Definição (em inglês)" : <>Léxico de Abbott-Smith (1922) — em inglês<Gloss k="abbott" /></>}
           </h3>
           <div className="lex-def text-sm leading-relaxed" dangerouslySetInnerHTML={{ __html: lexHtml(v.d) }} />
         </section>
@@ -273,7 +274,7 @@ function NameLinks({ bookId, chapter, name }: { bookId: string; chapter: number;
       ))}
       {hits.pl.map((p) => (
         <Link key={p.id} href={`/lugares/${p.id}`} className="rounded-full border border-gold bg-hl/40 px-2 py-0.5 hover:border-accent">
-          📍 {ptName(p.n)} · {p.t}
+          📍 {ptName(p.n)} · {ptPlaceType(p.t)}
         </Link>
       ))}
     </div>
@@ -289,7 +290,7 @@ function Senses({ strongKey, onStrong }: { strongKey: string; onStrong: (s: stri
   const total = fam.reduce((a, [, x]) => a + (x.n || 0), 0) || 1;
   return (
     <section>
-      <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">Sentidos distintos deste número Strong</h3>
+      <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">Sentidos distintos deste número Strong (dStrong)<Gloss k="dstrong" /></h3>
       <ul className="space-y-0.5">
         {fam.map(([k, x]) => (
           <li key={k}>

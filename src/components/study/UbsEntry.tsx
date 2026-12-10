@@ -2,6 +2,7 @@
 // Dicionários abertos da UBS (CC BY-SA 4.0): grego do NT (revisão do Louw-Nida) e hebraico bíblico (SDBH),
 // com domínios semânticos navegáveis e todas as referências.
 import Link from "next/link";
+import { Gloss } from "@/components/Glossary";
 import { useEffect, useState } from "react";
 import { fetchJson } from "@/lib/data";
 import { BOOK_BY_ID, passageHref } from "@/lib/books";
@@ -44,7 +45,7 @@ export function UbsEntry({ strong }: { strong: string }) {
   if (!data) return null;
   return (
     <section className="rounded-lg border border-line p-2.5">
-      <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">{kind === "G" ? u.gr : u.he}</h3>
+      <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">{kind === "G" ? u.gr : u.he}{kind === "G" && <Gloss k="ln" />}</h3>
       {data.map((e, ei) => (
         <div key={ei} className="space-y-2">
           <div className="text-sm">

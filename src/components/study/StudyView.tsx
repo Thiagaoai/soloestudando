@@ -9,7 +9,7 @@ import { toWords, stripCantillation, type Word } from "@/lib/words";
 import { usePrefs } from "@/lib/prefs";
 import { HL_COLORS, useHighlights } from "@/lib/highlights";
 import type { PanelTab } from "./VersePanel";
-import { READ_VERSIONS, bookName, passageLabel, useLang, useT, type ReadVersion } from "@/lib/i18n";
+import { ORIGINAL_CREDIT, READ_VERSIONS, VERSION_CREDIT, bookName, passageLabel, useLang, useT, type ReadVersion } from "@/lib/i18n";
 import { FontSizeControl } from "@/components/FontSize";
 
 const VersePanel = dynamic(() => import("./VersePanel").then((m) => m.VersePanel), {
@@ -208,7 +208,7 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
   if (prefs.showBlivre) cols.push({ key: "blivre", label: "Bíblia Livre" });
   if (prefs.showBpm) cols.push({ key: "bpm", label: "BPM" });
   if (prefs.showKjv) cols.push({ key: "kjv", label: "KJV" });
-  if (prefs.showOrig && prefs.mode === "paralelo") cols.push({ key: "orig", label: lang === "he" ? "Hebraico (WLC)" : edition === "tr" ? "Grego (TR 1894)" : "Grego (NA28/SBL)" });
+  if (prefs.showOrig && prefs.mode === "paralelo") cols.push({ key: "orig", label: lang === "he" ? "Hebraico (WLC)" : edition === "tr" ? "Grego (TR 1894)" : "Grego (NA28 · TAGNT)" });
   if (lang === "he" && prefs.showLxx && prefs.mode === "paralelo") cols.push({ key: "lxx", label: "Septuaginta (LXX)" });
 
   const shownVersion: ReadVersion = prefs.readVersion === "esv" && esvMissing ? "bsb" : prefs.readVersion;
@@ -330,6 +330,7 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
             )}
             {readText && !open && <p className="mt-6 text-center text-xs text-muted no-print">{t("tapVerse")}</p>}
             {readText && prefs.readVersion === "esv" && esvMissing && <p className="mt-3 text-center text-xs text-muted">{t("esvNotice")}</p>}
+            {readText && VERSION_CREDIT[shownVersion] && <p className="mt-4 text-[11px] leading-snug text-muted">Texto: {VERSION_CREDIT[shownVersion]}</p>}
             {readText && shownVersion === "esv" && (
               <p className="mt-4 text-[11px] leading-snug text-muted">
                 {ESV_NOTICE}{" "}
@@ -422,6 +423,11 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
                   );
                 })}
             </ol>
+            <p className="border-t border-line px-4 py-2 text-[11px] leading-snug text-muted">
+              {VERSION_CREDIT.blivre}
+              {prefs.showKjv ? ` · ${VERSION_CREDIT.kjv}` : ""}
+              {prefs.showBpm ? ` · ${VERSION_CREDIT.bpm}` : ""} · {ORIGINAL_CREDIT}
+            </p>
             <div className="flex justify-between border-t border-line px-4 py-3 text-sm no-print">
               {prev ? <Link href={passageHref(prev)} className="text-accent hover:underline">‹ {passageLabel(prev.book, uiLang, prev.chapter)}</Link> : <span />}
               {next ? <Link href={passageHref(next)} className="text-accent hover:underline">{passageLabel(next.book, uiLang, next.chapter)} ›</Link> : <span />}

@@ -1,4 +1,6 @@
 // Formas portuguesas (tradição Almeida) dos nomes próprios mais frequentes. Os demais aparecem na forma da KJV.
+// Cada forma abaixo foi conferida no texto da Bíblia Livre/Almeida (scripts/check-names-pt.py); nomes sem forma
+// conhecida ficam em inglês, como vêm do Theographic.
 const NAMES: Record<string, string> = {
   // lugares
   Jerusalem: "Jerusalém", Egypt: "Egito", Babylon: "Babilônia", Bethlehem: "Belém", Galilee: "Galileia", Jordan: "Jordão",
@@ -9,7 +11,7 @@ const NAMES: Record<string, string> = {
   Beersheba: "Berseba", Moriah: "Moriá", Canaan: "Canaã", Haran: "Harã", Charran: "Harã", Philistia: "Filístia", Ammon: "Amom",
   Persia: "Pérsia", Media: "Média", Greece: "Grécia", Macedonia: "Macedônia", Philippi: "Filipos", Thessalonica: "Tessalônica",
   Crete: "Creta", Cyprus: "Chipre", Tarsus: "Tarso", Joppa: "Jope", Caesarea: "Cesareia", Bethany: "Betânia", Gethsemane: "Getsêmani",
-  Golgotha: "Gólgota", Calvary: "Calvário", "Mount of Olives": "Monte das Oliveiras", "Red Sea": "Mar Vermelho", "Salt Sea": "Mar Salgado (Morto)",
+  Golgotha: "Gólgota", Calvary: "Caveira", "Mount of Olives": "Monte das Oliveiras", "Red Sea": "Mar Vermelho", "Salt Sea": "Mar Salgado (Morto)",
   "Sea of Galilee": "Mar da Galileia", Euphrates: "Eufrates", Tigris: "Tigre", Hiddekel: "Tigre", Carmel: "Carmelo", Gibeah: "Gibeá",
   Shiloh: "Siló", Ramah: "Ramá", Mizpah: "Mispá", Megiddo: "Megido", Arabia: "Arábia", Ethiopia: "Etiópia", Syria: "Síria",
   Mesopotamia: "Mesopotâmia", Chaldea: "Caldeia", Ur: "Ur", Sodom: "Sodoma", Gomorrah: "Gomorra", Goshen: "Gósen", Midian: "Midiã",
@@ -23,7 +25,7 @@ const NAMES: Record<string, string> = {
   Shushan: "Susã", Elam: "Elão", Edom: "Edom", Seir: "Seir", Sinai: "Sinai", Eden: "Éden", Nod: "Node", Ararat: "Ararate",
   Shinar: "Sinar", Pisgah: "Pisga", Gilgal: "Gilgal", Dan: "Dã", Hazor: "Hazor", Jezreel: "Jezreel", Tabor: "Tabor",
   // pessoas
-  God: "Deus", "Holy Spirit": "Espírito Santo", Jesus: "Jesus", Abraham: "Abraão", Abram: "Abrão", Moses: "Moisés", David: "Davi",
+  God: "Deus", "Jesus Christ": "Jesus Cristo", "Holy Spirit": "Espírito Santo", Jesus: "Jesus", Abraham: "Abraão", Abram: "Abrão", Moses: "Moisés", David: "Davi",
   Solomon: "Salomão", Isaac: "Isaque", Jacob: "Jacó", Joseph: "José", Peter: "Pedro", Simon: "Simão", Paul: "Paulo", Saul: "Saul",
   John: "João", James: "Tiago", Mary: "Maria", Elijah: "Elias", Elias: "Elias", Elisha: "Eliseu", Isaiah: "Isaías", Esaias: "Isaías",
   Jeremiah: "Jeremias", Ezekiel: "Ezequiel", Daniel: "Daniel", Samuel: "Samuel", Aaron: "Arão", Noah: "Noé", Adam: "Adão", Eve: "Eva",
@@ -49,6 +51,51 @@ const NAMES: Record<string, string> = {
   Tamar: "Tamar", Dinah: "Diná", Judah_: "Judá", Terah: "Terá", Nahor: "Naor", Hagar: "Agar", Keturah: "Quetura",
 };
 
-export function ptName(en: string) {
-  return NAMES[en] || en;
+// Qualificadores do Theographic ("Abimelech (King of Gerar)"): só padrões fixos; o resto fica como está.
+const QUAL: [RegExp, string][] = [
+  [/^son of (.+)$/i, "filho de $1"],
+  [/^daughter of (.+)$/i, "filha de $1"],
+  [/^wife of (.+)$/i, "esposa de $1"],
+  [/^father of (.+)$/i, "pai de $1"],
+  [/^brother of (.+)$/i, "irmão de $1"],
+  [/^sister of (.+)$/i, "irmã de $1"],
+  [/^king of (.+)$/i, "rei de $1"],
+  [/^tribe of (.+)$/i, "tribo de $1"],
+  [/^family of (.+)$/i, "família de $1"],
+  [/^line of (.+)$/i, "linhagem de $1"],
+  [/^descendant of (.+)$/i, "descendente de $1"],
+  [/^antediluvian patriarch$/i, "patriarca antediluviano"],
+  [/^patriarch$/i, "patriarca"],
+];
+
+export function ptName(en: string): string {
+  if (NAMES[en]) return NAMES[en];
+  const m = en.match(/^(.+?)\s*\((.+)\)$/);
+  if (m) {
+    const base = NAMES[m[1]] || m[1];
+    let q = m[2];
+    for (const [re, rep] of QUAL) {
+      if (re.test(q)) {
+        q = q.replace(re, rep).replace(/de ([A-Z][\w-]*)/, (_s, n) => `de ${NAMES[n] || n}`);
+        break;
+      }
+    }
+    return `${base} (${q})`;
+  }
+  return en;
+}
+
+/** true quando o nome tem forma portuguesa conhecida (senão aparece na forma inglesa da fonte). */
+export function hasPtName(en: string) {
+  return !!NAMES[en] || !!NAMES[en.replace(/\s*\(.*\)$/, "")];
+}
+
+// tipos e subtipos de lugar do Theographic (somente os que aparecem nos dados)
+const PLACE_TYPE: Record<string, string> = {
+  City: "Cidade", Region: "Região", Landmark: "Marco geográfico", Mountain: "Monte", Water: "Águas", Valley: "Vale", Island: "Ilha",
+  Path: "Caminho", River: "Rio", Gate: "Porta", Country: "País", Spring: "Fonte", Tower: "Torre", Garden: "Jardim", Cave: "Caverna", Well: "Poço",
+};
+export function ptPlaceType(t?: string) {
+  if (!t) return "";
+  return PLACE_TYPE[t] || t;
 }
