@@ -49,7 +49,9 @@ export type LexEntry = {
   fam?: { root: FamWord & { r?: string }; m: FamWord[] }; // família da raiz (OSHB)
   par?: string[]; // étimos segundo Strong
   kid?: string[]; // palavras derivadas segundo Strong
+  pt?: LexPt; // tradução automática para o português (scripts/translate-lexicon.mjs)
 };
+export type LexPt = { g?: string; def?: string; der?: string; dod?: [string, string]; d?: string; bdb?: string };
 export type FamWord = { w: string; x: string; def: string; pos: string; s: string };
 
 function bucket(strong: string) {
@@ -67,6 +69,13 @@ export function normStrong(s: string) {
 }
 
 export async function getLex(strong: string): Promise<{ key: string; entry: LexEntry } | null> {
+  const r = await getLexRaw(strong);
+  if (!r) return r;
+  const pt = await fetchJson<Record<string, LexPt>>(`/data/lex-pt/${bucket(r.key)}.json`).catch(() => ({}) as Record<string, LexPt>);
+  return pt[r.key] ? { key: r.key, entry: { ...r.entry, pt: pt[r.key] } } : r;
+}
+
+async function getLexRaw(strong: string): Promise<{ key: string; entry: LexEntry } | null> {
   const key = normStrong(strong);
   const data = await fetchJson<Record<string, LexEntry>>(`/data/lex/${bucket(key)}.json`).catch(() => ({} as Record<string, LexEntry>));
   if (data[key]) return { key, entry: data[key] };

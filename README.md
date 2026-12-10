@@ -59,6 +59,23 @@ Copie `.env.example` para `.env.local`:
   habilite login por e-mail (magic link). Sem as chaves, as notas ficam no `localStorage`.
 - `ANTHROPIC_API_KEY` — ativa o assistente de estudo (modelo `claude-opus-5-5`, com fallback de recusa no servidor). Sem a chave, a aba mostra como ativar.
 
+### Tradução automática para o português (opcional)
+
+Os léxicos e comentários vêm de fontes em inglês. Com uma chave da Anthropic (`ANTHROPIC_API_KEY`, ou um perfil `ant auth login`):
+
+```bash
+node scripts/translate-lexicon.mjs --dry-run   # conta: ~21 mil verbetes, ~7,8 M caracteres, ~670 pedidos
+node scripts/translate-lexicon.mjs             # envia um lote (Message Batches, metade do preço) e espera
+```
+
+Traduz glosas, Strong (definição e etimologia), Dodson, Abbott-Smith e BDB com o modelo `claude-opus-5-5` e grava em
+`public/data/lex-pt/`. O app mostra "Português (tradução automática)" com opção de ver o original. O script é retomável
+(o id do lote fica em `.cache/translate-lex.json`) e pula o que já foi traduzido; `--only G00,H30` limita a alguns baldes e
+`--model` troca o modelo. Custo estimado com o lote (50%): na ordem de US$ 30–40.
+
+Comentários e obras da biblioteca têm o botão **Traduzir para português** por trecho, servido por `/api/traduzir`
+(cache na memória do servidor e no navegador). Sem a chave, o botão avisa que a tradução está desativada.
+
 ## Deploy na Vercel
 
 1. Suba o repositório para o GitHub.

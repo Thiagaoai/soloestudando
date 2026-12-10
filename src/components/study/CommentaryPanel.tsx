@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import { TranslateButton } from "@/components/TranslateButton";
 import { BOOK_BY_ID } from "@/lib/books";
 import { getCommentary, getTod, type CommentaryChapter, type TodPsalm } from "@/lib/data";
 import { COMMENTARIES } from "@/data/commentaries";
@@ -119,6 +120,7 @@ export function CommentaryPanel({ bookId, chapter, vStart, vEnd }: { bookId: str
               <h4 className="mb-1 text-xs font-semibold text-accent">
                 {book.abbr} {chapter}:{e.number}
               </h4>
+              <TranslateButton text={text} source={`${meta.author.split(" (")[0]}, ${meta.name} — ${book.abbr} ${chapter}:${e.number}`} />
               <div className="prose-comm font-reading !text-[0.95rem] !leading-relaxed" dangerouslySetInnerHTML={{ __html: paragraphs(text) }} />
             </article>
           );

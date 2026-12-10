@@ -6,6 +6,7 @@ import { getLibSection, getLibToc, getLibWorks, type LibSection, type LibWork } 
 import { linkifyRefs } from "@/lib/html";
 import { refHref } from "@/components/study/LibraryPanel";
 import { BOOK_BY_ID } from "@/lib/books";
+import { TranslateButton } from "@/components/TranslateButton";
 
 export function LibReader(props: { work: string; sec: number }) {
   return (
@@ -46,8 +47,15 @@ function Reader({ work, sec }: { work: string; sec: number }) {
       <h1 className="mt-1 font-serif text-2xl font-semibold">{s?.t || "…"}</h1>
       <p className="text-sm text-muted">{w?.author} · seção {sec + 1} de {toc.length || "…"}</p>
       <div className="lib-text prose-comm mt-6 font-reading">
-        {s?.p.map((p, i) => (
-          <p key={i} className={/^\[\d+\]/.test(p) ? "!text-sm text-muted" : ""} dangerouslySetInnerHTML={{ __html: html(p) }} />
+        {chunks(s?.p || []).map((ch, ci) => (
+          <section key={ci}>
+            {ch.map(([p, i]) => (
+              <p key={i} className={/^\[\d+\]/.test(p) ? "!text-sm text-muted" : ""} dangerouslySetInnerHTML={{ __html: html(p) }} />
+            ))}
+            <div className="not-prose mb-6 font-sans">
+              <TranslateButton text={ch.map(([p]) => p.replace(/<[^>]+>/g, "")).join("\n\n")} source={`${w?.author || ""}, ${w?.title || work} — ${s?.t || ""}`} />
+            </div>
+          </section>
         ))}
       </div>
       <div className="mt-8 flex justify-between border-t border-line pt-3 text-sm">
@@ -56,4 +64,22 @@ function Reader({ work, sec }: { work: string; sec: number }) {
       </div>
     </div>
   );
+}
+
+/** agrupa os parágrafos em trechos de até ~6.000 caracteres para traduzir por partes */
+function chunks(ps: string[]): [string, number][][] {
+  const out: [string, number][][] = [];
+  let cur: [string, number][] = [],
+    n = 0;
+  ps.forEach((p, i) => {
+    if (cur.length && n + p.length > 6000) {
+      out.push(cur);
+      cur = [];
+      n = 0;
+    }
+    cur.push([p, i]);
+    n += p.length;
+  });
+  if (cur.length) out.push(cur);
+  return out;
 }

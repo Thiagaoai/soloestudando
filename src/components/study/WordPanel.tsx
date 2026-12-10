@@ -104,6 +104,7 @@ function hebTextType(t: string) {
 export function LexiconEntry({ strong, onStrong, bookId, chapter }: { strong: string; onStrong: (s: string) => void; bookId?: string; chapter?: number }) {
   const [lex, setLex] = useState<{ key: string; entry: LexEntry } | null | undefined>(undefined);
   const [occ, setOcc] = useState<string[] | null>(null);
+  const [inPt, setInPt] = useState(true);
   useEffect(() => {
     let alive = true;
     setLex(undefined);
@@ -118,8 +119,12 @@ export function LexiconEntry({ strong, onStrong, bookId, chapter }: { strong: st
   if (lex === undefined) return <p className="text-sm text-muted">Carregando léxico…</p>;
   if (lex === null) return <p className="text-sm text-muted">Sem verbete para {strong}.</p>;
   const e = lex.entry;
+  const pt = inPt && e.pt ? e.pt : null;
+  const v = pt
+    ? { g: pt.g || e.g, def: pt.def || e.s?.def, der: pt.der || e.s?.der, dod: pt.dod || e.dod, bdb: pt.bdb || e.bdb, d: pt.d || e.d }
+    : { g: e.g, def: e.s?.def, der: e.s?.der, dod: e.dod, bdb: e.bdb, d: e.d };
   const isHeb = lex.key.startsWith("H");
-  const derivLinks = (e.s?.der || "").split(/(\b[HG]\d+\b)/g);
+  const derivLinks = (v.der || "").split(/(\b[HG]\d+\b)/g);
   return (
     <div className="space-y-3 border-t border-line pt-3">
       <div>
@@ -134,8 +139,18 @@ export function LexiconEntry({ strong, onStrong, bookId, chapter }: { strong: st
           <span className="text-muted">· {e.n.toLocaleString("pt-BR")} ocorrência{e.n === 1 ? "" : "s"}</span>
         </div>
         <p className="mt-1 text-sm">
-          <span className="text-muted">Glosa:</span> <b>{e.g}</b> <span className="text-xs text-muted">(inglês, Tyndale House/STEPBible)</span>
+          <span className="text-muted">Glosa:</span> <b>{v.g}</b> <span className="text-xs text-muted">({pt ? "tradução automática da glosa" : "inglês"}, Tyndale House/STEPBible)</span>
         </p>
+        {e.pt && (
+          <div className="mt-1.5 flex items-center gap-1 text-xs">
+            <button onClick={() => setInPt(true)} className={`rounded-full border px-2 py-0.5 ${inPt ? "border-accent bg-accent-soft text-accent" : "border-line text-muted"}`}>
+              Português <span className="opacity-70">(tradução automática)</span>
+            </button>
+            <button onClick={() => setInPt(false)} className={`rounded-full border px-2 py-0.5 ${!inPt ? "border-accent bg-accent-soft text-accent" : "border-line text-muted"}`}>
+              Original (inglês)
+            </button>
+          </div>
+        )}
         {e.r && <p className="text-xs text-muted">Relação: {e.r}</p>}
         {e.m.startsWith("N:") && bookId && chapter && <NameLinks bookId={bookId} chapter={chapter} name={e.g} />}
       </div>
@@ -143,13 +158,13 @@ export function LexiconEntry({ strong, onStrong, bookId, chapter }: { strong: st
       {e.s && (
         <section>
           <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">Dicionário de Strong (1890/1894)</h3>
-          <p className="text-sm">{e.s.def}</p>
+          <p className="text-sm">{v.def}</p>
           {e.s.kjv && (
             <p className="mt-1 text-xs text-muted">
               Traduzido na KJV como: <span className="text-ink">{e.s.kjv}</span>
             </p>
           )}
-          {e.s.der && (
+          {v.der && (
             <p className="mt-1 text-xs text-muted">
               Etimologia:{" "}
               {derivLinks.map((p, i) =>
@@ -168,30 +183,30 @@ export function LexiconEntry({ strong, onStrong, bookId, chapter }: { strong: st
 
       {e.sr && e.sr.length > 0 && <SemanticRange sr={e.sr} />}
 
-      {e.dod && (
+      {v.dod && (
         <section>
           <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">Léxico de Dodson (2010, domínio público)</h3>
           <p className="text-sm">
-            <b>{e.dod[0]}</b> — {e.dod[1]}
+            <b>{v.dod[0]}</b> — {v.dod[1]}
           </p>
         </section>
       )}
 
-      {e.bdb && (
+      {v.bdb && (
         <section>
           <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">
             Brown-Driver-Briggs (1906){e.twot && <span className="ml-2 normal-case">· TWOT {e.twot}</span>}
           </h3>
-          <div className="lex-def bdb text-sm leading-relaxed" dangerouslySetInnerHTML={{ __html: lexHtml(e.bdb) }} />
+          <div className="lex-def bdb text-sm leading-relaxed" dangerouslySetInnerHTML={{ __html: lexHtml(v.bdb) }} />
         </section>
       )}
 
-      {e.d && (
+      {v.d && (
         <section>
           <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">
             {isHeb ? "Definição" : "Léxico de Abbott-Smith (1922)"}
           </h3>
-          <div className="lex-def text-sm leading-relaxed" dangerouslySetInnerHTML={{ __html: lexHtml(e.d) }} />
+          <div className="lex-def text-sm leading-relaxed" dangerouslySetInnerHTML={{ __html: lexHtml(v.d) }} />
         </section>
       )}
 
