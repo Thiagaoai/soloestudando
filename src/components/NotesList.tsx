@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { BOOK_BY_ID, formatPassage, passageHref, type Passage } from "@/lib/books";
+import { pullHighlights } from "@/lib/highlights";
 import { getSupabase, listNotes, storageMode, supabaseConfigured, syncLocalToCloud, type Note } from "@/lib/notes";
 
 export function NotesList() {
@@ -17,7 +18,7 @@ export function NotesList() {
   };
   useEffect(() => {
     load();
-  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  }, []);
 
   async function login(e: React.FormEvent) {
     e.preventDefault();
@@ -33,7 +34,8 @@ export function NotesList() {
   }
   async function sync() {
     const n = await syncLocalToCloud();
-    setMsg(n ? `${n} nota(s) locais enviadas para a nuvem.` : "Nada a sincronizar.");
+    const h = await pullHighlights();
+    setMsg(`${n} nota(s) locais enviadas para a nuvem; ${h} destaque(s) sincronizado(s).`);
     load();
   }
   function exportJson() {
@@ -52,7 +54,7 @@ export function NotesList() {
           <div className="flex flex-wrap items-center gap-2">
             <span>Notas sincronizadas na sua conta (Supabase).</span>
             <button onClick={sync} className="rounded border border-line px-2 py-1 hover:bg-accent-soft">
-              Enviar notas locais
+              Sincronizar
             </button>
             <button onClick={logout} className="rounded border border-line px-2 py-1 hover:bg-accent-soft">
               Sair

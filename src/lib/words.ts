@@ -56,10 +56,11 @@ function heWord(w: string[], index: number): Word {
 function grWord(w: string[], index: number): Word {
   const [greek, translit, gloss, dstrong, morph, lemma, es, type, editions, variant, notes] = w;
   const t = type || "NKO";
-  const main = t.replace(/\([^)]*\)/g, "");
-  const inNA = /n/i.test(main);
-  const inTR = /k/i.test(main);
-  const differs = !(inNA && inTR) || /\(K\)|\(N\)/.test(t);
+  // N = texto crítico, K = Textus Receptus; entre parênteses = a outra edição tem forma variante desta palavra;
+  // minúsculas = diferença pequena que não altera a tradução.
+  const inNA = /n/i.test(t);
+  const inTR = /k/i.test(t);
+  const differs = /\(K\)|\(N\)/.test(t) || (/N/.test(t) && !inTR) || (/K/.test(t) && !inNA);
   return {
     lang: "gr",
     text: (greek || "").replace(/¶/g, "").trim(),

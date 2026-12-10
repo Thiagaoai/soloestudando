@@ -9,8 +9,9 @@ const NAV = [
   { href: "/confissoes", label: "Confissões" },
   { href: "/biblioteca", label: "Biblioteca" },
   { href: "/pessoas", label: "Pessoas" },
-  { href: "/lugares", label: "Lugares" },
   { href: "/linha-do-tempo", label: "Cronologia" },
+  { href: "/planos", label: "Planos" },
+  { href: "/busca", label: "Busca" },
   { href: "/notas", label: "Notas" },
 ];
 

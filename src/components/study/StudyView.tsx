@@ -6,6 +6,7 @@ import { BOOK_BY_ID, formatPassage, nextChapter, passageHref, prevChapter, type 
 import { getLxx, getOrig, getText, VERSIONS, type LxxBook, type OrigChapter, type VersionKey } from "@/lib/data";
 import { toWords, stripCantillation, type Word } from "@/lib/words";
 import { usePrefs } from "@/lib/prefs";
+import { HL_COLORS, setHighlight, useHighlights } from "@/lib/highlights";
 import { WordPanel } from "./WordPanel";
 import { ContextPanel } from "./ContextPanel";
 import { CommentaryPanel } from "./CommentaryPanel";
@@ -31,6 +32,7 @@ export function StudyView({ bookId, chapter, vStart, vEnd }: { bookId: string; c
   const [selWord, setSelWord] = useState<{ word: Word; verse: number } | null>(null);
   const [tab, setTab] = useState<Tab>("contexto");
   const [sheet, setSheet] = useState(false); // painel em tela cheia no celular
+  const highlights = useHighlights();
   const scrolled = useRef<string>("");
 
   const passage: Passage = { book, chapter, vStart, vEnd };
@@ -185,9 +187,29 @@ export function StudyView({ bookId, chapter, vStart, vEnd }: { bookId: string; c
               Acentos
             </Toggle>
           )}
-          <button onClick={() => window.print()} className="rounded border border-line px-2 py-1 hover:bg-accent-soft" title="Imprimir / salvar PDF">
-            ⎙
-          </button>
+          {vStart && (
+            <span className="flex items-center gap-0.5 rounded border border-line px-1 py-0.5" title="Destacar os versículos em foco">
+              {Object.entries(HL_COLORS).map(([name, c]) => (
+                <button
+                  key={name}
+                  aria-label={`Destacar em ${name}`}
+                  onClick={() => setHighlight(bookId, chapter, range(focusStart, focusEnd), name)}
+                  className="h-4 w-4 rounded-full border border-black/10"
+                  style={{ background: c }}
+                />
+              ))}
+              <button aria-label="Remover destaque" onClick={() => setHighlight(bookId, chapter, range(focusStart, focusEnd), null)} className="px-1 text-muted">
+                ✕
+              </button>
+            </span>
+          )}
+          <Link
+            href={`/imprimir?ref=${bookId}.${chapter}${vStart ? `.${vStart}-${vEnd ?? vStart}` : ""}`}
+            className="rounded border border-line px-2 py-1 hover:bg-accent-soft"
+            title="Exportar o estudo (imprimir / salvar PDF)"
+          >
+            ⎙ PDF
+          </Link>
         </div>
       </div>
 
@@ -212,11 +234,13 @@ export function StudyView({ bookId, chapter, vStart, vEnd }: { bookId: string; c
             {texts.blivre &&
               verseNums.map((v) => {
                 const inFocus = vStart ? v >= focusStart && v <= focusEnd : false;
+                const hl = highlights[`${bookId}.${chapter}.${v}`];
                 return (
                   <li
                     key={v}
                     id={`v${v}`}
                     className={`scroll-mt-28 px-3 py-2.5 sm:px-4 ${inFocus ? "verse-hl" : ""}`}
+                    style={hl && !inFocus ? { boxShadow: `inset 4px 0 0 ${HL_COLORS[hl]}`, background: `${HL_COLORS[hl]}40` } : hl ? { boxShadow: `inset 4px 0 0 ${HL_COLORS[hl]}` } : undefined}
                   >
                     {prefs.mode === "paralelo" ? (
                       <div className="grid gap-x-4 gap-y-1.5 md:grid-cols-[2rem_repeat(var(--n),minmax(0,1fr))]" style={{ ["--n" as string]: cols.length }}>
@@ -344,6 +368,8 @@ export function StudyView({ bookId, chapter, vStart, vEnd }: { bookId: string; c
     </div>
   );
 }
+
+const range = (a: number, b: number) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
 
 function Toggle({ on, onClick, children }: { on: boolean; onClick: () => void; children: React.ReactNode }) {
   return (

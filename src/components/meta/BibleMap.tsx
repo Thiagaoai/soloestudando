@@ -23,7 +23,7 @@ export function BibleMap({ markers, height = 320, onSelect }: { markers: MapMark
         maxZoom: 18,
       }).addTo(map.current);
       layer.current = L.layerGroup().addTo(map.current);
-      draw();
+      draw(); // eslint-disable-line
     });
     return () => {
       cancelled = true;

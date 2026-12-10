@@ -6,8 +6,8 @@ export function VariantsPanel({ words, vStart, vEnd, onWord }: { words: Record<n
   const rows: { v: number; trOnly: Word[]; naOnly: Word[]; changed: Word[] }[] = [];
   for (let v = vStart; v <= vEnd; v++) {
     const ws = words[v] || [];
-    const trOnly = ws.filter((w) => w.inTR && !w.inNA && /K/.test(w.type || ""));
-    const naOnly = ws.filter((w) => w.inNA && !w.inTR && /N/.test(w.type || ""));
+    const trOnly = ws.filter((w) => !w.inNA && /K/.test(w.type || ""));
+    const naOnly = ws.filter((w) => !w.inTR && /N/.test(w.type || ""));
     const changed = ws.filter((w) => w.inNA && /\(K\)/.test(w.type || ""));
     if (trOnly.length || naOnly.length || changed.length) rows.push({ v, trOnly, naOnly, changed });
   }

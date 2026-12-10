@@ -16,8 +16,15 @@ Digite uma passagem — `João 3:16`, `Rm 8:28-30`, `Gn 22`, `1 Co 13.4-7`, `Joh
   Jamieson-Fausset-Brown; e as **confissões e catecismos** (Westminster, Heidelberg, Belga, Dort, Batista de 1689, Helvética, Escocesa,
   Galicana e outros — 25 documentos) que citam o versículo como texto-prova.
 - **Referências cruzadas** (OpenBible.info / Treasury of Scripture Knowledge) com o texto de cada referência.
-- **Notas pessoais** por passagem (no navegador, ou sincronizadas com Supabase), busca e exportação.
-- Modo claro/escuro, layout para celular, impressão/PDF do estudo.
+- **Septuaginta** (texto grego e tradução inglesa de Brenton) alinhada aos versículos hebraicos pelas regras TVTMS, com leitura na numeração da LXX.
+- **Léxico aprofundado**: Strong, Abbott-Smith, Dodson, BDB (com troncos verbais), TWOT, sentidos desambiguados, campo semântico (como a palavra é traduzida em cada ocorrência), raiz hebraica e família de palavras, derivados e gráfico de frequência.
+- **Mapas** (Leaflet/OpenStreetMap) com os lugares do trecho; **cronologia** situando cada capítulo; **pessoas** (3.068, com genealogia) e **lugares** (1.296) com todas as aparições.
+- **Biblioteca reformada**: 28 obras integrais de domínio público (Institutas de Calvino, Lutero, Owen, Watson, Bunyan, Baxter, Rutherford, Flavel, Edwards, Gill, Hodge, Kuyper, Bavinck, Berkhof, Spurgeon, Ryle, Pink, Agostinho) com ~37 mil citações bíblicas ligadas aos versículos; Treasury of David de Spurgeon nos Salmos; índice de autores modernos só com referências e links oficiais.
+- **29 confissões e catecismos** (incl. 39 Artigos, Artigos Irlandeses, Lambeth, Savoy), com busca.
+- **Temas** da teologia reformada (TULIP, teologia do pacto, loci, solas) com passagens-chave.
+- **Assistente de estudo com IA** (Claude, opcional): responde só com base no material carregado e cita as fontes [S#].
+- **Planos de leitura**, devocional diário (Spurgeon, Manhã e Noite), **destaques** coloridos, **notas** (navegador ou Supabase), **busca** em Bíblia/confissões/biblioteca e **exportação do estudo em PDF**.
+- Modo claro/escuro, layout para celular.
 
 ## Como rodar
 
@@ -50,7 +57,7 @@ Copie `.env.example` para `.env.local`:
 
 - `NEXT_PUBLIC_SUPABASE_URL` e `NEXT_PUBLIC_SUPABASE_ANON_KEY` — sincronização de notas. Crie a tabela com `supabase/schema.sql` e
   habilite login por e-mail (magic link). Sem as chaves, as notas ficam no `localStorage`.
-- `ANTHROPIC_API_KEY` — reservado para o assistente de estudo com IA (próxima etapa).
+- `ANTHROPIC_API_KEY` — ativa o assistente de estudo (modelo `claude-opus-5-5`, com fallback de recusa no servidor). Sem a chave, a aba mostra como ativar.
 
 ## Deploy na Vercel
 
@@ -85,6 +92,16 @@ public/data/             dados gerados (texto, original, léxico, ocorrências, 
 | Referências cruzadas | OpenBible.info | CC BY |
 | Comentários (Calvino, Henry, Gill, K&D, Genebra, JFB) | Free Use Bible API (HelloAO) | Domínio público |
 | Confissões e catecismos | Creeds.json (NonlinearFruit) e thewestminsterstandard.org (BCW) | Domínio público / Unlicense |
+| Septuaginta (Brenton, grego e inglês) | eBible.org | Domínio público |
+| Versificação LXX↔hebraico (TVTMS) | STEPBible | CC BY 4.0 |
+| BDB, índice lexical | Open Scriptures (HebrewLexicon) | BDB em domínio público; dados CC BY |
+| Léxico de Dodson | biblicalhumanities | CC0 |
+| Pessoas, lugares, eventos | Theographic Bible Metadata | CC BY-SA 4.0 |
+| Coordenadas | OpenBible.info | CC BY |
+| Dicionário de Easton (1897) | via Theographic | Domínio público |
+| Obras da biblioteca | Christian Classics Ethereal Library | Domínio público; uso pessoal/educacional |
+| Treasury of David | lyteword/chspurgeon-tod | CC0 |
+| 39 Artigos / Irlandeses / Lambeth / Savoy | Wikisource; P. Schaff, Creeds of Christendom (1877) | Domínio público |
 | Contexto histórico | escrito para este projeto, com referências citadas | — |
 
 Detalhes na página **/fontes** do app. Textos de autores modernos sob copyright não são copiados.

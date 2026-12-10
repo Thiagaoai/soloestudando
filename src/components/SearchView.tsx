@@ -1,0 +1,100 @@
+"use client";
+import Link from "next/link";
+import { useRouter, useSearchParams } from "next/navigation";
+import { useEffect, useState } from "react";
+import { parseReference, passageHref } from "@/lib/books";
+
+type Hit = { kind: string; ref: string; title: string; snippet: string; href: string };
+const SCOPES = [
+  { id: "biblia", label: "Bíblia" },
+  { id: "confissoes", label: "Confissões" },
+  { id: "biblioteca", label: "Biblioteca" },
+];
+
+export function SearchView() {
+  const sp = useSearchParams();
+  const router = useRouter();
+  const [q, setQ] = useState(sp.get("q") || "");
+  const scope = sp.get("scope") || "biblia";
+  const ver = sp.get("ver") || "blivre";
+  const t = sp.get("t") || "";
+  const [res, setRes] = useState<{ hits: Hit[]; total: number } | null>(null);
+  const [loading, setLoading] = useState(false);
+  const query = sp.get("q") || "";
+
+  useEffect(() => {
+    if (query.length < 3) return;
+    setLoading(true);
+    fetch(`/api/busca?${new URLSearchParams({ q: query, scope, ver, t })}`)
+      .then((r) => r.json())
+      .then(setRes)
+      .finally(() => setLoading(false));
+  }, [query, scope, ver, t]);
+
+  const go = (patch: Record<string, string>) => {
+    const p = new URLSearchParams({ q, scope, ver, t, ...patch });
+    router.replace(`/busca?${p}`);
+  };
+  const strong = /^[HG]\d{1,4}[A-Z]?$/i.test(query.trim()) ? query.trim().toUpperCase() : null;
+  const ref = query ? parseReference(query) : null;
+  const esc = query.normalize("NFD").replace(/[̀-ͯ]/g, "");
+  const mark = (s: string) => {
+    const n = s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+    const i = n.indexOf(esc.toLowerCase());
+    if (i < 0) return s;
+    return (
+      <>
+        {s.slice(0, i)}
+        <mark className="bg-hl text-ink">{s.slice(i, i + query.length)}</mark>
+        {s.slice(i + query.length)}
+      </>
+    );
+  };
+  return (
+    <div className="mt-4 space-y-3">
+      <form onSubmit={(e) => { e.preventDefault(); go({ q }); }} className="flex gap-2">
+        <input value={q} onChange={(e) => setQ(e.target.value)} autoFocus placeholder="Palavra ou frase (mín. 3 letras), número Strong (G26, H430)…" className="min-w-0 flex-1 rounded-lg border border-line bg-panel px-3 py-2" />
+        <button className="rounded-lg bg-accent px-4 text-bg">Buscar</button>
+      </form>
+      <div className="flex flex-wrap items-center gap-1 text-sm">
+        {SCOPES.map((s) => (
+          <button key={s.id} onClick={() => go({ scope: s.id })} className={`rounded-full border px-3 py-1 ${scope === s.id ? "border-accent bg-accent text-bg" : "border-line"}`}>
+            {s.label}
+          </button>
+        ))}
+        {scope === "biblia" && (
+          <>
+            <select value={ver} onChange={(e) => go({ ver: e.target.value })} className="ml-2 rounded border border-line bg-panel px-2 py-1">
+              <option value="blivre">Bíblia Livre</option>
+              <option value="bpm">Bíblia Portuguesa Mundial</option>
+              <option value="kjv">King James</option>
+            </select>
+            <select value={t} onChange={(e) => go({ t: e.target.value })} className="rounded border border-line bg-panel px-2 py-1">
+              <option value="">AT + NT</option>
+              <option value="AT">Antigo Testamento</option>
+              <option value="NT">Novo Testamento</option>
+            </select>
+          </>
+        )}
+      </div>
+      {strong && <p className="text-sm">Número Strong detectado: <Link className="text-accent underline" href={`/lexico/${strong}`}>abrir o verbete {strong} com todas as ocorrências</Link></p>}
+      {ref?.ok && <p className="text-sm">Referência detectada: <Link className="text-accent underline" href={passageHref(ref.passage)}>abrir {query}</Link></p>}
+      {scope !== "biblia" && <p className="text-xs text-muted">Confissões e obras da biblioteca estão em inglês: busque termos em inglês (justification, covenant, elect…).</p>}
+      {loading && <p className="text-muted">Buscando…</p>}
+      {res && !loading && query.length >= 3 && (
+        <>
+          <p className="text-sm text-muted">{res.total.toLocaleString("pt-BR")} resultado(s){res.total > res.hits.length ? ` — mostrando ${res.hits.length}` : ""}</p>
+          <ul className="space-y-1.5">
+            {res.hits.map((h, i) => (
+              <li key={i} className="rounded-lg border border-line bg-panel p-2">
+                <Link href={h.href} className="text-sm font-semibold text-accent hover:underline">{h.ref}</Link>
+                <span className="ml-2 text-xs text-muted">{h.title}</span>
+                <p className="font-reading !text-[0.95rem]">{mark(h.snippet)}</p>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+    </div>
+  );
+}

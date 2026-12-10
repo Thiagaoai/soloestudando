@@ -101,7 +101,7 @@ function hebTextType(t: string) {
   return t;
 }
 
-function LexiconEntry({ strong, onStrong, bookId, chapter }: { strong: string; onStrong: (s: string) => void; bookId?: string; chapter?: number }) {
+export function LexiconEntry({ strong, onStrong, bookId, chapter }: { strong: string; onStrong: (s: string) => void; bookId?: string; chapter?: number }) {
   const [lex, setLex] = useState<{ key: string; entry: LexEntry } | null | undefined>(undefined);
   const [occ, setOcc] = useState<string[] | null>(null);
   useEffect(() => {

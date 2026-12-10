@@ -17,3 +17,13 @@ create policy "dono lê"     on public.notes for select using (auth.uid() = user
 create policy "dono insere" on public.notes for insert with check (auth.uid() = user_id);
 create policy "dono altera" on public.notes for update using (auth.uid() = user_id) with check (auth.uid() = user_id);
 create policy "dono apaga"  on public.notes for delete using (auth.uid() = user_id);
+
+-- Destaques de versículos
+create table if not exists public.highlights (
+  user_id uuid not null references auth.users (id) on delete cascade default auth.uid(),
+  ref text not null,   -- "Jhn.3.16"
+  color text not null,
+  primary key (user_id, ref)
+);
+alter table public.highlights enable row level security;
+create policy "dono gerencia destaques" on public.highlights for all using (auth.uid() = user_id) with check (auth.uid() = user_id);
