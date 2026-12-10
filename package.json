@@ -12,6 +12,7 @@
     "data:commentaries": "node scripts/fetch-commentaries.mjs && node scripts/build-commentaries.mjs"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.19.0",
     "@supabase/supabase-js": "^2.120.0",
     "leaflet": "^1.9.4",
     "next": "16.5.1",

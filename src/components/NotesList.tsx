@@ -15,7 +15,9 @@ export function NotesList() {
     listNotes().then(setNotes);
     storageMode().then(setMode);
   };
-  useEffect(load, []);
+  useEffect(() => {
+    load();
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   async function login(e: React.FormEvent) {
     e.preventDefault();

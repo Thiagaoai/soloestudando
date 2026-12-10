@@ -1,0 +1,103 @@
+// Assistente de estudo (Claude). Opcional: requer ANTHROPIC_API_KEY no servidor.
+// Responde somente com base no material enviado pelo estudo (texto, original, léxico, contexto,
+// comentários e confissões), citando as fontes por rótulo — e nunca inventa fontes.
+import Anthropic from "@anthropic-ai/sdk";
+
+export const runtime = "nodejs";
+export const maxDuration = 300;
+
+type Source = { id: string; label: string; text: string };
+type Body = { passage: string; question: string; sources: Source[]; history?: { role: "user" | "assistant"; content: string }[] };
+
+const SYSTEM = `Você é um assistente de estudo bíblico para um cristão reformado brasileiro que estuda as Escrituras nas línguas originais.
+
+Regras de fundamentação:
+- Responda em português do Brasil, com clareza e sobriedade, na tradição histórico-gramatical e reformada (Calvino, as confissões de Westminster e as Três Formas de Unidade), apresentando com honestidade as posições divergentes quando forem relevantes.
+- Baseie-se SOMENTE no MATERIAL DE ESTUDO enviado na mensagem (texto bíblico, palavras originais com léxico e morfologia, contexto histórico, comentários e confissões). Cite cada afirmação que vem do material com o rótulo da fonte entre colchetes, por exemplo [S3].
+- Nunca invente fontes, citações, números de página, autores ou referências que não estejam no material. Se a pergunta exigir algo que o material não traz, diga explicitamente "o material carregado não trata disso" e, se ajudar, indique onde o usuário poderia procurar no próprio app (aba Comentários, Biblioteca, Confissões, outro versículo), sem afirmar o que essas fontes dizem.
+- Ao tratar de palavras hebraicas ou gregas, use a forma original, a transliteração e o número de Strong que estão no material, e explique a morfologia em português.
+- Textos dos comentários e confissões estão em inglês: traduza ou parafraseie em português e mantenha a citação [S#].
+- Seja útil e direto; use listas curtas quando ajudarem. Não faça sermão nem aplicação longa a menos que pedido.`;
+
+export async function POST(req: Request) {
+  if (!process.env.ANTHROPIC_API_KEY && !process.env.ANTHROPIC_AUTH_TOKEN) {
+    return Response.json(
+      { error: "Assistente desativado: defina ANTHROPIC_API_KEY nas variáveis de ambiente do servidor." },
+      { status: 503 },
+    );
+  }
+  let body: Body;
+  try {
+    body = await req.json();
+  } catch {
+    return Response.json({ error: "Requisição inválida." }, { status: 400 });
+  }
+  const question = (body.question || "").trim().slice(0, 4000);
+  if (!question) return Response.json({ error: "Escreva uma pergunta." }, { status: 400 });
+  const sources = (body.sources || []).slice(0, 60);
+  const material = sources
+    .map((s) => `<fonte id="${s.id}" rotulo="${s.label.replace(/"/g, "'")}">\n${s.text}\n</fonte>`)
+    .join("\n\n");
+
+  const client = new Anthropic();
+  const history: Anthropic.Beta.BetaMessageParam[] = (body.history || [])
+    .slice(-8)
+    .map((m) => ({ role: m.role, content: m.content.slice(0, 8000) }));
+  const messages: Anthropic.Beta.BetaMessageParam[] = [
+    {
+      role: "user",
+      content: [
+        {
+          type: "text",
+          text: `PASSAGEM EM ESTUDO: ${body.passage}\n\nMATERIAL DE ESTUDO (as únicas fontes que você pode citar):\n\n${material}`,
+          cache_control: { type: "ephemeral" },
+        },
+      ],
+    },
+    { role: "assistant", content: "Material recebido. Responderei somente com base nele, citando as fontes como [S#]." },
+    ...history,
+    { role: "user", content: question },
+  ];
+
+  const encoder = new TextEncoder();
+  const stream = new ReadableStream({
+    async start(controller) {
+      try {
+        const s = client.beta.messages.stream({
+          model: "claude-opus-5-5",
+          max_tokens: 16000,
+          thinking: { type: "adaptive" },
+          output_config: { effort: "medium" },
+          betas: ["server-side-fallback-2026-07-01"],
+          fallbacks: "default",
+          system: SYSTEM,
+          messages,
+        });
+        for await (const event of s) {
+          if (event.type === "content_block_delta" && event.delta.type === "text_delta") {
+            controller.enqueue(encoder.encode(event.delta.text));
+          }
+        }
+        const final = await s.finalMessage();
+        if (final.stop_reason === "refusal") {
+          controller.enqueue(encoder.encode("\n\n[O modelo não pôde responder a esta pergunta.]"));
+        } else if (final.stop_reason === "max_tokens") {
+          controller.enqueue(encoder.encode("\n\n[Resposta interrompida pelo limite de tamanho.]"));
+        }
+      } catch (err) {
+        let msg = "Erro ao consultar o assistente.";
+        if (err instanceof Anthropic.AuthenticationError) msg = "Chave da API inválida (ANTHROPIC_API_KEY).";
+        else if (err instanceof Anthropic.RateLimitError) msg = "Limite de uso da API atingido; tente novamente em instantes.";
+        else if (err instanceof Anthropic.APIError) msg = `Erro da API (${err.status}): ${err.message}`;
+        controller.enqueue(encoder.encode(`\n\n[${msg}]`));
+      } finally {
+        controller.close();
+      }
+    },
+  });
+  return new Response(stream, { headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" } });
+}
+
+export async function GET() {
+  return Response.json({ enabled: Boolean(process.env.ANTHROPIC_API_KEY || process.env.ANTHROPIC_AUTH_TOKEN) });
+}

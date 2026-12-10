@@ -17,7 +17,9 @@ const NAV = [
 export function Header() {
   const [open, setOpen] = useState(false);
   const [dark, setDark] = useState(false);
-  useEffect(() => setDark(document.documentElement.classList.contains("dark")), []);
+  useEffect(() => {
+    setDark(document.documentElement.classList.contains("dark"));
+  }, []);
   const toggle = () => {
     const d = !dark;
     setDark(d);

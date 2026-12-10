@@ -88,7 +88,7 @@ export async function getLexFamily(strong: string): Promise<[string, LexEntry][]
   return Object.entries(data).filter(([k]) => k.slice(0, 5) === key.slice(0, 5));
 }
 
-export const getXrefs = (book: string) => fetchJson<Record<string, [string, number][]>>(`/data/xref/${book}.json`).catch(() => ({}));
+export const getXrefs = (book: string) => fetchJson<Record<string, [string, number][]>>(`/data/xref/${book}.json`).catch(() => ({}) as Record<string, [string, number][]>);
 
 export type ConfDocMeta = { id: string; title: string; abbr: string; year: number; tradition: string; en: string; n: number; format: string };
 export type ConfSection = {
@@ -99,7 +99,7 @@ export type ConfDoc = ConfDocMeta & { authors?: string[]; source?: string; attri
 
 export const getConfDocs = () => fetchJson<ConfDocMeta[]>(`/data/conf/docs.json`);
 export const getConfDoc = (id: string) => fetchJson<ConfDoc>(`/data/conf/doc/${id}.json`);
-export const getConfIdx = (book: string) => fetchJson<Record<string, [string, string][]>>(`/data/conf/idx/${book}.json`).catch(() => ({}));
+export const getConfIdx = (book: string) => fetchJson<Record<string, [string, string][]>>(`/data/conf/idx/${book}.json`).catch(() => ({}) as Record<string, [string, string][]>);
 
 // ---------------------------------------------------------------- comentários
 export type CommentaryChapter = {

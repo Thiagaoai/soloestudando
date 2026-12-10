@@ -16,9 +16,10 @@ import { VariantsPanel } from "./VariantsPanel";
 import { LxxPanel } from "./LxxPanel";
 import { MapPanel } from "./MapPanel";
 import { LibraryPanel } from "./LibraryPanel";
+import { AssistantPanel } from "./AssistantPanel";
 import { TimelinePanel } from "./TimelinePanel";
 
-type Tab = "palavra" | "contexto" | "comentarios" | "confissoes" | "referencias" | "variantes" | "lxx" | "mapa" | "tempo" | "biblioteca" | "notas";
+type Tab = "palavra" | "contexto" | "comentarios" | "confissoes" | "referencias" | "variantes" | "lxx" | "mapa" | "tempo" | "biblioteca" | "ia" | "notas";
 
 export function StudyView({ bookId, chapter, vStart, vEnd }: { bookId: string; chapter: number; vStart?: number; vEnd?: number }) {
   const book = BOOK_BY_ID[bookId];
@@ -125,6 +126,7 @@ export function StudyView({ bookId, chapter, vStart, vEnd }: { bookId: string; c
     { id: "biblioteca", label: "Biblioteca" },
     { id: "referencias", label: "Referências" },
     ...(lang === "gr" ? [{ id: "variantes" as Tab, label: "TR × Crítico" }] : [{ id: "lxx" as Tab, label: "LXX" }]),
+    { id: "ia", label: "Assistente IA" },
     { id: "notas", label: "Notas" },
   ];
 
@@ -311,6 +313,7 @@ export function StudyView({ bookId, chapter, vStart, vEnd }: { bookId: string; c
               {tab === "comentarios" && <CommentaryPanel bookId={bookId} chapter={chapter} vStart={focusStart} vEnd={focusEnd} />}
               {tab === "confissoes" && <ConfessionPanel bookId={bookId} chapter={chapter} vStart={focusStart} vEnd={focusEnd} />}
               {tab === "referencias" && <XrefPanel bookId={bookId} chapter={chapter} vStart={focusStart} vEnd={focusEnd} />}
+              {tab === "ia" && <AssistantPanel bookId={bookId} chapter={chapter} vStart={focusStart} vEnd={focusEnd} />}
               {tab === "biblioteca" && <LibraryPanel bookId={bookId} chapter={chapter} vStart={focusStart} vEnd={focusEnd} />}
               {tab === "mapa" && <MapPanel bookId={bookId} chapter={chapter} vStart={focusStart} vEnd={focusEnd} />}
               {tab === "tempo" && <TimelinePanel bookId={bookId} chapter={chapter} />}

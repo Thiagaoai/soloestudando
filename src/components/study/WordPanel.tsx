@@ -10,7 +10,9 @@ import type { Word } from "@/lib/words";
 
 export function WordPanel({ word, refLabel, bookId, chapter }: { word: Word; refLabel: string; bookId?: string; chapter?: number }) {
   const [strong, setStrong] = useState(word.strong);
-  useEffect(() => setStrong(word.strong), [word]);
+  useEffect(() => {
+    setStrong(word.strong);
+  }, [word]);
   const morph = useMemo(() => (word.lang === "he" ? parseHebrewMorph(word.morph) : parseGreekMorph(word.morph)), [word]);
 
   return (
