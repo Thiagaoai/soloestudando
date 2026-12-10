@@ -17,7 +17,7 @@ export function fetchJson<T>(url: string): Promise<T> {
   return p as Promise<T>;
 }
 
-export type VersionKey = "blivre" | "bpm" | "kjv";
+export type VersionKey = "blivre" | "bpm" | "kjv" | "bsb" | "rv";
 export const VERSIONS: { key: VersionKey; name: string; short: string; lang: string }[] = [
   { key: "blivre", name: "Bíblia Livre (Almeida 1819 revista, TR)", short: "BLIVRE", lang: "pt" },
   { key: "bpm", name: "Bíblia Portuguesa Mundial", short: "BPM", lang: "pt" },

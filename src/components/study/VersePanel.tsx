@@ -18,16 +18,17 @@ import { MapPanel } from "./MapPanel";
 import { LibraryPanel } from "./LibraryPanel";
 import { AssistantPanel } from "./AssistantPanel";
 import { TimelinePanel } from "./TimelinePanel";
+import { passageLabel, tMorph, useLang, useT, type Lang } from "@/lib/i18n";
+import { LogosLexButtons, Pronounce, logosPassage } from "./Extras";
 
 export type PanelTab = "original" | "contexto" | "comentarios" | "confissoes" | "referencias" | "variantes" | "lxx" | "mapa" | "tempo" | "biblioteca" | "ia" | "notas";
 
 /** Língua do versículo a partir da morfologia (TAHOT: prefixo H = hebraico, A = aramaico). */
-export function verseLanguage(lang: "he" | "gr", ws: Word[], edition: "na" | "tr") {
-  if (lang === "gr") return edition === "tr" ? "Grego · Textus Receptus (1894)" : "Grego · texto crítico (NA28)";
+export function verseLanguage(lang: "he" | "gr", ws: Word[], edition: "na" | "tr", t: (k: string) => string = (k) => k) {
+  if (lang === "gr") return t(edition === "tr" ? "langGreekTR" : "langGreekNA");
   const aram = ws.filter((w) => w.morph.startsWith("A")).length;
-  if (!ws.length || aram === 0) return "Hebraico · Códice de Leningrado";
-  if (aram === ws.length) return "Aramaico · Códice de Leningrado";
-  return "Hebraico e aramaico · Códice de Leningrado";
+  const name = !ws.length || aram === 0 ? "langHebrew" : aram === ws.length ? "langAramaic" : "langHebAram";
+  return `${t(name)} · ${t("leningrad")}`;
 }
 
 type Props = {
@@ -51,21 +52,24 @@ type Props = {
 export function VersePanel(p: Props) {
   const { book, chapter, vStart, vEnd, lang, tab, setTab, selWord, setSelWord } = p;
   const bookId = book.id;
-  const label = formatPassage({ book, chapter, vStart, vEnd });
+  const [lang0] = useLang();
+  const label = lang0 === "pt" ? formatPassage({ book, chapter, vStart, vEnd }) : passageLabel(book, lang0, chapter, vStart, vEnd);
   const verses = range(vStart, Math.min(vEnd, vStart + 11));
+  const t = useT();
+  const [uiLang] = useLang();
 
   const TABS: { id: PanelTab; label: string }[] = [
-    { id: "original", label: "Original" },
-    { id: "contexto", label: "Contexto" },
-    { id: "comentarios", label: "Comentários" },
-    { id: "confissoes", label: "Confissões" },
-    { id: "referencias", label: "Referências" },
-    { id: "biblioteca", label: "Biblioteca" },
-    { id: "mapa", label: "Mapa" },
-    { id: "tempo", label: "Tempo" },
-    lang === "gr" ? { id: "variantes", label: "TR × Crítico" } : { id: "lxx", label: "LXX" },
-    { id: "ia", label: "Assistente" },
-    { id: "notas", label: "Notas" },
+    { id: "original", label: t("tabOriginal") },
+    { id: "contexto", label: t("tabContext") },
+    { id: "comentarios", label: t("tabComments") },
+    { id: "confissoes", label: t("tabConfessions") },
+    { id: "referencias", label: t("tabXrefs") },
+    { id: "biblioteca", label: t("tabLibrary") },
+    { id: "mapa", label: t("tabMap") },
+    { id: "tempo", label: t("tabTime") },
+    lang === "gr" ? { id: "variantes", label: t("tabVariants") } : { id: "lxx", label: t("tabLxx") },
+    { id: "ia", label: t("tabAssistant") },
+    { id: "notas", label: t("tabNotes") },
   ];
 
   // Esc fecha
@@ -83,26 +87,29 @@ export function VersePanel(p: Props) {
       <div className="flex items-start gap-2 border-b border-line px-3 pb-2 pt-1.5 lg:pt-3">
         <div className="min-w-0 flex-1">
           <div className="font-serif text-lg font-semibold leading-tight">{label}</div>
-          <div className="text-xs text-muted">{verseLanguage(lang, p.words[vStart] || [], p.edition)}</div>
+          <div className="text-xs text-muted">{verseLanguage(lang, p.words[vStart] || [], p.edition, t)}</div>
+          <a href={logosPassage(book, chapter, vStart, vEnd)} target="_blank" rel="noreferrer" className="text-xs text-accent hover:underline">
+            {t("openPassageLogos")} ↗
+          </a>
         </div>
-        <span className="flex items-center gap-0.5 pt-1" title="Destacar">
+        <span className="flex items-center gap-0.5 pt-1" title={t("highlight")}>
           {Object.entries(HL_COLORS).map(([name, c]) => (
             <button
               key={name}
-              aria-label={`Destacar em ${name}`}
+              aria-label={`${t("highlight")}: ${name}`}
               onClick={() => setHighlight(bookId, chapter, range(vStart, vEnd), name)}
               className="h-4 w-4 rounded-full border border-black/10"
               style={{ background: c }}
             />
           ))}
-          <button aria-label="Remover destaque" onClick={() => setHighlight(bookId, chapter, range(vStart, vEnd), null)} className="px-1 text-xs text-muted">
+          <button aria-label={t("removeHighlight")} onClick={() => setHighlight(bookId, chapter, range(vStart, vEnd), null)} className="px-1 text-xs text-muted">
             ✕
           </button>
         </span>
-        <Link href={`/imprimir?ref=${bookId}.${chapter}.${vStart}-${vEnd}`} className="pt-0.5 text-sm text-muted hover:text-accent" title="Exportar o estudo em PDF">
+        <Link href={`/imprimir?ref=${bookId}.${chapter}.${vStart}-${vEnd}`} className="pt-0.5 text-sm text-muted hover:text-accent" title={t("exportPdf")}>
           ⎙
         </Link>
-        <button onClick={p.onClose} className="-mr-1 rounded px-2 text-xl leading-none text-muted hover:bg-accent-soft" aria-label="Fechar painel">
+        <button onClick={p.onClose} className="-mr-1 rounded px-2 text-xl leading-none text-muted hover:bg-accent-soft" aria-label={t("closePanel")}>
           ×
         </button>
       </div>
@@ -120,12 +127,12 @@ export function VersePanel(p: Props) {
           </button>
         ))}
       </div>
-      <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain p-3 scrollbar-thin">
+      <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain p-3 scrollbar-thin"><div className="fs-scale">
         {tab === "original" &&
           (selWord ? (
             <div>
               <button onClick={() => setSelWord(null)} className="mb-3 text-sm text-accent hover:underline">
-                ‹ voltar a {book.abbr} {chapter}:{selWord.verse}
+                ‹ {t("backTo")} {book.abbr} {chapter}:{selWord.verse}
               </button>
               <WordPanel word={selWord.word} refLabel={`${book.abbr} ${chapter}:${selWord.verse}`} bookId={bookId} chapter={chapter} />
             </div>
@@ -140,10 +147,12 @@ export function VersePanel(p: Props) {
                   words={p.visibleWords(v)}
                   cantillation={p.cantillation}
                   multi={vEnd > vStart}
+                  uiLang={uiLang}
+                  t={t}
                   onWord={(w) => setSelWord({ word: w, verse: v })}
                 />
               ))}
-              {vEnd > vStart + 11 && <p className="text-xs text-muted">Mostrando os 12 primeiros versículos da seleção.</p>}
+              {vEnd > vStart + 11 && <p className="text-xs text-muted">{t("first12")}</p>}
             </div>
           ))}
         {tab === "contexto" && <ContextPanel bookId={bookId} chapter={chapter} />}
@@ -167,12 +176,12 @@ export function VersePanel(p: Props) {
           />
         )}
         {tab === "notas" && <NotesPanel passage={{ book, chapter, vStart, vEnd }} />}
-      </div>
+      </div></div>
     </div>
   );
 }
 
-function VerseWords({ v, lang, pt, words, cantillation, multi, onWord }: { v: number; lang: "he" | "gr"; pt?: string; words: Word[]; cantillation: boolean; multi: boolean; onWord: (w: Word) => void }) {
+function VerseWords({ v, lang, pt, words, cantillation, multi, onWord, uiLang, t }: { v: number; lang: "he" | "gr"; pt?: string; words: Word[]; cantillation: boolean; multi: boolean; onWord: (w: Word) => void; uiLang: Lang; t: (k: string) => string }) {
   const [plain, setPlain] = useState(false);
   const text = words.map((w) => (lang === "he" && !cantillation ? stripCantillation(w.text) : w.text)).join(" ");
   return (
@@ -184,13 +193,13 @@ function VerseWords({ v, lang, pt, words, cantillation, multi, onWord }: { v: nu
           {text}
         </p>
       )}
-      {!words.length && <p className="text-sm text-muted">Texto original indisponível para este versículo.</p>}
+      {!words.length && <p className="text-sm text-muted">{t("noOriginal")}</p>}
       {words.length > 0 && (
         <>
           <div className="mb-1 flex items-center justify-between text-[11px] uppercase tracking-wide text-muted">
-            <span>Palavra por palavra · toque para aprofundar</span>
+            <span>{t("wordByWord")}</span>
             <button onClick={() => setPlain(!plain)} className="normal-case hover:text-accent">
-              {plain ? "detalhado" : "compacto"}
+              {plain ? t("detailed") : t("compact")}
             </button>
           </div>
           <ol className="divide-y divide-line/60 rounded-lg border border-line">
@@ -206,12 +215,13 @@ function VerseWords({ v, lang, pt, words, cantillation, multi, onWord }: { v: nu
                     {lang === "he" && !cantillation ? stripCantillation(w.text) : w.text}
                   </span>
                   <span className="min-w-0 flex-1 text-sm leading-snug">
-                    <span className="italic text-muted">{w.translit}</span>{" "}
+                    <span className="italic text-muted">{w.translit}</span>
+                    <Pronounce text={w.text} translit={w.translit} lang={lang} />{" "}
                     <span className="font-medium">“{w.gloss.replace(/[<>]/g, "")}”</span>
                     {!plain && (
                       <span className="block text-xs text-muted">
                         {w.lemma && <span className={lang === "gr" ? "greek !text-[0.85rem] text-ink" : ""}>{w.lemma} · </span>}
-                        <span className="text-accent">{w.strong}</span> · {morphSummary(w)}
+                        <span className="text-accent">{w.strong}</span> · {tMorph(morphSummary(w), uiLang)}
                       </span>
                     )}
                   </span>

@@ -3,7 +3,7 @@ import { useCallback, useSyncExternalStore } from "react";
 
 export type Prefs = {
   mode: "leitura" | "paralelo" | "interlinear";
-  readVersion: "blivre" | "bpm" | "kjv";
+  readVersion: "blivre" | "bpm" | "kjv" | "bsb" | "rv" | "esv";
   showBlivre: boolean;
   showBpm: boolean;
   showKjv: boolean;

@@ -7,6 +7,8 @@ import { ptName } from "@/data/names-pt";
 import { parseGreekMorph, parseHebrewMorph } from "@/lib/morph";
 import { lexHtml } from "@/lib/html";
 import type { Word } from "@/lib/words";
+import { tMorph, useLang, useT } from "@/lib/i18n";
+import { LogosLexButtons, Pronounce } from "./Extras";
 
 export function WordPanel({ word, refLabel, bookId, chapter }: { word: Word; refLabel: string; bookId?: string; chapter?: number }) {
   const [strong, setStrong] = useState(word.strong);
@@ -14,15 +16,20 @@ export function WordPanel({ word, refLabel, bookId, chapter }: { word: Word; ref
     setStrong(word.strong);
   }, [word]);
   const morph = useMemo(() => (word.lang === "he" ? parseHebrewMorph(word.morph) : parseGreekMorph(word.morph)), [word]);
+  const t = useT();
+  const [uiLang] = useLang();
 
   return (
     <div className="space-y-4">
       <div>
         <div className="text-xs text-muted">{refLabel} · palavra {word.index + 1}</div>
-        <div className={word.lang === "he" ? "hebrew text-right !text-3xl" : "greek !text-3xl"}>{word.text}</div>
+        <div className={`flex items-center gap-2 ${word.lang === "he" ? "flex-row-reverse" : ""}`}>
+          <span className={word.lang === "he" ? "hebrew text-right !text-3xl" : "greek !text-3xl"}>{word.text}</span>
+          <Pronounce text={word.text} translit={word.translit} lang={word.lang} />
+        </div>
         <div className="text-sm">
           <span className="italic">{word.translit}</span> — <span className="font-medium">“{word.gloss.replace(/[<>]/g, "")}”</span>
-          <span className="text-muted text-xs"> (glosa contextual, inglês)</span>
+          <span className="text-muted text-xs"> ({t("glossNote")})</span>
         </div>
         {word.es && (
           <div className="text-sm text-muted">
@@ -61,13 +68,13 @@ export function WordPanel({ word, refLabel, bookId, chapter }: { word: Word; ref
         <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-0.5 text-sm">
           {morph.parts.map((p, i) => (
             <div key={i} className="contents">
-              <dt className="text-muted">{p.label}</dt>
-              <dd>{p.value}</dd>
+              <dt className="text-muted">{tMorph(p.label, uiLang)}</dt>
+              <dd>{tMorph(p.value, uiLang)}</dd>
             </div>
           ))}
         </dl>
         {word.lang === "he" && word.segs.length > 1 && (
-          <p className="mt-1 text-xs text-muted">{morph.summary}</p>
+          <p className="mt-1 text-xs text-muted">{tMorph(morph.summary, uiLang)}</p>
         )}
       </div>
 
@@ -178,6 +185,8 @@ export function LexiconEntry({ strong, onStrong, bookId, chapter }: { strong: st
           )}
         </section>
       )}
+
+      <LogosLexButtons lemma={e.l} lang={isHeb ? "he" : "gr"} />
 
       <Senses strongKey={lex.key} onStrong={onStrong} />
 

@@ -2,6 +2,9 @@ import type { Metadata, Viewport } from "next";
 import { Inter, Source_Serif_4, Noto_Serif, Noto_Serif_Hebrew } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/Header";
+import { Footer } from "@/components/Footer";
+import { PwaRegister } from "@/components/Pwa";
+import { fontSizeScript, langScript } from "@/lib/early";
 
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
 const serif = Source_Serif_4({ variable: "--font-serif", subsets: ["latin"] });
@@ -12,6 +15,8 @@ export const metadata: Metadata = {
   title: { default: "Bíblia Reformada — estudo nas línguas originais", template: "%s · Bíblia Reformada" },
   description:
     "Estude qualquer passagem na raiz: texto hebraico e grego, léxico, morfologia, contexto histórico, comentários de Calvino, Matthew Henry e John Gill, e as confissões reformadas.",
+  appleWebApp: { capable: true, title: "Bíblia", statusBarStyle: "default" },
+  icons: { apple: "/icons/apple-touch-icon.png" },
 };
 
 export const viewport: Viewport = {
@@ -33,18 +38,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       className={`${inter.variable} ${serif.variable} ${greek.variable} ${hebrew.variable} h-full antialiased`}
     >
       <head>
-        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        <script dangerouslySetInnerHTML={{ __html: themeScript + fontSizeScript + langScript }} />
       </head>
       <body className="min-h-full flex flex-col">
         <Header />
         <div className="flex-1">{children}</div>
-        <footer className="no-print border-t border-line text-xs text-muted px-4 py-6 text-center">
-          Textos e dados de fontes abertas e de domínio público — veja{" "}
-          <a className="underline" href="/fontes">
-            Fontes e licenças
-          </a>
-          . Soli Deo Gloria.
-        </footer>
+        <Footer />
+        <PwaRegister />
       </body>
     </html>
   );

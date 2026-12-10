@@ -27,7 +27,7 @@ export async function search(
   let total = 0;
   if (q.length < 3) return { hits, total };
   if (scope === "biblia") {
-    const v = ["blivre", "bpm", "kjv"].includes(ver) ? ver : "blivre";
+    const v = ["blivre", "bpm", "kjv", "bsb", "rv"].includes(ver) ? ver : "blivre";
     const B = await fetchJson<Record<string, string[][]>>(`/data/text/${v}/_all.json`);
     for (const b of books) {
       if (testament && b.testament !== testament) continue;

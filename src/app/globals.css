@@ -122,3 +122,8 @@ body {
   background: var(--hl);
   font-weight: 600;
 }
+
+/* tamanho da letra escolhido pelo leitor (A− / A+), aplicado ao texto bíblico e ao painel do original */
+.fs-scale {
+  zoom: var(--fs, 1);
+}

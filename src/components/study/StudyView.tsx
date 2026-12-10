@@ -9,13 +9,16 @@ import { toWords, stripCantillation, type Word } from "@/lib/words";
 import { usePrefs } from "@/lib/prefs";
 import { HL_COLORS, useHighlights } from "@/lib/highlights";
 import type { PanelTab } from "./VersePanel";
+import { READ_VERSIONS, bookName, passageLabel, useLang, useT, type ReadVersion } from "@/lib/i18n";
+import { FontSizeControl } from "@/components/FontSize";
 
 const VersePanel = dynamic(() => import("./VersePanel").then((m) => m.VersePanel), {
   ssr: false,
-  loading: () => <p className="p-4 text-sm text-muted">Carregando o estudo…</p>,
+  loading: () => <p className="p-4 text-sm text-muted">…</p>,
 });
 
-const READ_LABEL: Record<"blivre" | "bpm" | "kjv", string> = { blivre: "Bíblia Livre", bpm: "Bíblia Portuguesa Mundial", kjv: "King James (inglês)" };
+const ESV_NOTICE =
+  "Scripture quotations are from the ESV® Bible (The Holy Bible, English Standard Version®), © 2001 by Crossway, a publishing ministry of Good News Publishers. Used by permission. All rights reserved.";
 
 /** lê ?v=16 ou ?v=16-18 */
 function parseV(v: string | null, max: number): [number | undefined, number | undefined] {
@@ -34,7 +37,10 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
   const [vStart, vEnd] = parseV(vParam, book.verses[chapter - 1]);
   const router = useRouter();
   const [prefs, setPrefs] = usePrefs();
-  const [texts, setTexts] = useState<Partial<Record<VersionKey, string[]>>>(initialText ? { blivre: initialText } : {});
+  const [texts, setTexts] = useState<Partial<Record<VersionKey | "esv", string[]>>>(initialText ? { blivre: initialText } : {});
+  const [esvMissing, setEsvMissing] = useState(false);
+  const t = useT();
+  const [uiLang] = useLang();
   const [orig, setOrig] = useState<OrigChapter | null>(null);
   const [lxx, setLxx] = useState<LxxBook | null>(null);
   const [selWord, setSelWord] = useState<{ word: Word; verse: number } | null>(null);
@@ -50,14 +56,14 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
 
   // versões necessárias: na leitura, só a escolhida (+ Bíblia Livre para o painel)
   const needed = useMemo(() => {
-    const n = new Set<VersionKey>(["blivre"]);
-    if (reading) n.add(prefs.readVersion);
+    const n = new Set<VersionKey | "esv">(["blivre"]);
+    if (reading) n.add(prefs.readVersion === "esv" && esvMissing ? "bsb" : prefs.readVersion);
     else {
       if (prefs.showBpm) n.add("bpm");
       if (prefs.showKjv) n.add("kjv");
     }
     return [...n];
-  }, [reading, prefs.readVersion, prefs.showBpm, prefs.showKjv]);
+  }, [reading, prefs.readVersion, prefs.showBpm, prefs.showKjv, esvMissing]);
 
   const first = useRef(true);
   useEffect(() => {
@@ -73,8 +79,19 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
     let alive = true;
     for (const v of needed) {
       if (v === "blivre" && initialText) continue;
+      if (v === "esv") {
+        // ESV: API oficial pelo Worker, sem guardar em cache (termos da Crossway)
+        fetch(`/api/esv?book=${bookId}&ch=${chapter}`, { cache: "no-store" })
+          .then(async (r) => {
+            if (!r.ok) throw new Error(String(r.status));
+            const j = (await r.json()) as { verses: string[] };
+            if (alive) setTexts((x) => ({ ...x, esv: j.verses }));
+          })
+          .catch(() => alive && setEsvMissing(true));
+        continue;
+      }
       getChapterText(v, bookId, chapter)
-        .then((d) => alive && setTexts((t) => (t[v] ? t : { ...t, [v]: d || [] })))
+        .then((d) => alive && setTexts((x) => (x[v] ? x : { ...x, [v]: d || [] })))
         .catch(() => {});
     }
     return () => {
@@ -185,7 +202,7 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
   const edition = prefs.edition;
   const visibleWords = (v: number) => (words[v] || []).filter((w) => w.lang === "he" || (edition === "tr" ? w.inTR : w.inNA));
   const verseDiffers = (v: number) => lang === "gr" && (words[v] || []).some((w) => w.differs && /[NK]/.test((w.type || "").replace(/[^A-Z()]/g, "")));
-  const ptText = (v: number) => cleanPt(texts.blivre?.[v - 1]);
+  const ptText = (v: number) => cleanPt((reading ? texts[prefs.readVersion === "esv" && esvMissing ? "bsb" : prefs.readVersion] : undefined)?.[v - 1] ?? texts.blivre?.[v - 1]);
 
   const cols: { key: string; label: string }[] = [];
   if (prefs.showBlivre) cols.push({ key: "blivre", label: "Bíblia Livre" });
@@ -194,7 +211,8 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
   if (prefs.showOrig && prefs.mode === "paralelo") cols.push({ key: "orig", label: lang === "he" ? "Hebraico (WLC)" : edition === "tr" ? "Grego (TR 1894)" : "Grego (NA28/SBL)" });
   if (lang === "he" && prefs.showLxx && prefs.mode === "paralelo") cols.push({ key: "lxx", label: "Septuaginta (LXX)" });
 
-  const readText = texts[prefs.readVersion];
+  const shownVersion: ReadVersion = prefs.readVersion === "esv" && esvMissing ? "bsb" : prefs.readVersion;
+  const readText = texts[shownVersion];
 
   return (
     <div className={`mx-auto px-3 py-4 sm:px-4 ${reading && !open ? "max-w-3xl" : "max-w-7xl"}`}>
@@ -204,7 +222,7 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
       {/* cabeçalho da passagem */}
       <div className="mb-3 flex flex-wrap items-center gap-2">
         {prev ? (
-          <Link href={passageHref(prev)} className="rounded border border-line px-2.5 py-1 text-sm hover:bg-accent-soft" title={formatPassage(prev)} aria-label="Capítulo anterior">
+          <Link href={passageHref(prev)} className="rounded border border-line px-2.5 py-1 text-sm hover:bg-accent-soft" title={formatPassage(prev)} aria-label={t("prevChapter")}>
             ‹ <span className="hidden sm:inline">{formatPassage(prev, true)}</span>
           </Link>
         ) : (
@@ -212,40 +230,41 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
         )}
         <h1 className="font-serif text-2xl font-semibold">
           <Link href={`/livros/${book.slug}`} className="hover:text-accent">
-            {book.pt}
+            {bookName(book, uiLang)}
           </Link>{" "}
           {chapter}
         </h1>
         {next ? (
-          <Link href={passageHref(next)} className="rounded border border-line px-2.5 py-1 text-sm hover:bg-accent-soft" title={formatPassage(next)} aria-label="Próximo capítulo">
+          <Link href={passageHref(next)} className="rounded border border-line px-2.5 py-1 text-sm hover:bg-accent-soft" title={formatPassage(next)} aria-label={t("nextChapter")}>
             <span className="hidden sm:inline">{formatPassage(next, true)}</span> ›
           </Link>
         ) : null}
-        <ChapterPicker bookId={bookId} chapter={chapter} />
+        <ChapterPicker bookId={bookId} chapter={chapter} label={t("chapter")} />
         <div className="ml-auto flex flex-wrap items-center gap-1.5 text-xs no-print">
           {reading && (
             <select
               value={prefs.readVersion}
-              onChange={(e) => setPrefs({ readVersion: e.target.value as "blivre" | "bpm" | "kjv" })}
+              onChange={(e) => setPrefs({ readVersion: e.target.value as ReadVersion })}
               className="rounded border border-line bg-panel px-1.5 py-1"
-              aria-label="Versão"
+              aria-label={t("version")}
             >
-              {Object.entries(READ_LABEL).map(([k, l]) => (
-                <option key={k} value={k}>
-                  {l}
+              {[...READ_VERSIONS].sort((a, b) => (a.lang === uiLang ? 0 : 1) - (b.lang === uiLang ? 0 : 1)).map((v) => (
+                <option key={v.id} value={v.id}>
+                  {v.label}
                 </option>
               ))}
             </select>
           )}
+          <FontSizeControl />
           <select
             value={prefs.mode}
             onChange={(e) => setPrefs({ mode: e.target.value as "leitura" | "paralelo" | "interlinear" })}
             className="rounded border border-line bg-panel px-1.5 py-1"
-            aria-label="Modo de exibição"
+            aria-label={t("mode")}
           >
-            <option value="leitura">Leitura</option>
-            <option value="paralelo">Paralelo</option>
-            <option value="interlinear">Interlinear</option>
+            <option value="leitura">{t("modeRead")}</option>
+            <option value="paralelo">{t("modeParallel")}</option>
+            <option value="interlinear">{t("modeInterlinear")}</option>
           </select>
           {!reading && (
             <>
@@ -268,7 +287,7 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
           )}
           {lang === "he" && (open || !reading) && (
             <Toggle on={prefs.cantillation} onClick={() => setPrefs({ cantillation: !prefs.cantillation })}>
-              Acentos
+              {t("accents")}
             </Toggle>
           )}
         </div>
@@ -276,10 +295,10 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
 
       <div className={open ? "lg:grid lg:grid-cols-[minmax(0,1fr)_440px] lg:gap-5" : ""}>
         {reading ? (
-          <article className={`min-w-0 ${open ? "pb-[62vh] lg:pb-0" : ""}`}>
-            {!readText && <p className="p-6 text-muted">Carregando…</p>}
+          <article className={`fs-scale min-w-0 ${open ? "pb-[62vh] lg:pb-0" : ""}`}>
+            {!readText && <p className="p-6 text-muted">{t("loading")}</p>}
             {readText && (
-              <p className="font-reading reading-text text-[1.12rem] leading-[1.85]" lang={prefs.readVersion === "kjv" ? "en" : "pt"}>
+              <p className="font-reading reading-text text-[1.12rem] leading-[1.85]" lang={["kjv", "bsb", "esv"].includes(shownVersion) ? "en" : shownVersion === "rv" ? "es" : "pt"}>
                 {readText.map((t, i) => {
                   const v = i + 1;
                   const inFocus = open && v >= focusStart && v <= focusEnd;
@@ -309,10 +328,19 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
                 })}
               </p>
             )}
-            {readText && !open && <p className="mt-6 text-center text-xs text-muted no-print">Toque num versículo para ver o texto original, a raiz das palavras e o estudo.</p>}
+            {readText && !open && <p className="mt-6 text-center text-xs text-muted no-print">{t("tapVerse")}</p>}
+            {readText && prefs.readVersion === "esv" && esvMissing && <p className="mt-3 text-center text-xs text-muted">{t("esvNotice")}</p>}
+            {readText && shownVersion === "esv" && (
+              <p className="mt-4 text-[11px] leading-snug text-muted">
+                {ESV_NOTICE}{" "}
+                <a href="https://www.esv.org" target="_blank" rel="noreferrer" className="underline">
+                  www.esv.org
+                </a>
+              </p>
+            )}
             <div className="mt-8 flex justify-between border-t border-line pt-3 text-sm no-print">
-              {prev ? <Link href={passageHref(prev)} className="text-accent hover:underline">‹ {formatPassage(prev)}</Link> : <span />}
-              {next ? <Link href={passageHref(next)} className="text-accent hover:underline">{formatPassage(next)} ›</Link> : <span />}
+              {prev ? <Link href={passageHref(prev)} className="text-accent hover:underline">‹ {passageLabel(prev.book, uiLang, prev.chapter)}</Link> : <span />}
+              {next ? <Link href={passageHref(next)} className="text-accent hover:underline">{passageLabel(next.book, uiLang, next.chapter)} ›</Link> : <span />}
             </div>
           </article>
         ) : (
@@ -330,7 +358,7 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
                 ))}
               </div>
             )}
-            {!texts.blivre && <p className="p-6 text-muted">Carregando…</p>}
+            {!texts.blivre && <p className="p-6 text-muted">{t("loading")}</p>}
             <ol className="divide-y divide-line/60">
               {texts.blivre &&
                 verseNums.map((v) => {
@@ -395,8 +423,8 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
                 })}
             </ol>
             <div className="flex justify-between border-t border-line px-4 py-3 text-sm no-print">
-              {prev ? <Link href={passageHref(prev)} className="text-accent hover:underline">‹ {formatPassage(prev)}</Link> : <span />}
-              {next ? <Link href={passageHref(next)} className="text-accent hover:underline">{formatPassage(next)} ›</Link> : <span />}
+              {prev ? <Link href={passageHref(prev)} className="text-accent hover:underline">‹ {passageLabel(prev.book, uiLang, prev.chapter)}</Link> : <span />}
+              {next ? <Link href={passageHref(next)} className="text-accent hover:underline">{passageLabel(next.book, uiLang, next.chapter)} ›</Link> : <span />}
             </div>
           </section>
         )}
@@ -553,7 +581,7 @@ function Interlinear({ lang, words, cantillation, selected, onWord }: { lang: "h
   );
 }
 
-function ChapterPicker({ bookId, chapter }: { bookId: string; chapter: number }) {
+function ChapterPicker({ bookId, chapter, label }: { bookId: string; chapter: number; label: string }) {
   const book = BOOK_BY_ID[bookId];
   const router = useRouter();
   return (
@@ -565,7 +593,7 @@ function ChapterPicker({ bookId, chapter }: { bookId: string; chapter: number })
     >
       {Array.from({ length: book.chapters }, (_, i) => (
         <option key={i + 1} value={i + 1}>
-          cap. {i + 1}
+          {label} {i + 1}
         </option>
       ))}
     </select>

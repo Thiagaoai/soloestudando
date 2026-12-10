@@ -28,6 +28,8 @@ function buildVersions() {
     blivre: 'porbr2018',
     bpm: 'porbrbsl',
     kjv: 'eng-kjv2006',
+    bsb: 'engbsb', // Berean Standard Bible (domínio público desde 2023)
+    rv: 'spaRV1909', // Reina-Valera 1909 (domínio público)
   };
   for (const [key, eb] of Object.entries(versions)) {
     const data = {};

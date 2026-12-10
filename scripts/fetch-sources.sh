@@ -16,7 +16,7 @@ dl "Translators Amalgamated OT+NT/TAHOT Job-Sng - Translators Amalgamated Hebrew
 dl "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt" $R/step/TAHOT4.txt
 dl "Versification/TVTMS - Translators Versification Traditions with Methodology for Standardisation for Eng+Heb+Lat+Grk+Others - STEPBible.org CC BY.txt" $R/step/TVTMS.txt
 dl "Proper Nouns/TIPNR - Translators Individualised Proper Names with all References - STEPBible.org CC BY.txt" $R/step/TIPNR.txt
-for id in porbr2018 porbrbsl eng-kjv2006 grcbrent eng-Brenton; do
+for id in porbr2018 porbrbsl eng-kjv2006 engbsb spaRV1909 grcbrent eng-Brenton; do
   curl -sSL -o $R/ebible/${id}_vpl.zip https://ebible.org/Scriptures/${id}_vpl.zip
   unzip -o -q $R/ebible/${id}_vpl.zip -d $R/ebible/${id}_vpl
 done

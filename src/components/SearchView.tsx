@@ -4,15 +4,17 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useState } from "react";
 import { parseReference, passageHref } from "@/lib/books";
 import { search, type Hit } from "@/lib/search";
+import { useT } from "@/lib/i18n";
 
 const SCOPES = [
-  { id: "biblia", label: "Bíblia" },
-  { id: "confissoes", label: "Confissões" },
-  { id: "biblioteca", label: "Biblioteca" },
+  { id: "biblia", label: "scopeBible" },
+  { id: "confissoes", label: "scopeConf" },
+  { id: "biblioteca", label: "scopeLib" },
 ];
 
 export function SearchView() {
   const sp = useSearchParams();
+  const tr = useT();
   const router = useRouter();
   const [q, setQ] = useState(sp.get("q") || "");
   const scope = sp.get("scope") || "biblia";
@@ -60,12 +62,12 @@ export function SearchView() {
     <div className="mt-4 space-y-3">
       <form onSubmit={(e) => { e.preventDefault(); go({ q }); }} className="flex gap-2">
         <input value={q} onChange={(e) => setQ(e.target.value)} autoFocus placeholder="Palavra ou frase (mín. 3 letras), número Strong (G26, H430)…" className="min-w-0 flex-1 rounded-lg border border-line bg-panel px-3 py-2" />
-        <button className="rounded-lg bg-accent px-4 text-bg">Buscar</button>
+        <button className="rounded-lg bg-accent px-4 text-bg">{tr("searchBtn")}</button>
       </form>
       <div className="flex flex-wrap items-center gap-1 text-sm">
         {SCOPES.map((s) => (
           <button key={s.id} onClick={() => go({ scope: s.id })} className={`rounded-full border px-3 py-1 ${scope === s.id ? "border-accent bg-accent text-bg" : "border-line"}`}>
-            {s.label}
+            {tr(s.label)}
           </button>
         ))}
         {scope === "biblia" && (
@@ -74,6 +76,8 @@ export function SearchView() {
               <option value="blivre">Bíblia Livre</option>
               <option value="bpm">Bíblia Portuguesa Mundial</option>
               <option value="kjv">King James</option>
+              <option value="bsb">Berean Standard Bible</option>
+              <option value="rv">Reina-Valera 1909</option>
             </select>
             <select value={t} onChange={(e) => go({ t: e.target.value })} className="rounded border border-line bg-panel px-2 py-1">
               <option value="">AT + NT</option>
@@ -86,10 +90,10 @@ export function SearchView() {
       {strong && <p className="text-sm">Número Strong detectado: <Link className="text-accent underline" href={`/lexico/${strong}`}>abrir o verbete {strong} com todas as ocorrências</Link></p>}
       {ref?.ok && <p className="text-sm">Referência detectada: <Link className="text-accent underline" href={passageHref(ref.passage)}>abrir {query}</Link></p>}
       {scope !== "biblia" && <p className="text-xs text-muted">Confissões e obras da biblioteca estão em inglês: busque termos em inglês (justification, covenant, elect…).</p>}
-      {loading && <p className="text-muted">Buscando…{prog ? ` (${prog[0]} de ${prog[1]})` : ""}</p>}
+      {loading && <p className="text-muted">{tr("searching")}{prog ? ` (${prog[0]} de ${prog[1]})` : ""}</p>}
       {res && !loading && query.length >= 3 && (
         <>
-          <p className="text-sm text-muted">{res.total.toLocaleString("pt-BR")} resultado(s){res.total > res.hits.length ? ` — mostrando ${res.hits.length}` : ""}</p>
+          <p className="text-sm text-muted">{res.total.toLocaleString()} {tr("results")}{res.total > res.hits.length ? ` — mostrando ${res.hits.length}` : ""}</p>
           <ul className="space-y-1.5">
             {res.hits.map((h, i) => (
               <li key={i} className="rounded-lg border border-line bg-panel p-2">
