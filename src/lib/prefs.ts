@@ -2,7 +2,8 @@
 import { useCallback, useSyncExternalStore } from "react";
 
 export type Prefs = {
-  mode: "paralelo" | "interlinear";
+  mode: "leitura" | "paralelo" | "interlinear";
+  readVersion: "blivre" | "bpm" | "kjv";
   showBlivre: boolean;
   showBpm: boolean;
   showKjv: boolean;
@@ -13,7 +14,8 @@ export type Prefs = {
 };
 
 const DEFAULTS: Prefs = {
-  mode: "paralelo",
+  mode: "leitura",
+  readVersion: "blivre",
   showBlivre: true,
   showBpm: false,
   showKjv: true,
@@ -23,7 +25,7 @@ const DEFAULTS: Prefs = {
   cantillation: true,
 };
 
-const KEY = "br-prefs";
+const KEY = "br-prefs-2";
 let current: Prefs = DEFAULTS;
 let loaded = false;
 const listeners = new Set<() => void>();

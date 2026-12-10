@@ -1,0 +1,238 @@
+"use client";
+import Link from "next/link";
+import { useEffect, useState } from "react";
+import type { Book } from "@/lib/books";
+import { formatPassage } from "@/lib/books";
+import { parseGreekMorph, parseHebrewMorph } from "@/lib/morph";
+import { HL_COLORS, setHighlight } from "@/lib/highlights";
+import { stripCantillation, type Word } from "@/lib/words";
+import { WordPanel } from "./WordPanel";
+import { ContextPanel } from "./ContextPanel";
+import { CommentaryPanel } from "./CommentaryPanel";
+import { ConfessionPanel } from "./ConfessionPanel";
+import { XrefPanel } from "./XrefPanel";
+import { NotesPanel } from "./NotesPanel";
+import { VariantsPanel } from "./VariantsPanel";
+import { LxxPanel } from "./LxxPanel";
+import { MapPanel } from "./MapPanel";
+import { LibraryPanel } from "./LibraryPanel";
+import { AssistantPanel } from "./AssistantPanel";
+import { TimelinePanel } from "./TimelinePanel";
+
+export type PanelTab = "original" | "contexto" | "comentarios" | "confissoes" | "referencias" | "variantes" | "lxx" | "mapa" | "tempo" | "biblioteca" | "ia" | "notas";
+
+/** Língua do versículo a partir da morfologia (TAHOT: prefixo H = hebraico, A = aramaico). */
+export function verseLanguage(lang: "he" | "gr", ws: Word[], edition: "na" | "tr") {
+  if (lang === "gr") return edition === "tr" ? "Grego · Textus Receptus (1894)" : "Grego · texto crítico (NA28)";
+  const aram = ws.filter((w) => w.morph.startsWith("A")).length;
+  if (!ws.length || aram === 0) return "Hebraico · Códice de Leningrado";
+  if (aram === ws.length) return "Aramaico · Códice de Leningrado";
+  return "Hebraico e aramaico · Códice de Leningrado";
+}
+
+type Props = {
+  book: Book;
+  chapter: number;
+  vStart: number;
+  vEnd: number;
+  lang: "he" | "gr";
+  edition: "na" | "tr";
+  cantillation: boolean;
+  words: Record<number, Word[]>;
+  visibleWords: (v: number) => Word[];
+  ptText: (v: number) => string | undefined;
+  selWord: { word: Word; verse: number } | null;
+  setSelWord: (w: { word: Word; verse: number } | null) => void;
+  tab: PanelTab;
+  setTab: (t: PanelTab) => void;
+  onClose: () => void;
+};
+
+export function VersePanel(p: Props) {
+  const { book, chapter, vStart, vEnd, lang, tab, setTab, selWord, setSelWord } = p;
+  const bookId = book.id;
+  const label = formatPassage({ book, chapter, vStart, vEnd });
+  const verses = range(vStart, Math.min(vEnd, vStart + 11));
+
+  const TABS: { id: PanelTab; label: string }[] = [
+    { id: "original", label: "Original" },
+    { id: "contexto", label: "Contexto" },
+    { id: "comentarios", label: "Comentários" },
+    { id: "confissoes", label: "Confissões" },
+    { id: "referencias", label: "Referências" },
+    { id: "biblioteca", label: "Biblioteca" },
+    { id: "mapa", label: "Mapa" },
+    { id: "tempo", label: "Tempo" },
+    lang === "gr" ? { id: "variantes", label: "TR × Crítico" } : { id: "lxx", label: "LXX" },
+    { id: "ia", label: "Assistente" },
+    { id: "notas", label: "Notas" },
+  ];
+
+  // Esc fecha
+  useEffect(() => {
+    const k = (e: KeyboardEvent) => e.key === "Escape" && p.onClose();
+    window.addEventListener("keydown", k);
+    return () => window.removeEventListener("keydown", k);
+  }, [p]);
+
+  return (
+    <div className="flex h-full flex-col overflow-hidden bg-panel">
+      <div className="flex justify-center pt-2 lg:hidden" aria-hidden>
+        <span className="h-1.5 w-10 rounded-full bg-line" />
+      </div>
+      <div className="flex items-start gap-2 border-b border-line px-3 pb-2 pt-1.5 lg:pt-3">
+        <div className="min-w-0 flex-1">
+          <div className="font-serif text-lg font-semibold leading-tight">{label}</div>
+          <div className="text-xs text-muted">{verseLanguage(lang, p.words[vStart] || [], p.edition)}</div>
+        </div>
+        <span className="flex items-center gap-0.5 pt-1" title="Destacar">
+          {Object.entries(HL_COLORS).map(([name, c]) => (
+            <button
+              key={name}
+              aria-label={`Destacar em ${name}`}
+              onClick={() => setHighlight(bookId, chapter, range(vStart, vEnd), name)}
+              className="h-4 w-4 rounded-full border border-black/10"
+              style={{ background: c }}
+            />
+          ))}
+          <button aria-label="Remover destaque" onClick={() => setHighlight(bookId, chapter, range(vStart, vEnd), null)} className="px-1 text-xs text-muted">
+            ✕
+          </button>
+        </span>
+        <Link href={`/imprimir?ref=${bookId}.${chapter}.${vStart}-${vEnd}`} className="pt-0.5 text-sm text-muted hover:text-accent" title="Exportar o estudo em PDF">
+          ⎙
+        </Link>
+        <button onClick={p.onClose} className="-mr-1 rounded px-2 text-xl leading-none text-muted hover:bg-accent-soft" aria-label="Fechar painel">
+          ×
+        </button>
+      </div>
+      <div className="flex gap-1 overflow-x-auto border-b border-line px-2 py-1.5 scrollbar-thin no-print">
+        {TABS.map((t) => (
+          <button
+            key={t.id}
+            onClick={() => {
+              setTab(t.id);
+              if (t.id === "original") setSelWord(null);
+            }}
+            className={`shrink-0 rounded-full px-3 py-1 text-sm ${tab === t.id ? "bg-accent text-bg" : "text-muted hover:bg-accent-soft"}`}
+          >
+            {t.label}
+          </button>
+        ))}
+      </div>
+      <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain p-3 scrollbar-thin">
+        {tab === "original" &&
+          (selWord ? (
+            <div>
+              <button onClick={() => setSelWord(null)} className="mb-3 text-sm text-accent hover:underline">
+                ‹ voltar a {book.abbr} {chapter}:{selWord.verse}
+              </button>
+              <WordPanel word={selWord.word} refLabel={`${book.abbr} ${chapter}:${selWord.verse}`} bookId={bookId} chapter={chapter} />
+            </div>
+          ) : (
+            <div className="space-y-5">
+              {verses.map((v) => (
+                <VerseWords
+                  key={v}
+                  v={v}
+                  lang={lang}
+                  pt={p.ptText(v)}
+                  words={p.visibleWords(v)}
+                  cantillation={p.cantillation}
+                  multi={vEnd > vStart}
+                  onWord={(w) => setSelWord({ word: w, verse: v })}
+                />
+              ))}
+              {vEnd > vStart + 11 && <p className="text-xs text-muted">Mostrando os 12 primeiros versículos da seleção.</p>}
+            </div>
+          ))}
+        {tab === "contexto" && <ContextPanel bookId={bookId} chapter={chapter} />}
+        {tab === "comentarios" && <CommentaryPanel bookId={bookId} chapter={chapter} vStart={vStart} vEnd={vEnd} />}
+        {tab === "confissoes" && <ConfessionPanel bookId={bookId} chapter={chapter} vStart={vStart} vEnd={vEnd} />}
+        {tab === "referencias" && <XrefPanel bookId={bookId} chapter={chapter} vStart={vStart} vEnd={vEnd} />}
+        {tab === "ia" && <AssistantPanel bookId={bookId} chapter={chapter} vStart={vStart} vEnd={vEnd} />}
+        {tab === "biblioteca" && <LibraryPanel bookId={bookId} chapter={chapter} vStart={vStart} vEnd={vEnd} />}
+        {tab === "mapa" && <MapPanel bookId={bookId} chapter={chapter} vStart={vStart} vEnd={vEnd} />}
+        {tab === "tempo" && <TimelinePanel bookId={bookId} chapter={chapter} />}
+        {tab === "lxx" && <LxxPanel bookId={bookId} chapter={chapter} vStart={vStart} vEnd={vEnd} />}
+        {tab === "variantes" && (
+          <VariantsPanel
+            words={p.words}
+            vStart={vStart}
+            vEnd={vEnd}
+            onWord={(w, v) => {
+              setSelWord({ word: w, verse: v });
+              setTab("original");
+            }}
+          />
+        )}
+        {tab === "notas" && <NotesPanel passage={{ book, chapter, vStart, vEnd }} />}
+      </div>
+    </div>
+  );
+}
+
+function VerseWords({ v, lang, pt, words, cantillation, multi, onWord }: { v: number; lang: "he" | "gr"; pt?: string; words: Word[]; cantillation: boolean; multi: boolean; onWord: (w: Word) => void }) {
+  const [plain, setPlain] = useState(false);
+  const text = words.map((w) => (lang === "he" && !cantillation ? stripCantillation(w.text) : w.text)).join(" ");
+  return (
+    <section>
+      {multi && <div className="mb-1 text-xs font-semibold text-accent">v. {v}</div>}
+      {pt && <p className="mb-2 font-reading !text-[0.95rem] text-muted">{pt}</p>}
+      {words.length > 0 && (
+        <p className={`mb-2 ${lang === "he" ? "hebrew text-right" : "greek"}`} lang={lang === "he" ? "he" : "grc"} dir={lang === "he" ? "rtl" : "ltr"}>
+          {text}
+        </p>
+      )}
+      {!words.length && <p className="text-sm text-muted">Texto original indisponível para este versículo.</p>}
+      {words.length > 0 && (
+        <>
+          <div className="mb-1 flex items-center justify-between text-[11px] uppercase tracking-wide text-muted">
+            <span>Palavra por palavra · toque para aprofundar</span>
+            <button onClick={() => setPlain(!plain)} className="normal-case hover:text-accent">
+              {plain ? "detalhado" : "compacto"}
+            </button>
+          </div>
+          <ol className="divide-y divide-line/60 rounded-lg border border-line">
+            {words.map((w) => (
+              <li key={w.index}>
+                <button onClick={() => onWord(w)} className="flex w-full items-start gap-3 px-2.5 py-2 text-left hover:bg-accent-soft">
+                  <span
+                    className={`w-[38%] shrink-0 ${lang === "he" ? "hebrew text-right !text-[1.35rem] !leading-snug" : "greek !text-[1.15rem]"} ${
+                      w.differs ? "underline decoration-gold decoration-dotted underline-offset-4" : ""
+                    }`}
+                    dir={lang === "he" ? "rtl" : "ltr"}
+                  >
+                    {lang === "he" && !cantillation ? stripCantillation(w.text) : w.text}
+                  </span>
+                  <span className="min-w-0 flex-1 text-sm leading-snug">
+                    <span className="italic text-muted">{w.translit}</span>{" "}
+                    <span className="font-medium">“{w.gloss.replace(/[<>]/g, "")}”</span>
+                    {!plain && (
+                      <span className="block text-xs text-muted">
+                        {w.lemma && <span className={lang === "gr" ? "greek !text-[0.85rem] text-ink" : ""}>{w.lemma} · </span>}
+                        <span className="text-accent">{w.strong}</span> · {morphSummary(w)}
+                      </span>
+                    )}
+                  </span>
+                </button>
+              </li>
+            ))}
+          </ol>
+        </>
+      )}
+    </section>
+  );
+}
+
+function morphSummary(w: Word) {
+  try {
+    const m = w.lang === "he" ? parseHebrewMorph(w.morph) : parseGreekMorph(w.morph);
+    const s = (m.summary || "").replace(/^.*?:\s*/, "");
+    return w.lang === "he" && w.morph.startsWith("A") ? `aramaico · ${s}` : s;
+  } catch {
+    return w.morph;
+  }
+}
+
+const range = (a: number, b: number) => Array.from({ length: Math.max(0, b - a + 1) }, (_, i) => a + i);

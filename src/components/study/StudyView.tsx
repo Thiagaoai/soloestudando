@@ -2,25 +2,14 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { BOOK_BY_ID, formatPassage, nextChapter, passageHref, prevChapter, type Passage } from "@/lib/books";
-import { getLxx, getOrig, getText, VERSIONS, type LxxBook, type OrigChapter, type VersionKey } from "@/lib/data";
+import { BOOK_BY_ID, formatPassage, nextChapter, passageHref, prevChapter } from "@/lib/books";
+import { getLxx, getOrig, getText, type LxxBook, type OrigChapter, type VersionKey } from "@/lib/data";
 import { toWords, stripCantillation, type Word } from "@/lib/words";
 import { usePrefs } from "@/lib/prefs";
-import { HL_COLORS, setHighlight, useHighlights } from "@/lib/highlights";
-import { WordPanel } from "./WordPanel";
-import { ContextPanel } from "./ContextPanel";
-import { CommentaryPanel } from "./CommentaryPanel";
-import { ConfessionPanel } from "./ConfessionPanel";
-import { XrefPanel } from "./XrefPanel";
-import { NotesPanel } from "./NotesPanel";
-import { VariantsPanel } from "./VariantsPanel";
-import { LxxPanel } from "./LxxPanel";
-import { MapPanel } from "./MapPanel";
-import { LibraryPanel } from "./LibraryPanel";
-import { AssistantPanel } from "./AssistantPanel";
-import { TimelinePanel } from "./TimelinePanel";
+import { HL_COLORS, useHighlights } from "@/lib/highlights";
+import { VersePanel, type PanelTab } from "./VersePanel";
 
-type Tab = "palavra" | "contexto" | "comentarios" | "confissoes" | "referencias" | "variantes" | "lxx" | "mapa" | "tempo" | "biblioteca" | "ia" | "notas";
+const READ_LABEL: Record<"blivre" | "bpm" | "kjv", string> = { blivre: "Bíblia Livre", bpm: "Bíblia Portuguesa Mundial", kjv: "King James (inglês)" };
 
 export function StudyView({ bookId, chapter, vStart, vEnd }: { bookId: string; chapter: number; vStart?: number; vEnd?: number }) {
   const book = BOOK_BY_ID[bookId];
@@ -30,42 +19,74 @@ export function StudyView({ bookId, chapter, vStart, vEnd }: { bookId: string; c
   const [orig, setOrig] = useState<OrigChapter | null>(null);
   const [lxx, setLxx] = useState<LxxBook | null>(null);
   const [selWord, setSelWord] = useState<{ word: Word; verse: number } | null>(null);
-  const [tab, setTab] = useState<Tab>("contexto");
-  const [sheet, setSheet] = useState(false); // painel em tela cheia no celular
+  const [tab, setTab] = useState<PanelTab>("original");
   const highlights = useHighlights();
   const scrolled = useRef<string>("");
 
-  const passage: Passage = { book, chapter, vStart, vEnd };
+  const reading = prefs.mode === "leitura";
   const verseCount = book.verses[chapter - 1];
+  const open = !!vStart;
   const focusStart = vStart ?? 1;
-  const focusEnd = vEnd ?? (vStart ? vStart : verseCount);
+  const focusEnd = vEnd ?? focusStart;
+
+  // versões necessárias: na leitura, só a escolhida (+ Bíblia Livre para o painel)
+  const needed = useMemo(() => {
+    const n = new Set<VersionKey>(["blivre"]);
+    if (reading) n.add(prefs.readVersion);
+    else {
+      if (prefs.showBpm) n.add("bpm");
+      if (prefs.showKjv) n.add("kjv");
+    }
+    return [...n];
+  }, [reading, prefs.readVersion, prefs.showBpm, prefs.showKjv]);
+
+  useEffect(() => {
+    setTexts({});
+    setSelWord(null);
+  }, [bookId, chapter]);
 
   useEffect(() => {
     let alive = true;
-    setTexts({});
-    setOrig(null);
-    setSelWord(null);
-    for (const v of VERSIONS) {
-      getText(v.key, bookId)
-        .then((d) => alive && setTexts((t) => ({ ...t, [v.key]: d[chapter - 1] || [] })))
+    for (const v of needed) {
+      getText(v, bookId)
+        .then((d) => alive && setTexts((t) => (t[v] ? t : { ...t, [v]: d[chapter - 1] || [] })))
         .catch(() => {});
     }
-    if (book.testament === "AT" && prefs.showLxx) getLxx(bookId).then((d) => alive && setLxx(d)).catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, [needed, bookId, chapter]);
+
+  // o original só é baixado quando o painel abre ou no modo de estudo
+  const wantOrig = open || !reading;
+  useEffect(() => {
+    if (!wantOrig) return;
+    let alive = true;
+    setOrig(null);
     getOrig(bookId, chapter)
       .then((d) => alive && setOrig(d))
       .catch(() => alive && setOrig({ lang: book.testament === "AT" ? "he" : "gr", v: {} }));
     return () => {
       alive = false;
     };
-  }, [bookId, chapter, book.testament, prefs.showLxx]);
+  }, [wantOrig, bookId, chapter, book.testament]);
 
-  // rola até o versículo em foco
   useEffect(() => {
-    const key = `${bookId}.${chapter}.${vStart ?? ""}`;
-    if (!vStart || !texts.blivre || scrolled.current === key) return;
+    if (book.testament === "AT" && prefs.showLxx && !reading) getLxx(bookId).then(setLxx).catch(() => {});
+  }, [bookId, book.testament, prefs.showLxx, reading]);
+
+  // mantém o versículo em foco visível acima da folha (celular) ou centralizado
+  useEffect(() => {
+    if (!vStart || !texts.blivre) return;
+    const key = `${bookId}.${chapter}.${vStart}`;
+    if (scrolled.current === key) return;
     scrolled.current = key;
     const el = document.getElementById(`v${vStart}`);
-    if (el) el.scrollIntoView({ block: vStart > 1 ? "center" : "start", behavior: "smooth" });
+    if (!el) return;
+    const top = el.getBoundingClientRect().top;
+    const mobile = window.innerWidth < 1024;
+    const limit = mobile ? window.innerHeight * 0.4 - 40 : window.innerHeight - 120;
+    if (top < 70 || top > limit) window.scrollBy({ top: top - (mobile ? 80 : window.innerHeight / 3), behavior: "smooth" });
   }, [texts.blivre, vStart, bookId, chapter]);
 
   const words = useMemo(() => {
@@ -76,7 +97,7 @@ export function StudyView({ bookId, chapter, vStart, vEnd }: { bookId: string; c
   }, [orig]);
 
   const lang = orig?.lang ?? (book.testament === "AT" ? "he" : "gr");
-  const hasTitle = lang === "he" && words[0]?.length > 0;
+  const hasTitle = !reading && lang === "he" && words[0]?.length > 0;
   const verseNums = useMemo(() => {
     const n = [] as number[];
     if (hasTitle) n.push(0);
@@ -95,21 +116,51 @@ export function StudyView({ bookId, chapter, vStart, vEnd }: { bookId: string; c
       s = Math.min(vStart, v);
       e = Math.max(vEnd ?? vStart, v);
     } else if (vStart === v && (vEnd ?? v) === v) {
-      router.replace(passageHref({ book, chapter }), { scroll: false });
+      closePanel();
       return;
     }
+    setSelWord(null);
     router.replace(passageHref({ book, chapter, vStart: s, vEnd: e }), { scroll: false });
+  }
+
+  function closePanel() {
+    setSelWord(null);
+    router.replace(passageHref({ book, chapter }), { scroll: false });
   }
 
   function openWord(word: Word, verse: number) {
     setSelWord({ word, verse });
-    setTab("palavra");
-    setSheet(true);
+    setTab("original");
+    if (!(vStart && vStart <= verse && verse <= (vEnd ?? vStart))) router.replace(passageHref({ book, chapter, vStart: verse, vEnd: verse }), { scroll: false });
   }
+
+  // seleção de texto com o dedo/mouse abre o intervalo selecionado
+  useEffect(() => {
+    if (!reading) return;
+    const onUp = () => {
+      const sel = window.getSelection();
+      if (!sel || sel.isCollapsed) return;
+      const find = (n: Node | null) => (n instanceof Element ? n : n?.parentElement)?.closest<HTMLElement>("[data-v]");
+      const a = find(sel.anchorNode),
+        b = find(sel.focusNode);
+      if (!a || !b) return;
+      const x = +a.dataset.v!,
+        y = +b.dataset.v!;
+      if (x === y) return;
+      router.replace(passageHref({ book, chapter, vStart: Math.min(x, y), vEnd: Math.max(x, y) }), { scroll: false });
+    };
+    document.addEventListener("mouseup", onUp);
+    document.addEventListener("touchend", onUp);
+    return () => {
+      document.removeEventListener("mouseup", onUp);
+      document.removeEventListener("touchend", onUp);
+    };
+  }, [reading, router, book, chapter]);
 
   const edition = prefs.edition;
   const visibleWords = (v: number) => (words[v] || []).filter((w) => w.lang === "he" || (edition === "tr" ? w.inTR : w.inNA));
   const verseDiffers = (v: number) => lang === "gr" && (words[v] || []).some((w) => w.differs && /[NK]/.test((w.type || "").replace(/[^A-Z()]/g, "")));
+  const ptText = (v: number) => cleanPt(texts.blivre?.[v - 1]);
 
   const cols: { key: string; label: string }[] = [];
   if (prefs.showBlivre) cols.push({ key: "blivre", label: "Bíblia Livre" });
@@ -118,28 +169,14 @@ export function StudyView({ bookId, chapter, vStart, vEnd }: { bookId: string; c
   if (prefs.showOrig && prefs.mode === "paralelo") cols.push({ key: "orig", label: lang === "he" ? "Hebraico (WLC)" : edition === "tr" ? "Grego (TR 1894)" : "Grego (NA28/SBL)" });
   if (lang === "he" && prefs.showLxx && prefs.mode === "paralelo") cols.push({ key: "lxx", label: "Septuaginta (LXX)" });
 
-  const TABS: { id: Tab; label: string }[] = [
-    { id: "palavra", label: "Palavra" },
-    { id: "contexto", label: "Contexto" },
-    { id: "mapa", label: "Mapa" },
-    { id: "tempo", label: "Tempo" },
-    { id: "comentarios", label: "Comentários" },
-    { id: "confissoes", label: "Confissões" },
-    { id: "biblioteca", label: "Biblioteca" },
-    { id: "referencias", label: "Referências" },
-    ...(lang === "gr" ? [{ id: "variantes" as Tab, label: "TR × Crítico" }] : [{ id: "lxx" as Tab, label: "LXX" }]),
-    { id: "ia", label: "Assistente IA" },
-    { id: "notas", label: "Notas" },
-  ];
-
-  const focusLabel = formatPassage({ book, chapter, vStart: focusStart, vEnd: focusEnd });
+  const readText = texts[prefs.readVersion];
 
   return (
-    <div className="mx-auto max-w-7xl px-3 py-4 sm:px-4">
+    <div className={`mx-auto px-3 py-4 sm:px-4 ${reading && !open ? "max-w-3xl" : "max-w-7xl"}`}>
       {/* cabeçalho da passagem */}
       <div className="mb-3 flex flex-wrap items-center gap-2">
         {prev ? (
-          <Link href={passageHref(prev)} className="rounded border border-line px-2.5 py-1 text-sm hover:bg-accent-soft" title={formatPassage(prev)}>
+          <Link href={passageHref(prev)} className="rounded border border-line px-2.5 py-1 text-sm hover:bg-accent-soft" title={formatPassage(prev)} aria-label="Capítulo anterior">
             ‹ <span className="hidden sm:inline">{formatPassage(prev, true)}</span>
           </Link>
         ) : (
@@ -150,223 +187,237 @@ export function StudyView({ bookId, chapter, vStart, vEnd }: { bookId: string; c
             {book.pt}
           </Link>{" "}
           {chapter}
-          {vStart ? <span className="text-accent">:{vStart}{vEnd && vEnd !== vStart ? `-${vEnd}` : ""}</span> : null}
         </h1>
         {next ? (
-          <Link href={passageHref(next)} className="rounded border border-line px-2.5 py-1 text-sm hover:bg-accent-soft" title={formatPassage(next)}>
+          <Link href={passageHref(next)} className="rounded border border-line px-2.5 py-1 text-sm hover:bg-accent-soft" title={formatPassage(next)} aria-label="Próximo capítulo">
             <span className="hidden sm:inline">{formatPassage(next, true)}</span> ›
           </Link>
         ) : null}
         <ChapterPicker bookId={bookId} chapter={chapter} />
         <div className="ml-auto flex flex-wrap items-center gap-1.5 text-xs no-print">
-          <Toggle on={prefs.mode === "interlinear"} onClick={() => setPrefs({ mode: prefs.mode === "interlinear" ? "paralelo" : "interlinear" })}>
-            Interlinear
-          </Toggle>
-          <Toggle on={prefs.showBlivre} onClick={() => setPrefs({ showBlivre: !prefs.showBlivre })}>BLIVRE</Toggle>
-          <Toggle on={prefs.showBpm} onClick={() => setPrefs({ showBpm: !prefs.showBpm })}>BPM</Toggle>
-          <Toggle on={prefs.showKjv} onClick={() => setPrefs({ showKjv: !prefs.showKjv })}>KJV</Toggle>
-          <Toggle on={prefs.showOrig} onClick={() => setPrefs({ showOrig: !prefs.showOrig })}>{lang === "he" ? "Hebraico" : "Grego"}</Toggle>
-          {lang === "gr" && (
+          {reading && (
             <select
-              value={edition}
-              onChange={(e) => setPrefs({ edition: e.target.value as "na" | "tr" })}
+              value={prefs.readVersion}
+              onChange={(e) => setPrefs({ readVersion: e.target.value as "blivre" | "bpm" | "kjv" })}
               className="rounded border border-line bg-panel px-1.5 py-1"
-              title="Edição do texto grego"
+              aria-label="Versão"
             >
-              <option value="na">Texto crítico (NA28)</option>
-              <option value="tr">Textus Receptus (1894)</option>
+              {Object.entries(READ_LABEL).map(([k, l]) => (
+                <option key={k} value={k}>
+                  {l}
+                </option>
+              ))}
             </select>
           )}
-          {lang === "he" && (
-            <Toggle on={prefs.showLxx} onClick={() => setPrefs({ showLxx: !prefs.showLxx })}>
-              LXX
-            </Toggle>
+          <select
+            value={prefs.mode}
+            onChange={(e) => setPrefs({ mode: e.target.value as "leitura" | "paralelo" | "interlinear" })}
+            className="rounded border border-line bg-panel px-1.5 py-1"
+            aria-label="Modo de exibição"
+          >
+            <option value="leitura">Leitura</option>
+            <option value="paralelo">Paralelo</option>
+            <option value="interlinear">Interlinear</option>
+          </select>
+          {!reading && (
+            <>
+              <Toggle on={prefs.showBlivre} onClick={() => setPrefs({ showBlivre: !prefs.showBlivre })}>BLIVRE</Toggle>
+              <Toggle on={prefs.showBpm} onClick={() => setPrefs({ showBpm: !prefs.showBpm })}>BPM</Toggle>
+              <Toggle on={prefs.showKjv} onClick={() => setPrefs({ showKjv: !prefs.showKjv })}>KJV</Toggle>
+              <Toggle on={prefs.showOrig} onClick={() => setPrefs({ showOrig: !prefs.showOrig })}>{lang === "he" ? "Hebraico" : "Grego"}</Toggle>
+              {lang === "he" && (
+                <Toggle on={prefs.showLxx} onClick={() => setPrefs({ showLxx: !prefs.showLxx })}>
+                  LXX
+                </Toggle>
+              )}
+            </>
           )}
-          {lang === "he" && (
+          {lang === "gr" && (open || !reading) && (
+            <select value={edition} onChange={(e) => setPrefs({ edition: e.target.value as "na" | "tr" })} className="rounded border border-line bg-panel px-1.5 py-1" title="Edição do texto grego">
+              <option value="na">NA28</option>
+              <option value="tr">TR 1894</option>
+            </select>
+          )}
+          {lang === "he" && (open || !reading) && (
             <Toggle on={prefs.cantillation} onClick={() => setPrefs({ cantillation: !prefs.cantillation })}>
               Acentos
             </Toggle>
           )}
-          {vStart && (
-            <span className="flex items-center gap-0.5 rounded border border-line px-1 py-0.5" title="Destacar os versículos em foco">
-              {Object.entries(HL_COLORS).map(([name, c]) => (
-                <button
-                  key={name}
-                  aria-label={`Destacar em ${name}`}
-                  onClick={() => setHighlight(bookId, chapter, range(focusStart, focusEnd), name)}
-                  className="h-4 w-4 rounded-full border border-black/10"
-                  style={{ background: c }}
-                />
-              ))}
-              <button aria-label="Remover destaque" onClick={() => setHighlight(bookId, chapter, range(focusStart, focusEnd), null)} className="px-1 text-muted">
-                ✕
-              </button>
-            </span>
-          )}
-          <Link
-            href={`/imprimir?ref=${bookId}.${chapter}${vStart ? `.${vStart}-${vEnd ?? vStart}` : ""}`}
-            className="rounded border border-line px-2 py-1 hover:bg-accent-soft"
-            title="Exportar o estudo (imprimir / salvar PDF)"
-          >
-            ⎙ PDF
-          </Link>
         </div>
       </div>
 
-      <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_420px]">
-        {/* texto */}
-        <section className="min-w-0 rounded-xl border border-line bg-panel">
-          {cols.length > 0 && prefs.mode === "paralelo" && (
-            <div
-              className="sticky top-[49px] z-10 hidden gap-4 border-b border-line bg-panel/95 px-4 py-2 text-xs font-medium uppercase tracking-wide text-muted backdrop-blur md:grid"
-              style={{ gridTemplateColumns: `2rem repeat(${cols.length}, minmax(0,1fr))` }}
-            >
-              <span />
-              {cols.map((c) => (
-                <span key={c.key} className={c.key === "orig" && lang === "he" ? "text-right" : ""}>
-                  {c.label}
-                </span>
-              ))}
+      <div className={open ? "lg:grid lg:grid-cols-[minmax(0,1fr)_440px] lg:gap-5" : ""}>
+        {reading ? (
+          <article className={`min-w-0 ${open ? "pb-[62vh] lg:pb-0" : ""}`}>
+            {!readText && <p className="p-6 text-muted">Carregando…</p>}
+            {readText && (
+              <p className="font-reading reading-text text-[1.12rem] leading-[1.85]" lang={prefs.readVersion === "kjv" ? "en" : "pt"}>
+                {readText.map((t, i) => {
+                  const v = i + 1;
+                  const inFocus = open && v >= focusStart && v <= focusEnd;
+                  const hl = highlights[`${bookId}.${chapter}.${v}`];
+                  const para = /^\s*¶/.test(t || "") && v > 1;
+                  return (
+                    <span key={v}>
+                      {para && <span className="block h-3" />}
+                      <span
+                        id={`v${v}`}
+                        data-v={v}
+                        role="button"
+                        tabIndex={0}
+                        onClick={(e) => {
+                          if (window.getSelection()?.toString()) return;
+                          selectVerse(v, e.shiftKey);
+                        }}
+                        onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && (e.preventDefault(), selectVerse(v, e.shiftKey))}
+                        className={`scroll-mt-24 cursor-pointer rounded-sm transition-colors hover:bg-accent-soft/60 ${inFocus ? "bg-accent-soft underline decoration-accent/50 decoration-2 underline-offset-4" : ""}`}
+                        style={hl && !inFocus ? { background: `${HL_COLORS[hl]}55` } : undefined}
+                      >
+                        <sup className="mr-0.5 select-none font-sans text-[0.62em] font-semibold text-accent">{v}</sup>
+                        <ReadText text={t} />{" "}
+                      </span>
+                    </span>
+                  );
+                })}
+              </p>
+            )}
+            {readText && !open && <p className="mt-6 text-center text-xs text-muted no-print">Toque num versículo para ver o texto original, a raiz das palavras e o estudo.</p>}
+            <div className="mt-8 flex justify-between border-t border-line pt-3 text-sm no-print">
+              {prev ? <Link href={passageHref(prev)} className="text-accent hover:underline">‹ {formatPassage(prev)}</Link> : <span />}
+              {next ? <Link href={passageHref(next)} className="text-accent hover:underline">{formatPassage(next)} ›</Link> : <span />}
             </div>
-          )}
-          {!texts.blivre && <p className="p-6 text-muted">Carregando…</p>}
-          <ol className="divide-y divide-line/60">
-            {texts.blivre &&
-              verseNums.map((v) => {
-                const inFocus = vStart ? v >= focusStart && v <= focusEnd : false;
-                const hl = highlights[`${bookId}.${chapter}.${v}`];
-                return (
-                  <li
-                    key={v}
-                    id={`v${v}`}
-                    className={`scroll-mt-28 px-3 py-2.5 sm:px-4 ${inFocus ? "verse-hl" : ""}`}
-                    style={hl && !inFocus ? { boxShadow: `inset 4px 0 0 ${HL_COLORS[hl]}`, background: `${HL_COLORS[hl]}40` } : hl ? { boxShadow: `inset 4px 0 0 ${HL_COLORS[hl]}` } : undefined}
-                  >
-                    {prefs.mode === "paralelo" ? (
-                      <div className="grid gap-x-4 gap-y-1.5 md:grid-cols-[2rem_repeat(var(--n),minmax(0,1fr))]" style={{ ["--n" as string]: cols.length }}>
-                        <VerseNum v={v} onClick={(e) => selectVerse(v, e.shiftKey)} differs={verseDiffers(v)} />
-                        {cols.map((c) =>
-                          v === 0 && c.key !== "orig" && c.key !== "lxx" ? (
-                            <span key={c.key} className="hidden md:block" />
-                          ) : c.key === "lxx" ? (
-                            <LxxCell key="lxx" g={lxx?.g[chapter - 1]?.[v]} e={lxx?.e[chapter - 1]?.[v]} lab={lxx?.map[`${chapter}:${v}`]} loaded={!!lxx} />
-                          ) : c.key === "orig" ? (
-                            <OrigLine
-                              key={c.key}
-                              lang={lang}
-                              words={visibleWords(v)}
-                              cantillation={prefs.cantillation}
-                              selected={selWord?.verse === v ? selWord.word.index : -1}
-                              onWord={(w) => openWord(w, v)}
-                            />
-                          ) : (
-                            <VerseText key={c.key} text={v === 0 ? "" : texts[c.key as VersionKey]?.[v - 1]} lang={c.key === "kjv" ? "en" : "pt"} label={c.label} />
-                          ),
-                        )}
-                      </div>
-                    ) : (
-                      <div>
-                        <div className="mb-1.5 flex items-baseline gap-2">
-                          <VerseNum v={v} onClick={(e) => selectVerse(v, e.shiftKey)} differs={verseDiffers(v)} />
-                          {prefs.showBlivre && v > 0 && <VerseText text={texts.blivre?.[v - 1]} lang="pt" />}
-                        </div>
-                        <Interlinear
-                          lang={lang}
-                          words={visibleWords(v)}
-                          cantillation={prefs.cantillation}
-                          selected={selWord?.verse === v ? selWord.word.index : -1}
-                          onWord={(w) => openWord(w, v)}
-                        />
-                        {prefs.showKjv && v > 0 && (
-                          <div className="mt-1.5 pl-8">
-                            <VerseText text={texts.kjv?.[v - 1]} lang="en" />
-                          </div>
-                        )}
-                        {prefs.showBpm && v > 0 && (
-                          <div className="mt-1 pl-8 text-muted">
-                            <VerseText text={texts.bpm?.[v - 1]} lang="pt" />
-                          </div>
-                        )}
-                      </div>
-                    )}
-                  </li>
-                );
-              })}
-          </ol>
-          <div className="flex justify-between border-t border-line px-4 py-3 text-sm no-print">
-            {prev ? <Link href={passageHref(prev)} className="text-accent hover:underline">‹ {formatPassage(prev)}</Link> : <span />}
-            {next ? <Link href={passageHref(next)} className="text-accent hover:underline">{formatPassage(next)} ›</Link> : <span />}
-          </div>
-        </section>
-
-        {/* painel de estudo */}
-        <aside
-          className={`print-full min-w-0 ${
-            sheet ? "fixed inset-0 z-40 flex flex-col bg-bg lg:static lg:z-auto" : "hidden lg:block"
-          } lg:sticky lg:top-[60px] lg:max-h-[calc(100vh-72px)]`}
-        >
-          <div className="flex h-full flex-col overflow-hidden rounded-xl border border-line bg-panel">
-            <div className="flex items-center border-b border-line no-print">
-            <div className="flex min-w-0 flex-1 items-center gap-1 overflow-x-auto px-2 py-1.5 scrollbar-thin">
-              {TABS.map((t) => (
-                <button
-                  key={t.id}
-                  onClick={() => setTab(t.id)}
-                  className={`shrink-0 rounded px-2.5 py-1 text-sm ${tab === t.id ? "bg-accent text-bg" : "text-muted hover:bg-accent-soft"}`}
-                >
-                  {t.label}
-                </button>
-              ))}
-            </div>
-              <button className="shrink-0 px-3 py-1.5 text-muted lg:hidden" onClick={() => setSheet(false)} aria-label="Fechar">
-                ✕
-              </button>
-            </div>
-            <div className="text-xs text-muted px-3 pt-2 no-print">
-              Foco: <b className="text-ink">{focusLabel}</b>
-              {!vStart && <span> — clique no número de um versículo para focar (Shift+clique para um intervalo)</span>}
-            </div>
-            <div className="min-h-0 flex-1 overflow-y-auto p-3 scrollbar-thin">
-              {tab === "palavra" &&
-                (selWord ? (
-                  <WordPanel word={selWord.word} refLabel={`${book.abbr} ${chapter}:${selWord.verse}`} bookId={bookId} chapter={chapter} />
-                ) : (
-                  <p className="text-sm text-muted">Clique em qualquer palavra hebraica ou grega para ver lema, transliteração, Strong, morfologia, definição e todas as ocorrências.</p>
+          </article>
+        ) : (
+          <section className={`min-w-0 rounded-xl border border-line bg-panel ${open ? "mb-[62vh] lg:mb-0" : ""}`}>
+            {cols.length > 0 && prefs.mode === "paralelo" && (
+              <div
+                className="sticky top-[49px] z-10 hidden gap-4 border-b border-line bg-panel/95 px-4 py-2 text-xs font-medium uppercase tracking-wide text-muted backdrop-blur md:grid"
+                style={{ gridTemplateColumns: `2rem repeat(${cols.length}, minmax(0,1fr))` }}
+              >
+                <span />
+                {cols.map((c) => (
+                  <span key={c.key} className={c.key === "orig" && lang === "he" ? "text-right" : ""}>
+                    {c.label}
+                  </span>
                 ))}
-              {tab === "contexto" && <ContextPanel bookId={bookId} chapter={chapter} />}
-              {tab === "comentarios" && <CommentaryPanel bookId={bookId} chapter={chapter} vStart={focusStart} vEnd={focusEnd} />}
-              {tab === "confissoes" && <ConfessionPanel bookId={bookId} chapter={chapter} vStart={focusStart} vEnd={focusEnd} />}
-              {tab === "referencias" && <XrefPanel bookId={bookId} chapter={chapter} vStart={focusStart} vEnd={focusEnd} />}
-              {tab === "ia" && <AssistantPanel bookId={bookId} chapter={chapter} vStart={focusStart} vEnd={focusEnd} />}
-              {tab === "biblioteca" && <LibraryPanel bookId={bookId} chapter={chapter} vStart={focusStart} vEnd={focusEnd} />}
-              {tab === "mapa" && <MapPanel bookId={bookId} chapter={chapter} vStart={focusStart} vEnd={focusEnd} />}
-              {tab === "tempo" && <TimelinePanel bookId={bookId} chapter={chapter} />}
-              {tab === "lxx" && <LxxPanel bookId={bookId} chapter={chapter} vStart={focusStart} vEnd={focusEnd} />}
-              {tab === "variantes" && <VariantsPanel words={words} vStart={focusStart} vEnd={focusEnd} onWord={(w, v) => openWord(w, v)} />}
-              {tab === "notas" && <NotesPanel passage={{ book, chapter, vStart, vEnd }} />}
+              </div>
+            )}
+            {!texts.blivre && <p className="p-6 text-muted">Carregando…</p>}
+            <ol className="divide-y divide-line/60">
+              {texts.blivre &&
+                verseNums.map((v) => {
+                  const inFocus = open && v >= focusStart && v <= focusEnd;
+                  const hl = highlights[`${bookId}.${chapter}.${v}`];
+                  return (
+                    <li
+                      key={v}
+                      id={`v${v}`}
+                      className={`scroll-mt-28 px-3 py-2.5 sm:px-4 ${inFocus ? "verse-hl" : ""}`}
+                      style={hl && !inFocus ? { boxShadow: `inset 4px 0 0 ${HL_COLORS[hl]}`, background: `${HL_COLORS[hl]}40` } : hl ? { boxShadow: `inset 4px 0 0 ${HL_COLORS[hl]}` } : undefined}
+                    >
+                      {prefs.mode === "paralelo" ? (
+                        <div className="grid gap-x-4 gap-y-1.5 md:grid-cols-[2rem_repeat(var(--n),minmax(0,1fr))]" style={{ ["--n" as string]: cols.length }}>
+                          <VerseNum v={v} onClick={(e) => selectVerse(v, e.shiftKey)} differs={verseDiffers(v)} />
+                          {cols.map((c) =>
+                            v === 0 && c.key !== "orig" && c.key !== "lxx" ? (
+                              <span key={c.key} className="hidden md:block" />
+                            ) : c.key === "lxx" ? (
+                              <LxxCell key="lxx" g={lxx?.g[chapter - 1]?.[v]} e={lxx?.e[chapter - 1]?.[v]} lab={lxx?.map[`${chapter}:${v}`]} loaded={!!lxx} />
+                            ) : c.key === "orig" ? (
+                              <OrigLine
+                                key={c.key}
+                                lang={lang}
+                                words={visibleWords(v)}
+                                cantillation={prefs.cantillation}
+                                selected={selWord?.verse === v ? selWord.word.index : -1}
+                                onWord={(w) => openWord(w, v)}
+                              />
+                            ) : (
+                              <VerseText key={c.key} text={v === 0 ? "" : texts[c.key as VersionKey]?.[v - 1]} lang={c.key === "kjv" ? "en" : "pt"} label={c.label} />
+                            ),
+                          )}
+                        </div>
+                      ) : (
+                        <div>
+                          <div className="mb-1.5 flex items-baseline gap-2">
+                            <VerseNum v={v} onClick={(e) => selectVerse(v, e.shiftKey)} differs={verseDiffers(v)} />
+                            {prefs.showBlivre && v > 0 && <VerseText text={texts.blivre?.[v - 1]} lang="pt" />}
+                          </div>
+                          <Interlinear
+                            lang={lang}
+                            words={visibleWords(v)}
+                            cantillation={prefs.cantillation}
+                            selected={selWord?.verse === v ? selWord.word.index : -1}
+                            onWord={(w) => openWord(w, v)}
+                          />
+                          {prefs.showKjv && v > 0 && (
+                            <div className="mt-1.5 pl-8">
+                              <VerseText text={texts.kjv?.[v - 1]} lang="en" />
+                            </div>
+                          )}
+                          {prefs.showBpm && v > 0 && (
+                            <div className="mt-1 pl-8 text-muted">
+                              <VerseText text={texts.bpm?.[v - 1]} lang="pt" />
+                            </div>
+                          )}
+                        </div>
+                      )}
+                    </li>
+                  );
+                })}
+            </ol>
+            <div className="flex justify-between border-t border-line px-4 py-3 text-sm no-print">
+              {prev ? <Link href={passageHref(prev)} className="text-accent hover:underline">‹ {formatPassage(prev)}</Link> : <span />}
+              {next ? <Link href={passageHref(next)} className="text-accent hover:underline">{formatPassage(next)} ›</Link> : <span />}
             </div>
-          </div>
-        </aside>
-      </div>
+          </section>
+        )}
 
-      {/* atalhos do painel no celular */}
-      <div className="fixed bottom-3 left-1/2 z-30 flex max-w-[94vw] -translate-x-1/2 gap-1 overflow-x-auto rounded-full border border-line bg-panel/95 p-1 shadow-lg backdrop-blur scrollbar-thin lg:hidden no-print">
-        {TABS.filter((t) => t.id !== "palavra" || selWord).map((t) => (
-          <button
-            key={t.id}
-            onClick={() => {
-              setTab(t.id);
-              setSheet(true);
-            }}
-            className="shrink-0 rounded-full px-2.5 py-1.5 text-xs text-muted hover:bg-accent-soft"
+        {/* painel do versículo: folha de baixo no celular, painel lateral no computador */}
+        {open && (
+          <aside
+            className="fixed inset-x-0 bottom-0 z-40 h-[60vh] overflow-hidden rounded-t-2xl border-t border-line shadow-[0_-8px_30px_rgba(0,0,0,0.18)] lg:sticky lg:inset-auto lg:top-[60px] lg:z-auto lg:h-[calc(100vh-72px)] lg:rounded-xl lg:border lg:shadow-none print-full"
+            aria-label="Estudo do versículo"
           >
-            {t.label}
-          </button>
-        ))}
+            <VersePanel
+              book={book}
+              chapter={chapter}
+              vStart={focusStart}
+              vEnd={focusEnd}
+              lang={lang}
+              edition={edition}
+              cantillation={prefs.cantillation}
+              words={words}
+              visibleWords={visibleWords}
+              ptText={ptText}
+              selWord={selWord}
+              setSelWord={setSelWord}
+              tab={tab}
+              setTab={setTab}
+              onClose={closePanel}
+            />
+          </aside>
+        )}
       </div>
-      <span className="hidden">{passage.book.id}</span>
     </div>
   );
+}
+
+function cleanPt(text?: string) {
+  if (!text) return text;
+  return text
+    .replace(/¶/g, "")
+    .replace(/\[\s*([^\]]*?)\s*\]/g, "$1")
+    .replace(/\s+([,.;:!?)])/g, "$1")
+    .trim();
+}
+
+function ReadText({ text }: { text?: string }) {
+  if (!text) return null;
+  let clean = text.replace(/¶/g, "").trim();
+  clean = clean.replace(/\[\s*([^\]]*?)\s*\]/g, "‹$1›").replace(/\s+([,.;:!?)])/g, "$1").replace(/\(\s+/g, "(");
+  const parts = clean.split(/(‹[^›]*›)/g);
+  return <>{parts.map((p, i) => (p.startsWith("‹") ? <i key={i}>{p.slice(1, -1)}</i> : <span key={i}>{p}</span>))}</>;
 }
 
 const range = (a: number, b: number) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
