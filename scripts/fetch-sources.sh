@@ -33,6 +33,18 @@ done
 mkdir -p $R/lex
 for f in BrownDriverBriggs.xml LexicalIndex.xml HebrewStrong.xml; do curl -sSL -o $R/lex/$f https://raw.githubusercontent.com/openscriptures/HebrewLexicon/master/$f; done
 curl -sSL -o $R/lex/dodson.csv https://raw.githubusercontent.com/biblicalhumanities/Dodson-Greek-Lexicon/master/dodson.csv
+# Biblioteca (CCEL), Treasury of David (CC0), Schaff e 39 Artigos
+mkdir -p $R/lib/tod
+for w in $(node -e "console.log(require('./src/data/library-works.json').map(w=>w.src).join(' '))"); do
+  a=${w%/*}; n=${w#*/}; curl -sSL -A "Mozilla/5.0" -o $R/lib/ccel-$a-$n.txt "https://ccel.org/ccel/${a:0:1}/$a/$n/cache/$n.txt"
+done
+curl -sSL -A "Mozilla/5.0" -o $R/lib/schaff-creeds3.txt https://ccel.org/ccel/s/schaff/creeds3/cache/creeds3.txt
+curl -sSL -o $R/lib/tod/tod.tgz https://codeload.github.com/lyteword/chspurgeon-tod/tar.gz/HEAD && tar xzf $R/lib/tod/tod.tgz -C $R/lib/tod
+curl -s -A "Mozilla/5.0" "https://en.wikisource.org/w/api.php?action=parse&page=Book_of_Common_Prayer_(1863)/Articles_of_Religion&prop=text&format=json&formatversion=2" | python3 -c "
+import json,re,html,sys
+t=json.load(sys.stdin)['parse']['text']
+t=re.sub(r'<(script|style)[\s\S]*?</\1>','',t); t=re.sub(r'<br ?/?>|</p>|</div>|</h\d>','\n',t)
+t=html.unescape(re.sub(r'<[^>]+>','',t)); print(re.sub(r'\n\s*\n+','\n\n',t))" > $R/misc/39.txt
 # Breve Catecismo com os textos-prova de 1648 (domínio público)
 curl -sSL -A 'Mozilla/5.0' -o $R/misc/tws_wsc.html https://thewestminsterstandard.org/westminster-shorter-catechism/
 node scripts/parse-wsc.mjs

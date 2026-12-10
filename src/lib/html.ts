@@ -44,3 +44,43 @@ export function paragraphs(text: string): string {
     .map((p) => `<p>${esc(p)}</p>`)
     .join("");
 }
+
+/** Markdown simples (negrito, itálico, citação, parágrafos) -> HTML seguro */
+export function miniMarkdown(md: string): string {
+  const unent = md.replace(/&mdash;/g, "—").replace(/&ndash;/g, "–").replace(/&amp;/g, "&").replace(/&nbsp;/g, " ");
+  return unent
+    .split(/\n\s*\n/)
+    .map((p) => p.trim())
+    .filter(Boolean)
+    .map((p) => {
+      const quote = p.startsWith(">");
+      let h = esc(p.replace(/^>\s?/gm, ""));
+      h = h.replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>").replace(/\*([^*]+)\*/g, "<i>$1</i>").replace(/\n/g, " ");
+      return quote ? `<blockquote>${h}</blockquote>` : `<p>${h}</p>`;
+    })
+    .join("");
+}
+
+/** Realça e transforma em link as referências bíblicas em textos ingleses antigos ("Rom. viii. 28", "John 3:16"). */
+export function linkifyRefs(text: string, toHref: (book: string, c: number, v: number) => string | null): string {
+  const s = esc(text);
+  return s.replace(
+    /\b((?:[1-3]|I{1,3})\s?)?([A-Z][a-z]{1,12})\.?\s+([0-9]{1,3}|[ivxlc]{1,8})[.:,]\s?([0-9]{1,3})(?:\s?[-–]\s?[0-9]{1,3})?/g,
+    (m, num, bk, c, v) => {
+      const href = toHref(`${(num || "").trim()}${bk}`, /\d/.test(c) ? +c : romanToInt(c), +v);
+      return href ? `<a href="${href}">${m}</a>` : m;
+    },
+  );
+}
+
+export function romanToInt(s: string) {
+  const R: Record<string, number> = { i: 1, v: 5, x: 10, l: 50, c: 100 };
+  let n = 0,
+    prev = 0;
+  for (const ch of s.toLowerCase().split("").reverse()) {
+    const v = R[ch] || 0;
+    n += v < prev ? -v : v;
+    prev = Math.max(prev, v);
+  }
+  return n;
+}

@@ -1,20 +1,66 @@
 "use client";
 import { useEffect, useState } from "react";
 import { BOOK_BY_ID } from "@/lib/books";
-import { getCommentary, type CommentaryChapter } from "@/lib/data";
+import { getCommentary, getTod, type CommentaryChapter, type TodPsalm } from "@/lib/data";
 import { COMMENTARIES } from "@/data/commentaries";
-import { paragraphs } from "@/lib/html";
+import { miniMarkdown, paragraphs } from "@/lib/html";
+
+function TodView({ tod, vStart, vEnd, abbr }: { tod: TodPsalm; vStart: number; vEnd: number; abbr: string }) {
+  const verses = Object.keys(tod.exp).map(Number).filter((v) => v >= vStart && v <= vEnd).sort((a, b) => a - b);
+  const whole = tod.notes["0"] || [];
+  return (
+    <div className="space-y-3">
+      {vStart <= 1 && tod.intro && (
+        <details className="rounded border border-line p-2 text-sm" open>
+          <summary className="cursor-pointer text-xs font-semibold uppercase tracking-wide text-muted">Introdução ao salmo</summary>
+          <div className="prose-comm font-reading !text-[0.95rem]" dangerouslySetInnerHTML={{ __html: miniMarkdown(tod.intro) }} />
+        </details>
+      )}
+      {verses.map((v) => (
+        <article key={v} className="border-t border-line pt-2">
+          <h4 className="mb-1 text-xs font-semibold text-accent">{abbr}:{v} — Exposição</h4>
+          <div className="prose-comm font-reading !text-[0.95rem] !leading-relaxed" dangerouslySetInnerHTML={{ __html: miniMarkdown(tod.exp[String(v)]) }} />
+          {(tod.notes[String(v)] || []).length > 0 && (
+            <details className="mt-1 text-sm">
+              <summary className="cursor-pointer text-xs text-muted">Notas explicativas e ditos pitorescos ({tod.notes[String(v)].length})</summary>
+              <div className="prose-comm font-reading !text-[0.92rem]" dangerouslySetInnerHTML={{ __html: tod.notes[String(v)].map(miniMarkdown).join("<hr/>") }} />
+            </details>
+          )}
+          {(tod.hints[String(v)] || []).length > 0 && (
+            <details className="mt-1 text-sm">
+              <summary className="cursor-pointer text-xs text-muted">Sugestões ao pregador</summary>
+              <div className="prose-comm font-reading !text-[0.92rem]" dangerouslySetInnerHTML={{ __html: tod.hints[String(v)].map(miniMarkdown).join("<hr/>") }} />
+            </details>
+          )}
+        </article>
+      ))}
+      {whole.length > 0 && (
+        <details className="text-sm">
+          <summary className="cursor-pointer text-xs text-muted">Notas sobre o salmo inteiro ({whole.length})</summary>
+          <div className="prose-comm font-reading !text-[0.92rem]" dangerouslySetInnerHTML={{ __html: whole.map(miniMarkdown).join("<hr/>") }} />
+        </details>
+      )}
+    </div>
+  );
+}
 
 export function CommentaryPanel({ bookId, chapter, vStart, vEnd }: { bookId: string; chapter: number; vStart: number; vEnd: number }) {
   const book = BOOK_BY_ID[bookId];
-  const available = COMMENTARIES.filter((c) => c.scope === "ambos" || c.scope === book.testament);
+  const available = COMMENTARIES.filter((c) => (c.scope === "ambos" || c.scope === book.testament) && (!c.books || c.books.includes(bookId)));
   const [sel, setSel] = useState(available[0].id);
   const [data, setData] = useState<CommentaryChapter | null | undefined>(undefined);
   const meta = COMMENTARIES.find((c) => c.id === sel)!;
 
+  const [tod, setTod] = useState<TodPsalm | null>(null);
+  useEffect(() => {
+    if (sel !== "spurgeon-tod") return;
+    setTod(null);
+    getTod(chapter).then(setTod).catch(() => setTod(null));
+  }, [sel, chapter]);
   useEffect(() => {
     let alive = true;
     setData(undefined);
+    if (sel === "spurgeon-tod") return;
     getCommentary(sel, bookId, chapter).then((d) => alive && setData(d));
     return () => {
       alive = false;
@@ -49,7 +95,8 @@ export function CommentaryPanel({ bookId, chapter, vStart, vEnd }: { bookId: str
           abrir fonte externa ↗
         </a>
       </div>
-      {data === undefined && <p className="text-sm text-muted">Carregando comentário…</p>}
+      {sel === "spurgeon-tod" && (tod ? <TodView tod={tod} vStart={vStart} vEnd={vEnd} abbr={`${book.abbr} ${chapter}`} /> : <p className="text-sm text-muted">Carregando…</p>)}
+      {sel !== "spurgeon-tod" && data === undefined && <p className="text-sm text-muted">Carregando comentário…</p>}
       {data === null && (
         <p className="text-sm text-muted">
           {meta.author.split(" (")[0]} não deixou comentário sobre {book.pt} {chapter}. {meta.note}

@@ -6,6 +6,7 @@ export type CommentaryMeta = {
   years: string;
   tradition: string;
   scope: "AT" | "NT" | "ambos";
+  books?: string[]; // restrito a estes livros
   note: string;
   link: (bookUsfm: string, osis: string, slugEn: string, ch: number) => string;
 };
@@ -14,6 +15,17 @@ const sl = (code: string) => (_u: string, _o: string, en: string, ch: number) =>
   `https://www.studylight.org/commentaries/eng/${code}/${en.toLowerCase().replace(/ /g, "-").replace("song-of-songs", "song-of-solomon")}-${ch}.html`;
 
 export const COMMENTARIES: CommentaryMeta[] = [
+  {
+    id: "spurgeon-tod",
+    name: "O Tesouro de Davi (The Treasury of David)",
+    author: "C. H. Spurgeon (1834–1892)",
+    years: "1869–1885",
+    tradition: "Batista reformado; exposição, notas e citações de puritanos e reformadores, e esboços para pregadores",
+    scope: "AT",
+    books: ["Psa"],
+    note: "Edição Markdown CC0 (lyteword/chspurgeon-tod).",
+    link: (_u, _o, _en, ch) => `https://www.studylight.org/commentaries/eng/tod/psalms-${ch}.html`,
+  },
   {
     id: "john-calvin",
     name: "Comentários de João Calvino",

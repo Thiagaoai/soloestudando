@@ -6,6 +6,7 @@ import { PassageSearch } from "./PassageSearch";
 const NAV = [
   { href: "/livros", label: "Livros" },
   { href: "/confissoes", label: "Confissões" },
+  { href: "/biblioteca", label: "Biblioteca" },
   { href: "/pessoas", label: "Pessoas" },
   { href: "/lugares", label: "Lugares" },
   { href: "/linha-do-tempo", label: "Cronologia" },

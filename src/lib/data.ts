@@ -152,3 +152,13 @@ export function fmtYear(y?: number) {
   if (y === undefined || y === null || Number.isNaN(y)) return "";
   return y < 0 ? `${-y} a.C.` : `${y} d.C.`;
 }
+
+// ---------------------------------------------------------------- biblioteca reformada
+export type LibWork = { id: string; src: string; author: string; life: string; title: string; en: string; year: number; trad: string; n: number; cites: number; url: string };
+export type LibSection = { t: string; p: string[] };
+export const getLibWorks = () => fetchJson<LibWork[]>(`/data/lib/works.json`);
+export const getLibToc = (w: string) => fetchJson<string[]>(`/data/lib/${w}/toc.json`);
+export const getLibSection = (w: string, s: number) => fetchJson<LibSection>(`/data/lib/${w}/${s}.json`);
+export const getLibIdx = (book: string) => fetchJson<Record<string, [number, number][]>>(`/data/lib/idx/${book}.json`).catch(() => ({}) as Record<string, [number, number][]>);
+export type TodPsalm = { intro: string; exp: Record<string, string>; notes: Record<string, string[]>; hints: Record<string, string[]> };
+export const getTod = (ps: number) => fetchJson<TodPsalm>(`/data/tod/${ps}.json`);

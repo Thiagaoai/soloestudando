@@ -112,3 +112,13 @@ body {
 .lex-def .stem {
   color: var(--accent);
 }
+.prose-comm blockquote {
+  border-left: 3px solid var(--line);
+  padding-left: 0.75em;
+  color: var(--muted);
+  margin: 0 0 0.8em;
+}
+.lib-text a.hit {
+  background: var(--hl);
+  font-weight: 600;
+}

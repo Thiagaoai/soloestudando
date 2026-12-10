@@ -1,10 +1,11 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { readConfDocs } from "@/lib/server-data";
+import { ConfSearch } from "@/components/ConfSearch";
 
 export const metadata: Metadata = { title: "Confissões e catecismos" };
 
-const ORDER = ["Presbiteriana", "Reformada continental", "Batista reformada", "Credos ecumênicos"];
+const ORDER = ["Presbiteriana", "Reformada continental", "Batista reformada", "Congregacional", "Anglicana reformada", "Credos ecumênicos"];
 
 export default function Confissoes() {
   const docs = readConfDocs();
@@ -15,6 +16,7 @@ export default function Confissoes() {
         Os padrões doutrinários da Reforma e dos credos antigos, com seus textos-prova ligados a cada versículo. Ao estudar uma passagem, a aba
         “Confissões” mostra todos os documentos que a citam. Textos em inglês, domínio público.
       </p>
+      <ConfSearch />
       {ORDER.map((t) => (
         <section key={t} className="mt-6">
           <h2 className="mb-2 text-sm font-semibold uppercase tracking-wide text-muted">{t}</h2>

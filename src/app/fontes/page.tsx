@@ -105,6 +105,29 @@ const GROUPS: { title: string; items: Src[] }[] = [
     ],
   },
   {
+    title: "Biblioteca reformada",
+    items: [
+      {
+        name: "Christian Classics Ethereal Library (CCEL)",
+        what: "Textos integrais de domínio público: Institutas de Calvino (trad. Beveridge), Lutero, Owen, Watson, Bunyan, Baxter, Rutherford, Flavel, Edwards, Gill, Hodge, Kuyper, Bavinck, Berkhof, Spurgeon, Ryle, Pink e Agostinho. Divididos em seções, com as citações bíblicas indexadas por versículo.",
+        license: "Obras em domínio público nos EUA; a CCEL autoriza uso pessoal, educacional e sem fins lucrativos (republicação comercial exige permissão).",
+        url: "https://ccel.org/about/copyright.html",
+      },
+      {
+        name: "The Treasury of David — edição Markdown",
+        what: "Comentário completo de C. H. Spurgeon aos Salmos, por versículo, com notas e sugestões ao pregador.",
+        license: "CC0 (lyteword/chspurgeon-tod); texto original em domínio público",
+        url: "https://github.com/lyteword/chspurgeon-tod",
+      },
+      {
+        name: "Autores modernos (Sproul, Piper, MacArthur, Packer, Beeke e outros)",
+        what: "Apenas referências bibliográficas e links para os recursos gratuitos oficiais (Ligonier, Desiring God, Grace to You, MLJ Trust, The Gospel Coalition). Nenhum texto protegido é reproduzido.",
+        license: "Obras protegidas por direitos autorais — não copiadas",
+        url: "/biblioteca",
+      },
+    ],
+  },
+  {
     title: "Confissões, catecismos e credos",
     items: [
       {
@@ -112,6 +135,12 @@ const GROUPS: { title: string; items: Src[] }[] = [
         what: "Confissão de Westminster, Catecismo Maior, Heidelberg, Confissão Belga, Cânones de Dort, Confissão Batista de 1689, Segunda Helvética, Escocesa, Galicana, catecismos batistas e credos antigos, com textos-prova em formato OSIS.",
         license: "Textos em domínio público; dados sob Unlicense. Excluídos do app os documentos marcados com copyright no repositório (Savoy na edição moderna, Consenso Helvético na tradução de 1990).",
         url: "https://github.com/NonlinearFruit/Creeds.json",
+      },
+      {
+        name: "P. Schaff, Creeds of Christendom, vol. III (1877) e Wikisource",
+        what: "Artigos Irlandeses (1615), Artigos de Lambeth (1595), alterações da Declaração de Savoy (1658) em relação a Westminster; 39 Artigos (Book of Common Prayer, 1863, Wikisource).",
+        license: "Domínio público",
+        url: "https://ccel.org/ccel/schaff/creeds3",
       },
       {
         name: "Breve Catecismo de Westminster com textos-prova (1648)",
