@@ -131,6 +131,36 @@ const GROUPS: { title: string; items: Src[] }[] = [
         url: "https://www.openbible.info/labs/cross-references/",
       },
       {
+        name: "Theographic Bible Metadata",
+        what: "Pessoas (3.068, com genealogia), lugares (1.296, com coordenadas) e eventos (501, datados), ligados a cada versículo; base dos mapas, da cronologia e do índice de pessoas e lugares.",
+        license: "CC BY-SA 4.0 — Robert Rouse (os arquivos derivados em public/data/meta seguem a mesma licença)",
+        url: "https://github.com/robertrouse/theographic-bible-metadata",
+      },
+      {
+        name: "OpenBible.info — Bible Geocoding",
+        what: "Identificação e coordenadas dos lugares bíblicos (incorporadas ao Theographic).",
+        license: "CC BY",
+        url: "https://www.openbible.info/geo/",
+      },
+      {
+        name: "Dicionário Bíblico de Easton (1897)",
+        what: "Verbetes de pessoas e lugares.",
+        license: "Domínio público",
+        url: "https://en.wikisource.org/wiki/Easton%27s_Bible_Dictionary_(1897)",
+      },
+      {
+        name: "Mapas",
+        what: "Leaflet com camadas do OpenStreetMap.",
+        license: "Leaflet (BSD-2); dados do mapa © colaboradores do OpenStreetMap (ODbL)",
+        url: "https://www.openstreetmap.org/copyright",
+      },
+      {
+        name: "Cronologia",
+        what: "Anos dos eventos e capítulos pela cronologia de James Ussher (Annales Veteris Testamenti, 1650), conforme o Theographic; eras definidas para este app.",
+        license: "Domínio público (Ussher) / CC BY-SA 4.0 (dados)",
+        url: "/linha-do-tempo",
+      },
+      {
         name: "Contexto histórico dos 66 livros e episódios",
         what: "Texto original escrito para este app, em perspectiva histórico-gramatical e reformada, com as obras de referência citadas em cada livro (Young, Kitchen, Carson & Moo, Guthrie, Bruce, Josefo, Eusébio, Irineu, ANET etc.).",
         license: "Conteúdo do projeto",

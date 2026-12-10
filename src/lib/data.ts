@@ -130,3 +130,25 @@ export type LxxBook = { g: string[][]; e: string[][]; map: Record<string, string
 export const getLxx = (book: string) => fetchJson<LxxBook>(`/data/lxx/${book}.json`);
 /** LXX na numeração própria: { "25": [[v, grego, inglês], ...] } */
 export const getLxxNative = (book: string) => fetchJson<Record<string, [number, string, string][]>>(`/data/lxx/nativo/${book}.json`);
+
+// ---------------------------------------------------------------- pessoas, lugares, eventos (Theographic)
+export type Place = { id: string; n: string; k: string; t: string; st: string; lat: number | null; lon: number | null; pr: string; c: string; v: string[]; also?: string };
+export type Person = {
+  id: string; n: string; g: "M" | "F" | ""; by?: number; dy?: number; y0?: number; y1?: number;
+  f: string[]; m: string[]; ch: string[]; sb: string[]; pt: string[]; hs: string[]; bp: string[]; dp: string[]; also?: string; v: string[]; w?: number;
+};
+export type BibEvent = { id: number; t: string; y?: number; d: string; s: number; v: string[]; loc: string[]; p: string[]; of: number[]; n?: string };
+export type ChMeta = Record<string, { pl: string[]; pe: string[]; ev: number[]; y?: [number, number] }>;
+
+export const getPlaces = () => fetchJson<Place[]>(`/data/meta/places.json`);
+export const getPeople = () => fetchJson<Person[]>(`/data/meta/people.json`);
+export const getEvents = () => fetchJson<BibEvent[]>(`/data/meta/events.json`);
+export const getPlaceDict = () => fetchJson<Record<string, string>>(`/data/meta/places-dict.json`);
+export const getPeopleDict = () => fetchJson<Record<string, string>>(`/data/meta/people-dict.json`);
+export const getChMeta = (book: string) => fetchJson<ChMeta>(`/data/meta/ch/${book}.json`).catch(() => ({}) as ChMeta);
+
+/** anos negativos = a.C. */
+export function fmtYear(y?: number) {
+  if (y === undefined || y === null || Number.isNaN(y)) return "";
+  return y < 0 ? `${-y} a.C.` : `${y} d.C.`;
+}

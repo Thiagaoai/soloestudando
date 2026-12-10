@@ -6,6 +6,9 @@ import { PassageSearch } from "./PassageSearch";
 const NAV = [
   { href: "/livros", label: "Livros" },
   { href: "/confissoes", label: "Confissões" },
+  { href: "/pessoas", label: "Pessoas" },
+  { href: "/lugares", label: "Lugares" },
+  { href: "/linha-do-tempo", label: "Cronologia" },
   { href: "/notas", label: "Notas" },
   { href: "/fontes", label: "Fontes" },
 ];
@@ -34,7 +37,7 @@ export function Header() {
         <div className="min-w-0 flex-1">
           <PassageSearch compact />
         </div>
-        <nav className="hidden items-center gap-1 md:flex">
+        <nav className="hidden items-center gap-0.5 xl:flex">
           {NAV.map((n) => (
             <Link key={n.href} href={n.href} className="rounded px-2.5 py-1.5 text-sm text-muted hover:bg-accent-soft hover:text-ink">
               {n.label}
@@ -49,12 +52,12 @@ export function Header() {
         >
           {dark ? "☀︎" : "☾"}
         </button>
-        <button className="rounded px-2 py-1.5 text-muted md:hidden" onClick={() => setOpen(!open)} aria-label="Menu">
+        <button className="rounded px-2 py-1.5 text-muted xl:hidden" onClick={() => setOpen(!open)} aria-label="Menu">
           ☰
         </button>
       </div>
       {open && (
-        <nav className="flex flex-wrap gap-1 border-t border-line px-4 py-2 md:hidden">
+        <nav className="flex flex-wrap gap-1 border-t border-line px-4 py-2 xl:hidden">
           {NAV.map((n) => (
             <Link key={n.href} href={n.href} onClick={() => setOpen(false)} className="rounded px-3 py-1.5 text-sm hover:bg-accent-soft">
               {n.label}

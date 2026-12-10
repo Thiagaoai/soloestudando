@@ -27,7 +27,7 @@ curl -sSL -o $R/strongs/hebrew.js $S/hebrew/strongs-hebrew-dictionary.js
 for c in westminster_confession_of_faith westminster_larger_catechism heidelberg_catechism belgic_confession_of_faith canons_of_dort london_baptist_1689 1695_baptist_catechism keachs_catechism puritan_catechism second_helvetic_confession first_helvetic_confession scots_confession french_confession_of_faith first_confession_of_basel tetrapolitan_confession consensus_tigurinus zwinglis_67_articles ten_theses_of_berne catechism_for_young_children abstract_of_principles apostles_creed nicene_creed athanasian_creed chalcedonian_definition; do
   curl -sSL -o $R/creeds/$c.json https://raw.githubusercontent.com/NonlinearFruit/Creeds.json/master/creeds/$c.json
 done
-for f in books chapters people places events peopleGroups easton; do
+for f in people places events verses; do
   curl -sSL -o $R/theo/$f.json https://raw.githubusercontent.com/robertrouse/theographic-bible-metadata/master/json/$f.json
 done
 mkdir -p $R/lex

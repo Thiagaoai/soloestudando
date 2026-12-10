@@ -2,12 +2,13 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { BOOKS, BOOK_BY_ID, parseStepRef, passageHref } from "@/lib/books";
-import { getLex, getLexFamily, getOcc, getText, normStrong, type FamWord, type LexEntry } from "@/lib/data";
+import { getChMeta, getLex, getLexFamily, getOcc, getPeople, getPlaces, getText, normStrong, type FamWord, type LexEntry, type Person, type Place } from "@/lib/data";
+import { ptName } from "@/data/names-pt";
 import { parseGreekMorph, parseHebrewMorph } from "@/lib/morph";
 import { lexHtml } from "@/lib/html";
 import type { Word } from "@/lib/words";
 
-export function WordPanel({ word, refLabel }: { word: Word; refLabel: string }) {
+export function WordPanel({ word, refLabel, bookId, chapter }: { word: Word; refLabel: string; bookId?: string; chapter?: number }) {
   const [strong, setStrong] = useState(word.strong);
   useEffect(() => setStrong(word.strong), [word]);
   const morph = useMemo(() => (word.lang === "he" ? parseHebrewMorph(word.morph) : parseGreekMorph(word.morph)), [word]);
@@ -86,7 +87,7 @@ export function WordPanel({ word, refLabel }: { word: Word; refLabel: string }) 
         </div>
       )}
 
-      {strong && <LexiconEntry strong={strong} onStrong={setStrong} />}
+      {strong && <LexiconEntry strong={strong} onStrong={setStrong} bookId={bookId} chapter={chapter} />}
     </div>
   );
 }
@@ -98,7 +99,7 @@ function hebTextType(t: string) {
   return t;
 }
 
-function LexiconEntry({ strong, onStrong }: { strong: string; onStrong: (s: string) => void }) {
+function LexiconEntry({ strong, onStrong, bookId, chapter }: { strong: string; onStrong: (s: string) => void; bookId?: string; chapter?: number }) {
   const [lex, setLex] = useState<{ key: string; entry: LexEntry } | null | undefined>(undefined);
   const [occ, setOcc] = useState<string[] | null>(null);
   useEffect(() => {
@@ -134,6 +135,7 @@ function LexiconEntry({ strong, onStrong }: { strong: string; onStrong: (s: stri
           <span className="text-muted">Glosa:</span> <b>{e.g}</b> <span className="text-xs text-muted">(inglês, Tyndale House/STEPBible)</span>
         </p>
         {e.r && <p className="text-xs text-muted">Relação: {e.r}</p>}
+        {e.m.startsWith("N:") && bookId && chapter && <NameLinks bookId={bookId} chapter={chapter} name={e.g} />}
       </div>
 
       {e.s && (
@@ -194,6 +196,42 @@ function LexiconEntry({ strong, onStrong }: { strong: string; onStrong: (s: stri
       {(e.fam || e.par || e.kid) && <Family e={e} isHeb={isHeb} current={lex.key} onStrong={onStrong} />}
 
       <Occurrences refs={occ} />
+    </div>
+  );
+}
+
+function NameLinks({ bookId, chapter, name }: { bookId: string; chapter: number; name: string }) {
+  const [hits, setHits] = useState<{ pe: Person[]; pl: Place[] }>({ pe: [], pl: [] });
+  useEffect(() => {
+    let alive = true;
+    Promise.all([getChMeta(bookId), getPeople(), getPlaces()]).then(([meta, people, places]) => {
+      const m = meta[chapter];
+      if (!m || !alive) return;
+      const key = name.replace(/[()]/g, "").split(/[ ,;/]/)[0].toLowerCase();
+      const ok = (n: string) => n.toLowerCase() === key || n.toLowerCase().startsWith(key + " ");
+      setHits({
+        pe: people.filter((p) => m.pe.includes(p.id) && ok(p.n)),
+        pl: places.filter((p) => m.pl.includes(p.id) && ok(p.n)),
+      });
+    });
+    return () => {
+      alive = false;
+    };
+  }, [bookId, chapter, name]);
+  if (!hits.pe.length && !hits.pl.length) return null;
+  return (
+    <div className="mt-1 flex flex-wrap items-center gap-1 text-xs">
+      <span className="text-muted">Quem/onde é:</span>
+      {hits.pe.map((p) => (
+        <Link key={p.id} href={`/pessoas/${p.id}`} className="rounded-full border border-gold bg-hl/40 px-2 py-0.5 hover:border-accent">
+          👤 {ptName(p.n)} · {p.v.length} vv.
+        </Link>
+      ))}
+      {hits.pl.map((p) => (
+        <Link key={p.id} href={`/lugares/${p.id}`} className="rounded-full border border-gold bg-hl/40 px-2 py-0.5 hover:border-accent">
+          📍 {ptName(p.n)} · {p.t}
+        </Link>
+      ))}
     </div>
   );
 }

@@ -14,8 +14,10 @@ import { XrefPanel } from "./XrefPanel";
 import { NotesPanel } from "./NotesPanel";
 import { VariantsPanel } from "./VariantsPanel";
 import { LxxPanel } from "./LxxPanel";
+import { MapPanel } from "./MapPanel";
+import { TimelinePanel } from "./TimelinePanel";
 
-type Tab = "palavra" | "contexto" | "comentarios" | "confissoes" | "referencias" | "variantes" | "lxx" | "notas";
+type Tab = "palavra" | "contexto" | "comentarios" | "confissoes" | "referencias" | "variantes" | "lxx" | "mapa" | "tempo" | "notas";
 
 export function StudyView({ bookId, chapter, vStart, vEnd }: { bookId: string; chapter: number; vStart?: number; vEnd?: number }) {
   const book = BOOK_BY_ID[bookId];
@@ -115,6 +117,8 @@ export function StudyView({ bookId, chapter, vStart, vEnd }: { bookId: string; c
   const TABS: { id: Tab; label: string }[] = [
     { id: "palavra", label: "Palavra" },
     { id: "contexto", label: "Contexto" },
+    { id: "mapa", label: "Mapa" },
+    { id: "tempo", label: "Tempo" },
     { id: "comentarios", label: "Comentários" },
     { id: "confissoes", label: "Confissões" },
     { id: "referencias", label: "Referências" },
@@ -297,7 +301,7 @@ export function StudyView({ bookId, chapter, vStart, vEnd }: { bookId: string; c
             <div className="min-h-0 flex-1 overflow-y-auto p-3 scrollbar-thin">
               {tab === "palavra" &&
                 (selWord ? (
-                  <WordPanel word={selWord.word} refLabel={`${book.abbr} ${chapter}:${selWord.verse}`} />
+                  <WordPanel word={selWord.word} refLabel={`${book.abbr} ${chapter}:${selWord.verse}`} bookId={bookId} chapter={chapter} />
                 ) : (
                   <p className="text-sm text-muted">Clique em qualquer palavra hebraica ou grega para ver lema, transliteração, Strong, morfologia, definição e todas as ocorrências.</p>
                 ))}
@@ -305,6 +309,8 @@ export function StudyView({ bookId, chapter, vStart, vEnd }: { bookId: string; c
               {tab === "comentarios" && <CommentaryPanel bookId={bookId} chapter={chapter} vStart={focusStart} vEnd={focusEnd} />}
               {tab === "confissoes" && <ConfessionPanel bookId={bookId} chapter={chapter} vStart={focusStart} vEnd={focusEnd} />}
               {tab === "referencias" && <XrefPanel bookId={bookId} chapter={chapter} vStart={focusStart} vEnd={focusEnd} />}
+              {tab === "mapa" && <MapPanel bookId={bookId} chapter={chapter} vStart={focusStart} vEnd={focusEnd} />}
+              {tab === "tempo" && <TimelinePanel bookId={bookId} chapter={chapter} />}
               {tab === "lxx" && <LxxPanel bookId={bookId} chapter={chapter} vStart={focusStart} vEnd={focusEnd} />}
               {tab === "variantes" && <VariantsPanel words={words} vStart={focusStart} vEnd={focusEnd} onWord={(w, v) => openWord(w, v)} />}
               {tab === "notas" && <NotesPanel passage={{ book, chapter, vStart, vEnd }} />}
@@ -360,7 +366,9 @@ function VerseNum({ v, onClick, differs }: { v: number; onClick: (e: React.Mouse
 
 function VerseText({ text, lang, label }: { text?: string; lang: "pt" | "en"; label?: string }) {
   if (text === undefined) return <span className="text-muted">…</span>;
-  const clean = text.replace(/^¶\s*/, "").replace(/¶/g, "");
+  let clean = text.replace(/^¶\s*/, "").replace(/¶/g, "");
+  // Bíblia Livre: palavras implícitas entre colchetes -> itálico (como a KJV)
+  if (lang === "pt") clean = clean.replace(/\[\s*([^\]]*?)\s*\]/g, "‹$1›").replace(/\s+([,.;:!?)])/g, "$1").replace(/\(\s+/g, "(");
   const parts = clean.split(/(‹[^›]*›)/g);
   return (
     <p className="font-reading" lang={lang}>
