@@ -71,6 +71,9 @@ export function normStrong(s: string) {
 export async function getLex(strong: string): Promise<{ key: string; entry: LexEntry } | null> {
   const r = await getLexRaw(strong);
   if (!r) return r;
+  // só busca a tradução se o balde já foi traduzido (evita 404 enquanto o script não rodou)
+  const avail = await fetchJson<string[]>(`/data/lex-pt.json`).catch(() => [] as string[]);
+  if (!avail.includes(bucket(r.key))) return r;
   const pt = await fetchJson<Record<string, LexPt>>(`/data/lex-pt/${bucket(r.key)}.json`).catch(() => ({}) as Record<string, LexPt>);
   return pt[r.key] ? { key: r.key, entry: { ...r.entry, pt: pt[r.key] } } : r;
 }

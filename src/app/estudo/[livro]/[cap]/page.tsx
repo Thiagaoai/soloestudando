@@ -8,6 +8,9 @@ import { StudyView } from "@/components/study/StudyView";
 // O versículo em foco (?v=16) é lido no navegador.
 type Props = { params: Promise<{ livro: string; cap: string }> };
 
+// todas as páginas são geradas no build (leem public/data do disco); nada é renderizado sob demanda
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return BOOKS.flatMap((b) => Array.from({ length: b.chapters }, (_, i) => ({ livro: b.slug, cap: String(i + 1) })));
 }

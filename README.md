@@ -76,12 +76,23 @@ Traduz glosas, Strong (definição e etimologia), Dodson, Abbott-Smith e BDB com
 Comentários e obras da biblioteca têm o botão **Traduzir para português** por trecho, servido por `/api/traduzir`
 (cache na memória do servidor e no navegador). Sem a chave, o botão avisa que a tradução está desativada.
 
-## Deploy na Vercel
+## Publicação (Cloudflare Workers)
 
-1. Suba o repositório para o GitHub.
-2. Na Vercel, “Add New Project” → importe o repositório (framework: Next.js, sem configuração extra).
-3. (Opcional) Defina as variáveis de ambiente acima.
-4. Deploy. O build (`next build`) pré-renderiza livros e confissões; o estudo de passagens lê os JSON estáticos de `public/data` pela CDN.
+Produção: **https://biblia-reformada.dockplusai.workers.dev** (Worker `biblia-reformada`, adaptador OpenNext).
+
+```bash
+npm run cf:deploy        # opennextjs-cloudflare build && deploy (wrangler precisa estar logado)
+npm run cf:preview       # prévia local no runtime do Workers
+npx wrangler secret put ANTHROPIC_API_KEY   # ativa o assistente e a tradução (opcional)
+```
+
+- Todas as páginas com dados são estáticas (geradas no build); o cache incremental do Next fica nos static assets
+  (`open-next.config.ts`), sem R2/KV.
+- `public/data` vai como static assets (limites: 20 mil arquivos, 25 MiB por arquivo). `public/.assetsignore` deixa de
+  fora `data/comm` (os comentários vêm da API HelloAO quando não estão locais).
+- A busca roda no navegador (`src/lib/search.ts`) a partir de arquivos combinados (`text/*/_all.json`, `lib/*/_all.json`),
+  sem custo de CPU no Worker. `/api/assistente` e `/api/traduzir` rodam no Worker.
+- Variáveis públicas do Supabase (`NEXT_PUBLIC_*`) entram no build: defina-as no ambiente antes de `npm run cf:deploy`.
 
 ## Estrutura
 

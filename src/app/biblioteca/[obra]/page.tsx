@@ -6,6 +6,9 @@ import type { LibWork } from "@/lib/data";
 
 const DATA = path.join(process.cwd(), "public/data/lib");
 const works = (): LibWork[] => JSON.parse(fs.readFileSync(path.join(DATA, "works.json"), "utf8"));
+// todas as páginas são geradas no build (leem public/data do disco); nada é renderizado sob demanda
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return works().map((w) => ({ obra: w.id }));
 }

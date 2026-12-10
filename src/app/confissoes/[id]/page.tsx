@@ -4,6 +4,9 @@ import type { Metadata } from "next";
 import { readConfDoc, readConfDocs } from "@/lib/server-data";
 import { osisToLabel, passageHref } from "@/lib/books";
 
+// todas as páginas são geradas no build (leem public/data do disco); nada é renderizado sob demanda
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return readConfDocs().map((d) => ({ id: d.id }));
 }

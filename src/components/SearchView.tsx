@@ -3,8 +3,8 @@ import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useState } from "react";
 import { parseReference, passageHref } from "@/lib/books";
+import { search, type Hit } from "@/lib/search";
 
-type Hit = { kind: string; ref: string; title: string; snippet: string; href: string };
 const SCOPES = [
   { id: "biblia", label: "Bíblia" },
   { id: "confissoes", label: "Confissões" },
@@ -20,15 +20,21 @@ export function SearchView() {
   const t = sp.get("t") || "";
   const [res, setRes] = useState<{ hits: Hit[]; total: number } | null>(null);
   const [loading, setLoading] = useState(false);
+  const [prog, setProg] = useState<[number, number] | null>(null);
   const query = sp.get("q") || "";
 
   useEffect(() => {
     if (query.length < 3) return;
+    let alive = true;
     setLoading(true);
-    fetch(`/api/busca?${new URLSearchParams({ q: query, scope, ver, t })}`)
-      .then((r) => r.json())
-      .then(setRes)
-      .finally(() => setLoading(false));
+    setProg(null);
+    search(query, scope, ver, t, (d, n) => alive && setProg([d, n]))
+      .then((r) => alive && setRes(r))
+      .catch(() => alive && setRes({ hits: [], total: 0 }))
+      .finally(() => alive && setLoading(false));
+    return () => {
+      alive = false;
+    };
   }, [query, scope, ver, t]);
 
   const go = (patch: Record<string, string>) => {
@@ -80,7 +86,7 @@ export function SearchView() {
       {strong && <p className="text-sm">Número Strong detectado: <Link className="text-accent underline" href={`/lexico/${strong}`}>abrir o verbete {strong} com todas as ocorrências</Link></p>}
       {ref?.ok && <p className="text-sm">Referência detectada: <Link className="text-accent underline" href={passageHref(ref.passage)}>abrir {query}</Link></p>}
       {scope !== "biblia" && <p className="text-xs text-muted">Confissões e obras da biblioteca estão em inglês: busque termos em inglês (justification, covenant, elect…).</p>}
-      {loading && <p className="text-muted">Buscando…</p>}
+      {loading && <p className="text-muted">Buscando…{prog ? ` (${prog[0]} de ${prog[1]})` : ""}</p>}
       {res && !loading && query.length >= 3 && (
         <>
           <p className="text-sm text-muted">{res.total.toLocaleString("pt-BR")} resultado(s){res.total > res.hits.length ? ` — mostrando ${res.hits.length}` : ""}</p>

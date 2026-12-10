@@ -8,6 +8,9 @@ import fs from "node:fs";
 import path from "node:path";
 import type { LibWork } from "@/lib/data";
 
+// todas as páginas são geradas no build (leem public/data do disco); nada é renderizado sob demanda
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return TOPICS.map((t) => ({ id: t.id }));
 }

@@ -163,6 +163,7 @@ for (const [b, m] of Object.entries(byBucket)) {
   const prev = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : {};
   fs.writeFileSync(f, JSON.stringify({ ...prev, ...m }));
 }
+fs.writeFileSync(path.resolve("public/data/lex-pt.json"), JSON.stringify(fs.readdirSync(OUT).filter((f) => /^[GH]\d+\.json$/.test(f)).map((f) => f.slice(0, -5)).sort()));
 fs.writeFileSync(path.join(OUT, "_meta.json"), JSON.stringify({ model: state.model, batch: state.batchId, date: new Date().toISOString(), note: "tradução automática" }));
 console.log(`${ok} verbetes traduzidos; ${failed.length} pedidos com falha${failed.length ? ":\n  " + failed.join("\n  ") : ""}`);
 fs.rmSync(STATE, { force: true });
