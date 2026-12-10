@@ -13,3 +13,12 @@ export function readConfDoc(id: string): ConfDoc | null {
   if (!/^[a-z0-9]+$/.test(id) || !fs.existsSync(f)) return null;
   return JSON.parse(fs.readFileSync(f, "utf8"));
 }
+
+export function readChapterText(ver: string, book: string, ch: number): string[] {
+  const f = path.join(DATA, `text/${ver}/${book}/${ch}.json`);
+  try {
+    return JSON.parse(fs.readFileSync(f, "utf8"));
+  } catch {
+    return [];
+  }
+}

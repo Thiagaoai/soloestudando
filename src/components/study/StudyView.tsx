@@ -1,21 +1,40 @@
 "use client";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useRouter, useSearchParams } from "next/navigation";
+import dynamic from "next/dynamic";
+import { Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { BOOK_BY_ID, formatPassage, nextChapter, passageHref, prevChapter } from "@/lib/books";
-import { getLxx, getOrig, getText, type LxxBook, type OrigChapter, type VersionKey } from "@/lib/data";
+import { getChapterText, getLxx, getOrig, type LxxBook, type OrigChapter, type VersionKey } from "@/lib/data";
 import { toWords, stripCantillation, type Word } from "@/lib/words";
 import { usePrefs } from "@/lib/prefs";
 import { HL_COLORS, useHighlights } from "@/lib/highlights";
-import { VersePanel, type PanelTab } from "./VersePanel";
+import type { PanelTab } from "./VersePanel";
+
+const VersePanel = dynamic(() => import("./VersePanel").then((m) => m.VersePanel), {
+  ssr: false,
+  loading: () => <p className="p-4 text-sm text-muted">Carregando o estudo…</p>,
+});
 
 const READ_LABEL: Record<"blivre" | "bpm" | "kjv", string> = { blivre: "Bíblia Livre", bpm: "Bíblia Portuguesa Mundial", kjv: "King James (inglês)" };
 
-export function StudyView({ bookId, chapter, vStart, vEnd }: { bookId: string; chapter: number; vStart?: number; vEnd?: number }) {
+/** lê ?v=16 ou ?v=16-18 */
+function parseV(v: string | null, max: number): [number | undefined, number | undefined] {
+  const m = v?.match(/^(\d+)(?:-(\d+))?$/);
+  if (!m) return [undefined, undefined];
+  const s = +m[1];
+  if (s < 1 || s > max) return [undefined, undefined];
+  const e = Math.min(Math.max(m[2] ? +m[2] : s, s), max);
+  return [s, e];
+}
+
+export function StudyView({ bookId, chapter, initialText }: { bookId: string; chapter: number; initialText?: string[] }) {
   const book = BOOK_BY_ID[bookId];
+  // o HTML estático não tem o ?v=; ele é lido depois da hidratação (o texto não é re-renderizado)
+  const [vParam, setVParam] = useState<string | null>(null);
+  const [vStart, vEnd] = parseV(vParam, book.verses[chapter - 1]);
   const router = useRouter();
   const [prefs, setPrefs] = usePrefs();
-  const [texts, setTexts] = useState<Partial<Record<VersionKey, string[]>>>({});
+  const [texts, setTexts] = useState<Partial<Record<VersionKey, string[]>>>(initialText ? { blivre: initialText } : {});
   const [orig, setOrig] = useState<OrigChapter | null>(null);
   const [lxx, setLxx] = useState<LxxBook | null>(null);
   const [selWord, setSelWord] = useState<{ word: Word; verse: number } | null>(null);
@@ -40,22 +59,28 @@ export function StudyView({ bookId, chapter, vStart, vEnd }: { bookId: string; c
     return [...n];
   }, [reading, prefs.readVersion, prefs.showBpm, prefs.showKjv]);
 
+  const first = useRef(true);
   useEffect(() => {
-    setTexts({});
+    if (first.current) {
+      first.current = false;
+      return;
+    }
+    setTexts(initialText ? { blivre: initialText } : {});
     setSelWord(null);
-  }, [bookId, chapter]);
+  }, [bookId, chapter, initialText]);
 
   useEffect(() => {
     let alive = true;
     for (const v of needed) {
-      getText(v, bookId)
-        .then((d) => alive && setTexts((t) => (t[v] ? t : { ...t, [v]: d[chapter - 1] || [] })))
+      if (v === "blivre" && initialText) continue;
+      getChapterText(v, bookId, chapter)
+        .then((d) => alive && setTexts((t) => (t[v] ? t : { ...t, [v]: d || [] })))
         .catch(() => {});
     }
     return () => {
       alive = false;
     };
-  }, [needed, bookId, chapter]);
+  }, [needed, bookId, chapter, initialText]);
 
   // o original só é baixado quando o painel abre ou no modo de estudo
   const wantOrig = open || !reading;
@@ -173,6 +198,9 @@ export function StudyView({ bookId, chapter, vStart, vEnd }: { bookId: string; c
 
   return (
     <div className={`mx-auto px-3 py-4 sm:px-4 ${reading && !open ? "max-w-3xl" : "max-w-7xl"}`}>
+      <Suspense fallback={null}>
+        <VSync onChange={setVParam} />
+      </Suspense>
       {/* cabeçalho da passagem */}
       <div className="mb-3 flex flex-wrap items-center gap-2">
         {prev ? (
@@ -401,6 +429,13 @@ export function StudyView({ bookId, chapter, vStart, vEnd }: { bookId: string; c
       </div>
     </div>
   );
+}
+
+function VSync({ onChange }: { onChange: (v: string | null) => void }) {
+  const sp = useSearchParams();
+  const v = sp.get("v");
+  useEffect(() => onChange(v), [v, onChange]);
+  return null;
 }
 
 function cleanPt(text?: string) {

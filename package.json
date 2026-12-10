@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "data": "node scripts/build-extra-confessions.mjs && node scripts/build-data.mjs && node scripts/build-lxx.mjs && node scripts/build-meta.mjs && node scripts/build-library.mjs",
+    "data": "node scripts/build-extra-confessions.mjs && node scripts/build-data.mjs && node scripts/build-lxx.mjs && node scripts/build-meta.mjs && node scripts/build-library.mjs && node scripts/split-text.mjs",
     "data:fetch": "bash scripts/fetch-sources.sh",
     "data:commentaries": "node scripts/fetch-commentaries.mjs && node scripts/build-commentaries.mjs"
   },

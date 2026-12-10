@@ -5,8 +5,8 @@ import { Header } from "@/components/Header";
 
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
 const serif = Source_Serif_4({ variable: "--font-serif", subsets: ["latin"] });
-const greek = Noto_Serif({ variable: "--font-greek", subsets: ["greek", "greek-ext", "latin"], weight: ["400", "600"] });
-const hebrew = Noto_Serif_Hebrew({ variable: "--font-hebrew", subsets: ["hebrew"], weight: ["400", "600"] });
+const greek = Noto_Serif({ variable: "--font-greek", subsets: ["greek", "greek-ext", "latin"], weight: ["400", "600"], preload: false });
+const hebrew = Noto_Serif_Hebrew({ variable: "--font-hebrew", subsets: ["hebrew"], weight: ["400", "600"], preload: false });
 
 export const metadata: Metadata = {
   title: { default: "Bíblia Reformada — estudo nas línguas originais", template: "%s · Bíblia Reformada" },

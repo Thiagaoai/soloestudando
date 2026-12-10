@@ -25,6 +25,8 @@ export const VERSIONS: { key: VersionKey; name: string; short: string; lang: str
 ];
 
 export const getText = (ver: VersionKey, book: string) => fetchJson<string[][]>(`/data/text/${ver}/${book}.json`);
+/** só um capítulo (arquivo pequeno) */
+export const getChapterText = (ver: VersionKey, book: string, ch: number) => fetchJson<string[]>(`/data/text/${ver}/${book}/${ch}.json`);
 
 // palavra hebraica: [heb, translit, gloss, dstrongs, morph, type?, variant?]
 // palavra grega:   [greek, translit, gloss, dstrong, morph, lemma, espanhol, type, editions?, variant?, notes?]
