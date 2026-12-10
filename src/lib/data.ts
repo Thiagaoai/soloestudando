@@ -1,0 +1,117 @@
+"use client";
+// Acesso aos dados estáticos em /public/data (gerados por scripts/build-data.mjs).
+import { BOOK_BY_ID } from "./books";
+
+const cache = new Map<string, Promise<unknown>>();
+
+export function fetchJson<T>(url: string): Promise<T> {
+  let p = cache.get(url);
+  if (!p) {
+    p = fetch(url).then((r) => {
+      if (!r.ok) throw new Error(`${r.status} ${url}`);
+      return r.json();
+    });
+    p.catch(() => cache.delete(url));
+    cache.set(url, p);
+  }
+  return p as Promise<T>;
+}
+
+export type VersionKey = "blivre" | "bpm" | "kjv";
+export const VERSIONS: { key: VersionKey; name: string; short: string; lang: string }[] = [
+  { key: "blivre", name: "Bíblia Livre (Almeida 1819 revista, TR)", short: "BLIVRE", lang: "pt" },
+  { key: "bpm", name: "Bíblia Portuguesa Mundial", short: "BPM", lang: "pt" },
+  { key: "kjv", name: "King James Version (1769)", short: "KJV", lang: "en" },
+];
+
+export const getText = (ver: VersionKey, book: string) => fetchJson<string[][]>(`/data/text/${ver}/${book}.json`);
+
+// palavra hebraica: [heb, translit, gloss, dstrongs, morph, type?, variant?]
+// palavra grega:   [greek, translit, gloss, dstrong, morph, lemma, espanhol, type, editions?, variant?, notes?]
+export type OrigChapter = { lang: "he" | "gr"; v: Record<string, string[][]> };
+export const getOrig = (book: string, ch: number) => fetchJson<OrigChapter>(`/data/orig/${book}/${ch}.json`);
+
+export type LexEntry = {
+  l: string; // lema
+  t: string; // transliteração
+  m: string; // classe resumida (H:V, G:N-M ...)
+  g: string; // glosa (inglês, Tyndale/STEPBible)
+  d?: string; // definição (Abbott-Smith para grego)
+  r?: string; // relação (ex.: "a Name of H3068G")
+  s?: { lemma: string; xlit: string; pron: string; def: string; kjv: string; der: string }; // Strong (domínio público)
+  n: number; // nº de ocorrências
+};
+
+function bucket(strong: string) {
+  const L = strong[0];
+  const num = parseInt(strong.slice(1, 5), 10);
+  return `${L}${String(Math.floor(num / 100)).padStart(2, "0")}`;
+}
+
+/** normaliza "H1254A" / "G25" / "G0025" -> chave dStrong de 4 dígitos */
+export function normStrong(s: string) {
+  const m = s.match(/^([HGA])(\d{1,4})([A-Za-z]?)/);
+  if (!m) return s;
+  const L = m[1] === "A" ? "H" : m[1];
+  return `${L}${m[2].padStart(4, "0")}${m[3].toUpperCase()}`;
+}
+
+export async function getLex(strong: string): Promise<{ key: string; entry: LexEntry } | null> {
+  const key = normStrong(strong);
+  const data = await fetchJson<Record<string, LexEntry>>(`/data/lex/${bucket(key)}.json`).catch(() => ({} as Record<string, LexEntry>));
+  if (data[key]) return { key, entry: data[key] };
+  // tenta sem a letra de desambiguação / com variantes
+  const base = key.slice(0, 5);
+  for (const k of [base, base + "A", base + "G", base + "H"]) if (data[k]) return { key: k, entry: data[k] };
+  const any = Object.keys(data).find((k) => k.startsWith(base));
+  return any ? { key: any, entry: data[any] } : null;
+}
+
+export async function getOcc(strong: string): Promise<string[]> {
+  const key = normStrong(strong);
+  const data = await fetchJson<Record<string, string[]>>(`/data/occ/${bucket(key)}.json`).catch(() => ({} as Record<string, string[]>));
+  return data[key] || [];
+}
+
+/** todos os dStrongs que compartilham o mesmo número Strong (ex.: H1254A e H1254B) */
+export async function getLexFamily(strong: string): Promise<[string, LexEntry][]> {
+  const key = normStrong(strong);
+  const data = await fetchJson<Record<string, LexEntry>>(`/data/lex/${bucket(key)}.json`).catch(() => ({} as Record<string, LexEntry>));
+  return Object.entries(data).filter(([k]) => k.slice(0, 5) === key.slice(0, 5));
+}
+
+export const getXrefs = (book: string) => fetchJson<Record<string, [string, number][]>>(`/data/xref/${book}.json`).catch(() => ({}));
+
+export type ConfDocMeta = { id: string; title: string; abbr: string; year: number; tradition: string; en: string; n: number; format: string };
+export type ConfSection = {
+  k: string; label: string; title?: string; q?: string; a?: string; text?: string; proofsText?: string;
+  proofs?: { id: number; refs: string[] }[];
+};
+export type ConfDoc = ConfDocMeta & { authors?: string[]; source?: string; attribution?: string; sections: ConfSection[] };
+
+export const getConfDocs = () => fetchJson<ConfDocMeta[]>(`/data/conf/docs.json`);
+export const getConfDoc = (id: string) => fetchJson<ConfDoc>(`/data/conf/doc/${id}.json`);
+export const getConfIdx = (book: string) => fetchJson<Record<string, [string, string][]>>(`/data/conf/idx/${book}.json`).catch(() => ({}));
+
+// ---------------------------------------------------------------- comentários
+export type CommentaryChapter = {
+  number: number;
+  introduction?: string;
+  content: { type: string; number: number; content: (string | { text?: string })[] }[];
+};
+
+/** Busca o comentário local (npm run data:commentaries) e, se ausente, na Free Use Bible API (domínio público). */
+export async function getCommentary(id: string, bookId: string, ch: number): Promise<CommentaryChapter | null> {
+  const usfm = BOOK_BY_ID[bookId]?.usfm;
+  if (!usfm) return null;
+  try {
+    return await fetchJson<CommentaryChapter>(`/data/comm/${id}/${bookId}/${ch}.json`);
+  } catch {
+    try {
+      const d = await fetchJson<{ chapter: CommentaryChapter }>(`https://bible.helloao.org/api/c/${id}/${usfm}/${ch}.json`);
+      return d.chapter;
+    } catch {
+      return null;
+    }
+  }
+}
