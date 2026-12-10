@@ -1,26 +1,106 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg: #fbf8f1;
+  --panel: #ffffff;
+  --ink: #23201b;
+  --muted: #6b6358;
+  --line: #e6dfd1;
+  --accent: #7a2e1f; /* vinho reformado */
+  --accent-soft: #f3e6df;
+  --gold: #a67c2d;
+  --hl: #fff2c7;
+}
+.dark {
+  --bg: #15130f;
+  --panel: #1d1a15;
+  --ink: #ece6da;
+  --muted: #a39a8b;
+  --line: #352f26;
+  --accent: #e0a080;
+  --accent-soft: #3a2a22;
+  --gold: #d6b26a;
+  --hl: #4a3d1c;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-gold: var(--gold);
+  --color-hl: var(--hl);
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-serif: var(--font-serif), Georgia, serif;
+  --font-greek: var(--font-greek), "SBL Greek", "Gentium Plus", serif;
+  --font-hebrew: var(--font-hebrew), "SBL Hebrew", "Ezra SIL", serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  -webkit-text-size-adjust: 100%;
 }
-
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+.font-reading {
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: 1.075rem;
+  line-height: 1.75;
+}
+.greek {
+  font-family: var(--font-greek), "SBL Greek", "Gentium Plus", serif;
+  font-size: 1.15rem;
+  line-height: 1.7;
+}
+.hebrew {
+  font-family: var(--font-hebrew), "SBL Hebrew", "Ezra SIL", serif;
+  font-size: 1.45rem;
+  line-height: 2;
+  direction: rtl;
+  unicode-bidi: isolate;
+}
+.prose-comm p {
+  margin: 0 0 0.8em;
+}
+.prose-comm b {
+  font-weight: 600;
+}
+.lex-def a,
+.prose-comm a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.lex-def br + br {
+  display: none;
+}
+.scrollbar-thin {
+  scrollbar-width: thin;
+}
+.verse-hl {
+  background: var(--hl);
+}
+@media print {
+  header,
+  nav,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: white;
+    color: black;
+  }
+  .print-full {
+    max-height: none !important;
+    overflow: visible !important;
+    position: static !important;
+  }
 }

@@ -1,0 +1,60 @@
+"use client";
+import { useCallback, useSyncExternalStore } from "react";
+
+export type Prefs = {
+  mode: "paralelo" | "interlinear";
+  showBlivre: boolean;
+  showBpm: boolean;
+  showKjv: boolean;
+  showOrig: boolean;
+  edition: "na" | "tr";
+  cantillation: boolean;
+};
+
+const DEFAULTS: Prefs = {
+  mode: "paralelo",
+  showBlivre: true,
+  showBpm: false,
+  showKjv: true,
+  showOrig: true,
+  edition: "na",
+  cantillation: true,
+};
+
+const KEY = "br-prefs";
+let current: Prefs = DEFAULTS;
+let loaded = false;
+const listeners = new Set<() => void>();
+
+function load() {
+  if (loaded || typeof window === "undefined") return;
+  loaded = true;
+  try {
+    const s = localStorage.getItem(KEY);
+    if (s) current = { ...DEFAULTS, ...JSON.parse(s) };
+  } catch {}
+}
+
+function subscribe(cb: () => void) {
+  listeners.add(cb);
+  return () => listeners.delete(cb);
+}
+
+export function usePrefs(): [Prefs, (p: Partial<Prefs>) => void] {
+  const prefs = useSyncExternalStore(
+    subscribe,
+    () => {
+      load();
+      return current;
+    },
+    () => DEFAULTS,
+  );
+  const set = useCallback((p: Partial<Prefs>) => {
+    current = { ...current, ...p };
+    try {
+      localStorage.setItem(KEY, JSON.stringify(current));
+    } catch {}
+    listeners.forEach((l) => l());
+  }, []);
+  return [prefs, set];
+}

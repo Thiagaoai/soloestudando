@@ -1,0 +1,148 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = { title: "Fontes e licenças" };
+
+type Src = { name: string; what: string; license: string; url: string; note?: string };
+
+const GROUPS: { title: string; items: Src[] }[] = [
+  {
+    title: "Textos bíblicos",
+    items: [
+      {
+        name: "Bíblia Livre (BLIVRE)",
+        what: "Tradução portuguesa revisada a partir da Almeida de 1819 (Textus Receptus), por Diego Santos, Mario Sérgio e Marco Teles (2018). Versão principal do app.",
+        license: "Creative Commons Atribuição 3.0 Brasil (CC BY 3.0 BR)",
+        url: "https://ebible.org/porbr2018/",
+      },
+      {
+        name: "Bíblia Portuguesa Mundial (BPM)",
+        what: "Tradução portuguesa moderna (rascunho em revisão), distribuída pelo eBible.org.",
+        license: "Domínio público",
+        url: "https://ebible.org/porbrbsl/",
+      },
+      {
+        name: "King James Version (1769)",
+        what: "Texto padronizado de Oxford/Cambridge, via eBible.org/CrossWire.",
+        license: "Domínio público (fora do Reino Unido, onde há patente real de impressão)",
+        url: "https://ebible.org/eng-kjv2006/",
+      },
+      {
+        name: "TAHOT — Translators Amalgamated Hebrew OT",
+        what: "Texto hebraico do Códice de Leningrado (WLC 4.20 via OpenScriptures, corrigido pela Tyndale House), com Strong desambiguado, morfologia (ETCBC/OpenScriptures), glosas e variantes Qere/Ketiv.",
+        license: "CC BY 4.0 — Tyndale House, Cambridge / STEPBible.org",
+        url: "https://github.com/STEPBible/STEPBible-Data",
+      },
+      {
+        name: "TAGNT — Translators Amalgamated Greek NT",
+        what: "Todas as palavras das edições NA27/28, SBL, Tyndale, Westcott-Hort, Tregelles, Textus Receptus (Scrivener 1894) e Bizantino, com morfologia, Strong e variantes que afetam a tradução. Base do interlinear grego e da comparação TR × texto crítico.",
+        license: "CC BY 4.0 — Tyndale House, Cambridge / STEPBible.org (glosas em inglês adaptadas da Berean Study Bible, com permissão; espanhol do Marvel Bible/OpenGNT)",
+        url: "https://github.com/STEPBible/STEPBible-Data",
+      },
+    ],
+  },
+  {
+    title: "Léxicos e morfologia",
+    items: [
+      {
+        name: "TBESG / TBESH — Translators Brief lexicon of Extended Strongs",
+        what: "Glosas e números Strong estendidos/desambiguados; para o grego inclui o léxico de G. Abbott-Smith (1922, domínio público).",
+        license: "CC BY 4.0 — STEPBible.org. (As definições hebraicas do Abridged BDB da Online Bible não são usadas, por exigirem permissão.)",
+        url: "https://github.com/STEPBible/STEPBible-Data",
+      },
+      {
+        name: "Dicionários de Strong (grego 1890, hebraico 1894)",
+        what: "Definições, etimologia e traduções da KJV, versão digital da OpenScriptures.",
+        license: "Texto em domínio público; edição digital CC BY-SA (Open Scriptures)",
+        url: "https://github.com/openscriptures/strongs",
+      },
+      {
+        name: "Análise morfológica em português",
+        what: "Explicação dos códigos de Robinson (grego) e OpenScriptures (hebraico/aramaico) escrita para este app.",
+        license: "Código do próprio projeto",
+        url: "https://github.com/openscriptures/morphhb",
+      },
+    ],
+  },
+  {
+    title: "Comentários (texto integral em inglês)",
+    items: [
+      {
+        name: "João Calvino — Comentários",
+        what: "Tradução inglesa da Calvin Translation Society (1844–1856).",
+        license: "Domínio público",
+        url: "https://bible.helloao.org/docs/",
+        note: "Servido pela Free Use Bible API (bible.helloao.org); pode ser baixado localmente com npm run data:commentaries.",
+      },
+      { name: "Matthew Henry — Commentary on the Whole Bible (1708–1710)", what: "Comentário completo.", license: "Domínio público", url: "https://bible.helloao.org/docs/" },
+      { name: "John Gill — Exposition of the Entire Bible (1746–1766)", what: "Comentário versículo por versículo.", license: "Domínio público", url: "https://bible.helloao.org/docs/" },
+      { name: "Keil & Delitzsch — Commentary on the Old Testament (1861–1875)", what: "Comentário técnico do AT.", license: "Domínio público", url: "https://bible.helloao.org/docs/" },
+      { name: "Notas da Bíblia de Genebra (1560/1599)", what: "Notas marginais reformadas.", license: "Domínio público (módulo CrossWire)", url: "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=Geneva" },
+      { name: "Jamieson, Fausset & Brown (1871)", what: "Comentário crítico-explicativo.", license: "Domínio público", url: "https://bible.helloao.org/docs/" },
+    ],
+  },
+  {
+    title: "Confissões, catecismos e credos",
+    items: [
+      {
+        name: "Creeds.json",
+        what: "Confissão de Westminster, Catecismo Maior, Heidelberg, Confissão Belga, Cânones de Dort, Confissão Batista de 1689, Segunda Helvética, Escocesa, Galicana, catecismos batistas e credos antigos, com textos-prova em formato OSIS.",
+        license: "Textos em domínio público; dados sob Unlicense. Excluídos do app os documentos marcados com copyright no repositório (Savoy na edição moderna, Consenso Helvético na tradução de 1990).",
+        url: "https://github.com/NonlinearFruit/Creeds.json",
+      },
+      {
+        name: "Breve Catecismo de Westminster com textos-prova (1648)",
+        what: "Perguntas, respostas e textos-prova originais.",
+        license: "Domínio público (transcrição de thewestminsterstandard.org)",
+        url: "https://thewestminsterstandard.org/westminster-shorter-catechism/",
+      },
+    ],
+  },
+  {
+    title: "Referências cruzadas e conteúdo curado",
+    items: [
+      {
+        name: "OpenBible.info — Cross References",
+        what: "≈ 340 mil referências cruzadas baseadas no Treasury of Scripture Knowledge, ordenadas por votos de leitores.",
+        license: "CC BY — OpenBible.info",
+        url: "https://www.openbible.info/labs/cross-references/",
+      },
+      {
+        name: "Contexto histórico dos 66 livros e episódios",
+        what: "Texto original escrito para este app, em perspectiva histórico-gramatical e reformada, com as obras de referência citadas em cada livro (Young, Kitchen, Carson & Moo, Guthrie, Bruce, Josefo, Eusébio, Irineu, ANET etc.).",
+        license: "Conteúdo do projeto",
+        url: "/livros",
+      },
+    ],
+  },
+];
+
+export default function Fontes() {
+  return (
+    <main className="mx-auto max-w-4xl px-4 py-8">
+      <h1 className="font-serif text-3xl font-semibold">Fontes e licenças</h1>
+      <p className="mt-1 text-muted">
+        Todo o conteúdo usa textos de domínio público ou com licenças abertas. Nenhuma API paga é necessária. Agradecemos a Tyndale House,
+        STEPBible, OpenScriptures, eBible.org, OpenBible.info, a Free Use Bible API (HelloAO) e o projeto Creeds.json.
+      </p>
+      {GROUPS.map((g) => (
+        <section key={g.title} className="mt-8">
+          <h2 className="mb-3 font-serif text-xl font-semibold">{g.title}</h2>
+          <ul className="space-y-3">
+            {g.items.map((s) => (
+              <li key={s.name} className="rounded-lg border border-line bg-panel p-3">
+                <div className="font-semibold">
+                  <a href={s.url} className="hover:text-accent" target={s.url.startsWith("http") ? "_blank" : undefined} rel="noreferrer">
+                    {s.name}
+                  </a>
+                </div>
+                <p className="text-sm">{s.what}</p>
+                <p className="mt-1 text-xs text-accent">Licença: {s.license}</p>
+                {s.note && <p className="text-xs text-muted">{s.note}</p>}
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </main>
+  );
+}

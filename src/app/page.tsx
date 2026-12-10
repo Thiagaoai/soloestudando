@@ -1,69 +1,68 @@
-import Image from "next/image";
+import Link from "next/link";
+import { PassageSearch } from "@/components/PassageSearch";
+
+const EXAMPLES = [
+  { label: "João 3:16", href: "/estudo/joao/3?v=16" },
+  { label: "Romanos 8:28-30", href: "/estudo/romanos/8?v=28-30" },
+  { label: "Gênesis 22", href: "/estudo/genesis/22" },
+  { label: "Efésios 2:8-10", href: "/estudo/efesios/2?v=8-10" },
+  { label: "Isaías 53", href: "/estudo/isaias/53" },
+  { label: "Salmo 23", href: "/estudo/salmos/23" },
+  { label: "Hebreus 7:25", href: "/estudo/hebreus/7?v=25" },
+  { label: "Habacuque 2:4", href: "/estudo/habacuque/2?v=4" },
+];
+
+const FEATURES = [
+  { t: "Texto original", d: "Hebraico (Códice de Leningrado) e grego (NA28 e Textus Receptus) palavra por palavra, com interlinear." },
+  { t: "Estudo de palavras", d: "Lema, transliteração, Strong, morfologia explicada em português, Abbott-Smith e Strong, e todas as ocorrências por livro." },
+  { t: "Contexto histórico", d: "Autor, data, destinatários, cenário político e cultural dos 66 livros e de episódios notáveis." },
+  { t: "Leitura reformada", d: "Calvino, Matthew Henry, John Gill, Keil-Delitzsch e as notas de Genebra; e as confissões que citam o texto." },
+  { t: "Confissões", d: "Westminster, Heidelberg, Belga, Dort, Batista de 1689 e mais 20 documentos, ligados a cada versículo citado." },
+  { t: "Notas e referências", d: "Suas notas por passagem (no navegador ou sincronizadas) e referências cruzadas do TSK/OpenBible." },
+];
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <main className="mx-auto max-w-4xl px-4 py-10 sm:py-16">
+      <div className="text-center">
+        <p className="font-serif text-sm uppercase tracking-[0.25em] text-gold">Tolle, lege</p>
+        <h1 className="mt-2 font-serif text-4xl font-semibold sm:text-5xl">Bíblia Reformada</h1>
+        <p className="mx-auto mt-3 max-w-2xl text-lg text-muted">
+          Estude qualquer passagem na raiz: o que o texto original diz, o que as palavras significam, o que aconteceu na história e como a
+          tradição reformada o lê.
+        </p>
+      </div>
+      <div className="mx-auto mt-8 max-w-2xl">
+        <PassageSearch autoFocus />
+        <div className="mt-3 flex flex-wrap justify-center gap-2">
+          {EXAMPLES.map((e) => (
+            <Link key={e.href} href={e.href} className="rounded-full border border-line bg-panel px-3 py-1 text-sm hover:border-accent hover:text-accent">
+              {e.label}
+            </Link>
+          ))}
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+      </div>
+      <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {FEATURES.map((f) => (
+          <div key={f.t} className="rounded-xl border border-line bg-panel p-4">
+            <h2 className="font-serif text-lg font-semibold text-accent">{f.t}</h2>
+            <p className="mt-1 text-sm text-muted">{f.d}</p>
+          </div>
+        ))}
+      </div>
+      <p className="mt-10 text-center text-sm text-muted">
+        <Link href="/livros" className="text-accent hover:underline">
+          Navegar pelos 66 livros
+        </Link>{" "}
+        ·{" "}
+        <Link href="/confissoes" className="text-accent hover:underline">
+          Confissões e catecismos
+        </Link>{" "}
+        ·{" "}
+        <Link href="/fontes" className="text-accent hover:underline">
+          Fontes e licenças
+        </Link>
+      </p>
+    </main>
   );
 }

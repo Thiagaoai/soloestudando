@@ -184,6 +184,8 @@ function hebSegment(seg: string, aramaic: boolean): { title: string; parts: Morp
       return { title: r[0] === "d" ? "preposição + artigo" : "preposição", parts };
     case "C":
       return { title: "conjunção", parts };
+    case "c":
+      return { title: "conjunção consecutiva (waw consecutivo)", parts };
     case "D":
       return { title: "advérbio", parts };
     default:
