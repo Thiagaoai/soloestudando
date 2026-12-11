@@ -17,12 +17,20 @@ export function fetchJson<T>(url: string): Promise<T> {
   return p as Promise<T>;
 }
 
-export type VersionKey = "blivre" | "bpm" | "kjv" | "bsb" | "rv";
+export type VersionKey = "blivre" | "bpm" | "onbv" | "blt" | "tft" | "kjv" | "bsb" | "rv";
 export const VERSIONS: { key: VersionKey; name: string; short: string; lang: string }[] = [
   { key: "blivre", name: "Bíblia Livre (2018, atualizada da Almeida de 1819; CC BY 3.0 BR)", short: "BLIVRE", lang: "pt" },
   { key: "bpm", name: "Bíblia Portuguesa Mundial", short: "BPM", lang: "pt" },
   { key: "kjv", name: "King James Version (1769)", short: "KJV", lang: "en" },
 ];
+
+/** glosas do original traduzidas para o português (só depois que o script gerou os arquivos) */
+let origPtReady: Promise<boolean> | null = null;
+export async function getOrigPt(book: string, ch: number): Promise<Record<string, string[]> | null> {
+  origPtReady ??= fetch("/data/orig-pt/_meta.json").then((r) => r.ok).catch(() => false);
+  if (!(await origPtReady)) return null;
+  return fetchJson<{ v: Record<string, string[]> }>(`/data/orig-pt/${book}/${ch}.json`).then((d) => d.v).catch(() => null);
+}
 
 export const getText = (ver: VersionKey, book: string) => fetchJson<string[][]>(`/data/text/${ver}/${book}.json`);
 /** só um capítulo (arquivo pequeno) */

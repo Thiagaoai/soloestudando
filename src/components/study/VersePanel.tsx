@@ -5,7 +5,7 @@ import type { Book } from "@/lib/books";
 import { formatPassage, passageHref } from "@/lib/books";
 import { parseGreekMorph, parseHebrewMorph } from "@/lib/morph";
 import { VerseActions } from "./VerseActions";
-import { stripCantillation, type Word } from "@/lib/words";
+import { shownGloss, stripCantillation, type Word } from "@/lib/words";
 import { WordPanel } from "./WordPanel";
 import { ContextPanel } from "./ContextPanel";
 import { CommentaryPanel } from "./CommentaryPanel";
@@ -42,6 +42,7 @@ type Props = {
   words: Record<number, Word[]>;
   visibleWords: (v: number) => Word[];
   ptText: (v: number) => string | undefined;
+  ptName?: string; // nome da tradução de ptText (para citar ao copiar)
   selWord: { word: Word; verse: number } | null;
   setSelWord: (w: { word: Word; verse: number } | null) => void;
   tab: PanelTab;
@@ -111,7 +112,7 @@ export function VersePanel(p: Props) {
         vEnd={vEnd}
         label={label}
         href={passageHref({ book, chapter, vStart, vEnd })}
-        text={() => `${label} — ${range(vStart, vEnd).map((v) => p.ptText(v) || "").join(" ").trim()} (Bíblia Livre)`}
+        text={() => `${label} — ${range(vStart, vEnd).map((v) => p.ptText(v) || "").join(" ").trim()} (${p.ptName || "Bíblia Livre"})`}
         onNote={() => setTab("notas")}
         onAsk={() => setTab("ia")}
       />
@@ -201,7 +202,12 @@ function VerseWords({ v, lang, pt, words, cantillation, multi, onWord, uiLang, t
       {words.length > 0 && (
         <>
           <div className="mb-1 flex items-center justify-between text-[11px] uppercase tracking-wide text-muted">
-            <span>{t("wordByWord")}</span>
+            <span>
+              {t("wordByWord")}{" "}
+              <span className="normal-case tracking-normal">
+                {uiLang === "pt" && words.some((w) => w.pt) ? "(glosas: tradução automática do inglês)" : uiLang === "pt" ? "(glosas em inglês)" : ""}
+              </span>
+            </span>
             <button onClick={() => setPlain(!plain)} className="normal-case hover:text-accent">
               {plain ? t("detailed") : t("compact")}
             </button>
@@ -221,7 +227,7 @@ function VerseWords({ v, lang, pt, words, cantillation, multi, onWord, uiLang, t
                   <span className="min-w-0 flex-1 text-sm leading-snug">
                     <span className="italic text-muted">{w.translit}</span>
                     <Pronounce text={w.text} translit={w.translit} lang={lang} />{" "}
-                    <span className="font-medium">“{w.gloss.replace(/[<>]/g, "")}”</span>
+                    <span className="font-medium">“{shownGloss(w, uiLang)}”</span>
                     {!plain && (
                       <span className="block text-xs text-muted">
                         {w.lemma && <span className={lang === "gr" ? "greek !text-[0.85rem] text-ink" : ""}>{w.lemma} · </span>}

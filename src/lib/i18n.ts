@@ -59,7 +59,7 @@ const pt: Dict = {
   tabOriginal: "Original", tabContext: "Contexto", tabComments: "Comentários", tabConfessions: "Confissões", tabXrefs: "Referências", tabLibrary: "Biblioteca",
   tabMap: "Mapa", tabTime: "Tempo", tabVariants: "TR × Crítico", tabLxx: "LXX", tabAssistant: "Assistente", tabNotes: "Notas",
   closePanel: "Fechar painel", highlight: "Destacar", removeHighlight: "Remover destaque", exportPdf: "Exportar o estudo em PDF", backTo: "voltar a",
-  wordByWord: "Palavra por palavra (glosas em inglês) · toque para aprofundar", compact: "compacto", detailed: "detalhado", noOriginal: "Texto original indisponível para este versículo.",
+  wordByWord: "Palavra por palavra · toque para aprofundar", compact: "compacto", detailed: "detalhado", noOriginal: "Texto original indisponível para este versículo.",
   first12: "Mostrando os 12 primeiros versículos da seleção.", listen: "Ouvir a pronúncia", openInLogos: "Abrir no Logos", openPassageLogos: "Abrir passagem no Logos",
   langHebrew: "Hebraico", langAramaic: "Aramaico", langHebAram: "Hebraico e aramaico", langGreekNA: "Grego · texto crítico (NA28)", langGreekTR: "Grego · Textus Receptus (1894)",
   leningrad: "Códice de Leningrado",
@@ -161,16 +161,31 @@ export function tMorph(s: string, lang: Lang) {
 }
 
 // ---------------------------------------------------------------- versões de leitura por idioma
-export type ReadVersion = "blivre" | "bpm" | "kjv" | "bsb" | "rv" | "esv";
+export type ReadVersion = "blivre" | "bpm" | "onbv" | "blt" | "tft" | "kjv" | "bsb" | "rv" | "esv" | ApiBibleVersion;
+/** traduções com direitos autorais lidas pela API.Bible (só aparecem se o servidor tiver API_BIBLE_KEY) */
+export type ApiBibleVersion = "ara" | "naa" | "arc" | "ntlh" | "tb" | "nvt";
+export const API_BIBLE: ApiBibleVersion[] = ["ara", "naa", "arc", "ntlh", "tb", "nvt"];
 export const READ_VERSIONS: { id: ReadVersion; label: string; lang: Lang }[] = [
   { id: "blivre", label: "Bíblia Livre", lang: "pt" },
   { id: "bpm", label: "Bíblia Portuguesa Mundial", lang: "pt" },
+  { id: "onbv", label: "Nova Bíblia Viva (Biblica Open, 2007)", lang: "pt" },
+  { id: "blt", label: "Bíblia Livre Para Todos (só NT)", lang: "pt" },
+  { id: "tft", label: "Tradução para Tradutores (só NT)", lang: "pt" },
+  { id: "ara", label: "Almeida Revista e Atualizada (ARA) · API.Bible", lang: "pt" },
+  { id: "naa", label: "Nova Almeida Atualizada (NAA) · API.Bible", lang: "pt" },
+  { id: "arc", label: "Almeida Revista e Corrigida (ARC) · API.Bible", lang: "pt" },
+  { id: "ntlh", label: "Nova Tradução na Linguagem de Hoje (NTLH) · API.Bible", lang: "pt" },
+  { id: "tb", label: "Tradução Brasileira (TB) · API.Bible", lang: "pt" },
+  { id: "nvt", label: "Nova Versão Transformadora (NVT) · API.Bible", lang: "pt" },
   { id: "esv", label: "English Standard Version (ESV)", lang: "en" },
   { id: "bsb", label: "Berean Standard Bible (BSB)", lang: "en" },
   { id: "kjv", label: "King James Version (KJV)", lang: "en" },
   { id: "rv", label: "Reina-Valera 1909", lang: "es" },
 ];
-export const DEFAULT_VERSION: Record<Lang, ReadVersion> = { pt: "blivre", en: "esv", es: "rv" };
+// a ESV só entra quando o servidor tiver ESV_API_KEY (pedido de chave recusado pela Crossway); o padrão em inglês é a BSB
+export const DEFAULT_VERSION: Record<Lang, ReadVersion> = { pt: "blivre", en: "bsb", es: "rv" };
+/** traduções que só têm o Novo Testamento */
+export const NT_ONLY: ReadVersion[] = ["blt", "tft"];
 
 // ---------------------------------------------------------------- nomes dos livros
 const ES_BOOKS = "Génesis|Éxodo|Levítico|Números|Deuteronomio|Josué|Jueces|Rut|1 Samuel|2 Samuel|1 Reyes|2 Reyes|1 Crónicas|2 Crónicas|Esdras|Nehemías|Ester|Job|Salmos|Proverbios|Eclesiastés|Cantares|Isaías|Jeremías|Lamentaciones|Ezequiel|Daniel|Oseas|Joel|Amós|Abdías|Jonás|Miqueas|Nahúm|Habacuc|Sofonías|Hageo|Zacarías|Malaquías|Mateo|Marcos|Lucas|Juan|Hechos|Romanos|1 Corintios|2 Corintios|Gálatas|Efesios|Filipenses|Colosenses|1 Tesalonicenses|2 Tesalonicenses|1 Timoteo|2 Timoteo|Tito|Filemón|Hebreos|Santiago|1 Pedro|2 Pedro|1 Juan|2 Juan|3 Juan|Judas|Apocalipsis".split("|");
@@ -187,6 +202,9 @@ export function passageLabel(b: { n: number; pt: string; en: string }, lang: Lan
 export const VERSION_CREDIT: Record<string, string> = {
   blivre: "Bíblia Livre © 2018 Diego Santos, Mario Sérgio e Marco Teles, CC BY 3.0 BR (atualizada a partir da Almeida de 1819) · eBible.org",
   bpm: "Bíblia Portuguesa Mundial · domínio público · eBible.org",
+  onbv: "Biblica® Open Nova Bíblia Viva™ © 2007, 2010 Biblica, Inc. Usado com permissão. Licença CC BY-SA 4.0 (texto sem alterações) · eBible.org",
+  blt: "Bíblia Livre Para Todos © 2022 Free Bible Ministry, Inc. · CC BY-SA 4.0 · eBible.org",
+  tft: "A Bíblia Sagrada, Tradução para Tradutores © 2018 Ellis W. Deibler, Jr. · CC BY-SA 4.0 · eBible.org (os colchetes marcam o que o tradutor explicita)",
   kjv: "King James Version (1769) · domínio público · eBible.org",
   bsb: "Berean Standard Bible · domínio público · eBible.org",
   rv: "Reina-Valera 1909 · domínio público · eBible.org",

@@ -10,6 +10,7 @@ export type Word = {
   segs: WordSeg[]; // prefixos/sufixos (hebraico)
   lemma?: string;
   es?: string; // glosa em espanhol (grego)
+  pt?: string; // glosa traduzida para o português (tradução automática, public/data/orig-pt)
   type?: string; // tipo de texto (L, Q(K), NKO, K, N(K)O ...)
   editions?: string;
   variant?: string;
@@ -83,3 +84,8 @@ function grWord(w: string[], index: number): Word {
 }
 
 export const stripCantillation = (s: string) => s.replace(/[֑-ֽ֯׀׃]/g, (c) => (c === "׃" ? "׃" : c === "׀" ? "׀" : ""));
+
+/** glosa no idioma da interface: português (tradução automática) quando houver; senão a original em inglês */
+export function shownGloss(w: Word, lang: string) {
+  return (lang === "pt" && w.pt ? w.pt : w.gloss).replace(/[<>]/g, "");
+}

@@ -21,6 +21,24 @@ const GROUPS: { title: string; items: Src[] }[] = [
         url: "https://ebible.org/porbrbsl/",
       },
       {
+        name: "Nova Bíblia Viva (Biblica® Open, 2007)",
+        what: "Tradução portuguesa dinâmica completa (AT e NT), exibida sem alterações, como exige a licença. © 2007, 2010 Biblica, Inc. Usado com permissão.",
+        license: "Creative Commons Atribuição-CompartilhaIgual 4.0 (CC BY-SA 4.0)",
+        url: "https://ebible.org/poronbv/",
+      },
+      {
+        name: "Bíblia Livre Para Todos (só NT)",
+        what: "Novo Testamento traduzido da Free Bible Version com consulta ao grego. © 2022 Free Bible Ministry, Inc. No AT, o app mostra a Bíblia Livre.",
+        license: "CC BY-SA 4.0",
+        url: "https://ebible.org/porblt/",
+      },
+      {
+        name: "A Bíblia Sagrada, Tradução para Tradutores (só NT)",
+        what: "Tradução explicativa de Ellis W. Deibler, Jr. (2018); os colchetes marcam o que fica implícito no original. No AT, o app mostra a Bíblia Livre.",
+        license: "CC BY-SA 4.0",
+        url: "https://ebible.org/portft/",
+      },
+      {
         name: "King James Version (1769)",
         what: "Texto padronizado de Oxford/Cambridge, via eBible.org/CrossWire.",
         license: "Domínio público (fora do Reino Unido, onde há patente real de impressão)",
@@ -49,6 +67,29 @@ const GROUPS: { title: string; items: Src[] }[] = [
         what: "Regras de correspondência entre as numerações hebraica, grega (LXX), latina e inglesa, usadas para alinhar a LXX aos versículos da Almeida/KJV. Correções manuais pontuais (Ml 4:4-6) documentadas em scripts/build-lxx.mjs.",
         license: "CC BY 4.0",
         url: "https://github.com/STEPBible/STEPBible-Data/tree/master/Versification",
+      },
+    ],
+  },
+  {
+    title: "Traduções com direitos autorais (só pela API oficial, com chave)",
+    items: [
+      {
+        name: "ARA, NAA, ARC, NTLH, TB (Sociedade Bíblica do Brasil) e NVT (Tyndale House)",
+        what: "Exibidas capítulo a capítulo pela API.Bible, sem cópia no app: o texto não é guardado em cache, cada leitura é registrada no FUMS da API.Bible, o copyright devolvido pela API aparece junto do texto e o texto nunca é enviado ao assistente de IA. Só aparecem no seletor quando o servidor tem API_BIBLE_KEY e a chave dá acesso a elas (no catálogo da API.Bible são 'Standard License').",
+        license: "Direitos dos editores; uso conforme os termos da API.Bible (não comercial: sem anúncios, cobrança ou assinaturas)",
+        url: "https://api.bible/bibles",
+      },
+      {
+        name: "NVI (Biblica)",
+        what: "No catálogo da API.Bible a NVI em português é 'Unique License': exige acordo direto com a Biblica, Inc. Não está no app.",
+        license: "Direitos da Biblica, Inc.",
+        url: "https://api.bible/bibles",
+      },
+      {
+        name: "ESV (Crossway)",
+        what: "Desligada: o pedido de chave foi recusado. Se um dia houver chave, a ESV entra pela api.esv.org com as regras da Crossway: uso não comercial, no máximo um capítulo por página (menos de 500 versículos e da metade do livro), nenhum cache, aviso de copyright com link para www.esv.org e a sigla ESV, chave só no servidor e texto nunca processado por IA.",
+        license: "© Crossway; termos da ESV API",
+        url: "https://api.esv.org/",
       },
     ],
   },
@@ -256,7 +297,7 @@ export default function Fontes() {
         STEPBible, OpenScriptures, eBible.org, OpenBible.info, a Free Use Bible API (HelloAO) e o projeto Creeds.json.
       </p>
       {GROUPS.map((g) => (
-        <section key={g.title} className="mt-8">
+        <section key={g.title} id={g.title.startsWith("Traduções com direitos") ? "direitos" : undefined} className="mt-8 scroll-mt-20">
           <h2 className="mb-3 font-serif text-xl font-semibold">{g.title}</h2>
           <ul className="space-y-3">
             {g.items.map((s) => (

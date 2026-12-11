@@ -4,12 +4,12 @@ import { useRouter, useSearchParams } from "next/navigation";
 import dynamic from "next/dynamic";
 import { Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { BOOK_BY_ID, formatPassage, nextChapter, passageHref, prevChapter } from "@/lib/books";
-import { getChapterText, getLxx, getOrig, type LxxBook, type OrigChapter, type VersionKey } from "@/lib/data";
-import { toWords, stripCantillation, type Word } from "@/lib/words";
+import { getChapterText, getLxx, getOrig, getOrigPt, type LxxBook, type OrigChapter, type VersionKey } from "@/lib/data";
+import { shownGloss, toWords, stripCantillation, type Word } from "@/lib/words";
 import { usePrefs } from "@/lib/prefs";
 import { HL_COLORS, useHighlights } from "@/lib/highlights";
 import type { PanelTab } from "./VersePanel";
-import { ORIGINAL_CREDIT, READ_VERSIONS, VERSION_CREDIT, bookName, passageLabel, useLang, useT, type ReadVersion } from "@/lib/i18n";
+import { API_BIBLE, NT_ONLY, ORIGINAL_CREDIT, READ_VERSIONS, type ApiBibleVersion, VERSION_CREDIT, bookName, passageLabel, useLang, useT, type ReadVersion } from "@/lib/i18n";
 import { FontSizeControl } from "@/components/FontSize";
 import { addHistory } from "@/lib/history";
 
@@ -38,8 +38,24 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
   const [vStart, vEnd] = parseV(vParam, book.verses[chapter - 1]);
   const router = useRouter();
   const [prefs, setPrefs] = usePrefs();
-  const [texts, setTexts] = useState<Partial<Record<VersionKey | "esv", string[]>>>(initialText ? { blivre: initialText } : {});
+  const [texts, setTexts] = useState<Partial<Record<string, string[]>>>(initialText ? { blivre: initialText } : {});
   const [esvMissing, setEsvMissing] = useState(false);
+  // a ESV só aparece no seletor quando o servidor tem a chave (GET /api/esv?probe=1)
+  const [esvEnabled, setEsvEnabled] = useState(false);
+  // traduções da API.Bible liberadas pela chave do servidor (GET /api/apibible?probe=1)
+  const [apiVersions, setApiVersions] = useState<string[]>([]);
+  const [apiMeta, setApiMeta] = useState<Record<string, { copyright: string }>>({});
+  const [apiMissing, setApiMissing] = useState(false);
+  useEffect(() => {
+    fetch("/api/esv?probe=1", { cache: "no-store" })
+      .then((r) => r.json())
+      .then((j) => setEsvEnabled(!!j.enabled))
+      .catch(() => {});
+    fetch("/api/apibible?probe=1", { cache: "no-store" })
+      .then((r) => r.json())
+      .then((j) => setApiVersions(j.versions || []))
+      .catch(() => {});
+  }, []);
   const t = useT();
   const [uiLang] = useLang();
   const [orig, setOrig] = useState<OrigChapter | null>(null);
@@ -57,16 +73,21 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
   // histórico de leitura (Meu estudo → Histórico; "Ler" na barra de baixo volta aqui)
   useEffect(() => addHistory(book.id, chapter, vStart ?? undefined), [book.id, chapter, vStart]);
 
+  // versão lida de fato: sem chave, a ESV vira BSB; traduções só do NT mostram a Bíblia Livre no AT
+  const ntOnlyInOt = NT_ONLY.includes(prefs.readVersion) && book.testament === "AT";
+  const isApi = API_BIBLE.includes(prefs.readVersion as ApiBibleVersion);
+  const effVersion: ReadVersion =
+    prefs.readVersion === "esv" && esvMissing ? "bsb" : ntOnlyInOt || (isApi && apiMissing) ? "blivre" : prefs.readVersion;
   // versões necessárias: na leitura, só a escolhida (+ Bíblia Livre para o painel)
   const needed = useMemo(() => {
-    const n = new Set<VersionKey | "esv">(["blivre"]);
-    if (reading) n.add(prefs.readVersion === "esv" && esvMissing ? "bsb" : prefs.readVersion);
+    const n = new Set<string>(["blivre"]);
+    if (reading) n.add(effVersion);
     else {
       if (prefs.showBpm) n.add("bpm");
       if (prefs.showKjv) n.add("kjv");
     }
     return [...n];
-  }, [reading, prefs.readVersion, prefs.showBpm, prefs.showKjv, esvMissing]);
+  }, [reading, effVersion, prefs.showBpm, prefs.showKjv]);
 
   const first = useRef(true);
   useEffect(() => {
@@ -93,7 +114,21 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
           .catch(() => alive && setEsvMissing(true));
         continue;
       }
-      getChapterText(v, bookId, chapter)
+      if (API_BIBLE.includes(v as ApiBibleVersion)) {
+        // API.Bible: sem cache; o FUMS registra a leitura (termos da API.Bible)
+        fetch(`/api/apibible?v=${v}&book=${bookId}&ch=${chapter}`, { cache: "no-store" })
+          .then(async (r) => {
+            if (!r.ok) throw new Error(String(r.status));
+            const j = (await r.json()) as { verses: string[]; copyright: string; fumsToken: string };
+            if (!alive) return;
+            setTexts((x) => ({ ...x, [v]: j.verses }));
+            setApiMeta((m) => ({ ...m, [v]: { copyright: j.copyright } }));
+            if (j.fumsToken) trackFums(j.fumsToken);
+          })
+          .catch(() => alive && setApiMissing(true));
+        continue;
+      }
+      getChapterText(v as VersionKey, bookId, chapter)
         .then((d) => alive && setTexts((x) => (x[v] ? x : { ...x, [v]: d || [] })))
         .catch(() => {});
     }
@@ -134,12 +169,27 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
     if (top < 70 || top > limit) window.scrollBy({ top: top - (mobile ? 80 : window.innerHeight / 3), behavior: "smooth" });
   }, [texts.blivre, vStart, bookId, chapter]);
 
+  // glosas em português (tradução automática) para a interface em português
+  const [origPt, setOrigPt] = useState<Record<string, string[]> | null>(null);
+  useEffect(() => {
+    let alive = true;
+    setOrigPt(null);
+    if (wantOrig && uiLang === "pt") getOrigPt(bookId, chapter).then((d) => alive && setOrigPt(d));
+    return () => {
+      alive = false;
+    };
+  }, [wantOrig, uiLang, bookId, chapter]);
+
   const words = useMemo(() => {
     const m: Record<number, Word[]> = {};
     if (!orig) return m;
-    for (const [v, ws] of Object.entries(orig.v)) m[+v] = toWords(orig.lang, ws);
+    for (const [v, ws] of Object.entries(orig.v)) {
+      m[+v] = toWords(orig.lang, ws);
+      const pt = origPt?.[v];
+      if (pt) m[+v].forEach((w, i) => pt[i] && (w.pt = pt[i]));
+    }
     return m;
-  }, [orig]);
+  }, [orig, origPt]);
 
   const lang = orig?.lang ?? (book.testament === "AT" ? "he" : "gr");
   const hasTitle = !reading && lang === "he" && words[0]?.length > 0;
@@ -205,7 +255,7 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
   const edition = prefs.edition;
   const visibleWords = (v: number) => (words[v] || []).filter((w) => w.lang === "he" || (edition === "tr" ? w.inTR : w.inNA));
   const verseDiffers = (v: number) => lang === "gr" && (words[v] || []).some((w) => w.differs && /[NK]/.test((w.type || "").replace(/[^A-Z()]/g, "")));
-  const ptText = (v: number) => cleanPt((reading ? texts[prefs.readVersion === "esv" && esvMissing ? "bsb" : prefs.readVersion] : undefined)?.[v - 1] ?? texts.blivre?.[v - 1]);
+  const ptText = (v: number) => cleanPt((reading ? texts[effVersion] : undefined)?.[v - 1] ?? texts.blivre?.[v - 1]);
 
   const cols: { key: string; label: string }[] = [];
   if (prefs.showBlivre) cols.push({ key: "blivre", label: "Bíblia Livre" });
@@ -214,7 +264,7 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
   if (prefs.showOrig && prefs.mode === "paralelo") cols.push({ key: "orig", label: lang === "he" ? "Hebraico (WLC)" : edition === "tr" ? "Grego (TR 1894)" : "Grego (NA28 · TAGNT)" });
   if (lang === "he" && prefs.showLxx && prefs.mode === "paralelo") cols.push({ key: "lxx", label: "Septuaginta (LXX)" });
 
-  const shownVersion: ReadVersion = prefs.readVersion === "esv" && esvMissing ? "bsb" : prefs.readVersion;
+  const shownVersion: ReadVersion = effVersion;
   const readText = texts[shownVersion];
 
   return (
@@ -251,7 +301,10 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
               className="rounded border border-line bg-panel px-1.5 py-1"
               aria-label={t("version")}
             >
-              {[...READ_VERSIONS].sort((a, b) => (a.lang === uiLang ? 0 : 1) - (b.lang === uiLang ? 0 : 1)).map((v) => (
+              {[...READ_VERSIONS]
+                .filter((v) => (v.id !== "esv" || esvEnabled || prefs.readVersion === "esv") && (!API_BIBLE.includes(v.id as ApiBibleVersion) || apiVersions.includes(v.id) || prefs.readVersion === v.id))
+                .sort((a, b) => (a.lang === uiLang ? 0 : 1) - (b.lang === uiLang ? 0 : 1))
+                .map((v) => (
                 <option key={v.id} value={v.id}>
                   {v.label}
                 </option>
@@ -333,6 +386,19 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
             )}
             {readText && !open && <p className="mt-6 text-center text-xs text-muted no-print">{t("tapVerse")}</p>}
             {readText && prefs.readVersion === "esv" && esvMissing && <p className="mt-3 text-center text-xs text-muted">{t("esvNotice")}</p>}
+            {isApi && apiMissing && <p className="mt-3 text-center text-xs text-muted">Esta tradução depende da API.Bible, que não está ativa neste servidor; mostrando a Bíblia Livre.</p>}
+            {readText && isApi && !apiMissing && (
+              <p className="mt-3 text-center text-xs text-muted">
+                {prefs.readVersion.toUpperCase()} · {apiMeta[prefs.readVersion]?.copyright || "texto com direitos autorais"} · fornecido por{" "}
+                <a href="https://api.bible" target="_blank" rel="noreferrer" className="underline">
+                  API.Bible
+                </a>{" "}
+                · <Link href="/fontes#direitos" className="underline">direitos autorais</Link>
+              </p>
+            )}
+            {readText && ntOnlyInOt && (
+              <p className="mt-3 text-center text-xs text-muted">Esta tradução só tem o Novo Testamento; no Antigo, mostramos a Bíblia Livre.</p>
+            )}
             {readText && VERSION_CREDIT[shownVersion] && <p className="mt-4 text-[11px] leading-snug text-muted">Texto: {VERSION_CREDIT[shownVersion]}</p>}
             {readText && shownVersion === "esv" && (
               <p className="mt-4 text-[11px] leading-snug text-muted">
@@ -455,6 +521,7 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
               words={words}
               visibleWords={visibleWords}
               ptText={ptText}
+              ptName={reading ? READ_VERSIONS.find((x) => x.id === effVersion)?.label.replace(/ · API\.Bible$/, "") : "Bíblia Livre"}
               selWord={selWord}
               setSelWord={setSelWord}
               tab={tab}
@@ -551,6 +618,7 @@ function LxxCell({ g, e, lab, loaded }: { g?: string; e?: string; lab?: string; 
 }
 
 function OrigLine({ lang, words, cantillation, selected, onWord }: { lang: "he" | "gr"; words: Word[]; cantillation: boolean; selected: number; onWord: (w: Word) => void }) {
+  const [uiLang] = useLang();
   if (!words.length) return <p className="text-muted text-sm">—</p>;
   return (
     <p className={lang === "he" ? "hebrew" : "greek"} lang={lang === "he" ? "he" : "grc"}>
@@ -561,7 +629,7 @@ function OrigLine({ lang, words, cantillation, selected, onWord }: { lang: "he" 
             className={`rounded px-0.5 hover:bg-accent-soft ${selected === w.index ? "bg-accent-soft text-accent" : ""} ${
               w.differs ? "underline decoration-gold decoration-dotted underline-offset-4" : ""
             }`}
-            title={`${w.translit} — ${w.gloss} (${w.strong})`}
+            title={`${w.translit} — ${shownGloss(w, uiLang)} (${w.strong})`}
           >
             {lang === "he" && !cantillation ? stripCantillation(w.text) : w.text}
           </button>{" "}
@@ -572,6 +640,7 @@ function OrigLine({ lang, words, cantillation, selected, onWord }: { lang: "he" 
 }
 
 function Interlinear({ lang, words, cantillation, selected, onWord }: { lang: "he" | "gr"; words: Word[]; cantillation: boolean; selected: number; onWord: (w: Word) => void }) {
+  const [uiLang] = useLang();
   return (
     <div className={`flex flex-wrap gap-x-1.5 gap-y-2 ${lang === "he" ? "flex-row-reverse justify-start" : ""}`} dir="ltr">
       {words.map((w) => (
@@ -586,7 +655,7 @@ function Interlinear({ lang, words, cantillation, selected, onWord }: { lang: "h
             {lang === "he" && !cantillation ? stripCantillation(w.text) : w.text}
           </span>
           <span className="text-[11px] italic text-muted">{w.translit}</span>
-          <span className="max-w-[9rem] text-[12px] leading-tight">{w.gloss.replace(/[<>]/g, "")}</span>
+          <span className="max-w-[9rem] text-[12px] leading-tight">{shownGloss(w, uiLang)}</span>
           <span className="text-[10px] text-accent">{w.strong}</span>
           <span className="text-[10px] text-muted">{lang === "he" ? w.morph.slice(1) : w.morph}</span>
         </button>
@@ -612,4 +681,20 @@ function ChapterPicker({ bookId, chapter, label }: { bookId: string; chapter: nu
       ))}
     </select>
   );
+}
+
+/** FUMS v3 da API.Bible: carrega o script uma vez e registra a leitura (obrigatório para apps web). */
+function trackFums(token: string) {
+  const w = window as unknown as { fums?: (...a: unknown[]) => void; fumsData?: unknown[] };
+  if (!w.fums) {
+    w.fumsData = w.fumsData || [];
+    w.fums = function (...a: unknown[]) {
+      w.fumsData!.push(a);
+    };
+    const s = document.createElement("script");
+    s.src = "https://pkg.api.bible/fumsV3.min.js";
+    s.async = true;
+    document.body.appendChild(s);
+  }
+  w.fums("trackView", token);
 }

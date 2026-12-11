@@ -10,6 +10,7 @@ const books = booksData as { id: string; en: string; chapters: number }[];
 
 export async function GET(req: Request) {
   const key = process.env.ESV_API_KEY;
+  if (new URL(req.url).searchParams.has("probe")) return Response.json({ enabled: !!key }, { headers: { "Cache-Control": "no-store" } });
   if (!key) return Response.json({ error: "ESV indisponível: defina ESV_API_KEY no servidor." }, { status: 503, headers: { "Cache-Control": "no-store" } });
   const u = new URL(req.url);
   const b = books.find((x) => x.id === u.searchParams.get("book"));

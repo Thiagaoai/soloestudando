@@ -15,6 +15,7 @@ const greek = Noto_Serif({ variable: "--font-greek", subsets: ["greek", "greek-e
 const hebrew = Noto_Serif_Hebrew({ variable: "--font-hebrew", subsets: ["hebrew"], weight: ["400", "600"], preload: false });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://soloestudando.com"),
   title: { default: "Bíblia Reformada — estudo nas línguas originais", template: "%s · Bíblia Reformada" },
   description:
     "Estude qualquer passagem na raiz: texto hebraico e grego, léxico, morfologia, contexto histórico, comentários de Calvino, Matthew Henry e John Gill, e as confissões reformadas.",

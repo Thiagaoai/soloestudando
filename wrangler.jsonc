@@ -5,6 +5,12 @@
   "compatibility_date": "2026-11-01",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "workers_dev": true,
+  // domínio próprio (Custom Domains do Worker; a Cloudflare cria os registros do próprio host e o certificado).
+  // www redireciona para o domínio principal (next.config.ts). O endereço workers.dev continua ativo.
+  "routes": [
+    { "pattern": "soloestudando.com", "custom_domain": true },
+    { "pattern": "www.soloestudando.com", "custom_domain": true }
+  ],
   "preview_urls": false,
   "assets": {
     "directory": ".open-next/assets",

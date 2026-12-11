@@ -8,6 +8,8 @@
 //   node scripts/translate-lexicon.mjs --only G00,H30   # só alguns baldes
 //   node scripts/translate-lexicon.mjs --model claude-opus-5-5 --retranslate
 // É retomável: o id do lote fica em .cache/translate-lex.json; entradas já traduzidas são puladas.
+//   TRANSLATE_PROXY=https://…/api/lote-traducao TRANSLATE_TOKEN=… node scripts/translate-lexicon.mjs
+//     usa a chave do servidor por uma rota protegida (quando a chave só existe no Worker).
 import fs from "node:fs";
 import path from "node:path";
 import Anthropic from "@anthropic-ai/sdk";
@@ -106,8 +108,29 @@ for (const b of buckets) {
 console.log(`${entries} verbetes, ${(chars / 1e6).toFixed(1)} M caracteres, ${requests.length} pedidos (modelo ${MODEL})`);
 if (DRY || !requests.length) process.exit(0);
 
-// 2. envia (ou retoma) o lote
-const client = new Anthropic();
+// 2. envia (ou retoma) o lote — direto pela SDK ou pela rota protegida do Worker
+const PROXY = process.env.TRANSLATE_PROXY;
+const ph = () => ({ "x-admin-token": process.env.TRANSLATE_TOKEN || "", "content-type": "application/json" });
+async function pj(r) {
+  if (!r.ok) throw new Error(`proxy ${r.status}: ${(await r.text()).slice(0, 300)}`);
+  return r.json();
+}
+const client = PROXY
+  ? {
+      messages: {
+        batches: {
+          create: (b) => fetch(PROXY, { method: "POST", headers: ph(), body: JSON.stringify(b) }).then(pj),
+          retrieve: (id) => fetch(`${PROXY}?id=${id}`, { headers: ph() }).then(pj),
+          results: async function* (id) {
+            const r = await fetch(`${PROXY}?id=${id}&results=1`, { headers: ph() });
+            if (!r.ok) throw new Error(`proxy ${r.status}`);
+            const text = await r.text();
+            for (const line of text.split("\n")) if (line.trim()) yield JSON.parse(line);
+          },
+        },
+      },
+    }
+  : new Anthropic();
 let state = fs.existsSync(STATE) ? JSON.parse(fs.readFileSync(STATE, "utf8")) : {};
 if (!state.batchId) {
   const batch = await client.messages.batches.create({ requests });
@@ -130,7 +153,7 @@ for (;;) {
 const byBucket = {};
 let ok = 0,
   failed = [];
-for await (const r of await client.messages.batches.results(state.batchId)) {
+for await (const r of PROXY ? client.messages.batches.results(state.batchId) : await client.messages.batches.results(state.batchId)) {
   const b = r.custom_id.split("-")[0];
   if (r.result.type !== "succeeded") {
     failed.push(`${r.custom_id}: ${r.result.type}`);

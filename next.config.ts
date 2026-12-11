@@ -1,6 +1,17 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // www.soloestudando.com → soloestudando.com (domínio principal), mantendo o caminho
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.soloestudando.com" }],
+        destination: "https://soloestudando.com/:path*",
+        permanent: true,
+      },
+    ];
+  },
   // dados estáticos: cache longo no navegador e na CDN (os arquivos só mudam a cada deploy)
   async headers() {
     return [

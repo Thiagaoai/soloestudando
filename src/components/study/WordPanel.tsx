@@ -7,7 +7,7 @@ import { getChMeta, getLex, getLexFamily, getOcc, getPeople, getPlaces, getText,
 import { ptName, ptPlaceType } from "@/data/names-pt";
 import { parseGreekMorph, parseHebrewMorph } from "@/lib/morph";
 import { lexHtml } from "@/lib/html";
-import type { Word } from "@/lib/words";
+import { shownGloss, type Word } from "@/lib/words";
 import { tMorph, useLang, useT } from "@/lib/i18n";
 import { LogosLexButtons, Pronounce } from "./Extras";
 import { UbsEntry } from "./UbsEntry";
@@ -34,8 +34,8 @@ export function WordPanel({ word, refLabel, bookId, chapter }: { word: Word; ref
           <Pronounce text={word.text} translit={word.translit} lang={word.lang} />
         </div>
         <div className="text-sm">
-          <span className="italic">{word.translit}</span> — <span className="font-medium">“{word.gloss.replace(/[<>]/g, "")}”</span>
-          <span className="text-muted text-xs"> ({t("glossNote")})</span>
+          <span className="italic">{word.translit}</span> — <span className="font-medium">“{shownGloss(word, uiLang)}”</span>
+          <span className="text-muted text-xs"> ({uiLang === "pt" && word.pt ? `glosa contextual, tradução automática do inglês “${word.gloss.replace(/[<>]/g, "")}”` : t("glossNote")})</span>
         </div>
         {word.es && (
           <div className="text-sm text-muted">
