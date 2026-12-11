@@ -20,6 +20,8 @@ const eslintConfig = defineConfig([
     "next-env.d.ts",
     ".cache/**",
     "public/data/**",
+    // app nativo (Expo) tem lint e tsconfig próprios
+    "mobile/**",
   ]),
 ]);
 
