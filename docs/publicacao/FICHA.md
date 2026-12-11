@@ -38,7 +38,7 @@ Nesta beta, Knox segura a Bíblia fechada, abre o livro e acompanha as páginas 
 | Imagem de destaque do Google Play 1024 × 500 | [Arte PNG sem canal alfa](arte/destaque-play-1024x500.png) |
 | Ícone Apple 1024 × 1024 | [Ícone fonte do app](../../mobile/assets/images/icon.png) |
 | Telas nativas Android em formato vertical | [Capturas para a Play Store](../../mobile/docs/prints/google-play/) |
-| Telas nativas iPhone e iPad | O workflow [iOS · Simulador](https://github.com/Thiagaoai/soloestudando/actions/workflows/ios-simulador.yml) gera as capturas no diretório `capturas/` do artefato da execução. Confira tamanho, idioma e conteúdo antes de enviar à Apple. |
+| Telas nativas iPhone e iPad | [iPhone Hoje](apple/iphone-hoje.png) · [iPhone Knox](apple/iphone-knox.png) · [iPad Hoje](apple/ipad-hoje.png) · [iPad Knox](apple/ipad-knox.png). Capturas nativas nos simuladores de iPhone 17 Pro Max (1320 × 2868) e iPad Pro 13″ (2064 × 2752). |
 | Guia do personagem | [As quatro expressões de Knox](arte/knox-expressoes.webp) · [Abertura da Bíblia](../../public/images/knox-abrindo.webp) · [Leitura em movimento](../../public/images/knox-leitura-loop.webp) |
 
 O rosto do Knox foi criado com a ferramenta integrada de geração de imagens, usando a referência visual fornecida pelo autor do projeto. A direção de arte foi um boneco 3D de animação, adulto e acolhedor, inspirado nos estudiosos escoceses do século XVI, com gorro verde, barba ruiva, gola clara e o mesmo rosto em quatro poses. Da esquerda para a direita e de cima para baixo: saudação, leitura das fontes, reflexão e resposta. Os quatro recortes do app estão em `mobile/assets/images/`.
