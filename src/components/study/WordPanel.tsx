@@ -146,6 +146,8 @@ export function LexiconEntry({ strong, onStrong, bookId, chapter }: { strong: st
     ? { g: pt.g || e.g, def: pt.def || e.s?.def, der: pt.der || e.s?.der, dod: pt.dod || e.dod, bdb: pt.bdb || e.bdb, d: pt.d || e.d }
     : { g: e.g, def: e.s?.def, der: e.s?.der, dod: e.dod, bdb: e.bdb, d: e.d };
   const isHeb = lex.key.startsWith("H");
+  // idioma do texto mostrado em cada léxico (o original é inglês; com "Português", tradução automática)
+  const lng = pt ? " — tradução automática para o português" : " — em inglês";
   const derivLinks = (v.der || "").split(/(\b[HG]\d+\b)/g);
   return (
     <div className="space-y-3 border-t border-line pt-3">
@@ -179,7 +181,7 @@ export function LexiconEntry({ strong, onStrong, bookId, chapter }: { strong: st
 
       {e.s && (
         <section>
-          <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">Dicionário de Strong (1890/1894) — em inglês<Gloss k="strong" /></h3>
+          <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">Dicionário de Strong (1890/1894){lng}<Gloss k="strong" /></h3>
           <p className="text-sm">{v.def}</p>
           {e.s.kjv && (
             <p className="mt-1 text-xs text-muted">
@@ -211,7 +213,7 @@ export function LexiconEntry({ strong, onStrong, bookId, chapter }: { strong: st
 
       {v.dod && (
         <section>
-          <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">Léxico de Dodson (2010, domínio público) — em inglês</h3>
+          <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">Léxico de Dodson (2010, domínio público){lng}</h3>
           <p className="text-sm">
             <b>{v.dod[0]}</b> — {v.dod[1]}
           </p>
@@ -221,7 +223,7 @@ export function LexiconEntry({ strong, onStrong, bookId, chapter }: { strong: st
       {v.bdb && (
         <section>
           <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">
-            Brown-Driver-Briggs (1906) — em inglês{e.twot && <span className="ml-2 normal-case">· TWOT {e.twot}</span>}
+            Brown-Driver-Briggs (1906){lng}{e.twot && <span className="ml-2 normal-case">· TWOT {e.twot}</span>}
           </h3>
           <div className="lex-def bdb text-sm leading-relaxed" dangerouslySetInnerHTML={{ __html: lexHtml(v.bdb) }} />
         </section>
@@ -230,7 +232,7 @@ export function LexiconEntry({ strong, onStrong, bookId, chapter }: { strong: st
       {v.d && (
         <section>
           <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">
-            {isHeb ? "Definição (em inglês)" : <>Léxico de Abbott-Smith (1922) — em inglês<Gloss k="abbott" /></>}
+            {isHeb ? `Definição${lng}` : <>Léxico de Abbott-Smith (1922){lng}<Gloss k="abbott" /></>}
           </h3>
           <div className="lex-def text-sm leading-relaxed" dangerouslySetInnerHTML={{ __html: lexHtml(v.d) }} />
         </section>
