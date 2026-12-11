@@ -2,6 +2,7 @@
 // Agenda um aviso por data publicada (título e passagem do próprio índice), até 30 dias à frente.
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import * as Notifications from "expo-notifications";
+import { AndroidImportance } from "expo-notifications";
 import { Platform } from "react-native";
 import { getDevIndex, todayNY } from "./devocional";
 
@@ -19,8 +20,11 @@ export async function reminderEnabled() {
 export async function setReminder(on: boolean): Promise<string | null> {
   if (Platform.OS === "web") return "Lembretes só no app instalado.";
   if (on) {
+    if (Platform.OS === "android") {
+      await Notifications.setNotificationChannelAsync("estudo-do-dia", { name: "Estudo do dia", importance: AndroidImportance.DEFAULT });
+    }
     let { status } = await Notifications.getPermissionsAsync();
-    if (status !== "granted") status = (await Notifications.requestPermissionsAsync()).status;
+    if (status !== "granted") status = (await Notifications.requestPermissionsAsync({ ios: { allowAlert: true, allowSound: false, allowBadge: false } })).status;
     if (status !== "granted") return "Permita as notificações do Solo Estudando nos ajustes do aparelho.";
   }
   await AsyncStorage.setItem(KEY, on ? "1" : "0");
@@ -33,8 +37,6 @@ export async function scheduleReminders() {
   if (Platform.OS === "web") return;
   await Notifications.cancelAllScheduledNotificationsAsync();
   if (!(await reminderEnabled())) return;
-  if (Platform.OS === "android")
-    await Notifications.setNotificationChannelAsync("estudo-do-dia", { name: "Estudo do dia", importance: Notifications.AndroidImportance.DEFAULT });
   const index = await getDevIndex().catch(() => []);
   const today = todayNY();
   const now = Date.now();

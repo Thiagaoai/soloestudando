@@ -56,9 +56,9 @@ export default function Site() {
           if (s.title && !s.title.startsWith("http")) setPageTitle(s.title.replace(/\s*[·|—-]\s*Solo Estudando$/, ""));
         }}
         onShouldStartLoadWithRequest={(r: ShouldStartLoadRequest) => {
-          if (r.url.startsWith(SITE) || r.url.startsWith("about:") || r.url.startsWith("data:")) return true;
+          if (r.url === SITE || r.url.startsWith(`${SITE}/`) || r.url === "about:blank") return true;
           if (r.isTopFrame === false) return true;
-          WebBrowser.openBrowserAsync(r.url);
+          if (/^https?:\/\//i.test(r.url)) WebBrowser.openBrowserAsync(r.url).catch(() => {});
           return false;
         }}
       />

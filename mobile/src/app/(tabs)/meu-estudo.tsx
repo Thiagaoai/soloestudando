@@ -7,7 +7,9 @@ import { Chip, Page, T, TextLink } from "@/components/ui";
 import { PLANS } from "@/data/plans";
 import { BOOK_BY_ID } from "@/lib/books";
 import { reminderEnabled, setReminder } from "@/lib/notify";
-import { allPlans, listNotes, useHighlights, useStoreEvent, type Note, type Progress } from "@/lib/store";
+import { allPlans, clearStudyData, listNotes, useHighlights, useStoreEvent, type Note, type Progress } from "@/lib/store";
+import { SITE } from "@/lib/api";
+import { openSiteHref } from "@/lib/links";
 import { supabase, useSession } from "@/lib/supabase";
 import { F, HL_COLORS, useColors } from "@/lib/theme";
 
@@ -30,6 +32,9 @@ export default function MeuEstudo() {
   const [notes, setNotes] = useState<Note[]>([]);
   const [plans, setPlans] = useState<Record<string, Progress>>({});
   const [remind, setRemind] = useState(false);
+  const [deleting, setDeleting] = useState(false);
+  const [confirmDelete, setConfirmDelete] = useState(false);
+  const [accountStatus, setAccountStatus] = useState("");
   const hl = useHighlights();
 
   const load = useCallback(() => {
@@ -49,6 +54,29 @@ export default function MeuEstudo() {
     if (err) {
       setRemind(false);
       Alert.alert("Lembrete", err);
+    }
+  };
+
+  const deleteAccount = async () => {
+    if (deleting) return;
+    setDeleting(true);
+    setAccountStatus("");
+    try {
+      const { data } = await supabase.auth.getSession();
+      if (!data.session) throw new Error("Entre novamente para excluir sua conta.");
+      const response = await fetch(`${SITE}/api/conta`, {
+        method: "DELETE",
+        headers: { Authorization: `Bearer ${data.session.access_token}` },
+      });
+      if (response.status !== 204) throw new Error("Não foi possível excluir a conta. Tente novamente ou abra o suporte.");
+      await supabase.auth.signOut({ scope: "local" });
+      await clearStudyData();
+      setConfirmDelete(false);
+      setAccountStatus("Conta e dados de estudo excluídos.");
+    } catch (error) {
+      setAccountStatus(error instanceof Error ? error.message : "Não foi possível concluir a exclusão.");
+    } finally {
+      setDeleting(false);
     }
   };
 
@@ -103,8 +131,8 @@ export default function MeuEstudo() {
         <View style={{ marginTop: 48, gap: 6 }}>
           <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between" }}>
             <View style={{ flex: 1, paddingRight: 16 }}>
-              <T>Lembrete às 7h</T>
-              <T kind="small">O Estudo do dia, todas as manhãs.</T>
+              <T>Lembrete da manhã</T>
+              <T kind="small">Aviso local por volta das 7h.</T>
             </View>
             <Switch value={remind} onValueChange={toggleRemind} trackColor={{ true: c.accent, false: c.line }} thumbColor={remind ? c.bg : c.muted} />
           </View>
@@ -116,15 +144,28 @@ export default function MeuEstudo() {
                 <View style={{ marginTop: 6 }}>
                   <TextLink muted onPress={() => supabase.auth.signOut()}>Sair</TextLink>
                 </View>
+                {confirmDelete ? (
+                  <View style={{ marginTop: 14, gap: 8 }}>
+                    <T>Excluir permanentemente sua conta e os dados de estudo associados? As cópias de estudo neste aparelho também serão apagadas.</T>
+                    <TextLink onPress={deleteAccount}>{deleting ? "Excluindo…" : "Confirmar exclusão"}</TextLink>
+                    <TextLink muted onPress={() => !deleting && setConfirmDelete(false)}>Cancelar</TextLink>
+                  </View>
+                ) : <TextLink muted onPress={() => { setConfirmDelete(true); setAccountStatus(""); }}>Excluir minha conta</TextLink>}
               </>
             ) : (
               <>
-                <T kind="small">Sem conta, tudo fica só neste aparelho.</T>
+                <T kind="small">Notas, destaques e progresso ficam neste aparelho até você entrar.</T>
                 <View style={{ marginTop: 6 }}>
                   <TextLink onPress={() => router.push("/entrar")}>Entrar para sincronizar com o site</TextLink>
                 </View>
               </>
             )}
+          </View>
+          {accountStatus ? <T kind="small">{accountStatus}</T> : null}
+          <View style={{ marginTop: 18, gap: 6 }}>
+            <TextLink muted onPress={() => openSiteHref("/privacidade")}>Política de privacidade</TextLink>
+            <TextLink muted onPress={() => openSiteHref("/suporte")}>Suporte e contato</TextLink>
+            {!session && <TextLink muted onPress={() => openSiteHref("/excluir-conta")}>Exclusão da conta</TextLink>}
           </View>
         </View>
       </Page>
