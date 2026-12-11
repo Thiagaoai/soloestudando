@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prévia das ilustrações · Solo Estudando</title>
+  <style>
+:root {
+  color-scheme: light;
+  --paper: #fbf7f2;
+  --ink: #16223a;
+  --muted: #5b6170;
+  --line: #d8d2c8;
+  --card: #f3eee5;
+  --accent: #ac3c1b;
+  --display: "Bricolage Grotesque", "Arial Rounded MT Bold", "Avenir Next", Arial, sans-serif;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #0f1420;
+  --ink: #fbf7f2;
+  --muted: #c0c7cf;
+  --line: #384252;
+  --card: #1e2a3b;
+  --accent: #ff9970;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.45 Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif; }
+main, .bar, footer { width: min(1280px, 90%); margin: auto; }
+header { border-bottom: 1px solid var(--line); }
+.bar { min-height: 80px; display: flex; align-items: center; gap: 32px; }
+.brand { display: inline-flex; align-items: center; gap: 12px; font: 800 23px/.95 var(--display); letter-spacing: -.055em; }
+.brand img { width: 37px; height: 37px; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+nav { margin-left: auto; display: flex; align-items: center; gap: 22px; }
+nav a, button { font-size: 14px; font-weight: 600; }
+nav a { padding: 8px 0; }
+nav a:hover, footer a:hover { text-decoration: underline; text-underline-offset: .25em; }
+button { display: flex; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: 99px; color: var(--ink); background: transparent; padding: 9px 15px; cursor: pointer; }
+button svg { width: 17px; height: 17px; }
+.hero { margin: 38px 0 72px; background: #16223a; color: #fbf7f2; display: grid; grid-template-columns: 34% 66%; min-height: 340px; overflow: hidden; border-radius: 9px; }
+.hero-copy { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: clamp(25px, 3.6vw, 56px); gap: 25px; }
+.eyebrow, .month { text-transform: uppercase; font-size: 11px; font-weight: 750; line-height: 1.2; letter-spacing: .13em; }
+.eyebrow { display: flex; align-items: center; gap: 9px; color: #ffb08a; }
+.eyebrow::before { content: ""; background: #e2552b; width: 20px; height: 3px; }
+h1, h2, h3 { margin: 0; }
+h1 { font: 750 clamp(50px, 5.15vw, 76px)/.94 var(--display); letter-spacing: -.07em; }
+h1 em { font: italic 1.08em/.95 Georgia, serif; letter-spacing: -.055em; }
+.hero-link { display: inline-flex; gap: 10px; align-items: center; font-weight: 650; font-size: 14px; border-bottom: 1px solid #8190a2; padding-bottom: 3px; }
+.hero-art, picture, picture img { display: block; }
+.hero-art { display: grid; }
+.hero-art picture, .hero-art img { width: 100%; height: 100%; }
+.hero-art img { object-fit: cover; }
+section { scroll-margin-top: 18px; }
+.collection { margin-bottom: 72px; }
+.section-head { display: flex; gap: 24px; align-items: baseline; justify-content: space-between; margin-bottom: 22px; padding-top: 16px; border-top: 2px solid var(--ink); }
+h2 { font: 750 clamp(29px, 3.4vw, 48px)/1.1 var(--display); letter-spacing: -.065em; }
+.section-note { margin: 0; color: var(--muted); font-size: 14px; }
+.grid { display: grid; gap: 26px 20px; }
+.features { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.mascots { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.covers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.card { min-width: 0; }
+.frame { overflow: hidden; border-radius: 6px; background: var(--card); }
+.card .frame { aspect-ratio: 3/2; }
+.mascots .frame { aspect-ratio: 1; background: var(--card); }
+.covers .frame { aspect-ratio: 16/9; }
+.frame picture, .frame img { width: 100%; height: 100%; object-fit: contain; }
+.caption { position: relative; padding: 11px 28px 2px 0; }
+h3 { font: 700 clamp(16px, 1.52vw, 22px)/1.2 var(--display); letter-spacing: -.035em; }
+.arrow { position: absolute; top: 12px; right: 2px; color: var(--muted); font-size: 16px; line-height: 1; }
+.card:hover .arrow, .card:hover h3, .hero-link:hover { color: var(--accent); }
+.hero-link:hover { color: #ffae87; }
+.month { display: block; color: var(--accent); margin: 3px 0 7px; }
+footer { padding: 22px 0 34px; border-top: 1px solid var(--line); color: var(--muted); display: flex; justify-content: space-between; gap: 20px; font-size: 13px; }
+@media (max-width: 830px) {
+  .bar { gap: 20px; }
+  .hero { min-height: 285px; }
+  .grid { gap: 22px 14px; }
+}
+@media (max-width: 680px) {
+  main, .bar, footer { width: calc(100% - 32px); }
+  .bar { padding: 16px 0 10px; flex-wrap: wrap; gap: 8px; justify-content: space-between; }
+  .brand { font-size: 22px; }
+  .brand img { width: 32px; height: 32px; }
+  nav { width: 100%; margin: 0; order: 1; justify-content: flex-start; gap: 22px; }
+  button { padding: 8px 12px; }
+  .hero { grid-template-columns: 1fr; margin: 18px 0 44px; }
+  .hero-copy { padding: 24px; gap: 13px; }
+  h1 { font-size: clamp(40px, 10vw, 58px); line-height: 1; }
+  h1 br { display: none; }
+  .hero-art img { aspect-ratio: 16/9; }
+  .features, .mascots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .covers { grid-template-columns: 1fr; gap: 20px; }
+  .section-head { flex-wrap: wrap; gap: 6px 14px; margin-bottom: 15px; }
+  .section-note { font-size: 12px; }
+  .collection { margin-bottom: 40px; }
+  .caption { padding-right: 13px; }
+  .arrow { font-size: 12px; }
+  footer { flex-wrap: wrap; }
+}
+</style>
+</head>
+<body>
+  <header><div class="bar">
+    <a href="#inicio" class="brand"><img src="../../public/brand/logo-a.svg" alt="">Solo Estudando</a>
+    <nav aria-label="Seções da prévia"><a href="#recursos">Recursos</a><a href="#knox">Knox</a><a href="#series">Séries</a></nav>
+    <button type="button" id="tema" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor" stroke="none"/></svg>Tema escuro</button>
+  </div></header>
+  <main id="inicio">
+    <section class="hero" aria-labelledby="destaque"><div class="hero-copy">
+      <span class="eyebrow">Página inicial</span><h1 id="destaque">Estudo <br><em>do dia</em></h1>
+      <a class="hero-link" href="../../public/images/ui/home-hero.webp" aria-label="Abrir imagem de Estudo do dia">Abrir ilustração <span aria-hidden="true">↗</span></a></div>
+      <a class="hero-art" href="../../public/images/ui/home-hero.webp" aria-label="Abrir imagem de Estudo do dia"><picture>
+              <source media="(max-width: 680px)" type="image/webp" srcset="../../public/images/ui/home-hero-iphone.webp">
+              <source media="(max-width: 680px)" type="image/png" srcset="../../public/images/ui/home-hero-iphone.png">
+              <source type="image/webp" srcset="../../public/images/ui/home-hero.webp">
+              <img src="../../public/images/ui/home-hero.png" alt="Uma sarça em chamas brota da dobra de uma Bíblia aberta diante das colinas.">
+            </picture></a>
+    </section>
+    <section class="collection" id="recursos" aria-labelledby="recursos-titulo">
+      <div class="section-head"><h2 id="recursos-titulo">Recursos de estudo</h2><p class="section-note">9 ilustrações</p></div>
+      <div class="grid features"><a class="card" href="../../public/images/ui/texto-original-desktop.webp" aria-label="Abrir imagem de Texto original grego e hebraico"><div class="frame"><picture>
+              <source media="(max-width: 680px)" type="image/webp" srcset="../../public/images/ui/texto-original-iphone.webp">
+              <source media="(max-width: 680px)" type="image/png" srcset="../../public/images/ui/texto-original-iphone.png">
+              <source type="image/webp" srcset="../../public/images/ui/texto-original-desktop.webp">
+              <img src="../../public/images/ui/texto-original-desktop.png" alt="Um rolo de pergaminho, folhas de papiro e uma pena de junco.">
+            </picture></div><div class="caption"><h3>Texto original grego e hebraico</h3><span class="arrow" aria-hidden="true">↗</span></div></a><a class="card" href="../../public/images/ui/estudo-de-palavras-desktop.webp" aria-label="Abrir imagem de Estudo de palavras"><div class="frame"><picture>
+              <source media="(max-width: 680px)" type="image/webp" srcset="../../public/images/ui/estudo-de-palavras-iphone.webp">
+              <source media="(max-width: 680px)" type="image/png" srcset="../../public/images/ui/estudo-de-palavras-iphone.png">
+              <source type="image/webp" srcset="../../public/images/ui/estudo-de-palavras-desktop.webp">
+              <img src="../../public/images/ui/estudo-de-palavras-desktop.png" alt="Uma lupa amplia a superfície de fichas de papel.">
+            </picture></div><div class="caption"><h3>Estudo de palavras</h3><span class="arrow" aria-hidden="true">↗</span></div></a><a class="card" href="../../public/images/ui/contexto-historico-desktop.webp" aria-label="Abrir imagem de Contexto histórico"><div class="frame"><picture>
+              <source media="(max-width: 680px)" type="image/webp" srcset="../../public/images/ui/contexto-historico-iphone.webp">
+              <source media="(max-width: 680px)" type="image/png" srcset="../../public/images/ui/contexto-historico-iphone.png">
+              <source type="image/webp" srcset="../../public/images/ui/contexto-historico-desktop.webp">
+              <img src="../../public/images/ui/contexto-historico-desktop.png" alt="Uma ânfora de terracota e fragmentos de uma coluna antiga.">
+            </picture></div><div class="caption"><h3>Contexto histórico</h3><span class="arrow" aria-hidden="true">↗</span></div></a><a class="card" href="../../public/images/ui/leitura-reformada-desktop.webp" aria-label="Abrir imagem de Leitura reformada"><div class="frame"><picture>
+              <source media="(max-width: 680px)" type="image/webp" srcset="../../public/images/ui/leitura-reformada-iphone.webp">
+              <source media="(max-width: 680px)" type="image/png" srcset="../../public/images/ui/leitura-reformada-iphone.png">
+              <source type="image/webp" srcset="../../public/images/ui/leitura-reformada-desktop.webp">
+              <img src="../../public/images/ui/leitura-reformada-desktop.png" alt="Uma Bíblia aberta sobre um púlpito de madeira.">
+            </picture></div><div class="caption"><h3>Leitura reformada</h3><span class="arrow" aria-hidden="true">↗</span></div></a><a class="card" href="../../public/images/ui/confissoes-desktop.webp" aria-label="Abrir imagem de Confissões"><div class="frame"><picture>
+              <source media="(max-width: 680px)" type="image/webp" srcset="../../public/images/ui/confissoes-iphone.webp">
+              <source media="(max-width: 680px)" type="image/png" srcset="../../public/images/ui/confissoes-iphone.png">
+              <source type="image/webp" srcset="../../public/images/ui/confissoes-desktop.webp">
+              <img src="../../public/images/ui/confissoes-desktop.png" alt="Documentos dobrados com cordão e selo de cera.">
+            </picture></div><div class="caption"><h3>Confissões</h3><span class="arrow" aria-hidden="true">↗</span></div></a><a class="card" href="../../public/images/ui/notas-desktop.webp" aria-label="Abrir imagem de Notas"><div class="frame"><picture>
+              <source media="(max-width: 680px)" type="image/webp" srcset="../../public/images/ui/notas-iphone.webp">
+              <source media="(max-width: 680px)" type="image/png" srcset="../../public/images/ui/notas-iphone.png">
+              <source type="image/webp" srcset="../../public/images/ui/notas-desktop.webp">
+              <img src="../../public/images/ui/notas-desktop.png" alt="Um caderno aberto com um lápis sobre as páginas.">
+            </picture></div><div class="caption"><h3>Notas</h3><span class="arrow" aria-hidden="true">↗</span></div></a><a class="card" href="../../public/images/ui/septuaginta-desktop.webp" aria-label="Abrir imagem de Septuaginta"><div class="frame"><picture>
+              <source media="(max-width: 680px)" type="image/webp" srcset="../../public/images/ui/septuaginta-iphone.webp">
+              <source media="(max-width: 680px)" type="image/png" srcset="../../public/images/ui/septuaginta-iphone.png">
+              <source type="image/webp" srcset="../../public/images/ui/septuaginta-desktop.webp">
+              <img src="../../public/images/ui/septuaginta-desktop.png" alt="Um rolo de papiro junto ao farol de Alexandria.">
+            </picture></div><div class="caption"><h3>Septuaginta</h3><span class="arrow" aria-hidden="true">↗</span></div></a><a class="card" href="../../public/images/ui/mapas-e-cronologia-desktop.webp" aria-label="Abrir imagem de Mapas e cronologia"><div class="frame"><picture>
+              <source media="(max-width: 680px)" type="image/webp" srcset="../../public/images/ui/mapas-e-cronologia-iphone.webp">
+              <source media="(max-width: 680px)" type="image/png" srcset="../../public/images/ui/mapas-e-cronologia-iphone.png">
+              <source type="image/webp" srcset="../../public/images/ui/mapas-e-cronologia-desktop.webp">
+              <img src="../../public/images/ui/mapas-e-cronologia-desktop.png" alt="Um mapa dobrado com uma rota e um relógio de sol.">
+            </picture></div><div class="caption"><h3>Mapas e cronologia</h3><span class="arrow" aria-hidden="true">↗</span></div></a><a class="card" href="../../public/images/ui/biblioteca-desktop.webp" aria-label="Abrir imagem de Biblioteca"><div class="frame"><picture>
+              <source media="(max-width: 680px)" type="image/webp" srcset="../../public/images/ui/biblioteca-iphone.webp">
+              <source media="(max-width: 680px)" type="image/png" srcset="../../public/images/ui/biblioteca-iphone.png">
+              <source type="image/webp" srcset="../../public/images/ui/biblioteca-desktop.webp">
+              <img src="../../public/images/ui/biblioteca-desktop.png" alt="Livros de capas coloridas reunidos num aparador.">
+            </picture></div><div class="caption"><h3>Biblioteca</h3><span class="arrow" aria-hidden="true">↗</span></div></a></div>
+    </section>
+    <section class="collection" id="knox" aria-labelledby="knox-titulo">
+      <div class="section-head"><h2 id="knox-titulo">Knox</h2><p class="section-note">4 poses com fundo transparente</p></div>
+      <div class="grid mascots"><a class="card" href="../../public/images/knox/knox-acenando-desktop.webp" aria-label="Abrir imagem de Knox acenando"><div class="frame"><picture>
+              <source media="(max-width: 680px)" type="image/webp" srcset="../../public/images/knox/knox-acenando-iphone.webp">
+              <source media="(max-width: 680px)" type="image/png" srcset="../../public/images/knox/knox-acenando-iphone.png">
+              <source type="image/webp" srcset="../../public/images/knox/knox-acenando-desktop.webp">
+              <img src="../../public/images/knox/knox-acenando-desktop.png" alt="Knox sorri e acena, com a Bíblia junto ao corpo.">
+            </picture></div><div class="caption"><h3>Acenando</h3><span class="arrow" aria-hidden="true">↗</span></div></a><a class="card" href="../../public/images/knox/knox-pensando-desktop.webp" aria-label="Abrir imagem de Knox pensando"><div class="frame"><picture>
+              <source media="(max-width: 680px)" type="image/webp" srcset="../../public/images/knox/knox-pensando-iphone.webp">
+              <source media="(max-width: 680px)" type="image/png" srcset="../../public/images/knox/knox-pensando-iphone.png">
+              <source type="image/webp" srcset="../../public/images/knox/knox-pensando-desktop.webp">
+              <img src="../../public/images/knox/knox-pensando-desktop.png" alt="Knox olha para cima e toca a barba enquanto pensa.">
+            </picture></div><div class="caption"><h3>Pensando</h3><span class="arrow" aria-hidden="true">↗</span></div></a><a class="card" href="../../public/images/knox/knox-explicando-desktop.webp" aria-label="Abrir imagem de Knox explicando"><div class="frame"><picture>
+              <source media="(max-width: 680px)" type="image/webp" srcset="../../public/images/knox/knox-explicando-iphone.webp">
+              <source media="(max-width: 680px)" type="image/png" srcset="../../public/images/knox/knox-explicando-iphone.png">
+              <source type="image/webp" srcset="../../public/images/knox/knox-explicando-desktop.webp">
+              <img src="../../public/images/knox/knox-explicando-desktop.png" alt="Knox indica uma página da Bíblia aberta.">
+            </picture></div><div class="caption"><h3>Explicando</h3><span class="arrow" aria-hidden="true">↗</span></div></a><a class="card" href="../../public/images/knox/knox-comemorando-desktop.webp" aria-label="Abrir imagem de Knox comemorando"><div class="frame"><picture>
+              <source media="(max-width: 680px)" type="image/webp" srcset="../../public/images/knox/knox-comemorando-iphone.webp">
+              <source media="(max-width: 680px)" type="image/png" srcset="../../public/images/knox/knox-comemorando-iphone.png">
+              <source type="image/webp" srcset="../../public/images/knox/knox-comemorando-desktop.webp">
+              <img src="../../public/images/knox/knox-comemorando-desktop.png" alt="Knox ergue o punho e salta de alegria com a Bíblia.">
+            </picture></div><div class="caption"><h3>Comemorando</h3><span class="arrow" aria-hidden="true">↗</span></div></a></div>
+    </section>
+    <section class="collection" id="series" aria-labelledby="series-titulo">
+      <div class="section-head"><h2 id="series-titulo">Séries de estudo</h2><p class="section-note">Capas mensais</p></div>
+      <div class="grid covers"><a class="card" href="../../public/images/ui/serie-advento-natal-2026.webp" aria-label="Abrir imagem de Advento e Natal"><div class="frame"><picture>
+              <source media="(max-width: 680px)" type="image/webp" srcset="../../public/images/ui/serie-advento-natal-2026-iphone.webp">
+              <source media="(max-width: 680px)" type="image/png" srcset="../../public/images/ui/serie-advento-natal-2026-iphone.png">
+              <source type="image/webp" srcset="../../public/images/ui/serie-advento-natal-2026.webp">
+              <img src="../../public/images/ui/serie-advento-natal-2026.png" alt="Uma estrela ilumina Belém ao longe e quatro velas ardem em primeiro plano.">
+            </picture></div><div class="caption"><span class="month">Dezembro</span><h3>Advento e Natal</h3><span class="arrow" aria-hidden="true">↗</span></div></a><a class="card" href="../../public/images/ui/serie-ligacoes-janeiro-2027.webp" aria-label="Abrir imagem de Os livros e as suas ligações"><div class="frame"><picture>
+              <source media="(max-width: 680px)" type="image/webp" srcset="../../public/images/ui/serie-ligacoes-janeiro-2027-iphone.webp">
+              <source media="(max-width: 680px)" type="image/png" srcset="../../public/images/ui/serie-ligacoes-janeiro-2027-iphone.png">
+              <source type="image/webp" srcset="../../public/images/ui/serie-ligacoes-janeiro-2027.webp">
+              <img src="../../public/images/ui/serie-ligacoes-janeiro-2027.png" alt="Uma fita vermelha e um arco de luz unem dois livros abertos.">
+            </picture></div><div class="caption"><span class="month">Janeiro</span><h3>Os livros e as suas ligações</h3><span class="arrow" aria-hidden="true">↗</span></div></a></div>
+    </section>
+  </main>
+  <footer><span>Solo Estudando · Prévia das ilustrações</span><a href="../../public/images/README.md">Arquivos e prompts ↗</a></footer>
+  <script>
+    const themeButton = document.getElementById('tema');
+    themeButton.addEventListener('click', () => {
+      const dark = themeButton.getAttribute('aria-pressed') !== 'true';
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      themeButton.setAttribute('aria-pressed', String(dark));
+    });
+  </script>
+</body>
+</html>

@@ -1,7 +1,8 @@
-# Imagens da interface (lugares prontos)
+# Imagens da interface
 
-Coloque aqui as imagens geradas, com estes nomes exatos. Depois, em `src/lib/images.ts`, mude `pronta: false` para `true`
-no lugar correspondente. Até lá o app mostra uma ilustração SVG provisória (public/brand/ilustracoes/).
+O [inventário completo](../README.md) reúne as versões de iPhone e computador, as dimensões e os prompts de cada ilustração. A [prévia](../../../docs/graficos/preview.html) mostra o conjunto.
+
+As três imagens abaixo correspondem aos caminhos em `src/lib/images.ts`. A ativação desses destaques no aplicativo depende da aprovação das artes.
 
 | Arquivo | Onde aparece | Tamanho sugerido | Observações |
 |---|---|---|---|
