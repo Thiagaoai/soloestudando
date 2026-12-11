@@ -43,6 +43,8 @@ Nesta beta, Knox segura a Bíblia fechada, abre o livro e acompanha as páginas 
 
 O rosto do Knox foi criado com a ferramenta integrada de geração de imagens, usando a referência visual fornecida pelo autor do projeto. A direção de arte foi um boneco 3D de animação, adulto e acolhedor, inspirado nos estudiosos escoceses do século XVI, com gorro verde, barba ruiva, gola clara e o mesmo rosto em quatro poses. Da esquerda para a direita e de cima para baixo: saudação, leitura das fontes, reflexão e resposta. Os quatro recortes do app estão em `mobile/assets/images/`.
 
+[Vídeo do Knox abrindo a Bíblia no chat](../screenshots/knox-retrato/knox-lendo.mp4) · [Captura no tema escuro](../screenshots/knox-retrato/knox-lendo.png). A gravação foi feita em navegador com tela de celular e uma resposta de teste com tempo controlado.
+
 ## Privacidade, segurança dos dados e revisão
 
 Use a tabela como base para preencher **App Privacy** e **Data safety** conforme as definições de cada loja. O titular confirma as respostas considerando os provedores e as configurações efetivamente usados na versão de produção. [Apple](https://developer.apple.com/app-store/app-privacy-details/) · [Google](https://support.google.com/googleplay/android-developer/answer/10787469)
