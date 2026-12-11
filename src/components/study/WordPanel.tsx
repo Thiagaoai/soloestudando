@@ -492,7 +492,7 @@ function OpenLexLinks({ strongKey }: { strongKey: string }) {
   const n = parseInt(strongKey.slice(1, 5), 10);
   const links: [string, string, string][] = [
     ["Thayer (1889)", `https://biblehub.com/thayers/${n}.htm`, "verbete pelo Strong (Bible Hub)"],
-    ["Moulton-Milligan, Vocabulary of the Greek Testament (1914–1929)", "https://archive.org/details/vocabularyofgree00mouluoft", "fac-símile (papiros; ex.: recibos com τετέλεσται)"],
+    ["Moulton-Milligan, Vocabulary of the Greek Testament (1914–1929)", "https://archive.org/details/vocabularyofgree00mouluoft", "fac-símile (vocabulário ilustrado pelos papiros)"],
     ["Cremer, Biblico-Theological Lexicon (1895)", "https://archive.org/details/biblicotheologic00cremuoft", "fac-símile"],
     ["Trench, Synonyms of the New Testament (1880)", "https://archive.org/details/synonymsofnewtes00tren", "fac-símile"],
   ];
