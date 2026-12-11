@@ -182,19 +182,7 @@ export function AssistantPanel({
   useEffect(() => {
     fetch("/api/assistente").then((r) => r.json()).then((d) => setEnabled(d.enabled)).catch(() => setEnabled(false));
   }, []);
-  const first = useRef(true);
   useEffect(() => {
-    if (first.current) {
-      first.current = false;
-      return;
-    }
-    // trocou de passagem: começa outra conversa
-    setMsgs([]);
-    setSources(null);
-    convId.current = "";
-  }, [passage]);
-  useEffect(() => {
-    setSugs(null);
     passageSuggestions(bookId, chapter, vStart, vEnd).then(setSugs).catch(() => setSugs([]));
   }, [bookId, chapter, vStart, vEnd]);
   useEffect(() => {

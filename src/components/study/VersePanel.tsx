@@ -164,7 +164,7 @@ export function VersePanel(p: Props) {
         {tab === "comentarios" && <CommentaryPanel bookId={bookId} chapter={chapter} vStart={vStart} vEnd={vEnd} />}
         {tab === "confissoes" && <ConfessionPanel bookId={bookId} chapter={chapter} vStart={vStart} vEnd={vEnd} />}
         {tab === "referencias" && <XrefPanel bookId={bookId} chapter={chapter} vStart={vStart} vEnd={vEnd} />}
-        {tab === "ia" && <AssistantPanel bookId={bookId} chapter={chapter} vStart={vStart} vEnd={vEnd} />}
+        {tab === "ia" && <AssistantPanel key={`${bookId}.${chapter}.${vStart}.${vEnd}`} bookId={bookId} chapter={chapter} vStart={vStart} vEnd={vEnd} />}
         {tab === "biblioteca" && <LibraryPanel bookId={bookId} chapter={chapter} vStart={vStart} vEnd={vEnd} />}
         {tab === "mapa" && <MapPanel bookId={bookId} chapter={chapter} vStart={vStart} vEnd={vEnd} />}
         {tab === "tempo" && <TimelinePanel bookId={bookId} chapter={chapter} />}
