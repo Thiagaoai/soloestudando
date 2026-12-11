@@ -4,7 +4,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useRouter, useSearchParams } from "next/navigation";
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import { BOOK_BY_ID, formatPassage, parseReference, passageHref, type Passage } from "@/lib/books";
 import { useHistory } from "@/lib/history";
 import { useAuth } from "@/lib/auth";
@@ -31,11 +31,11 @@ function when(iso: string) {
   return d.toLocaleDateString("pt-BR", { day: "numeric", month: "short" });
 }
 
-function ConversationList({ list, current, onPick }: { list: Conversation[]; current?: string; onPick: () => void }) {
+function ConversationList({ list, current, onPick, onNew }: { list: Conversation[]; current?: string; onPick: () => void; onNew: () => void }) {
   const { email } = useAuth();
   return (
     <div className="space-y-2">
-      <Link href="/assistente" onClick={onPick} className="block rounded-xl bg-ember px-3 py-2 text-center text-sm font-semibold text-white hover:opacity-90">
+      <Link href="/assistente" onClick={onNew} className="inline-block py-1 text-sm font-medium text-accent hover:underline">
         + Nova conversa
       </Link>
       {list.length === 0 && <p className="px-1 text-xs text-muted">Suas conversas com o Knox aparecem aqui.</p>}
@@ -81,6 +81,8 @@ export function AssistantPage() {
   const [edit, setEdit] = useState("");
   const [err, setErr] = useState("");
   const [showList, setShowList] = useState(false);
+  const [editPassage, setEditPassage] = useState(false);
+  const [newChat, setNewChat] = useState(0);
   const passage = useMemo<Passage>(() => {
     if (conv && BOOK_BY_ID[conv.book]) return { book: BOOK_BY_ID[conv.book], chapter: conv.chapter, vStart: conv.v_start, vEnd: conv.v_end };
     const fromRef = refParam ? parseReference(refParam) : null;
@@ -93,70 +95,80 @@ export function AssistantPage() {
   }, [conv, refParam, q, hist]);
   const vStart = passage.vStart ?? 1;
   const vEnd = passage.vEnd ?? vStart;
-  useEffect(() => setEdit(formatPassage(passage)), [passage]);
 
   return (
-    <div className="grid gap-5 lg:grid-cols-[1fr_17rem]">
-      <div className="min-w-0 space-y-4">
-        <div className="flex items-center gap-5">
-          <Image src={knoxPortrait} alt="Retrato de John Knox, em gravura de William Holl" unoptimized loading="eager" className="h-auto w-24 shrink-0 rounded-sm sm:w-28" />
-          <div className="min-w-0 flex-1">
-            <h1 className="font-[family-name:var(--font-reading)] text-4xl font-medium leading-tight tracking-tight sm:text-5xl">Knox</h1>
-            <p className="mt-1 text-sm text-muted">Seu assistente de estudo bíblico com IA.</p>
-            <button onClick={() => setShowList(!showList)} className="mt-1 flex min-h-9 items-center gap-1.5 text-sm text-accent hover:underline lg:hidden" aria-expanded={showList}>
-              <IconHistory className="h-4 w-4" /> Conversas{convs.length ? ` (${convs.length})` : ""}
-            </button>
-          </div>
+    <div>
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-2 sm:gap-x-5">
+        <Image src={knoxPortrait} alt="Retrato de John Knox, em gravura de William Holl" unoptimized loading="eager" className="h-auto w-16 shrink-0 rounded-md sm:w-20" />
+        <div className="min-w-0 flex-1">
+          <h1 className="text-4xl font-medium leading-tight tracking-[-0.055em] sm:text-5xl">Knox</h1>
+          <p className="mt-1 text-sm text-muted">Assistente de estudo bíblico com IA</p>
         </div>
-        {showList && (
-          <div className="rise rounded-lg border border-line bg-panel p-3 lg:hidden">
-            <ConversationList list={convs} current={conv?.id} onPick={() => setShowList(false)} />
-          </div>
-        )}
+        <button onClick={() => setShowList(!showList)} className="flex min-h-10 items-center gap-2 text-sm text-muted hover:text-accent" aria-expanded={showList} aria-controls="knox-historico">
+          <IconHistory className="h-4 w-4" /> Conversas
+        </button>
+      </div>
+      <section id="knox-historico" aria-label="Suas conversas" hidden={!showList} className="mt-6 border-y border-line py-3">
+        <ConversationList
+          list={convs}
+          current={conv?.id}
+          onPick={() => setShowList(false)}
+          onNew={() => {
+            setShowList(false);
+            if (!q && !cParam) setNewChat((n) => n + 1);
+          }}
+        />
+      </section>
+      <div className="mt-8 border-y border-line py-2.5 sm:mt-10">
+        <div className="flex flex-wrap items-center gap-x-3">
+          <span className="text-sm text-muted">Passagem</span>
+          <Link href={passageHref(passage)} className="text-sm font-semibold text-accent hover:underline" title="Abrir no estudo">
+            {formatPassage(passage)}
+          </Link>
+          <button
+            onClick={() => { setEditPassage(!editPassage); setEdit(formatPassage(passage)); setErr(""); }}
+            aria-expanded={editPassage}
+            aria-controls="knox-escolher-passagem"
+            className="ml-auto min-h-9 text-sm text-muted hover:text-accent"
+          >
+            {editPassage ? "Cancelar" : "Trocar passagem"}
+          </button>
+        </div>
         <form
+          id="knox-escolher-passagem"
+          hidden={!editPassage}
           onSubmit={(e) => {
             e.preventDefault();
             const r = parseReference(edit);
             if (!r.ok) return setErr(r.error);
             setErr("");
+            setEditPassage(false);
             router.push(`/assistente?ref=${encodeURIComponent(formatPassage(r.passage))}`);
           }}
-          className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-2 rounded-lg border border-line bg-panel px-3 py-2 sm:flex sm:flex-wrap"
         >
-          <label htmlFor="knox-passagem" className="text-xs font-semibold uppercase tracking-wide text-muted">
-            Passagem
-          </label>
-          <input id="knox-passagem" value={edit} onChange={(e) => setEdit(e.target.value)} className="min-w-0 flex-1 rounded-lg border border-line bg-bg px-3 py-1.5 text-base" />
-          <button className="shrink-0 justify-self-end rounded-lg border border-line px-3 py-1.5 text-sm hover:bg-accent-soft">Trocar</button>
-          <Link href={passageHref(passage)} className="col-start-2 row-start-1 shrink-0 text-sm text-accent hover:underline">
-            Abrir no estudo →
-          </Link>
-          {err && <p className="col-span-2 w-full text-xs text-gold">{err}</p>}
+          <div className="flex gap-2 pb-2 pt-1">
+            <label htmlFor="knox-passagem" className="sr-only">Nova passagem</label>
+            <input id="knox-passagem" value={edit} onChange={(e) => setEdit(e.target.value)} className="w-0 flex-1 rounded-md border border-line bg-panel px-3 py-2 text-base" />
+            <button className="rounded-md px-3 text-sm font-medium text-accent hover:bg-accent-soft">Aplicar</button>
+          </div>
+          {err && <p role="alert" className="mb-2 text-sm text-gold">{err}</p>}
         </form>
-        <div className="rounded-lg border border-line bg-panel p-3 sm:p-4">
-          <AssistantPanel
-            key={conv?.id || `${formatPassage(passage)}|${q}`}
-            bookId={passage.book.id}
-            chapter={passage.chapter}
-            vStart={vStart}
-            vEnd={vEnd}
-            initialQuestion={conv ? undefined : q || undefined}
-            conversation={conv}
-          />
-        </div>
-        <p className="text-xs text-muted">
-          O nome é uma homenagem a John Knox (1514–1572), o reformador escocês. O Knox é um programa de inteligência artificial: não é John Knox, não fala por
-          ele e pode errar. <Link href="/fontes#retrato-knox" className="underline underline-offset-2">Fonte do retrato</Link>
-        </p>
       </div>
-      <aside className="hidden lg:block">
-        <div className="sticky top-20 rounded-lg border border-line bg-panel p-3">
-          <h2 className="mb-2 flex items-center gap-1.5 px-1 font-serif text-lg font-semibold tracking-tight">
-            <IconHistory className="h-4 w-4 text-accent" /> Suas conversas
-          </h2>
-          <ConversationList list={convs} current={conv?.id} onPick={() => {}} />
-        </div>
-      </aside>
+      <div className="mt-7 sm:mt-10">
+        <AssistantPanel
+          key={conv?.id || `${formatPassage(passage)}|${q}|${newChat}`}
+          bookId={passage.book.id}
+          chapter={passage.chapter}
+          vStart={vStart}
+          vEnd={vEnd}
+          initialQuestion={conv ? undefined : q || undefined}
+          conversation={conv}
+          showGreetingAvatar={false}
+        />
+      </div>
+      <p className="mt-10 text-xs leading-relaxed text-muted">
+        O nome homenageia o reformador escocês John Knox. <Link href="/fontes#retrato-knox" className="underline underline-offset-2">Fonte do retrato</Link>
+      </p>
     </div>
   );
 }

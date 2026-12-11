@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { HOME_IMAGEM } from "@/lib/images";
 import { TodayStudy } from "@/components/home/TodayStudy";
 import { ResourceExplorer } from "@/components/home/ResourceExplorer";
@@ -27,39 +28,41 @@ export default function Home() {
   const rom = BOOK_CONTEXT.Rom;
   const estudos = devResumos();
   return (
-    <main className="pb-16">
-      {/* abertura: a passagem do Estudo do dia e um botão; ao lado, uma pintura de domínio público */}
-      <section aria-label="Estudo do dia" className="mx-auto max-w-5xl px-5 pt-10 sm:px-8 sm:pt-16">
-        <div className="grid items-center gap-10 md:grid-cols-[1fr_20rem] lg:grid-cols-[1fr_24rem] lg:gap-16">
-          <div>
-            <TodayStudy list={estudos} />
-          </div>
-          <figure className="hidden md:block">
-            <img src={HOME_IMAGEM.src} alt={`${HOME_IMAGEM.titulo}, de ${HOME_IMAGEM.autor} (${HOME_IMAGEM.ano})`} width={HOME_IMAGEM.largura} height={HOME_IMAGEM.altura} className="h-auto w-full rounded-sm" fetchPriority="high" />
-            <figcaption className="mt-2 text-xs leading-snug text-muted">
-              {HOME_IMAGEM.autor}, <i>{HOME_IMAGEM.titulo}</i>, {HOME_IMAGEM.ano}. {HOME_IMAGEM.acervo}.{" "}
-              <a href={HOME_IMAGEM.fonte} className="underline underline-offset-2" target="_blank" rel="noopener noreferrer">
-                {HOME_IMAGEM.licenca}
-              </a>
-              .
-            </figcaption>
-          </figure>
-        </div>
+    <main className="mx-auto max-w-3xl px-5 pb-16 sm:px-8">
+      <section aria-label="Estudo do dia" className="pt-12 sm:pt-20 lg:pt-24">
+        <TodayStudy list={estudos} />
       </section>
 
-      <div className="mx-auto mt-20 max-w-3xl px-5 sm:mt-28 sm:px-8">
+      <details id="recursos" className="mt-12 scroll-mt-20 border-t border-line sm:mt-20">
+        <summary className="w-fit cursor-pointer py-4 text-sm font-semibold text-accent marker:text-accent hover:underline">
+          Recursos de estudo
+        </summary>
         <ResourceExplorer rom={{ autor: rom.autor, data: rom.data, destinatarios: rom.destinatarios, cenario: rom.cenario }} />
-        <nav aria-label="Mais" className="mt-16 text-[15px] leading-8 text-muted">
-          {MORE.map((m, i) => (
-            <span key={m.href}>
-              {i > 0 && <span aria-hidden> · </span>}
-              <Link href={m.href} className="hover:text-accent">
-                {m.t}
-              </Link>
-            </span>
-          ))}
+        <nav aria-label="Outras páginas" className="mt-8">
+          <h2 className="text-base font-semibold">Outras páginas</h2>
+          <ul className="mt-2 grid gap-x-6 sm:grid-cols-2">
+            {MORE.map((m) => (
+              <li key={m.href}>
+                <Link href={m.href} className="inline-flex min-h-10 items-center text-sm text-accent hover:underline">
+                  {m.t}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </nav>
-      </div>
+        <details className="mt-6 border-t border-line">
+          <summary className="w-fit cursor-pointer py-3 text-sm text-muted hover:text-accent">Pintura de Rembrandt</summary>
+          <figure className="grid max-w-lg grid-cols-[5.5rem_1fr] items-center gap-4">
+            <Image src={HOME_IMAGEM.small} alt={HOME_IMAGEM.titulo} width={HOME_IMAGEM.largura} height={HOME_IMAGEM.altura} unoptimized className="h-auto w-full rounded-sm" />
+            <figcaption className="text-sm leading-relaxed text-muted">
+              <cite className="text-ink">{HOME_IMAGEM.titulo}</cite>. {HOME_IMAGEM.autor}, {HOME_IMAGEM.ano}. {HOME_IMAGEM.acervo}.{" "}
+              <a href={HOME_IMAGEM.fonte} className="text-accent underline underline-offset-2" target="_blank" rel="noopener noreferrer">
+                {HOME_IMAGEM.licenca}
+              </a>
+            </figcaption>
+          </figure>
+        </details>
+      </details>
     </main>
   );
 }

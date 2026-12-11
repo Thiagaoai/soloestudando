@@ -156,6 +156,7 @@ export function AssistantPanel({
   vEnd,
   initialQuestion,
   conversation,
+  showGreetingAvatar = true,
 }: {
   bookId: string;
   chapter: number;
@@ -163,6 +164,7 @@ export function AssistantPanel({
   vEnd: number;
   initialQuestion?: string;
   conversation?: Conversation | null;
+  showGreetingAvatar?: boolean;
 }) {
   const book = BOOK_BY_ID[bookId];
   const [enabled, setEnabled] = useState<boolean | null>(null);
@@ -379,53 +381,27 @@ export function AssistantPanel({
 
   const last = msgs.length - 1;
   return (
-    <div className="flex h-full flex-col gap-3 text-sm">
-      {/* modo da resposta */}
-      <div className="flex flex-wrap gap-1.5" role="radiogroup" aria-label="Modo da resposta">
-        {MODES.map((m) => (
-          <button
-            key={m.id}
-            role="radio"
-            aria-checked={mode === m.id}
-            title={m.d}
-            onClick={() => setMode(m.id)}
-            className={`rounded-md border px-3 py-1 text-xs font-medium transition ${mode === m.id ? "border-accent bg-accent text-bg" : "border-line text-muted hover:border-accent hover:text-accent"}`}
-          >
-            {m.t}
-          </button>
-        ))}
-      </div>
-
+    <div className="flex flex-col gap-4 text-sm">
       {msgs.length === 0 && (
-        <div className="rise space-y-3">
-          <div className="flex items-start gap-2">
-            <KnoxAvatar size={36} />
-            <p className="rounded-lg rounded-bl-sm bg-accent-soft/70 px-3 py-2">
-              Olá! Vamos estudar <b>{passage}</b>? Escolha uma pergunta ou escreva a sua. Respondo só com o material do app e mostro de onde veio cada coisa.
-            </p>
-          </div>
-          <div className="flex flex-col gap-1.5">
-            {(sugs || []).map((s) => (
-              <button key={s} onClick={() => ask(s)} className="rounded-xl border border-line bg-panel px-3 py-2 text-left hover:border-accent hover:text-accent">
-                {s}
-              </button>
-            ))}
-            {!sugs && <span className="h-20 animate-pulse rounded-xl bg-accent-soft/50" />}
-          </div>
+        <div className="flex items-center gap-3">
+          {showGreetingAvatar && <KnoxAvatar size={36} />}
+          <p className="text-lg font-medium leading-snug tracking-tight sm:text-xl">
+            O que você gostaria de entender em {passage}?
+          </p>
         </div>
       )}
 
-      <div className="space-y-4">
+      <div className={msgs.length ? "space-y-6" : "hidden"}>
         {msgs.map((m, i) =>
           m.role === "user" ? (
-            <div key={i} className="ml-8 rounded-lg rounded-tr-sm bg-accent-soft p-3">
+            <div key={i} className="ml-auto w-fit max-w-[92%] rounded-lg bg-accent-soft px-4 py-2.5">
               {m.content}
             </div>
           ) : (
             <div key={i} className="flex gap-2">
               <KnoxAvatar className="mt-1 self-start" />
               <div className="min-w-0 flex-1">
-                <div className="rounded-lg rounded-tl-sm border border-line bg-panel px-3.5 py-2.5 font-reading !text-[0.95rem] leading-relaxed">
+                <div className="text-[0.975rem] leading-relaxed">
                   {m.content ? md(m.content) : <span className="font-sans text-muted">Knox está lendo o material…</span>}
                 </div>
                 {m.content && !m.content.startsWith("Erro:") && !(busy && i === last) && (
@@ -456,10 +432,10 @@ export function AssistantPanel({
                       ) : null;
                     })()}
                     <div className="mt-1.5 flex gap-1.5">
-                      <button onClick={() => copy(i)} className="inline-flex items-center gap-1 rounded-md border border-line px-2.5 py-1 text-xs text-muted hover:border-accent hover:text-accent">
+                      <button onClick={() => copy(i)} className="inline-flex items-center gap-1 rounded px-1 py-1.5 text-xs text-muted hover:text-accent">
                         {copied === i ? <IconCheck className="h-3.5 w-3.5" /> : <IconCopy className="h-3.5 w-3.5" />} {copied === i ? "Copiado" : "Copiar"}
                       </button>
-                      <button onClick={() => share(i)} className="inline-flex items-center gap-1 rounded-md border border-line px-2.5 py-1 text-xs text-muted hover:border-accent hover:text-accent">
+                      <button onClick={() => share(i)} className="inline-flex items-center gap-1 rounded px-1 py-1.5 text-xs text-muted hover:text-accent">
                         <IconShare className="h-3.5 w-3.5" /> Compartilhar
                       </button>
                     </div>
@@ -490,14 +466,37 @@ export function AssistantPanel({
           e.preventDefault();
           ask(q);
         }}
-        className="sticky bottom-[calc(4rem+env(safe-area-inset-bottom))] z-10 flex gap-2 bg-panel py-1 xl:bottom-0"
+        className={`rounded-lg border border-line bg-panel px-3.5 py-2.5 focus-within:border-accent sm:px-4 ${msgs.length ? "sticky bottom-[calc(4rem+env(safe-area-inset-bottom))] z-10 xl:bottom-2" : ""}`}
       >
-        <input value={q} onChange={(e) => setQ(e.target.value)} disabled={busy} placeholder={`Pergunte sobre ${passage}…`} className="min-w-0 flex-1 rounded-xl border border-line bg-bg px-3 py-2.5 text-base" aria-label="Sua pergunta" />
-        <button disabled={busy} className="shrink-0 rounded-xl bg-ember px-4 py-2.5 font-semibold text-white disabled:opacity-50">
-          {busy ? "…" : "Enviar"}
-        </button>
+        <input value={q} onChange={(e) => setQ(e.target.value)} disabled={busy} placeholder={`Pergunte sobre ${passage}…`} className="block w-full bg-transparent py-2 text-base placeholder:text-muted focus:outline-none" aria-label="Sua pergunta" />
+        <div className="mt-2 flex flex-wrap items-center justify-between gap-2">
+          <label className="flex min-h-9 max-w-full items-center gap-1 text-xs text-muted">
+            <span>Modo</span>
+            <select value={mode} onChange={(e) => setMode(e.target.value as KnoxMode)} aria-label="Modo da resposta" className="min-w-0 max-w-full rounded bg-panel py-1.5 text-ink">
+              {MODES.map((m) => <option key={m.id} value={m.id} title={m.d}>{m.t}</option>)}
+            </select>
+          </label>
+          <button disabled={busy} className="ml-auto rounded-md bg-accent px-4 py-2 font-medium text-bg disabled:opacity-50">
+            {busy ? "Enviando…" : "Enviar"}
+          </button>
+        </div>
       </form>
-      <p className="text-[11px] text-muted">Gerado por IA a partir do material do app (texto, original, léxicos, contexto, comentários e confissões). Pode errar: confira as fontes.</p>
+
+      {msgs.length === 0 && sugs && sugs.length > 0 && (
+        <div className="mt-2">
+          <h2 className="text-xs font-medium text-muted">Perguntas sugeridas</h2>
+          <ul className="mt-1 divide-y divide-line">
+            {sugs.map((s) => (
+              <li key={s}>
+                <button onClick={() => ask(s)} className="flex w-full items-center justify-between gap-4 py-3 text-left leading-relaxed hover:text-accent">
+                  {s} <span aria-hidden="true" className="text-accent">→</span>
+                </button>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+      <p className="text-xs leading-relaxed text-muted">O Knox responde com IA a partir do acervo. Confira as fontes citadas.</p>
     </div>
   );
 }

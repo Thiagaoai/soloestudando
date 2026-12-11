@@ -27,25 +27,28 @@ export function TodayStudy({ list }: { list: DevResumo[] }) {
   const kicker = kind === "hoje" ? "Estudo de hoje" : kind === "proximo" ? "Próximo estudo" : "Último estudo";
   return (
     <div>
-      <p className="text-sm font-semibold uppercase tracking-[0.16em] text-accent">
-        {kicker} <span className="font-normal normal-case tracking-normal text-muted">· {shortDate(item.date)}</span>
+      <p className="flex flex-wrap items-baseline gap-x-3 gap-y-1 text-sm">
+        <span className="font-semibold text-accent">{kicker}</span>
+        <time dateTime={item.date} className="text-muted">{shortDate(item.date)}</time>
       </p>
-      <h1 className="mt-2 font-serif text-4xl font-semibold leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl">{item.titulo}</h1>
+      <h1 className="mt-3 text-balance font-sans text-4xl font-semibold leading-[1.06] tracking-tight sm:text-6xl">{item.rotulo}</h1>
       {item.foco && (
-        <blockquote className="mt-5 max-w-xl border-l-2 border-accent pl-4 font-reading text-[0.98rem] leading-relaxed sm:text-lg">
-          {item.foco.texto}
-          <footer className="mt-2 font-sans text-sm not-italic text-muted">{item.foco.ref} · Bíblia Livre</footer>
-        </blockquote>
+        <figure className="mt-6 max-w-[37rem] sm:mt-8">
+          <blockquote className="font-[family-name:var(--font-reading)] text-[1.2rem] leading-relaxed sm:text-2xl sm:leading-relaxed">
+            {item.foco.texto}
+          </blockquote>
+          <figcaption className="mt-2 text-sm text-muted">{item.foco.ref} · Bíblia Livre</figcaption>
+        </figure>
       )}
-      <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-3">
+      <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-3 sm:mt-10">
         <Link
           href={`/estudo-do-dia/${item.date}`}
-          className="rounded-md bg-accent px-6 py-3 text-base font-semibold text-bg outline-offset-4 hover:opacity-95 focus-visible:outline-2 focus-visible:outline-accent"
+          className="inline-flex min-h-11 items-center gap-3 rounded-lg bg-accent px-5 py-2.5 text-[15px] font-semibold text-bg outline-offset-4 hover:opacity-90 focus-visible:outline-2 focus-visible:outline-accent"
         >
-          Começar o estudo →
+          Começar o estudo <span aria-hidden="true">→</span>
         </Link>
         <span className="text-sm text-muted">
-          {item.rotulo} · {item.minutos} min
+          {item.titulo} · {item.minutos} min
         </span>
       </div>
     </div>

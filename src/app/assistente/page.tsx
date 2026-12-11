@@ -6,7 +6,7 @@ export const metadata: Metadata = { title: "Knox, assistente de estudo" };
 
 export default function Page() {
   return (
-    <main className="mx-auto max-w-5xl px-4 py-6">
+    <main className="mx-auto max-w-3xl px-5 py-8 sm:px-8 sm:py-14">
       <Suspense fallback={<p className="text-muted">Carregando…</p>}>
         <AssistantPage />
       </Suspense>

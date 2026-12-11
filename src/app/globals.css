@@ -3,31 +3,33 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  /* Solo Estudando · papel claro, tinta escura e um único destaque contido (vermelho de óxido) */
-  --bg: #faf8f4;
+  color-scheme: light;
+  --bg: #faf9f6;
   --panel: #ffffff;
-  --ink: #1c1d21;
-  --muted: #5f6167;
-  --line: #e3dfd7;
-  --accent: #8b3a1f; /* contraste ≥ 7:1 sobre o papel */
-  --accent-soft: #f2e7e1;
+  --ink: #1b2728;
+  --muted: #526260;
+  --line: #d9e0dc;
+  --accent: #255c4e;
+  --accent-soft: #e4eee8;
   --gold: #7a5a1e;
   --hl: #f6ecc8;
-  --navy: #1c1d21;
-  --ember: #8b3a1f;
+  --navy: #101b28;
+  --ember: var(--accent);
 }
 .dark {
-  --bg: #141413;
-  --panel: #1b1b1a;
-  --ink: #e8e4dc;
-  --muted: #a19d95;
-  --line: #2e2d2a;
-  --accent: #d9957a;
-  --accent-soft: #2a211d;
+  color-scheme: dark;
+  --bg: #101b28;
+  --panel: #192939;
+  --ink: #edefed;
+  --muted: #a5b7bd;
+  --line: #344958;
+  --accent: #85d6b7;
+  --accent-soft: #203a40;
   --gold: #cbb07a;
   --hl: #3d3420;
-  --navy: #0e0e0d;
-  --ember: #d9957a;
+  --navy: #0b1520;
+  /* Fundo dos botões que usam texto branco nos dois temas. */
+  --ember: #2d7f6d;
 }
 
 @theme inline {
@@ -56,6 +58,11 @@ body {
   background: var(--bg);
   color: var(--ink);
   font-family: var(--font-inter), system-ui, sans-serif;
+}
+input::placeholder,
+textarea::placeholder {
+  color: var(--muted);
+  opacity: 1;
 }
 
 .font-reading,
