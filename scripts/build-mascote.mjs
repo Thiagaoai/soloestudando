@@ -64,6 +64,28 @@ ${hand(66, 172)}${hand(134, 172)}`,
     `  <path d="M144 18h44a8 8 0 0 1 8 8v22a8 8 0 0 1-8 8h-26l-10 10v-10h-8a8 8 0 0 1-8-8V26a8 8 0 0 1 8-8z" fill="${C.bubble}" stroke="#E6E1D8" stroke-width="2"/>
   <path d="M146 30h40M146 38h30M146 46h36" stroke="${C.ink}" stroke-width="3" stroke-linecap="round" opacity=".7"/>`,
   ),
+  // celebrando: olhos fechados de alegria, boca aberta, os dois braços para cima, faíscas
+  celebrando: base(
+    `  <path d="M80 90q7-8 14 0M106 90q7-8 14 0" stroke="${C.ink}" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M86 108q14 16 28 0z" fill="${C.ink}"/><path d="M92 113q8 5 16 0" stroke="${C.blush}" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M58 150c-12-12-16-28-14-44" stroke="${C.robe}" stroke-width="16" stroke-linecap="round"/>
+  <path d="M142 150c12-12 16-28 14-44" stroke="${C.robe}" stroke-width="16" stroke-linecap="round"/>
+${hand(44, 100)}${hand(156, 100)}
+  <path d="M30 80l-6-6M36 72l-2-8M24 92l-8 0M170 80l6-6M164 72l2-8M176 92l8 0" stroke="${C.band}" stroke-width="3" stroke-linecap="round"/>
+  <g fill="${C.band}"><path d="M100 14l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><path d="M40 40l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/><path d="M160 34l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></g>`,
+  ),
+  // explicando: um olho piscando, sorriso de canto, dedo erguido, livro aberto na outra mão
+  explicando: base(
+    `  <circle cx="88" cy="90" r="4.5" fill="${C.ink}"/><path d="M106 91q6-4 12 0" stroke="${C.ink}" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M82 79q6-4 12-1M106 80q6-3 12 0" stroke="${C.ink}" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M88 112q12 8 24-2" stroke="${C.ink}" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M146 150c8-14 10-30 6-44" stroke="${C.robe}" stroke-width="16" stroke-linecap="round"/>
+${hand(152, 102)}
+  <rect x="148" y="72" width="8" height="24" rx="4" fill="${C.skin}"/>
+  <path d="M164 64l6-6M168 76l8-1" stroke="${C.band}" stroke-width="3" stroke-linecap="round"/>
+${book(38, 152, true)}
+${hand(48, 176)}`,
+  ),
 };
 fs.mkdirSync("public/brand", { recursive: true });
 for (const [k, svg] of Object.entries(variants)) {

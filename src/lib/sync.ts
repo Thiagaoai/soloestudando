@@ -20,6 +20,7 @@ export async function syncAfterLogin() {
   const plans = await pushLocalPlans();
   await pullHighlights();
   await pullPlans();
+  await import("./knox").then((m) => m.syncConversations()).catch(() => 0);
   window.dispatchEvent(new Event("br-notes"));
   return { notes, hl, plans };
 }

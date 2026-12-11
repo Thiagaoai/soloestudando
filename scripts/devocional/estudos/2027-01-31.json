@@ -83,13 +83,18 @@
     ]
   },
   "musica": {
-    "titulo": "We Wait for You",
+    "titulo": "We Wait for You (Live)",
     "artista": "Caroline Cobb",
     "ano": 2020,
     "album": "A Seed, A Sunrise: Advent to Christmas Songs",
     "lingua": "inglês",
-    "url": "https://open.spotify.com/track/40v73or918vZsLRcbshb8q",
-    "plataforma": "Spotify",
-    "tema": "Canção que parte de Gênesis 3 — o paraíso fechado — e termina com o paraíso aberto de novo na volta do Rei."
+    "url": "https://www.youtube.com/watch?v=6VsIQoHS20o",
+    "plataforma": "YouTube (canal oficial Caroline Cobb)",
+    "tema": "Canção que parte de Gênesis 3 — o paraíso fechado — e termina com o paraíso aberto de novo na volta do Rei.",
+    "alt": {
+      "url": "https://open.spotify.com/track/40v73or918vZsLRcbshb8q",
+      "plataforma": "Spotify"
+    },
+    "conferido": "oEmbed do YouTube em 2026-12-11: “We Wait for You - Live (Official Video)”, canal Caroline Cobb"
   }
 }

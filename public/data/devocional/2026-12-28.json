@@ -242,8 +242,13 @@
   "ano": 2025,
   "album": "single",
   "lingua": "inglês",
-  "url": "https://open.spotify.com/track/3aIUaPrVXkc34dgzdzJP8I",
-  "plataforma": "Spotify",
-  "tema": "O cântico de Simeão (Lc 2:29-32) posto em música, quase palavra por palavra."
+  "url": "https://www.youtube.com/watch?v=Pqk9DinYuKk",
+  "plataforma": "YouTube (canal oficial Jason Silver)",
+  "tema": "O cântico de Simeão (Lc 2:29-32) posto em música, quase palavra por palavra.",
+  "alt": {
+   "url": "https://open.spotify.com/track/3aIUaPrVXkc34dgzdzJP8I",
+   "plataforma": "Spotify"
+  },
+  "conferido": "oEmbed do YouTube em 2026-12-11: “Song of Simeon (Luke 2:29-32) (feat. Sophie Beckwith)”, canal Jason Silver - Topic"
  }
 }

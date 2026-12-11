@@ -1,6 +1,6 @@
 // Service worker do Solo Estudando: funciona sem internet com o que já foi aberto
 // (capítulos, painel, dados) e, se o usuário pedir, com a Bíblia inteira baixada.
-const VERSION = "v2";
+const VERSION = "v3";
 const PAGES = `pages-${VERSION}`;
 const DATA = `data-${VERSION}`;
 const STATIC = `static-${VERSION}`;

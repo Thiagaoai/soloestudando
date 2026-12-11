@@ -6,13 +6,14 @@ import { useEffect, useState } from "react";
 import { BOOK_BY_ID } from "@/lib/books";
 import { useHistory } from "@/lib/history";
 import { useT } from "@/lib/i18n";
-import { IconAsk, IconBook, IconBookmark, IconClose, IconMore, IconSearch, IconDownload, IconSunrise } from "./Icons";
+import { IconBook, IconBookmark, IconClose, IconMore, IconDownload, IconSunrise, IconHome } from "./Icons";
 import { LangSelect, useTheme } from "./Header";
 import { KnoxAvatar } from "./Brand";
 
 const KnoxIcon = ({ className = "" }: { className?: string }) => <KnoxAvatar mood="saudacao" size={24} ring={false} className={className} />;
 
 const MORE = [
+  { href: "/busca", label: "Buscar", sub: "Bíblia, confissões e biblioteca" },
   { href: "/estudo-do-dia/lista", label: "Estudos do dia", sub: "Todos os dias e sua sequência" },
   { href: "/livros", label: "Livros da Bíblia", sub: "Introdução e capítulos" },
   { href: "/temas", label: "Temas", sub: "Doutrinas reformadas" },
@@ -33,9 +34,9 @@ export function BottomNav() {
   const last = hist[0];
   const readHref = last && BOOK_BY_ID[last.book] ? `/estudo/${BOOK_BY_ID[last.book].slug}/${last.chapter}${last.v ? `?v=${last.v}` : ""}` : "/estudo/joao/1";
   const items = [
+    { key: "inicio", href: "/", label: "Início", Icon: IconHome, active: path === "/" },
     { key: "ler", href: readHref, label: "Ler", Icon: IconBook, active: (path.startsWith("/estudo/") || path === "/estudo") || path.startsWith("/livros") },
     { key: "dia", href: "/estudo-do-dia", label: "Estudo do dia", Icon: IconSunrise, active: path.startsWith("/estudo-do-dia") },
-    { key: "buscar", href: "/busca", label: "Buscar", Icon: IconSearch, active: path.startsWith("/busca") || path.startsWith("/lexico") },
     { key: "assistente", href: "/assistente", label: "Knox", Icon: KnoxIcon, active: path.startsWith("/assistente") },
     { key: "meu", href: "/meu-estudo", label: "Meu estudo", Icon: IconBookmark, active: path.startsWith("/meu-estudo") || path.startsWith("/notas") || path.startsWith("/entrar") },
   ];

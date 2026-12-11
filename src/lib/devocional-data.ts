@@ -35,7 +35,7 @@ export type Devocional = {
   };
   devocional: { minutos: number; selo: string; aplicacao: string; perguntas: string[]; oracao: string; apoio: string[] };
   referencias: { itens: (Link & { votos: number })[]; fonte: string } | null;
-  musica: { titulo: string; artista: string; ano: number; album?: string; lingua: string; url: string; plataforma: string; tema: string } | null;
+  musica: { titulo: string; artista: string; ano?: number; album?: string; lingua: string; url: string; plataforma: string; tema: string; alt?: { url: string; plataforma: string } } | null;
 };
 
 const DIAS = ["domingo", "segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-feira", "sábado"];

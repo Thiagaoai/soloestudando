@@ -21,3 +21,14 @@ export const IconAsk = (p: P) => (<S {...p}><path d="M21 12a8 8 0 0 1-11.6 7.1L4
 export const IconSunrise = (p: P) => (<S {...p}><path d="M12 3v4" /><path d="m5.6 8.6 1.8 1.8M18.4 8.6l-1.8 1.8M2 17h20" /><path d="M7 17a5 5 0 0 1 10 0" /><path d="M5 21h14" /></S>);
 export const IconCheck = (p: P) => (<S {...p}><path d="m5 12.5 4.5 4.5L19 7.5" /></S>);
 export const IconMusic = (p: P) => (<S {...p}><path d="M9 18V5l11-2v13" /><circle cx="6.5" cy="18" r="2.5" /><circle cx="17.5" cy="16" r="2.5" /></S>);
+export const IconHome = (p: P) => (<S {...p}><path d="M3 11 12 4l9 7" /><path d="M5 10v10h5v-6h4v6h5V10" /></S>);
+export const IconScroll = (p: P) => (<S {...p}><path d="M7 4h11a2 2 0 0 1 2 2v1h-4" /><path d="M16 7v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-1h10" /><path d="M7 4a2 2 0 0 0-2 2v11" /><path d="M9 9h4M9 13h4" /></S>);
+export const IconLetter = (p: P) => (<S {...p}><path d="M5 19 10 5h1l5 14" /><path d="M7 14h7" /><path d="M17 9c2 0 3 1 3 3s-1 3-3 3" /></S>);
+export const IconColumns = (p: P) => (<S {...p}><path d="M4 21h16M4 7h16M12 3 4 7M12 3l8 4" /><path d="M6 10v8M10 10v8M14 10v8M18 10v8" /></S>);
+export const IconDoc = (p: P) => (<S {...p}><path d="M6 3h9l4 4v14H6z" /><path d="M14 3v5h5" /><path d="M9 12h7M9 16h7" /></S>);
+export const IconLink = (p: P) => (<S {...p}><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1" /><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" /></S>);
+export const IconLayers = (p: P) => (<S {...p}><path d="m12 3 9 5-9 5-9-5z" /><path d="m3 13 9 5 9-5" /></S>);
+export const IconMap = (p: P) => (<S {...p}><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z" /><path d="M9 4v14M15 6v14" /></S>);
+export const IconLibrary = (p: P) => (<S {...p}><path d="M4 4h4v16H4zM10 4h4v16h-4z" /><path d="m16 5 3.8-1 2.2 15.6-3.8 1z" /></S>);
+export const IconSpark = (p: P) => (<S {...p}><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18" /></S>);
+export const IconHistory = (p: P) => (<S {...p}><path d="M3 12a9 9 0 1 0 3-6.7L3 8" /><path d="M3 3v5h5" /><path d="M12 7v5l3 2" /></S>);

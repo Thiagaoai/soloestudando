@@ -295,13 +295,18 @@
   "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
  },
  "musica": {
-  "titulo": "Hallelujah, Christ Is Born",
+  "titulo": "Hallelujah, Christ Is Born (Live)",
   "artista": "Caroline Cobb",
   "ano": 2020,
   "album": "A Seed, A Sunrise: Advent to Christmas Songs",
   "lingua": "inglês",
-  "url": "https://open.spotify.com/track/092R2uDjTldFa8LywRwYrv",
-  "plataforma": "Spotify",
-  "tema": "Canção de Natal que narra Lucas 2 e Mateus 2: a manjedoura, os pastores e o anúncio do Salvador."
+  "url": "https://www.youtube.com/watch?v=leRoUZ_CWBQ",
+  "plataforma": "YouTube (canal oficial Caroline Cobb)",
+  "tema": "Canção de Natal que narra Lucas 2 e Mateus 2: a manjedoura, os pastores e o anúncio do Salvador.",
+  "alt": {
+   "url": "https://open.spotify.com/track/092R2uDjTldFa8LywRwYrv",
+   "plataforma": "Spotify"
+  },
+  "conferido": "oEmbed do YouTube em 2026-12-11: “Hallelujah, Christ Is Born - Live (Official Video)”, canal Caroline Cobb"
  }
 }

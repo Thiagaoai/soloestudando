@@ -39,3 +39,21 @@ create table if not exists public.plan_progress (
 );
 alter table public.plan_progress enable row level security;
 create policy "dono gerencia planos" on public.plan_progress for all using ((select auth.uid()) = user_id) with check ((select auth.uid()) = user_id);
+
+-- Conversas com o Knox (assistente de estudo)
+create table if not exists public.knox_conversations (
+  id text primary key,
+  user_id uuid not null references auth.users (id) on delete cascade default auth.uid(),
+  passage text not null,
+  book text not null,
+  chapter int not null,
+  v_start int not null,
+  v_end int not null,
+  title text not null default '',
+  mode text not null default 'normal',
+  messages jsonb not null default '[]',
+  updated_at timestamptz not null default now()
+);
+create index if not exists knox_conversations_user_idx on public.knox_conversations (user_id, updated_at desc);
+alter table public.knox_conversations enable row level security;
+create policy "dono gerencia conversas" on public.knox_conversations for all using ((select auth.uid()) = user_id) with check ((select auth.uid()) = user_id);

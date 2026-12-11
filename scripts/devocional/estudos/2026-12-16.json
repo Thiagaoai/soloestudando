@@ -71,8 +71,13 @@
     "ano": 2020,
     "album": "A Seed, A Sunrise: Advent to Christmas Songs",
     "lingua": "inglês",
-    "url": "https://open.spotify.com/track/7pDqvMWrxlLKrVk4b2lWbB",
-    "plataforma": "Spotify",
-    "tema": "Oração de Advento ao “ramo justo da raiz de Jessé”, o Filho de Davi, baseada em Isaías 11 e Jeremias."
+    "url": "https://www.youtube.com/watch?v=vvoZ96C7Dpw",
+    "plataforma": "YouTube (canal oficial Caroline Cobb)",
+    "tema": "Oração de Advento ao “ramo justo da raiz de Jessé”, o Filho de Davi, baseada em Isaías 11 e Jeremias.",
+    "alt": {
+      "url": "https://open.spotify.com/track/7pDqvMWrxlLKrVk4b2lWbB",
+      "plataforma": "Spotify"
+    },
+    "conferido": "oEmbed do YouTube em 2026-12-11: “Oh Righteous Branch (feat. Andrew Osenga)”, canal Caroline Cobb - Topic"
   }
 }

@@ -136,3 +136,22 @@ body {
 .fs-scale {
   zoom: var(--fs, 1);
 }
+
+/* Knox: animação leve do mascote (flutua; acena; pensa inclinando; fala com pulinhos; comemora) */
+@keyframes knox-float { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(-4px) } }
+@keyframes knox-wave { 0%, 60%, 100% { transform: rotate(0) } 70% { transform: rotate(-6deg) } 80% { transform: rotate(5deg) } 90% { transform: rotate(-3deg) } }
+@keyframes knox-think { 0%, 100% { transform: rotate(0) translateY(0) } 50% { transform: rotate(-5deg) translateY(-2px) } }
+@keyframes knox-talk { 0%, 100% { transform: translateY(0) scale(1) } 25% { transform: translateY(-2px) scale(1.02) } 50% { transform: translateY(0) scale(1) } 75% { transform: translateY(-1px) scale(1.01) } }
+@keyframes knox-pop { 0% { transform: scale(.85) rotate(-6deg) } 55% { transform: scale(1.08) rotate(4deg) } 100% { transform: scale(1) rotate(0) } }
+.knox-anim { transform-origin: 50% 90%; }
+.knox-anim.knox-saudacao { animation: knox-wave 4.5s ease-in-out infinite, knox-float 3.5s ease-in-out infinite; }
+.knox-anim.knox-pensando { animation: knox-think 1.8s ease-in-out infinite; }
+.knox-anim.knox-respondendo { animation: knox-talk 0.9s ease-in-out infinite; }
+.knox-anim.knox-explicando { animation: knox-float 3s ease-in-out infinite; }
+.knox-anim.knox-celebrando { animation: knox-pop 0.6s ease-out 1, knox-float 3s ease-in-out 0.6s infinite; }
+@media (prefers-reduced-motion: reduce) { .knox-anim { animation: none !important; } }
+
+/* home: entrada suave dos blocos */
+@keyframes rise { from { opacity: 0; transform: translateY(8px) } to { opacity: 1; transform: none } }
+.rise { animation: rise .45s ease-out both; }
+@media (prefers-reduced-motion: reduce) { .rise { animation: none; } }

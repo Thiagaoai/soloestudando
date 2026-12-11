@@ -267,13 +267,18 @@
   "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
  },
  "musica": {
-  "titulo": "Joy (As Far as the Curse Is Found)",
+  "titulo": "Joy (As Far as the Curse Is Found) (Live)",
   "artista": "Caroline Cobb",
   "ano": 2020,
   "album": "A Seed, A Sunrise: Advent to Christmas Songs",
   "lingua": "inglês",
-  "url": "https://open.spotify.com/track/59nYuFAK6QfbjbLqB3wK1b",
-  "plataforma": "Spotify",
-  "tema": "Canção sobre a encarnação que convida a ir com os magos, depor os tesouros e adorar o Rei."
+  "url": "https://www.youtube.com/watch?v=uJp0T8BX57U",
+  "plataforma": "YouTube (canal oficial Caroline Cobb)",
+  "tema": "Canção sobre a encarnação que convida a ir com os magos, depor os tesouros e adorar o Rei.",
+  "alt": {
+   "url": "https://open.spotify.com/track/59nYuFAK6QfbjbLqB3wK1b",
+   "plataforma": "Spotify"
+  },
+  "conferido": "oEmbed do YouTube em 2026-12-11: “Joy (As Far as the Curse Is Found) - Live (Official Video)”, canal Caroline Cobb"
  }
 }

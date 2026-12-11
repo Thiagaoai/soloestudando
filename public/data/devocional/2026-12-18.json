@@ -260,8 +260,13 @@
   "ano": 2020,
   "album": "A Seed, A Sunrise: Advent to Christmas Songs",
   "lingua": "inglês",
-  "url": "https://open.spotify.com/track/2DnGb3gOoS16s3fT9pELXm",
-  "plataforma": "Spotify",
-  "tema": "Canção de Advento tirada de Isaías: o consolo de Deus chega aos lugares secos e escuros e faz novas todas as coisas."
+  "url": "https://www.youtube.com/watch?v=fSzIFrWa5EU",
+  "plataforma": "YouTube (canal oficial Caroline Cobb)",
+  "tema": "Canção de Advento tirada de Isaías: o consolo de Deus chega aos lugares secos e escuros e faz novas todas as coisas.",
+  "alt": {
+   "url": "https://open.spotify.com/track/2DnGb3gOoS16s3fT9pELXm",
+   "plataforma": "Spotify"
+  },
+  "conferido": "oEmbed do YouTube em 2026-12-11: “Caroline Cobb: Comfort, Oh Comfort [Official Video]”, canal Caroline Cobb"
  }
 }

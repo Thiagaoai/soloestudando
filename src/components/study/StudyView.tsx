@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import dynamic from "next/dynamic";
-import { Suspense, useEffect, useMemo, useRef, useState } from "react";
+import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { BOOK_BY_ID, formatPassage, nextChapter, passageHref, prevChapter } from "@/lib/books";
 import { getChapterText, getLxx, getOrig, getOrigPt, type LxxBook, type OrigChapter, type VersionKey } from "@/lib/data";
 import { shownGloss, toWords, stripCantillation, type Word } from "@/lib/words";
@@ -253,6 +253,26 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
   }, [reading, router, book, chapter]);
 
   const edition = prefs.edition;
+  // ?aba=contexto|comentarios|confissoes|mapa|… abre o painel na aba pedida (links da home); ?w=lema abre a palavra
+  const onTabParam = useCallback((a: string) => {
+    const tabs: PanelTab[] = ["original", "contexto", "comentarios", "confissoes", "referencias", "variantes", "lxx", "mapa", "tempo", "biblioteca", "ia", "notas"];
+    if (a === "perguntar") setTab("ia");
+    else if ((tabs as string[]).includes(a)) setTab(a as PanelTab);
+  }, []);
+  const [wParam, setWParam] = useState<string | null>(null);
+  const wDone = useRef("");
+  useEffect(() => {
+    if (!wParam || !vStart || wDone.current === `${chapter}:${vStart}:${wParam}`) return;
+    const ws = words[vStart];
+    if (!ws?.length) return;
+    const norm = (x: string) => x.normalize("NFD").replace(/[\u0300-\u036f\u0591-\u05c7]/g, "").toLowerCase();
+    const w = ws.find((x) => norm(x.text).includes(norm(wParam)) || x.strong === wParam);
+    if (w) {
+      wDone.current = `${chapter}:${vStart}:${wParam}`;
+      setSelWord({ word: w, verse: vStart });
+      setTab("original");
+    }
+  }, [wParam, words, vStart, chapter]);
   const visibleWords = (v: number) => (words[v] || []).filter((w) => w.lang === "he" || (edition === "tr" ? w.inTR : w.inNA));
   const verseDiffers = (v: number) => lang === "gr" && (words[v] || []).some((w) => w.differs && /[NK]/.test((w.type || "").replace(/[^A-Z()]/g, "")));
   const ptText = (v: number) => cleanPt((reading ? texts[effVersion] : undefined)?.[v - 1] ?? texts.blivre?.[v - 1]);
@@ -270,7 +290,7 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
   return (
     <div className={`mx-auto px-3 py-4 sm:px-4 ${reading && !open ? "max-w-3xl" : "max-w-7xl"}`}>
       <Suspense fallback={null}>
-        <VSync onChange={setVParam} onTab={(a) => a === "perguntar" && setTab("ia")} />
+        <VSync onChange={setVParam} onTab={onTabParam} onWord={setWParam} />
       </Suspense>
       {/* cabeçalho da passagem */}
       <div className="mb-3 flex flex-wrap items-center gap-2">
@@ -535,9 +555,11 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
   );
 }
 
-function VSync({ onChange, onTab }: { onChange: (v: string | null) => void; onTab?: (a: string) => void }) {
+function VSync({ onChange, onTab, onWord }: { onChange: (v: string | null) => void; onTab?: (a: string) => void; onWord?: (w: string | null) => void }) {
   const sp = useSearchParams();
   const aba = sp.get("aba");
+  const w = sp.get("w");
+  useEffect(() => onWord?.(w), [w, onWord]);
   // ?aba=perguntar abre o painel já no assistente (botão "Perguntar" da barra de baixo)
   useEffect(() => {
     if (aba && onTab) onTab(aba);

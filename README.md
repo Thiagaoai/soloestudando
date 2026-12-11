@@ -22,7 +22,12 @@ Digite uma passagem — `João 3:16`, `Rm 8:28-30`, `Gn 22`, `1 Co 13.4-7`, `Joh
 - **Biblioteca reformada**: 27 obras integrais de domínio público (Institutas de Calvino, Lutero, Owen, Watson, Bunyan, Baxter, Rutherford, Flavel, Edwards, Gill, Hodge, Kuyper, Bavinck, Spurgeon, Ryle, Pink, Agostinho) com ~37 mil citações bíblicas ligadas aos versículos; Treasury of David de Spurgeon nos Salmos; índice de autores modernos só com referências e links oficiais.
 - **31 confissões e catecismos** (incl. 39 Artigos, Artigos Irlandeses, Lambeth, Savoy, Londres 1644 e Filadélfia 1742), com busca.
 - **Temas** da teologia reformada (TULIP, teologia do pacto, loci, solas) com passagens-chave.
-- **Assistente de estudo com IA** (Claude, opcional): responde só com base no material carregado e cita as fontes [S#].
+- **Knox, assistente de estudo com IA** (Claude, opcional): responde só com base no material carregado e cita as fontes [S#], cada uma com link
+  para o lugar no app; sugestões de pergunta próprias de cada passagem; modos "Explique simples" e "Aprofundar (grego e hebraico)"; copiar e
+  compartilhar a resposta; conversas salvas no aparelho e, com login, na conta (tabela `knox_conversations`, ver `supabase/schema.sql`).
+- **Música do dia** em todos os estudos do dia, com o player oficial incorporado (YouTube sem cookies), conferida pelo oEmbed.
+- **Imagens**: as ilustrações são SVG (`scripts/build-ilustracoes.mjs`, `scripts/build-mascote.mjs`); os lugares onde entram imagens
+  geradas (heróis da home e capas das séries do Estudo do dia) estão em `src/lib/images.ts`, com o prompt de cada uma.
 - **Planos de leitura**, devocional diário (Spurgeon, Manhã e Noite), **destaques** coloridos, **notas** (navegador ou Supabase), **busca** em Bíblia/confissões/biblioteca e **exportação do estudo em PDF**.
 - Modo claro/escuro, layout para celular.
 

@@ -64,13 +64,18 @@
     "apoio": ["Gn 3:9-15 (parte 1)", "zéra‘ = descendência coletiva ou individual (parte 2)", "episódio “Queda e primeira promessa” (parte 3)", "Calvino, Henry, Genebra, CFW 8.6 e Confissão Belga 17 (parte 4)", "Gl 4:4 e 1Jo 3:8 (OpenBible)"]
   },
   "musica": {
-    "titulo": "We Wait for You",
+    "titulo": "We Wait for You (Live)",
     "artista": "Caroline Cobb",
     "ano": 2020,
     "album": "A Seed, A Sunrise: Advent to Christmas Songs",
     "lingua": "inglês",
-    "url": "https://open.spotify.com/track/40v73or918vZsLRcbshb8q",
-    "plataforma": "Spotify",
-    "tema": "Canção de Advento que parte de Gênesis 3 — o paraíso fechado — e espera a luz prometida que vem pela cruz e pela ressurreição."
+    "url": "https://www.youtube.com/watch?v=6VsIQoHS20o",
+    "plataforma": "YouTube (canal oficial Caroline Cobb)",
+    "tema": "Canção de Advento que parte de Gênesis 3 — o paraíso fechado — e espera a luz prometida que vem pela cruz e pela ressurreição.",
+    "alt": {
+      "url": "https://open.spotify.com/track/40v73or918vZsLRcbshb8q",
+      "plataforma": "Spotify"
+    },
+    "conferido": "oEmbed do YouTube em 2026-12-11: “We Wait for You - Live (Official Video)”, canal Caroline Cobb"
   }
 }

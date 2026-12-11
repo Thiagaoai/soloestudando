@@ -1,97 +1,92 @@
 import Link from "next/link";
 import { PassageSearch } from "@/components/PassageSearch";
-import { AskCard } from "@/components/AskCard";
-import { IconSunrise } from "@/components/Icons";
+import { KnoxAvatar } from "@/components/Brand";
+import { Illustration } from "@/components/Illustration";
+import { StartHere } from "@/components/home/StartHere";
+import { ResourceExplorer } from "@/components/home/ResourceExplorer";
+import { BOOK_CONTEXT } from "@/data/context";
 import confDocs from "../../public/data/conf/docs.json";
 
 const EXAMPLES = [
   { label: "João 3:16", href: "/estudo/joao/3?v=16" },
-  { label: "Romanos 8:28-30", href: "/estudo/romanos/8?v=28-30" },
-  { label: "Gênesis 22", href: "/estudo/genesis/22" },
-  { label: "Efésios 2:8-10", href: "/estudo/efesios/2?v=8-10" },
-  { label: "Isaías 53", href: "/estudo/isaias/53" },
+  { label: "Romanos 8:28", href: "/estudo/romanos/8?v=28" },
   { label: "Salmo 23", href: "/estudo/salmos/23" },
-  { label: "Hebreus 7:25", href: "/estudo/hebreus/7?v=25" },
-  { label: "Habacuque 2:4", href: "/estudo/habacuque/2?v=4" },
+  { label: "Isaías 53", href: "/estudo/isaias/53" },
+  { label: "Efésios 2:8-10", href: "/estudo/efesios/2?v=8-10" },
 ];
 
 // número real de documentos confessionais (lido do índice no build)
 const CONF_COUNT = (confDocs as unknown[]).length;
 
-const FEATURES = [
-  { t: "Texto original", d: "Hebraico (Códice de Leningrado) e grego (NA28 e Textus Receptus) palavra por palavra, com interlinear." },
-  { t: "Estudo de palavras", d: "Lema, transliteração, Strong, morfologia explicada em português, Abbott-Smith e Strong, e todas as ocorrências por livro." },
-  { t: "Contexto histórico", d: "Autor, data, destinatários, cenário político e cultural dos 66 livros e de episódios notáveis." },
-  { t: "Leitura reformada", d: "Calvino, Matthew Henry, John Gill, Keil-Delitzsch e as notas de Genebra; e as confissões que citam o texto." },
-  { t: "Confissões", d: `Westminster, Heidelberg, Belga, Dort, Batista de 1689 e mais ${CONF_COUNT - 5} documentos (${CONF_COUNT} ao todo), ligados aos versículos citados.` },
-  { t: "Notas e referências", d: "Suas notas por passagem (no navegador ou sincronizadas) e referências cruzadas do TSK/OpenBible." },
-  { t: "Septuaginta e variantes", d: "LXX alinhada ao hebraico e diferenças entre o Textus Receptus e o texto crítico em cada versículo." },
-  { t: "Mapas, cronologia e pessoas", d: "Lugares no mapa, a época de cada capítulo e 3.068 pessoas com genealogia e todas as aparições." },
-  { t: "Biblioteca reformada", d: "Institutas de Calvino, Owen, Watson, Bunyan, Edwards, Gill, Hodge, Spurgeon e mais — com quem cita cada versículo." },
+const MORE = [
+  { href: "/livros", t: "66 livros", d: "introdução e capítulos" },
+  { href: "/temas", t: "Temas", d: "doutrinas reformadas" },
+  { href: "/confissoes", t: `${CONF_COUNT} confissões`, d: "e catecismos, com busca" },
+  { href: "/biblioteca", t: "Biblioteca", d: "obras integrais" },
+  { href: "/planos", t: "Planos de leitura", d: "a Bíblia em 1 ano e outros" },
+  { href: "/lugares", t: "Lugares e mapa", d: "geografia bíblica" },
+  { href: "/pessoas", t: "Pessoas", d: "quem é quem" },
+  { href: "/linha-do-tempo", t: "Cronologia", d: "linha do tempo" },
 ];
 
 export default function Home() {
+  const rom = BOOK_CONTEXT.Rom;
   return (
-    <main className="mx-auto max-w-4xl px-4 py-10 sm:py-16">
-      <div className="text-center">
-        <p className="inline-flex items-center gap-2 rounded-full bg-accent-soft px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-accent">Tolle, lege · toma e lê</p>
-        <h1 className="mt-4 font-serif text-5xl font-extrabold leading-[1.02] tracking-tight sm:text-6xl">
-          solo <span className="bg-gradient-to-r from-ember to-[#f7a440] bg-clip-text text-transparent">estudando</span>
-        </h1>
-        <p className="mx-auto mt-3 max-w-2xl text-lg text-muted">
-          Estude qualquer passagem na raiz: o que o texto original diz, o que as palavras significam, o que aconteceu na história e como a
-          tradição reformada o lê.
-        </p>
-      </div>
-      <Link
-        href="/estudo-do-dia"
-        className="mx-auto mt-8 flex max-w-2xl items-center gap-4 rounded-3xl bg-gradient-to-br from-navy via-[#22324f] to-[#3a2232] p-4 text-[#fbf7f2] shadow-[0_10px_30px_rgba(22,34,58,0.25)] transition hover:opacity-95 sm:p-5"
-      >
-        <IconSunrise className="h-10 w-10 shrink-0 text-[#f7a440]" />
-        <span className="flex-1 text-left">
-          <span className="block font-serif text-2xl font-extrabold tracking-tight">Estudo do dia</span>
-          <span className="block text-sm opacity-90">Cerca de 20 minutos: passagem, original, contexto, tradição reformada e devocional.</span>
-        </span>
-        <span className="text-2xl" aria-hidden>
-          →
-        </span>
-      </Link>
-      <AskCard />
-      <div className="mx-auto mt-6 max-w-2xl">
-        <PassageSearch autoFocus />
-        <div className="mt-3 flex flex-wrap justify-center gap-2">
-          {EXAMPLES.map((e) => (
-            <Link key={e.href} href={e.href} className="rounded-full border border-line bg-panel px-3 py-1 text-sm hover:border-accent hover:text-accent">
-              {e.label}
-            </Link>
-          ))}
-        </div>
-      </div>
-      <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {FEATURES.map((f) => (
-          <div key={f.t} className="rounded-2xl border border-line bg-panel p-5 transition hover:-translate-y-0.5 hover:shadow-[0_8px_24px_rgba(22,34,58,0.08)]">
-            <h2 className="font-serif text-xl font-extrabold tracking-tight text-ink">{f.t}</h2>
-            <p className="mt-1 text-sm text-muted">{f.d}</p>
+    <main className="mx-auto max-w-5xl px-4 pb-12 pt-6 sm:pt-10">
+      {/* herói: marca, uma frase e a busca; ilustração com o Knox ao lado */}
+      <section className="relative overflow-hidden rounded-[2rem] bg-navy text-[#fbf7f2] shadow-[0_14px_40px_rgba(22,34,58,0.28)]">
+        <Illustration k="home-hero" className="absolute inset-0 h-full w-full" decorative />
+        <span className="absolute inset-0 bg-gradient-to-b from-[#0e1626]/60 via-[#0e1626]/80 to-[#0e1626]/95 sm:hidden" aria-hidden />
+        <span className="absolute inset-0 hidden bg-gradient-to-r from-[#0e1626] via-[#0e1626]/70 to-[#0e1626]/10 sm:block" aria-hidden />
+        <div className="relative grid gap-4 p-5 sm:p-9 md:grid-cols-[1fr_auto] md:items-end">
+          <div className="max-w-xl">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#f7a440]">Tolle, lege · toma e lê</p>
+            <h1 className="mt-2 font-serif text-5xl font-extrabold leading-[1.02] tracking-tight sm:text-6xl">
+              Solo <span className="bg-gradient-to-r from-[#ff7a4a] to-[#f7a440] bg-clip-text text-transparent">Estudando</span>
+            </h1>
+            <p className="mt-3 text-lg leading-snug opacity-95">A Bíblia na raiz: o original, as palavras, a história e a leitura reformada — em português.</p>
+            <div className="mt-5 text-ink">
+              <PassageSearch />
+            </div>
+            <div className="mt-3 flex flex-wrap gap-1.5 text-sm">
+              <span className="py-1 pr-1 opacity-80">Experimente:</span>
+              {EXAMPLES.map((e) => (
+                <Link key={e.href} href={e.href} className="rounded-full bg-white/12 px-3 py-1 ring-1 ring-white/20 hover:bg-white/20">
+                  {e.label}
+                </Link>
+              ))}
+            </div>
           </div>
-        ))}
-      </div>
-      <p className="mt-10 text-center text-sm text-muted">
-        <Link href="/livros" className="text-accent hover:underline">
-          Navegar pelos 66 livros
-        </Link>{" "}
-        ·{" "}
-        <Link href="/temas" className="text-accent hover:underline">
-          Temas da teologia reformada
-        </Link>{" "}
-        ·{" "}
-        <Link href="/confissoes" className="text-accent hover:underline">
-          Confissões e catecismos
-        </Link>{" "}
-        ·{" "}
-        <Link href="/fontes" className="text-accent hover:underline">
-          Fontes e licenças
-        </Link>
-      </p>
+          <Link href="/assistente" className="hidden flex-col items-center gap-2 self-center md:flex" aria-label="Conversar com o Knox">
+            <span className="relative rounded-2xl rounded-br-sm bg-white px-3 py-2 text-sm font-medium text-ink shadow-lg">Posso ajudar no estudo?</span>
+            <KnoxAvatar mood="saudacao" size={132} animate className="shadow-xl" />
+          </Link>
+        </div>
+      </section>
+
+      <StartHere />
+
+      <ResourceExplorer rom={{ autor: rom.autor, data: rom.data, destinatarios: rom.destinatarios, cenario: rom.cenario }} />
+
+      <section className="mt-12">
+        <h2 className="font-serif text-2xl font-extrabold tracking-tight">Explore mais</h2>
+        <ul className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-4">
+          {MORE.map((m) => (
+            <li key={m.href}>
+              <Link href={m.href} className="block h-full rounded-2xl border border-line bg-panel px-3 py-2.5 hover:border-accent">
+                <span className="block font-semibold">{m.t}</span>
+                <span className="block text-xs text-muted">{m.d}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-6 text-center text-sm text-muted">
+          <Link href="/fontes" className="text-accent hover:underline">
+            Fontes e licenças
+          </Link>{" "}
+          · tudo o que o app mostra tem a fonte indicada.
+        </p>
+      </section>
     </main>
   );
 }
