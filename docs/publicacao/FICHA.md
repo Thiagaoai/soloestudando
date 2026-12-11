@@ -37,7 +37,7 @@ Nesta beta, Knox segura a Bíblia fechada, abre o livro e acompanha as páginas 
 | Ícone Google Play 512 × 512 | [Ícone PNG com canal alfa](arte/icone-play-512.png) |
 | Imagem de destaque do Google Play 1024 × 500 | [Arte PNG sem canal alfa](arte/destaque-play-1024x500.png) |
 | Ícone Apple 1024 × 1024 | [Ícone fonte do app](../../mobile/assets/images/icon.png) |
-| Telas nativas Android em formato vertical | [Capturas para a Play Store](../../mobile/docs/prints/google-play/) |
+| Telas nativas Android em 1080 × 1920, PNG de 24 bits | [Capturas para a Play Store](../../mobile/docs/prints/google-play/) |
 | Telas nativas iPhone e iPad | [iPhone Hoje](apple/iphone-hoje.png) · [iPhone Knox](apple/iphone-knox.png) · [iPad Hoje](apple/ipad-hoje.png) · [iPad Knox](apple/ipad-knox.png). Capturas nativas nos simuladores de iPhone 17 Pro Max (1320 × 2868) e iPad Pro 13″ (2064 × 2752). |
 | Guia do personagem | [As quatro expressões de Knox](arte/knox-expressoes.webp) · [Abertura da Bíblia](../../public/images/knox-abrindo.webp) · [Leitura em movimento](../../public/images/knox-leitura-loop.webp) |
 
