@@ -4,8 +4,7 @@
 cumpre. A estrutura de cada estudo continua a mesma (leitura, palavra no original, contexto, tradição reformada, devocional, música).
 
 Cada ligação abaixo foi conferida nas **referências cruzadas do próprio app (OpenBible.info)**: o número entre parênteses é a quantidade
-de votos que a OpenBible dá à ligação (quanto maior, mais forte). *Status: só a lista, aguardando aprovação do Thiago — os estudos de
-janeiro ainda não foram gerados.*
+de votos que a OpenBible dá à ligação (quanto maior, mais forte). *Status: aprovado pelo Thiago; os 31 estudos foram gerados e publicados (scripts/devocional/estudos/2027-01-DD.json).*
 
 | Dia | Ligação | Uma frase sobre a ligação | Referência cruzada do app (votos) |
 |---|---|---|---|
