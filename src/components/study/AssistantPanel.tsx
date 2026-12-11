@@ -103,7 +103,7 @@ async function buildSources(bookId: string, chapter: number, vStart: number, vEn
   return out;
 }
 
-export function AssistantPanel({ bookId, chapter, vStart, vEnd }: { bookId: string; chapter: number; vStart: number; vEnd: number }) {
+export function AssistantPanel({ bookId, chapter, vStart, vEnd, initialQuestion }: { bookId: string; chapter: number; vStart: number; vEnd: number; initialQuestion?: string }) {
   const book = BOOK_BY_ID[bookId];
   const [enabled, setEnabled] = useState<boolean | null>(null);
   const [msgs, setMsgs] = useState<Msg[]>([]);
@@ -123,6 +123,15 @@ export function AssistantPanel({ bookId, chapter, vStart, vEnd }: { bookId: stri
   useEffect(() => {
     end.current?.scrollIntoView({ block: "end" });
   }, [msgs]);
+  // pergunta vinda da home ou do Estudo do dia: envia uma vez, assim que o assistente estiver ativo
+  const asked = useRef("");
+  useEffect(() => {
+    if (enabled && initialQuestion && asked.current !== `${passage}|${initialQuestion}`) {
+      asked.current = `${passage}|${initialQuestion}`;
+      ask(initialQuestion);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [enabled, initialQuestion, passage]);
 
   async function ask(question: string) {
     if (!question.trim() || busy) return;

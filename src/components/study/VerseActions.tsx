@@ -1,5 +1,5 @@
 "use client";
-// Ações grandes do versículo: Anotar, Destacar, Perguntar, Copiar, Compartilhar, com aviso de onde ficou salvo.
+// Ações grandes do versículo: Anotar, Destacar, Knox (assistente), Copiar, Compartilhar, com aviso de onde ficou salvo.
 import Link from "next/link";
 import { useState } from "react";
 import { HL_COLORS, setHighlight, useHighlights } from "@/lib/highlights";
@@ -83,7 +83,7 @@ export function VerseActions(p: Props) {
         <Btn onClick={() => setHlOpen(!hlOpen)} active={hlOpen || !!current} label="Destacar">
           <IconHighlighter className="h-5 w-5" />
         </Btn>
-        <Btn onClick={p.onAsk} label="Perguntar">
+        <Btn onClick={p.onAsk} label="Knox">
           <IconAsk className="h-5 w-5" />
         </Btn>
         <Btn onClick={copy} label="Copiar">

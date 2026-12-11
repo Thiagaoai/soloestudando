@@ -5,7 +5,7 @@ import { PassageSearch } from "./PassageSearch";
 import { LANGS, useLang, useT, DEFAULT_VERSION } from "@/lib/i18n";
 import { usePrefs } from "@/lib/prefs";
 import { signOut, useAuth } from "@/lib/auth";
-import { IconUser } from "./Icons";
+import { IconAsk, IconUser } from "./Icons";
 
 // navegação do computador (no celular, a barra de baixo e o "Mais" cuidam disso)
 const NAV = [
@@ -139,6 +139,10 @@ export function Header() {
             Meu estudo
           </Link>
         </nav>
+        {/* Knox, o assistente, sempre à vista no computador (no celular está na barra de baixo) */}
+        <Link href="/assistente" className="hidden shrink-0 items-center gap-1.5 rounded-full border border-accent/50 px-3 py-1.5 text-sm font-medium text-accent hover:bg-accent-soft lg:flex">
+          <IconAsk className="h-4 w-4" /> Knox
+        </Link>
         <LangSelect className="hidden lg:block" />
         <button onClick={toggle} className="hidden rounded px-2 py-1.5 text-sm text-muted hover:bg-accent-soft lg:block" aria-label={t("theme")} title={t("theme")}>
           {dark ? "☀︎" : "☾"}

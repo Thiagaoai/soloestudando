@@ -1,8 +1,8 @@
 // Página de um "Estudo do dia" (renderizada no build a partir de public/data/devocional/AAAA-MM-DD.json).
 import Link from "next/link";
+import { IconAsk, IconMusic } from "./Icons";
 import { ReviewBadge } from "./ReviewBadge";
 import { DoneButton, DoneChip, ReadProgress } from "./DevotionalClient";
-import { IconMusic } from "./Icons";
 import { DEV_INDEX, fmtDate, fmtShort, type Devocional } from "@/lib/devocional-data";
 
 function Part({ n, title, min, id, children }: { n: number; title: string; min: number; id: string; children: React.ReactNode }) {
@@ -321,6 +321,19 @@ export function DevotionalView({ d }: { d: Devocional }) {
           </section>
         )}
 
+        <Link
+          href={`/assistente?ref=${encodeURIComponent(d.leitura.rotulo)}`}
+          className="flex items-center gap-3 rounded-2xl border-2 border-accent/40 bg-panel p-4 hover:border-accent"
+        >
+          <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-accent text-bg">
+            <IconAsk className="h-6 w-6" />
+          </span>
+          <span className="flex-1">
+            <span className="block font-semibold">Tirar dúvida com o Knox</span>
+            <span className="block text-sm text-muted">Pergunte sobre {d.leitura.rotulo}: original, contexto, comentários e confissões.</span>
+          </span>
+          <span aria-hidden>→</span>
+        </Link>
         <DoneButton date={d.date} dates={dates} />
 
         <nav className="flex items-stretch justify-between gap-2 text-sm">

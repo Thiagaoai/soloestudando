@@ -57,7 +57,7 @@ const pt: Dict = {
   accents: "Acentos", fontSize: "Tamanho da letra", fontSmaller: "Diminuir a letra", fontLarger: "Aumentar a letra", loadingStudy: "Carregando o estudo…",
   // painel
   tabOriginal: "Original", tabContext: "Contexto", tabComments: "Comentários", tabConfessions: "Confissões", tabXrefs: "Referências", tabLibrary: "Biblioteca",
-  tabMap: "Mapa", tabTime: "Tempo", tabVariants: "TR × Crítico", tabLxx: "LXX", tabAssistant: "Assistente", tabNotes: "Notas",
+  tabMap: "Mapa", tabTime: "Tempo", tabVariants: "TR × Crítico", tabLxx: "LXX", tabAssistant: "Knox", tabNotes: "Notas",
   closePanel: "Fechar painel", highlight: "Destacar", removeHighlight: "Remover destaque", exportPdf: "Exportar o estudo em PDF", backTo: "voltar a",
   wordByWord: "Palavra por palavra · toque para aprofundar", compact: "compacto", detailed: "detalhado", noOriginal: "Texto original indisponível para este versículo.",
   first12: "Mostrando os 12 primeiros versículos da seleção.", listen: "Ouvir a pronúncia", openInLogos: "Abrir no Logos", openPassageLogos: "Abrir passagem no Logos",

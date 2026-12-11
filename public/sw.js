@@ -1,6 +1,6 @@
 // Service worker da Bíblia Reformada: funciona sem internet com o que já foi aberto
 // (capítulos, painel, dados) e, se o usuário pedir, com a Bíblia inteira baixada.
-const VERSION = "v1";
+const VERSION = "v2";
 const PAGES = `pages-${VERSION}`;
 const DATA = `data-${VERSION}`;
 const STATIC = `static-${VERSION}`;
@@ -80,6 +80,10 @@ self.addEventListener("fetch", (e) => {
 });
 
 // "Baixar a Bíblia": guarda todas as páginas de capítulo (e o texto por capítulo) para ler sem internet
+// "Nova versão — atualizar": apaga as páginas guardadas para a próxima carga vir da rede
+self.addEventListener("message", (e) => {
+  if (e.data?.type === "clear-pages") e.waitUntil(caches.delete(PAGES));
+});
 self.addEventListener("message", (e) => {
   if (e.data?.type !== "download-bible") return;
   const urls = e.data.urls || [];

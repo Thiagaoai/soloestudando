@@ -3,13 +3,44 @@ import { useEffect, useState } from "react";
 import { BOOKS } from "@/lib/books";
 import { useT } from "@/lib/i18n";
 
-/** registra o service worker (só em produção) */
+/** registra o service worker (só em produção) e avisa quando há uma versão nova publicada */
 export function PwaRegister() {
+  const [stale, setStale] = useState(false);
   useEffect(() => {
-    if (process.env.NODE_ENV !== "production" || !("serviceWorker" in navigator)) return;
-    navigator.serviceWorker.register("/sw.js").catch(() => {});
+    if (process.env.NODE_ENV !== "production") return;
+    let reg: ServiceWorkerRegistration | undefined;
+    if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").then((r) => (reg = r)).catch(() => {});
+    const check = () => {
+      reg?.update().catch(() => {});
+      fetch(`/version.json?t=${Date.now()}`, { cache: "no-store" })
+        .then((r) => r.json())
+        .then((j) => j.v && j.v !== process.env.NEXT_PUBLIC_BUILD_ID && setStale(true))
+        .catch(() => {});
+    };
+    check();
+    const onVis = () => document.visibilityState === "visible" && check();
+    document.addEventListener("visibilitychange", onVis);
+    const t = setInterval(check, 15 * 60 * 1000);
+    return () => {
+      document.removeEventListener("visibilitychange", onVis);
+      clearInterval(t);
+    };
   }, []);
-  return null;
+  if (!stale) return null;
+  const update = async () => {
+    navigator.serviceWorker?.controller?.postMessage({ type: "clear-pages" });
+    const regs = (await navigator.serviceWorker?.getRegistrations?.()) || [];
+    await Promise.all(regs.map((r) => r.update().catch(() => {})));
+    location.reload();
+  };
+  return (
+    <div role="status" className="no-print fixed inset-x-3 top-3 z-50 mx-auto flex max-w-md items-center gap-3 rounded-xl border border-accent/40 bg-panel p-3 text-sm shadow-lg">
+      <span className="flex-1">Nova versão do app disponível.</span>
+      <button onClick={update} className="rounded-lg bg-accent px-3 py-1.5 font-medium text-bg">
+        Atualizar
+      </button>
+    </div>
+  );
 }
 
 /** botão para guardar a Bíblia inteira (texto em português, 1.189 capítulos) no aparelho */

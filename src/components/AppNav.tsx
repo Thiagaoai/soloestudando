@@ -33,14 +33,7 @@ export function BottomNav() {
     { key: "ler", href: readHref, label: "Ler", Icon: IconBook, active: (path.startsWith("/estudo/") || path === "/estudo") || path.startsWith("/livros") },
     { key: "dia", href: "/estudo-do-dia", label: "Estudo do dia", Icon: IconSunrise, active: path.startsWith("/estudo-do-dia") },
     { key: "buscar", href: "/busca", label: "Buscar", Icon: IconSearch, active: path.startsWith("/busca") || path.startsWith("/lexico") },
-    {
-      key: "perguntar",
-      // abre o assistente no último versículo lido (ou em Jo 1:1)
-      href: last && BOOK_BY_ID[last.book] ? `/estudo/${BOOK_BY_ID[last.book].slug}/${last.chapter}?v=${last.v || 1}&aba=perguntar` : "/estudo/joao/1?v=1&aba=perguntar",
-      label: "Perguntar",
-      Icon: IconAsk,
-      active: false,
-    },
+    { key: "assistente", href: "/assistente", label: "Knox", Icon: IconAsk, active: path.startsWith("/assistente") },
     { key: "meu", href: "/meu-estudo", label: "Meu estudo", Icon: IconBookmark, active: path.startsWith("/meu-estudo") || path.startsWith("/notas") || path.startsWith("/entrar") },
   ];
   return (

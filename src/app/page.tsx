@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { PassageSearch } from "@/components/PassageSearch";
+import { AskCard } from "@/components/AskCard";
 import { IconSunrise } from "@/components/Icons";
 import confDocs from "../../public/data/conf/docs.json";
 
@@ -53,6 +54,7 @@ export default function Home() {
           →
         </span>
       </Link>
+      <AskCard />
       <div className="mx-auto mt-6 max-w-2xl">
         <PassageSearch autoFocus />
         <div className="mt-3 flex flex-wrap justify-center gap-2">
