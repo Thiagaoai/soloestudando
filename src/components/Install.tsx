@@ -80,7 +80,7 @@ export function InstallBanner() {
     <div className="no-print fixed inset-x-3 bottom-[calc(4.25rem+env(safe-area-inset-bottom))] z-30 mx-auto flex max-w-lg items-center gap-3 rounded-2xl border border-line bg-panel p-3 shadow-lg xl:bottom-4">
       <img src="/icons/icon-192.png" alt="" className="h-11 w-11 rounded-xl" />
       <div className="min-w-0 flex-1 text-sm">
-        <p className="font-semibold">Instalar a Bíblia Reformada</p>
+        <p className="font-semibold">Instalar o Solo Estudando</p>
         <p className="text-xs text-muted">Abre em tela cheia, direto da tela inicial, e funciona offline.</p>
       </div>
       {canPrompt ? (
@@ -186,7 +186,7 @@ export function InstallGuide() {
       </section>
       <section className="text-sm text-muted">
         <h2 className="font-serif text-xl font-semibold text-ink">Computador</h2>
-        No Chrome ou Edge, clique no ícone de instalar na barra de endereço (à direita) ou no menu → <b>Instalar Bíblia Reformada</b>.
+        No Chrome ou Edge, clique no ícone de instalar na barra de endereço (à direita) ou no menu → <b>Instalar Solo Estudando</b>.
       </section>
     </div>
   );

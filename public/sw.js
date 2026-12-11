@@ -1,4 +1,4 @@
-// Service worker da Bíblia Reformada: funciona sem internet com o que já foi aberto
+// Service worker do Solo Estudando: funciona sem internet com o que já foi aberto
 // (capítulos, painel, dados) e, se o usuário pedir, com a Bíblia inteira baixada.
 const VERSION = "v2";
 const PAGES = `pages-${VERSION}`;

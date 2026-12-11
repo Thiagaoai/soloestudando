@@ -6,6 +6,7 @@ import { LANGS, useLang, useT, DEFAULT_VERSION } from "@/lib/i18n";
 import { usePrefs } from "@/lib/prefs";
 import { signOut, useAuth } from "@/lib/auth";
 import { IconAsk, IconUser } from "./Icons";
+import { KnoxAvatar, Logo } from "./Brand";
 
 // navegação do computador (no celular, a barra de baixo e o "Mais" cuidam disso)
 // no computador: as seções principais à vista; as demais no menu "Mais"
@@ -150,11 +151,9 @@ export function Header() {
   return (
     <header className="no-print sticky top-0 z-30 border-b border-line bg-bg/95 backdrop-blur">
       <div className="mx-auto flex max-w-7xl items-center gap-2 px-3 py-2 sm:gap-3 sm:px-4 sm:py-2.5">
-        <Link href="/" className="flex shrink-0 items-center gap-2 font-serif text-lg font-semibold text-accent" aria-label="Bíblia Reformada, início">
-          <span aria-hidden className="grid h-8 w-8 place-items-center rounded-lg bg-accent text-sm text-bg">
-            ✠
-          </span>
-          <span className="hidden sm:inline">Bíblia Reformada</span>
+        <Link href="/" className="flex shrink-0 items-center" aria-label="Solo Estudando, início">
+          <Logo size={34} word={false} className="sm:hidden" />
+          <Logo size={34} className="hidden sm:flex" />
         </Link>
         <div className="min-w-0 flex-1 xl:min-w-[13rem]">
           <PassageSearch compact />
@@ -175,7 +174,7 @@ export function Header() {
         </nav>
         {/* Knox, o assistente, sempre à vista no computador (no celular está na barra de baixo) */}
         <Link href="/assistente" className="hidden shrink-0 items-center gap-1.5 rounded-full border border-accent/50 px-3 py-1.5 text-sm font-medium text-accent hover:bg-accent-soft lg:flex">
-          <IconAsk className="h-4 w-4" /> Knox
+          <KnoxAvatar mood="saudacao" size={22} ring={false} /> Knox
         </Link>
         <LangSelect className="hidden lg:block" />
         <button onClick={toggle} className="hidden rounded px-2 py-1.5 text-sm text-muted hover:bg-accent-soft lg:block" aria-label={t("theme")} title={t("theme")}>

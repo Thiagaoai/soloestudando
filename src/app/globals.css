@@ -3,26 +3,31 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --bg: #fbf8f1;
+  /* Solo Estudando · design system: tinta azul-marinho, brasa (laranja queimado) e papel quente */
+  --bg: #fbf7f2;
   --panel: #ffffff;
-  --ink: #23201b;
-  --muted: #6b6358;
-  --line: #e6dfd1;
-  --accent: #7a2e1f; /* vinho reformado */
-  --accent-soft: #f3e6df;
-  --gold: #a67c2d;
-  --hl: #fff2c7;
+  --ink: #16202e;
+  --muted: #5d6878;
+  --line: #e6e1d8;
+  --accent: #c8461e; /* brasa (contraste AA sobre o papel) */
+  --accent-soft: #fbe7dd;
+  --gold: #b7790f;
+  --hl: #ffe9b8;
+  --navy: #16223a;
+  --ember: #e2552b;
 }
 .dark {
-  --bg: #15130f;
-  --panel: #1d1a15;
-  --ink: #ece6da;
-  --muted: #a39a8b;
-  --line: #352f26;
-  --accent: #e0a080;
-  --accent-soft: #3a2a22;
-  --gold: #d6b26a;
-  --hl: #4a3d1c;
+  --bg: #0f1420;
+  --panel: #161d2b;
+  --ink: #e9edf3;
+  --muted: #9aa6b8;
+  --line: #253045;
+  --accent: #ff8a5c;
+  --accent-soft: #2b2020;
+  --gold: #e8b65a;
+  --hl: #4a3a12;
+  --navy: #0b101a;
+  --ember: #ff8a5c;
 }
 
 @theme inline {
@@ -36,7 +41,10 @@
   --color-gold: var(--gold);
   --color-hl: var(--hl);
   --font-sans: var(--font-inter), system-ui, sans-serif;
-  --font-serif: var(--font-serif), Georgia, serif;
+  /* títulos: Bricolage Grotesque (font-serif mantém o nome da classe usada no app); leitura: Literata */
+  --font-serif: var(--font-display), system-ui, sans-serif;
+  --color-navy: var(--navy);
+  --color-ember: var(--ember);
   --font-greek: var(--font-greek), "SBL Greek", "Gentium Plus", serif;
   --font-hebrew: var(--font-hebrew), "SBL Hebrew", "Ezra SIL", serif;
 }
@@ -50,8 +58,9 @@ body {
   font-family: var(--font-inter), system-ui, sans-serif;
 }
 
-.font-reading {
-  font-family: var(--font-serif), Georgia, serif;
+.font-reading,
+.reading-text {
+  font-family: var(--font-reading), Georgia, serif;
   font-size: 1.075rem;
   line-height: 1.75;
 }
