@@ -1,0 +1,24 @@
+{
+ "abbottHead": "LÉXICO DE ABBOTT-SMITH (1922) — TRADUÇÃO AUTOMÁTICA PARA O PORTUGUÊS?",
+ "interlinear": "✠ Entrar Gênesis 1 › cap. 1 cap. 2 cap. 3 cap. 4 cap. 5 cap. 6 cap. 7 cap. 8 cap. 9 cap. 10 cap. 11 cap. 12 cap. 13 cap. 14 cap. 15 cap. 16 cap. 17 cap. 18 cap. 19 cap. 20 cap. 21 cap. 22 cap. 23 cap. 24 cap. 25 cap. 26 cap. 27 cap. 28 cap. 29 cap. 30 cap. 31 cap. 32 cap. 33 cap. 34 cap. 35 cap. 36 ",
+ "opcoes": [
+  "PT",
+  "EN",
+  "ES"
+ ],
+ "onbv": "16 cap. 17 cap. 18 cap. 19 cap. 20 cap. 21 Bíblia Livre Bíblia Portuguesa Mundial Nova Bíblia Viva (Biblica Open, 2007) Bíblia Livre Para Todos (só NT) Tradução p",
+ "creditOnbv": "Texto: Biblica® Open Nova Bíblia Viva™ © 2007, 2010 Biblica, Inc. Usado com permissão. Licença CC BY-SA 4.0 (texto sem alterações) · eBible.org ‹ João 2 João 4 › Texto",
+ "bltAT": "Esta tradução só tem o Novo Testamento; no Antigo, mostramos a Bíblia Livre.",
+ "bltNT": "✠ Entrar ‹ Mateus 5 › cap. 1 cap. 2 cap. 3 cap. 4 cap. 5 cap. 6 cap. 7 cap. 8 cap. 9 cap. 10 cap. 11 cap. 12 cap. 13 cap. 14 cap. 15 cap. 16 cap. 17 cap. 18 cap. 19 cap. 20 cap. 21 cap. 22 cap. 23 cap",
+ "direitos": "Traduções com direitos autorais (só pela API oficial, com chave) ARA, NAA, ARC, NTLH, TB (Sociedade Bíblica do Brasil) e NVT (Tyndale House) Exibidas capítulo a capítulo pela API.Bible, sem cópia no app: o texto não é guardado em cache, cada leitura é registrada no FUMS da API.Bible, o copyright devolvido pela API aparece junto do texto e o texto nunca é enviado ao assistente de IA. Só aparecem no seletor quando o servidor tem API_BIBLE_KEY e a chave dá acesso a elas (no catálogo da API.Bible são 'Standard License'). Licença: Direitos dos editores; uso conforme os termos da API.Bible (não comercial: sem anúncios, cobrança ou assinaturas) NVI (Biblica) No catálogo da API.Bible a NVI em portug",
+ "probe": {
+  "esv": {
+   "enabled": false
+  },
+  "apibible": {
+   "enabled": false,
+   "versions": []
+  }
+ },
+ "errs": []
+}
