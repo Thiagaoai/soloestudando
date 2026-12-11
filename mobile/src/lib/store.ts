@@ -192,3 +192,13 @@ export async function syncOnLoad() {
     emit("plans");
   }
 }
+
+/** Limpa apenas as cópias locais do estudo quando a pessoa confirma a exclusão da conta. */
+export async function clearStudyData() {
+  const planKeys = (await AsyncStorage.getAllKeys()).filter((key) => key.startsWith(PREFIX));
+  await AsyncStorage.multiRemove([NOTES, HL, ...planKeys]);
+  hlCache = null;
+  emit("notes");
+  emit("highlights");
+  emit("plans");
+}

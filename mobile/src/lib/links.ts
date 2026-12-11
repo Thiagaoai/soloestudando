@@ -4,7 +4,7 @@ import { router } from "expo-router";
 import { BOOK_BY_SLUG } from "./books";
 
 export function openSiteHref(href: string) {
-  const m = href.match(/^\/estudo\/([^/?#]+)\/(\d+)(?:\?v=(\d+)(?:-(\d+))?)?/);
+  const m = href.match(/^\/estudo\/([^/?#]+)\/(\d+)(?:\?v=(\d+))?$/);
   if (m && BOOK_BY_SLUG[m[1]]) {
     router.push({ pathname: "/ler/[livro]/[cap]", params: { livro: m[1], cap: m[2], v: m[3] || "" } });
     return;

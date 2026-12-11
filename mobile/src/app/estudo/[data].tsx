@@ -125,6 +125,7 @@ export default function Estudo() {
           <Text style={[reading, { fontSize: 18, lineHeight: 30 }]}>“{cm.pt}”</Text>
           <T kind="muted" style={{ marginTop: 8 }}>{cm.autor}, {cm.obra}</T>
           <Toggle label="Original em inglês"><T kind="small" style={{ fontStyle: "italic" }}>“{cm.original}”</T></Toggle>
+          <TextLink onPress={() => openSiteHref(cm.href)}>Ler o comentário sobre {cm.rotulo}</TextLink>
         </View>
       ))}
       {d.tradicao.confissoes.map((cf, k) => (

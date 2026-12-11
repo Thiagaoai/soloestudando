@@ -1,10 +1,12 @@
 // Knox: assistente de estudo (o mesmo do site). Responde só com base no material da passagem e cita [S#].
 import { Image } from "expo-image";
-import { Link, useLocalSearchParams } from "expo-router";
+import { useLocalSearchParams } from "expo-router";
 import { useEffect, useRef, useState } from "react";
 import { KeyboardAvoidingView, Platform, ScrollView, Text, TextInput, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Page, T, TextLink } from "@/components/ui";
+import { SITE } from "@/lib/api";
+import { openSiteHref } from "@/lib/links";
 import { formatPassage, parseReference } from "@/lib/books";
 import { askKnox, buildSources, knoxEnabled, type Msg, type Source } from "@/lib/knox";
 import { F, useColors } from "@/lib/theme";
@@ -16,14 +18,22 @@ const SUGGESTIONS = [
 ];
 
 export default function Knox() {
+  const params = useLocalSearchParams<{ ref?: string }>();
+  return <Conversation key={params.ref || ""} initialRef={params.ref || "João 3:16"} />;
+}
+
+function Conversation({ initialRef }: { initialRef: string }) {
   const c = useColors();
   const insets = useSafeAreaInsets();
-  const params = useLocalSearchParams<{ ref?: string }>();
-  const [ref, setRef] = useState(params.ref || "João 3:16");
+  const [ref, setRef] = useState(initialRef);
   const [enabled, setEnabled] = useState<boolean | null>(null);
   const [msgs, setMsgs] = useState<Msg[]>([]);
   const [q, setQ] = useState("");
   const [busy, setBusy] = useState(false);
+  const [preparing, setPreparing] = useState(false);
+  const [consented, setConsented] = useState(false);
+  const [pendingQuestion, setPendingQuestion] = useState<string | null>(null);
+  const activeRequest = useRef(0);
   const [status, setStatus] = useState<string | null>(null);
   const [sources, setSources] = useState<{ key: string; list: Source[] } | null>(null);
   const scroll = useRef<React.ComponentRef<typeof ScrollView>>(null);
@@ -31,43 +41,45 @@ export default function Knox() {
   useEffect(() => {
     knoxEnabled().then(setEnabled);
   }, []);
-  useEffect(() => {
-    if (params.ref) {
-      setRef(params.ref);
-      setMsgs([]);
-    }
-  }, [params.ref]);
+  useEffect(() => () => { activeRequest.current += 1; }, []);
 
-  const send = async (question: string) => {
+  const send = async (question: string, justConsented = false) => {
+    if (busy || enabled !== true || !question.trim()) return;
     const r = parseReference(ref);
     if (!r.ok) return setStatus(r.error);
+    if (!consented && !justConsented) {
+      setPendingQuestion(question);
+      return;
+    }
+    setPendingQuestion(null);
     const p = r.passage;
     const vStart = p.vStart || 1;
     const vEnd = p.vEnd || p.book.verses[p.chapter - 1];
     const label = formatPassage({ ...p, vStart, vEnd });
+    const request = ++activeRequest.current;
+    const history = msgs.filter((message) => message.content);
+    const withQuestion: Msg[] = [...history, { role: "user", content: question }];
+    setMsgs([...withQuestion, { role: "assistant", content: "" }]);
+    setQ("");
     setBusy(true);
-    setStatus("Reunindo o material de estudo…");
+    setPreparing(true);
+    setStatus(null);
     try {
-      let list = sources?.key === label ? sources.list : null;
-      if (!list) {
-        list = await buildSources(p.book.id, p.chapter, vStart, vEnd);
-        setSources({ key: label, list });
-      }
-      const history = msgs;
-      setMsgs([...history, { role: "user", content: question }, { role: "assistant", content: "" }]);
-      setQ("");
-      setStatus(null);
-      await askKnox(label, question, list, history, (t) =>
-        setMsgs((m) => {
-          const x = [...m];
-          x[x.length - 1] = { role: "assistant", content: t };
-          return x;
-        }),
-      );
+      const list = sources?.key === label ? sources.list : await buildSources(p.book.id, p.chapter, vStart, vEnd);
+      if (request !== activeRequest.current) return;
+      setSources({ key: label, list });
+      setPreparing(false);
+      await askKnox(label, question, list, history, (content) => {
+        if (request === activeRequest.current) setMsgs([...withQuestion, { role: "assistant", content }]);
+      });
     } catch (e) {
-      setStatus(e instanceof Error ? e.message : "Erro ao consultar o Knox.");
+      if (request === activeRequest.current) {
+        setMsgs(history);
+        setQ(question);
+        setStatus(e instanceof Error ? e.message : "Erro ao consultar o Knox.");
+      }
     } finally {
-      setBusy(false);
+      if (request === activeRequest.current) setBusy(false);
     }
   };
 
@@ -81,7 +93,7 @@ export default function Knox() {
       >
         <Page>
           <View style={{ flexDirection: "row", alignItems: "center", gap: 16 }}>
-            <Image source={require("@/assets/images/knox-retrato.webp")} accessible={false} style={{ width: 76, height: 91, borderRadius: 4 }} />
+            <Image source={msgs.length ? require("@/assets/images/knox-avatar.webp") : require("@/assets/images/knox-retrato.webp")} accessibilityLabel="Knox, personagem do Solo Estudando" style={{ width: 76, height: 76, borderRadius: 4 }} />
             <View style={{ flex: 1 }}>
               <T kind="title" style={{ fontFamily: F.sansMed, fontSize: 32, letterSpacing: -1.2 }}>Knox</T>
               <T kind="muted">Assistente de estudo bíblico por IA</T>
@@ -90,14 +102,21 @@ export default function Knox() {
           <TextInput
             value={ref}
             accessibilityLabel="Passagem bíblica"
-            onChangeText={(t) => (setRef(t), setMsgs([]))}
+            editable={!busy}
+            onChangeText={(value) => {
+              setRef(value);
+              setMsgs([]);
+              setSources(null);
+              setPendingQuestion(null);
+              setStatus(null);
+            }}
             autoCorrect={false}
             selectionColor={c.accent}
             underlineColorAndroid="transparent"
             style={{ marginTop: 28, fontFamily: F.sansMed, fontSize: 17, color: c.ink, borderBottomWidth: 1, borderBottomColor: c.line, paddingVertical: 8 }}
           />
           {enabled === false && <T kind="muted" style={{ marginTop: 12 }}>O Knox está desativado no servidor no momento.</T>}
-          {msgs.length === 0 && (
+          {msgs.length === 0 && !pendingQuestion && (
             <View style={{ marginTop: 24, gap: 14 }}>
               {SUGGESTIONS.map((x) => (
                 <TextLink key={x} onPress={() => !busy && send(x)}>{x}</TextLink>
@@ -108,8 +127,17 @@ export default function Knox() {
             m.role === "user" ? (
               <Text key={i} style={{ marginTop: 28, color: c.muted, fontFamily: F.sansMed, fontSize: 15, lineHeight: 22 }}>{m.content}</Text>
             ) : (
-              <Answer key={i} text={m.content} />
+              <Answer key={i} passage={sources?.key || ref} text={m.content} streaming={busy && i === msgs.length - 1} preparing={preparing && busy && i === msgs.length - 1} />
             ),
+          )}
+          {pendingQuestion && (
+            <View style={{ marginTop: 20, gap: 10 }}>
+              <T style={{ fontFamily: F.sansMed }}>Usar o Knox nesta conversa?</T>
+              <T kind="muted">Sua pergunta, as mensagens anteriores e os trechos bíblicos usados no estudo serão enviados à Anthropic para gerar a resposta.</T>
+              <TextLink onPress={() => openSiteHref("/privacidade")}>Ler a política de privacidade</TextLink>
+              <TextLink onPress={() => { setConsented(true); send(pendingQuestion, true); }}>Permitir e enviar</TextLink>
+              <TextLink muted onPress={() => setPendingQuestion(null)}>Cancelar</TextLink>
+            </View>
           )}
           {status && <T kind="muted" style={{ marginTop: 16 }}>{status}</T>}
           {sources && msgs.length > 0 && !busy && (
@@ -121,16 +149,15 @@ export default function Knox() {
             </View>
           )}
           <T kind="small" style={{ marginTop: 24 }}>Confira as fontes das respostas. Textos da ESV e da API.Bible ficam fora da consulta.</T>
-          <T kind="small" style={{ marginTop: 8 }}>
-            <Link href="https://commons.wikimedia.org/wiki/File:Portrait_of_John_Knox_%284671577%29.jpg" style={{ color: c.accent }}>Gravura de William Holl, c. 1860.</Link>
-            {" Biblioteca Nacional do País de Gales. Domínio público."}
-          </T>
+          <View style={{ marginTop: 6 }}>
+            <TextLink muted onPress={() => openSiteHref("/fontes#retrato-knox")}>Sobre as ilustrações do Knox</TextLink>
+          </View>
         </Page>
       </ScrollView>
       <View style={{ flexDirection: "row", alignItems: "center", gap: 12, paddingHorizontal: 24, paddingVertical: 10, borderTopWidth: 1, borderTopColor: c.line }}>
         <TextInput
           value={q}
-          onChangeText={setQ}
+          onChangeText={(value) => { setQ(value); setPendingQuestion(null); }}
           placeholder="Sua pergunta"
           placeholderTextColor={c.muted}
           selectionColor={c.accent}
@@ -145,15 +172,39 @@ export default function Knox() {
 }
 
 /** resposta com marcação mínima: títulos (#) viram linhas em serifada; negrito (**) é removido */
-function Answer({ text }: { text: string }) {
+const expressions = {
+  reading: require("@/assets/images/knox-lendo.webp"),
+  thinking: require("@/assets/images/knox-pensando.webp"),
+  answering: require("@/assets/images/knox-respondendo.webp"),
+};
+
+function Answer({ text, passage, streaming, preparing }: { text: string; passage: string; streaming: boolean; preparing: boolean }) {
+  const [report, setReport] = useState<"idle" | "confirm" | "sending" | "sent" | "error">("idle");
+  const [protocol, setProtocol] = useState("");
+  const sendReport = async () => {
+    setReport("sending");
+    try {
+      const response = await fetch(`${SITE}/api/suporte`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ tipo: "resposta-knox", mensagem: `${passage}\n\n${text}`.slice(0, 6000) }),
+      });
+      if (response.status !== 201) throw new Error("report");
+      const receipt = await response.json() as { protocolo: string };
+      setProtocol(receipt.protocolo);
+      setReport("sent");
+    } catch {
+      setReport("error");
+    }
+  };
   const c = useColors();
   return (
     <View style={{ marginTop: 14 }}>
       <View style={{ flexDirection: "row", alignItems: "center", gap: 8, marginBottom: 6 }}>
-        <Image source={require("@/assets/images/knox-avatar.webp")} accessible={false} style={{ width: 32, height: 32, borderRadius: 16 }} />
-        <T kind="small" style={{ fontFamily: F.sansMed }}>Knox</T>
+        <Image source={preparing ? expressions.reading : streaming && !text ? expressions.thinking : expressions.answering} accessible={false} style={{ width: 32, height: 32, borderRadius: 16 }} />
+        <T kind="small" style={{ fontFamily: F.sansMed }}>{preparing ? "Knox está lendo" : streaming ? (text ? "Knox está respondendo" : "Knox está pensando") : "Knox"}</T>
       </View>
-      {!text ? <T kind="muted">Lendo a passagem…</T> : text.replace(/\*\*/g, "").split("\n").map((line, k) => {
+      {text.length > 0 && text.replace(/\*\*/g, "").split("\n").map((line, k) => {
         const h = line.match(/^#{1,4}\s+(.*)/);
         if (h) return <Text key={k} style={{ fontFamily: F.display, fontSize: 19, lineHeight: 28, color: c.ink, marginTop: 18, marginBottom: 2 }}>{h[1]}</Text>;
         if (!line.trim()) return <View key={k} style={{ height: 8 }} />;
@@ -163,6 +214,21 @@ function Answer({ text }: { text: string }) {
           </Text>
         );
       })}
+      {text.length > 0 && !streaming && (
+        <View style={{ marginTop: 8, gap: 6 }}>
+          {report === "idle" ? (
+            <TextLink muted onPress={() => setReport("confirm")}>Denunciar resposta</TextLink>
+          ) : report === "sent" ? (
+            <T kind="small">Denúncia enviada. Protocolo {protocol}.</T>
+          ) : (
+            <>
+              <T kind="small">{report === "error" ? "O envio falhou. " : ""}Enviar esta resposta e a referência bíblica para a equipe revisar?</T>
+              <TextLink onPress={() => report !== "sending" && sendReport()}>{report === "sending" ? "Enviando…" : "Confirmar denúncia"}</TextLink>
+              <TextLink muted onPress={() => report !== "sending" && setReport("idle")}>Cancelar</TextLink>
+            </>
+          )}
+        </View>
+      )}
     </View>
   );
 }
