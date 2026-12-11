@@ -2,8 +2,9 @@
 import { Image } from "expo-image";
 import { useLocalSearchParams } from "expo-router";
 import { useEffect, useRef, useState } from "react";
-import { KeyboardAvoidingView, Platform, ScrollView, Text, TextInput, View } from "react-native";
+import { Keyboard, KeyboardAvoidingView, Platform, ScrollView, Text, TextInput, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { KnoxReplyPortrait, useReducedMotion } from "@/components/KnoxReplyPortrait";
 import { Page, T, TextLink } from "@/components/ui";
 import { SITE } from "@/lib/api";
 import { openSiteHref } from "@/lib/links";
@@ -25,15 +26,16 @@ export default function Knox() {
 function Conversation({ initialRef }: { initialRef: string }) {
   const c = useColors();
   const insets = useSafeAreaInsets();
+  const reducedMotion = useReducedMotion();
   const [ref, setRef] = useState(initialRef);
   const [enabled, setEnabled] = useState<boolean | null>(null);
   const [msgs, setMsgs] = useState<Msg[]>([]);
   const [q, setQ] = useState("");
   const [busy, setBusy] = useState(false);
-  const [preparing, setPreparing] = useState(false);
   const [consented, setConsented] = useState(false);
   const [pendingQuestion, setPendingQuestion] = useState<string | null>(null);
   const activeRequest = useRef(0);
+  const scrollToNewReply = useRef(false);
   const [status, setStatus] = useState<string | null>(null);
   const [sources, setSources] = useState<{ key: string; list: Source[] } | null>(null);
   const scroll = useRef<React.ComponentRef<typeof ScrollView>>(null);
@@ -59,16 +61,16 @@ function Conversation({ initialRef }: { initialRef: string }) {
     const request = ++activeRequest.current;
     const history = msgs.filter((message) => message.content);
     const withQuestion: Msg[] = [...history, { role: "user", content: question }];
+    Keyboard.dismiss();
+    scrollToNewReply.current = true;
     setMsgs([...withQuestion, { role: "assistant", content: "" }]);
     setQ("");
     setBusy(true);
-    setPreparing(true);
     setStatus(null);
     try {
       const list = sources?.key === label ? sources.list : await buildSources(p.book.id, p.chapter, vStart, vEnd);
       if (request !== activeRequest.current) return;
       setSources({ key: label, list });
-      setPreparing(false);
       await askKnox(label, question, list, history, (content) => {
         if (request === activeRequest.current) setMsgs([...withQuestion, { role: "assistant", content }]);
       });
@@ -87,7 +89,12 @@ function Conversation({ initialRef }: { initialRef: string }) {
     <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === "ios" ? "padding" : undefined}>
       <ScrollView
         ref={scroll}
-        onContentSizeChange={() => msgs.length && scroll.current?.scrollToEnd({ animated: true })}
+        onContentSizeChange={() => {
+          if (scrollToNewReply.current) {
+            scrollToNewReply.current = false;
+            scroll.current?.scrollToEnd({ animated: !reducedMotion });
+          }
+        }}
         contentContainerStyle={{ paddingHorizontal: 24, paddingTop: insets.top + 48, paddingBottom: 24 }}
         keyboardShouldPersistTaps="handled"
       >
@@ -127,7 +134,7 @@ function Conversation({ initialRef }: { initialRef: string }) {
             m.role === "user" ? (
               <Text key={i} style={{ marginTop: 28, color: c.muted, fontFamily: F.sansMed, fontSize: 15, lineHeight: 22 }}>{m.content}</Text>
             ) : (
-              <Answer key={i} passage={sources?.key || ref} text={m.content} streaming={busy && i === msgs.length - 1} preparing={preparing && busy && i === msgs.length - 1} />
+              <Answer key={i} passage={sources?.key || ref} text={m.content} streaming={busy && i === msgs.length - 1} reducedMotion={reducedMotion} />
             ),
           )}
           {pendingQuestion && (
@@ -171,14 +178,8 @@ function Conversation({ initialRef }: { initialRef: string }) {
   );
 }
 
-/** resposta com marcação mínima: títulos (#) viram linhas em serifada; negrito (**) é removido */
-const expressions = {
-  reading: require("@/assets/images/knox-lendo.webp"),
-  thinking: require("@/assets/images/knox-pensando.webp"),
-  answering: require("@/assets/images/knox-respondendo.webp"),
-};
-
-function Answer({ text, passage, streaming, preparing }: { text: string; passage: string; streaming: boolean; preparing: boolean }) {
+function Answer({ text, passage, streaming, reducedMotion }: { text: string; passage: string; streaming: boolean; reducedMotion: boolean }) {
+  const phase = streaming ? (text ? "streaming" : "waiting") : "done";
   const [report, setReport] = useState<"idle" | "confirm" | "sending" | "sent" | "error">("idle");
   const [protocol, setProtocol] = useState("");
   const sendReport = async () => {
@@ -200,9 +201,9 @@ function Answer({ text, passage, streaming, preparing }: { text: string; passage
   const c = useColors();
   return (
     <View style={{ marginTop: 14 }}>
-      <View style={{ flexDirection: "row", alignItems: "center", gap: 8, marginBottom: 6 }}>
-        <Image source={preparing ? expressions.reading : streaming && !text ? expressions.thinking : expressions.answering} accessible={false} style={{ width: 32, height: 32, borderRadius: 16 }} />
-        <T kind="small" style={{ fontFamily: F.sansMed }}>{preparing ? "Knox está lendo" : streaming ? (text ? "Knox está respondendo" : "Knox está pensando") : "Knox"}</T>
+      <View style={{ flexDirection: "row", alignItems: "center", gap: 12, marginBottom: 6 }}>
+        <KnoxReplyPortrait phase={phase} reduced={reducedMotion} />
+        <T kind="small" style={{ fontFamily: F.sansMed }}>{phase === "waiting" ? "Knox está lendo" : phase === "streaming" ? "Knox está respondendo" : "Knox"}</T>
       </View>
       {text.length > 0 && text.replace(/\*\*/g, "").split("\n").map((line, k) => {
         const h = line.match(/^#{1,4}\s+(.*)/);
