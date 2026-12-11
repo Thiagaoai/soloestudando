@@ -3,8 +3,8 @@ import type { MetadataRoute } from "next";
 export default function manifest(): MetadataRoute.Manifest {
   return {
     id: "/",
-    name: "Bíblia Reformada",
-    short_name: "Bíblia",
+    name: "Solo Estudando",
+    short_name: "Solo Estudando",
     description: "Estudo bíblico nas línguas originais, com a tradição reformada.",
     start_url: "/",
     scope: "/",

@@ -4,7 +4,8 @@ import Link from "next/link";
 import { useState } from "react";
 import { HL_COLORS, setHighlight, useHighlights } from "@/lib/highlights";
 import { useAuth } from "@/lib/auth";
-import { IconAsk, IconCopy, IconHighlighter, IconPen, IconShare } from "@/components/Icons";
+import { KnoxAvatar } from "@/components/Brand";
+import { IconCopy, IconHighlighter, IconPen, IconShare } from "@/components/Icons";
 
 type Props = {
   bookId: string;
@@ -84,7 +85,7 @@ export function VerseActions(p: Props) {
           <IconHighlighter className="h-5 w-5" />
         </Btn>
         <Btn onClick={p.onAsk} label="Knox">
-          <IconAsk className="h-5 w-5" />
+          <KnoxAvatar mood="saudacao" size={22} ring={false} />
         </Btn>
         <Btn onClick={copy} label="Copiar">
           <IconCopy className="h-5 w-5" />

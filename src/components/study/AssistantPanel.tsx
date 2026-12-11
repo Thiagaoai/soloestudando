@@ -4,6 +4,7 @@ import { BOOK_BY_ID, formatPassage } from "@/lib/books";
 import { getCommentary, getConfDoc, getConfIdx, getLex, getOrig, getText, getXrefs, type CommentaryChapter } from "@/lib/data";
 import { BOOK_CONTEXT, episodesFor } from "@/data/context";
 import { toWords } from "@/lib/words";
+import { KnoxAvatar } from "@/components/Brand";
 import { parseGreekMorph, parseHebrewMorph } from "@/lib/morph";
 
 type Source = { id: string; label: string; text: string };
@@ -251,8 +252,15 @@ export function AssistantPanel({ bookId, chapter, vStart, vEnd, initialQuestion 
       )}
       <div className="space-y-3">
         {msgs.map((m, i) => (
-          <div key={i} className={m.role === "user" ? "rounded-lg bg-accent-soft p-2" : "font-reading !text-[0.95rem]"}>
-            {m.role === "assistant" ? m.content ? md(m.content) : <span className="text-muted">Lendo o material…</span> : m.content}
+          <div key={i} className={m.role === "user" ? "ml-8 rounded-2xl rounded-tr-sm bg-accent-soft p-2.5" : "flex gap-2"}>
+            {m.role === "assistant" ? (
+              <>
+                <KnoxAvatar mood={busy && i === msgs.length - 1 ? "pensando" : "respondendo"} size={36} className="mt-1" />
+                <div className="min-w-0 flex-1 font-reading !text-[0.95rem]">{m.content ? md(m.content) : <span className="text-muted">Knox está lendo o material…</span>}</div>
+              </>
+            ) : (
+              m.content
+            )}
           </div>
         ))}
         <div ref={end} />

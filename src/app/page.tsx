@@ -34,8 +34,10 @@ export default function Home() {
   return (
     <main className="mx-auto max-w-4xl px-4 py-10 sm:py-16">
       <div className="text-center">
-        <p className="font-serif text-sm uppercase tracking-[0.25em] text-gold">Tolle, lege</p>
-        <h1 className="mt-2 font-serif text-4xl font-semibold sm:text-5xl">Bíblia Reformada</h1>
+        <p className="inline-flex items-center gap-2 rounded-full bg-accent-soft px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-accent">Tolle, lege · toma e lê</p>
+        <h1 className="mt-4 font-serif text-5xl font-extrabold leading-[1.02] tracking-tight sm:text-6xl">
+          solo <span className="bg-gradient-to-r from-ember to-[#f7a440] bg-clip-text text-transparent">estudando</span>
+        </h1>
         <p className="mx-auto mt-3 max-w-2xl text-lg text-muted">
           Estude qualquer passagem na raiz: o que o texto original diz, o que as palavras significam, o que aconteceu na história e como a
           tradição reformada o lê.
@@ -43,11 +45,11 @@ export default function Home() {
       </div>
       <Link
         href="/estudo-do-dia"
-        className="mx-auto mt-7 flex max-w-2xl items-center gap-4 rounded-2xl bg-gradient-to-br from-accent to-[#4f1d13] p-4 text-[#fbf8f1] shadow-md transition hover:opacity-95 dark:from-[#3a2a22] dark:to-[#1d1a15] sm:p-5"
+        className="mx-auto mt-8 flex max-w-2xl items-center gap-4 rounded-3xl bg-gradient-to-br from-navy via-[#22324f] to-[#3a2232] p-4 text-[#fbf7f2] shadow-[0_10px_30px_rgba(22,34,58,0.25)] transition hover:opacity-95 sm:p-5"
       >
-        <IconSunrise className="h-10 w-10 shrink-0 text-[#e9c98a]" />
+        <IconSunrise className="h-10 w-10 shrink-0 text-[#f7a440]" />
         <span className="flex-1 text-left">
-          <span className="block font-serif text-xl font-semibold">Estudo do dia</span>
+          <span className="block font-serif text-2xl font-extrabold tracking-tight">Estudo do dia</span>
           <span className="block text-sm opacity-90">Cerca de 20 minutos: passagem, original, contexto, tradição reformada e devocional.</span>
         </span>
         <span className="text-2xl" aria-hidden>
@@ -67,8 +69,8 @@ export default function Home() {
       </div>
       <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {FEATURES.map((f) => (
-          <div key={f.t} className="rounded-xl border border-line bg-panel p-4">
-            <h2 className="font-serif text-lg font-semibold text-accent">{f.t}</h2>
+          <div key={f.t} className="rounded-2xl border border-line bg-panel p-5 transition hover:-translate-y-0.5 hover:shadow-[0_8px_24px_rgba(22,34,58,0.08)]">
+            <h2 className="font-serif text-xl font-extrabold tracking-tight text-ink">{f.t}</h2>
             <p className="mt-1 text-sm text-muted">{f.d}</p>
           </div>
         ))}

@@ -84,7 +84,7 @@ export function PrintStudy() {
       </div>
 
       <header className="mb-6 border-b border-line pb-3">
-        <p className="font-sans text-xs uppercase tracking-widest text-gold">Bíblia Reformada — estudo</p>
+        <p className="font-sans text-xs uppercase tracking-widest text-gold">Solo Estudando — estudo</p>
         <h1 className="font-serif text-3xl font-semibold">{formatPassage(passage)}</h1>
         <p className="font-sans text-xs text-muted">{new Date().toLocaleDateString("pt-BR")}</p>
       </header>

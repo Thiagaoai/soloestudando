@@ -6,7 +6,7 @@ import { useEffect, useMemo, useState } from "react";
 import { BOOK_BY_ID, formatPassage, parseReference, passageHref, type Passage } from "@/lib/books";
 import { useHistory } from "@/lib/history";
 import { AssistantPanel } from "./study/AssistantPanel";
-import { IconAsk } from "./Icons";
+import { KnoxAvatar } from "./Brand";
 
 /** procura uma referência dentro da pergunta ("o que Rm 8:28 ensina?") */
 function refInText(q: string): Passage | null {
@@ -42,9 +42,7 @@ export function AssistantPage() {
   return (
     <div className="space-y-4">
       <div className="flex items-center gap-3">
-        <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-accent text-bg">
-          <IconAsk className="h-6 w-6" />
-        </span>
+        <KnoxAvatar mood="saudacao" size={72} />
         <div>
           <h1 className="font-serif text-3xl font-semibold leading-tight">Knox</h1>
           <p className="text-sm text-muted">Seu assistente de estudo (IA). Pergunte sobre qualquer passagem: as respostas usam só o material do app (texto, original, léxicos, comentários e confissões) e citam as fontes.</p>
