@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = { title: "Fontes e licenças" };
 
-type Src = { name: string; what: string; license: string; url: string; note?: string };
+type Src = { id?: string; name: string; what: string; license: string; url: string; note?: string };
 
 const GROUPS: { title: string; items: Src[] }[] = [
   {
@@ -160,6 +160,13 @@ const GROUPS: { title: string; items: Src[] }[] = [
   {
     title: "Imagens e música",
     items: [
+      {
+        id: "retrato-knox",
+        name: "William Holl, John Knox (cerca de 1860)",
+        what: "Detalhes de uma gravura a pontilhado da coleção de retratos da Biblioteca Nacional do País de Gales, usados na apresentação e nas conversas do assistente.",
+        license: "Domínio público",
+        url: "https://commons.wikimedia.org/wiki/File:Portrait_of_John_Knox_%284671577%29.jpg",
+      },
       {
         name: "Rembrandt van Rijn, Velha lendo, provavelmente a profetisa Ana (1631)",
         what: "Pintura da página inicial. Rijksmuseum, Amsterdã (SK-A-3066), via Wikimedia Commons.",
@@ -330,7 +337,7 @@ export default function Fontes() {
           <h2 className="mb-3 font-serif text-xl font-semibold">{g.title}</h2>
           <ul className="space-y-3">
             {g.items.map((s) => (
-              <li key={s.name} className="rounded-lg border border-line bg-panel p-3">
+              <li key={s.name} id={s.id} className="scroll-mt-20 rounded-lg border border-line bg-panel p-3">
                 <div className="font-semibold">
                   <a href={s.url} className="hover:text-accent" target={s.url.startsWith("http") ? "_blank" : undefined} rel="noreferrer">
                     {s.name}

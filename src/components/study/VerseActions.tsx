@@ -36,6 +36,17 @@ export function SavedWhere({ what }: { what: string }) {
   );
 }
 
+const VerseButton = ({ onClick, active, children, label }: { onClick: () => void; active?: boolean; children: React.ReactNode; label: string }) => (
+  <button
+    onClick={onClick}
+    aria-pressed={active}
+    className={`flex flex-col items-center gap-0.5 rounded-xl py-1.5 text-[11px] ${active ? "bg-accent-soft text-accent" : "text-ink hover:bg-accent-soft/60"}`}
+  >
+    {children}
+    {label}
+  </button>
+);
+
 export function VerseActions(p: Props) {
   const [hlOpen, setHlOpen] = useState(false);
   const [status, setStatus] = useState<React.ReactNode>(null);
@@ -65,34 +76,24 @@ export function VerseActions(p: Props) {
       flash("Link copiado ✓");
     }
   };
-  const Btn = ({ onClick, active, children, label }: { onClick: () => void; active?: boolean; children: React.ReactNode; label: string }) => (
-    <button
-      onClick={onClick}
-      aria-pressed={active}
-      className={`flex flex-col items-center gap-0.5 rounded-xl py-1.5 text-[11px] ${active ? "bg-accent-soft text-accent" : "text-ink hover:bg-accent-soft/60"}`}
-    >
-      {children}
-      {label}
-    </button>
-  );
   return (
     <div className="no-print border-b border-line px-2 pb-1.5 pt-1">
       <div className="grid grid-cols-5 gap-1">
-        <Btn onClick={p.onNote} label="Anotar">
+        <VerseButton onClick={p.onNote} label="Anotar">
           <IconPen className="h-5 w-5" />
-        </Btn>
-        <Btn onClick={() => setHlOpen(!hlOpen)} active={hlOpen || !!current} label="Destacar">
+        </VerseButton>
+        <VerseButton onClick={() => setHlOpen(!hlOpen)} active={hlOpen || !!current} label="Destacar">
           <IconHighlighter className="h-5 w-5" />
-        </Btn>
-        <Btn onClick={p.onAsk} label="Knox">
-          <KnoxAvatar mood="saudacao" size={22} ring={false} />
-        </Btn>
-        <Btn onClick={copy} label="Copiar">
+        </VerseButton>
+        <VerseButton onClick={p.onAsk} label="Knox">
+          <KnoxAvatar size={22} alt="" />
+        </VerseButton>
+        <VerseButton onClick={copy} label="Copiar">
           <IconCopy className="h-5 w-5" />
-        </Btn>
-        <Btn onClick={share} label="Compartilhar">
+        </VerseButton>
+        <VerseButton onClick={share} label="Compartilhar">
           <IconShare className="h-5 w-5" />
-        </Btn>
+        </VerseButton>
       </div>
       {hlOpen && (
         <div className="mt-1.5 flex items-center justify-center gap-2">

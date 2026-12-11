@@ -2,6 +2,7 @@
 // Página do Knox, o assistente de estudo (IA): escolhe a passagem (da pergunta, do link, da conversa salva ou da última leitura),
 // conversa sobre ela e guarda as conversas (no aparelho e, com login, na conta).
 import Link from "next/link";
+import Image from "next/image";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { BOOK_BY_ID, formatPassage, parseReference, passageHref, type Passage } from "@/lib/books";
@@ -9,7 +10,7 @@ import { useHistory } from "@/lib/history";
 import { useAuth } from "@/lib/auth";
 import { deleteConversation, useConversations, type Conversation } from "@/lib/knox";
 import { AssistantPanel } from "./study/AssistantPanel";
-import { KnoxAvatar } from "./Brand";
+import knoxPortrait from "../../public/images/knox-retrato.webp";
 import { IconHistory, IconClose } from "./Icons";
 
 /** procura uma referência dentro da pergunta ("o que Rm 8:28 ensina?") */
@@ -97,15 +98,15 @@ export function AssistantPage() {
   return (
     <div className="grid gap-5 lg:grid-cols-[1fr_17rem]">
       <div className="min-w-0 space-y-4">
-        <div className="flex items-center gap-3">
-          <KnoxAvatar mood="saudacao" size={48} />
+        <div className="flex items-center gap-5">
+          <Image src={knoxPortrait} alt="Retrato de John Knox, em gravura de William Holl" unoptimized loading="eager" className="h-auto w-24 shrink-0 rounded-sm sm:w-28" />
           <div className="min-w-0 flex-1">
-            <h1 className="font-serif text-3xl font-semibold leading-tight tracking-tight">Knox</h1>
-            <p className="text-sm text-muted">Seu assistente de estudo (IA). Responde só com o material do app e mostra a fonte de cada afirmação.</p>
+            <h1 className="font-[family-name:var(--font-reading)] text-4xl font-medium leading-tight tracking-tight sm:text-5xl">Knox</h1>
+            <p className="mt-1 text-sm text-muted">Seu assistente de estudo bíblico com IA.</p>
+            <button onClick={() => setShowList(!showList)} className="mt-1 flex min-h-9 items-center gap-1.5 text-sm text-accent hover:underline lg:hidden" aria-expanded={showList}>
+              <IconHistory className="h-4 w-4" /> Conversas{convs.length ? ` (${convs.length})` : ""}
+            </button>
           </div>
-          <button onClick={() => setShowList(!showList)} className="flex shrink-0 items-center gap-1.5 rounded-md border border-line px-3 py-1.5 text-sm lg:hidden" aria-expanded={showList}>
-            <IconHistory className="h-4 w-4" /> Conversas{convs.length ? ` (${convs.length})` : ""}
-          </button>
         </div>
         {showList && (
           <div className="rise rounded-lg border border-line bg-panel p-3 lg:hidden">
@@ -120,17 +121,17 @@ export function AssistantPage() {
             setErr("");
             router.push(`/assistente?ref=${encodeURIComponent(formatPassage(r.passage))}`);
           }}
-          className="flex flex-wrap items-center gap-2 rounded-lg border border-line bg-panel px-3 py-2"
+          className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-2 rounded-lg border border-line bg-panel px-3 py-2 sm:flex sm:flex-wrap"
         >
           <label htmlFor="knox-passagem" className="text-xs font-semibold uppercase tracking-wide text-muted">
             Passagem
           </label>
           <input id="knox-passagem" value={edit} onChange={(e) => setEdit(e.target.value)} className="min-w-0 flex-1 rounded-lg border border-line bg-bg px-3 py-1.5 text-base" />
-          <button className="shrink-0 rounded-lg border border-line px-3 py-1.5 text-sm hover:bg-accent-soft">Trocar</button>
-          <Link href={passageHref(passage)} className="shrink-0 text-sm text-accent hover:underline">
+          <button className="shrink-0 justify-self-end rounded-lg border border-line px-3 py-1.5 text-sm hover:bg-accent-soft">Trocar</button>
+          <Link href={passageHref(passage)} className="col-start-2 row-start-1 shrink-0 text-sm text-accent hover:underline">
             Abrir no estudo →
           </Link>
-          {err && <p className="w-full text-xs text-gold">{err}</p>}
+          {err && <p className="col-span-2 w-full text-xs text-gold">{err}</p>}
         </form>
         <div className="rounded-lg border border-line bg-panel p-3 sm:p-4">
           <AssistantPanel
@@ -145,7 +146,7 @@ export function AssistantPage() {
         </div>
         <p className="text-xs text-muted">
           O nome é uma homenagem a John Knox (1514–1572), o reformador escocês. O Knox é um programa de inteligência artificial: não é John Knox, não fala por
-          ele e pode errar.
+          ele e pode errar. <Link href="/fontes#retrato-knox" className="underline underline-offset-2">Fonte do retrato</Link>
         </p>
       </div>
       <aside className="hidden lg:block">

@@ -398,8 +398,8 @@ export function AssistantPanel({
 
       {msgs.length === 0 && (
         <div className="rise space-y-3">
-          <div className="flex items-end gap-2">
-            <KnoxAvatar mood="saudacao" size={36} />
+          <div className="flex items-start gap-2">
+            <KnoxAvatar size={36} />
             <p className="rounded-lg rounded-bl-sm bg-accent-soft/70 px-3 py-2">
               Olá! Vamos estudar <b>{passage}</b>? Escolha uma pergunta ou escreva a sua. Respondo só com o material do app e mostro de onde veio cada coisa.
             </p>
@@ -423,12 +423,7 @@ export function AssistantPanel({
             </div>
           ) : (
             <div key={i} className="flex gap-2">
-              <KnoxAvatar
-                mood={busy && i === last ? (m.content ? "respondendo" : "pensando") : "explicando"}
-                animate={busy && i === last}
-                size={40}
-                className="mt-1"
-              />
+              <KnoxAvatar className="mt-1 self-start" />
               <div className="min-w-0 flex-1">
                 <div className="rounded-lg rounded-tl-sm border border-line bg-panel px-3.5 py-2.5 font-reading !text-[0.95rem] leading-relaxed">
                   {m.content ? md(m.content) : <span className="font-sans text-muted">Knox está lendo o material…</span>}
