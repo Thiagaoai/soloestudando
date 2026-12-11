@@ -184,6 +184,47 @@ export function AssistantPanel({ bookId, chapter, vStart, vEnd }: { bookId: stri
       ),
     );
 
+  // markdown simples da resposta: títulos, listas, **negrito**, *itálico* e citações [S#]
+  const inline = (t: string, k: string) =>
+    t.split(/(\*\*[^*]+\*\*|\*[^*\s][^*]*\*)/g).map((seg, j) =>
+      seg.startsWith("**") && seg.endsWith("**") && seg.length > 4 ? (
+        <b key={`${k}b${j}`}>{linkCites(seg.slice(2, -2))}</b>
+      ) : seg.startsWith("*") && seg.endsWith("*") && seg.length > 2 ? (
+        <i key={`${k}i${j}`}>{linkCites(seg.slice(1, -1))}</i>
+      ) : (
+        <span key={`${k}s${j}`}>{linkCites(seg)}</span>
+      ),
+    );
+  const md = (text: string) => {
+    const out: React.ReactNode[] = [];
+    let list: React.ReactNode[] = [];
+    let ordered = false;
+    const flush = () => {
+      if (!list.length) return;
+      out.push(ordered ? <ol key={`l${out.length}`} className="my-1 list-decimal space-y-1 pl-5">{list}</ol> : <ul key={`l${out.length}`} className="my-1 list-disc space-y-1 pl-5">{list}</ul>);
+      list = [];
+    };
+    text.split("\n").forEach((line, i) => {
+      const h = line.match(/^#{1,4}\s+(.*)/);
+      const li = line.match(/^\s*(?:[-*•]|(\d+)[.)])\s+(.*)/);
+      if (h) {
+        flush();
+        out.push(<p key={i} className="mt-3 font-sans text-sm font-semibold text-ink">{inline(h[1], `h${i}`)}</p>);
+      } else if (li) {
+        if (list.length && ordered !== !!li[1]) flush();
+        ordered = !!li[1];
+        list.push(<li key={i}>{inline(li[2], `li${i}`)}</li>);
+      } else if (!line.trim()) {
+        flush();
+      } else {
+        flush();
+        out.push(<p key={i} className="my-1.5">{inline(line, `p${i}`)}</p>);
+      }
+    });
+    flush();
+    return out;
+  };
+
   return (
     <div className="flex h-full flex-col gap-3 text-sm">
       <p className="text-xs text-muted">
@@ -201,8 +242,8 @@ export function AssistantPanel({ bookId, chapter, vStart, vEnd }: { bookId: stri
       )}
       <div className="space-y-3">
         {msgs.map((m, i) => (
-          <div key={i} className={m.role === "user" ? "rounded-lg bg-accent-soft p-2" : "font-reading !text-[0.95rem] whitespace-pre-wrap"}>
-            {m.role === "assistant" ? m.content ? linkCites(m.content) : <span className="text-muted">Lendo o material…</span> : m.content}
+          <div key={i} className={m.role === "user" ? "rounded-lg bg-accent-soft p-2" : "font-reading !text-[0.95rem]"}>
+            {m.role === "assistant" ? m.content ? md(m.content) : <span className="text-muted">Lendo o material…</span> : m.content}
           </div>
         ))}
         <div ref={end} />

@@ -72,6 +72,11 @@ export function VersePanel(p: Props) {
     { id: "notas", label: t("tabNotes") },
   ];
 
+  // a aba ativa fica visível na faixa de abas (ex.: ao abrir pelo botão Anotar ou Perguntar)
+  useEffect(() => {
+    document.querySelector<HTMLElement>(`[data-tab="${tab}"]`)?.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
+  }, [tab]);
+
   // Esc fecha
   useEffect(() => {
     const k = (e: KeyboardEvent) => e.key === "Escape" && p.onClose();
@@ -114,6 +119,7 @@ export function VersePanel(p: Props) {
         {TABS.map((t) => (
           <button
             key={t.id}
+            data-tab={t.id}
             onClick={() => {
               setTab(t.id);
               if (t.id === "original") setSelWord(null);
