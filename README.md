@@ -1,6 +1,6 @@
 # Solo Estudando
 
-Esta branch reúne o site em Next.js e o [aplicativo nativo Expo](mobile/README.md) para iOS e Android. Para testar no celular ou preparar um envio, consulte o [guia de instalação e distribuição](docs/publicacao/LOJAS.md) e a [ficha das lojas com textos e artes](docs/publicacao/FICHA.md). O [APK de teste](https://github.com/Thiagaoai/soloestudando/releases/tag/v1.0.0-beta.2) está nos anexos da versão beta.
+Esta branch reúne o site em Next.js e o [aplicativo nativo Expo](mobile/README.md) para iOS e Android. Para testar no celular ou preparar um envio, consulte o [guia de instalação e distribuição](docs/publicacao/LOJAS.md) e a [ficha das lojas com textos e artes](docs/publicacao/FICHA.md). A equipe pode [baixar o APK de teste](https://github.com/Thiagaoai/soloestudando/releases/download/v1.0.0-beta.2/Solo-Estudando-Android-beta.apk) e [ver o Knox durante uma pergunta no Android](https://github.com/Thiagaoai/soloestudando/releases/download/v1.0.0-beta.2/Knox-abrindo-a-Biblia-Android.mp4).
 
 App de estudo bíblico nas línguas originais, em português: o que o texto original diz, o que as palavras significam, o que aconteceu na
 história e como a tradição reformada o lê.
