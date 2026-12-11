@@ -40,7 +40,7 @@ export function TextLink({ children, onPress, muted }: { children: ReactNode; on
 export function Button({ title, onPress, kind = "primary", disabled, icon }: { title: string; onPress: () => void; kind?: "primary" | "outline" | "ghost"; disabled?: boolean; icon?: ReactNode }) {
   const c = useColors();
   const bg = kind === "primary" ? c.accent : "transparent";
-  const fg = kind === "primary" ? "#fff" : c.accent;
+  const fg = kind === "primary" ? c.bg : c.accent;
   return (
     <Pressable
       accessibilityRole="button"

@@ -1,32 +1,23 @@
-// Visual tipográfico: papel claro, tinta escura e um único tom de destaque contido (modo escuro no mesmo espírito).
 import { useColorScheme } from "react-native";
 
 export const LIGHT = {
-  bg: "#faf8f4",
+  bg: "#faf9f6",
   panel: "#ffffff",
-  ink: "#16202e",
-  muted: "#5d6878",
-  line: "#e6e1d8",
-  accent: "#8e3a22",
-  accentSoft: "#f3e9e3",
-  gold: "#b7790f",
-  hl: "#f1e7d4",
-  navy: "#16223a",
-  ember: "#e2552b",
+  ink: "#1b2728",
+  muted: "#526260",
+  line: "#d9e0dc",
+  accent: "#255c4e",
+  accentSoft: "#e4eee8",
 };
 export type Palette = typeof LIGHT;
 export const DARK: Palette = {
-  bg: "#121314",
-  panel: "#1a1b1d",
-  ink: "#ebe8e2",
-  muted: "#9d9990",
-  line: "#2c2d30",
-  accent: "#d79a7c",
-  accentSoft: "#241d1b",
-  gold: "#e8b65a",
-  hl: "#2f2a20",
-  navy: "#0b101a",
-  ember: "#ff8a5c",
+  bg: "#101b28",
+  panel: "#192939",
+  ink: "#edefed",
+  muted: "#a5b7bd",
+  line: "#344958",
+  accent: "#85d6b7",
+  accentSoft: "#203a40",
 };
 
 export function useColors(): Palette {

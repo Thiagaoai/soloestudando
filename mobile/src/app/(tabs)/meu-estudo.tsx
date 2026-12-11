@@ -106,7 +106,7 @@ export default function MeuEstudo() {
               <T>Lembrete às 7h</T>
               <T kind="small">O Estudo do dia, todas as manhãs.</T>
             </View>
-            <Switch value={remind} onValueChange={toggleRemind} trackColor={{ true: c.accent, false: c.line }} thumbColor="#fff" />
+            <Switch value={remind} onValueChange={toggleRemind} trackColor={{ true: c.accent, false: c.line }} thumbColor={remind ? c.bg : c.muted} />
           </View>
           <View style={{ marginTop: 24 }}>
             {session ? (

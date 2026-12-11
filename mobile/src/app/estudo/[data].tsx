@@ -68,7 +68,7 @@ export default function Estudo() {
       {d.leitura.texto.map(([v, t]) => (
         <Text key={v} style={[reading, { marginBottom: 10, color: v === d.leitura.foco ? c.ink : c.ink }]}>
           <Text style={{ fontFamily: F.sans, fontSize: 12, color: c.muted }}>{v}  </Text>
-          <Text style={v === d.leitura.foco ? { backgroundColor: c.hl } : undefined}>{t}</Text>
+          <Text style={v === d.leitura.foco ? { backgroundColor: c.accentSoft } : undefined}>{t}</Text>
         </Text>
       ))}
       {d.leitura.segunda && (

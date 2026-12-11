@@ -91,7 +91,8 @@ export default function Ler() {
         {!verses && !err && <Loading />}
         {verses?.map((t, i) => {
           const n = i + 1;
-          const color = hl[`${book.id}.${chapter}.${n}`];
+          const highlight = HL_COLORS[hl[`${book.id}.${chapter}.${n}`]];
+          const verseBackground = highlight ? highlight + "55" : focus === n ? c.accentSoft : "transparent";
           return (
             <Pressable
               key={n}
@@ -104,7 +105,7 @@ export default function Ler() {
                 borderRadius: 8,
                 paddingHorizontal: 4,
                 marginHorizontal: -4,
-                backgroundColor: pressed ? c.accentSoft : color ? HL_COLORS[color] + (c.bg === "#fbf7f2" ? "" : "55") : focus === n ? c.hl : "transparent",
+                backgroundColor: pressed ? c.accentSoft : verseBackground,
               })}
             >
               <Text style={{ fontFamily: F.reading, fontSize: 19, lineHeight: 33, color: c.ink }}>

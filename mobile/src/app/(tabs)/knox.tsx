@@ -81,24 +81,26 @@ export default function Knox() {
       >
         <Page>
           <View style={{ flexDirection: "row", alignItems: "center", gap: 16 }}>
-            <Image source={require("@/assets/images/knox-retrato.webp")} accessible={false} style={{ width: 90, height: 108, borderRadius: 4 }} />
+            <Image source={require("@/assets/images/knox-retrato.webp")} accessible={false} style={{ width: 76, height: 91, borderRadius: 4 }} />
             <View style={{ flex: 1 }}>
-              <T kind="title">Knox</T>
+              <T kind="title" style={{ fontFamily: F.sansMed, fontSize: 32, letterSpacing: -1.2 }}>Knox</T>
               <T kind="muted">Assistente de estudo bíblico por IA</T>
             </View>
           </View>
-          {!msgs.length && <T kind="muted" style={{ marginTop: 16 }}>Respondo com o material da passagem e indico as fontes.</T>}
           <TextInput
             value={ref}
+            accessibilityLabel="Passagem bíblica"
             onChangeText={(t) => (setRef(t), setMsgs([]))}
             autoCorrect={false}
-            style={{ marginTop: 16, fontFamily: F.sansMed, fontSize: 17, color: c.ink, borderBottomWidth: 1, borderBottomColor: c.line, paddingVertical: 8 }}
+            selectionColor={c.accent}
+            underlineColorAndroid="transparent"
+            style={{ marginTop: 28, fontFamily: F.sansMed, fontSize: 17, color: c.ink, borderBottomWidth: 1, borderBottomColor: c.line, paddingVertical: 8 }}
           />
           {enabled === false && <T kind="muted" style={{ marginTop: 12 }}>O Knox está desativado no servidor no momento.</T>}
           {msgs.length === 0 && (
             <View style={{ marginTop: 24, gap: 14 }}>
               {SUGGESTIONS.map((x) => (
-                <TextLink key={x} muted onPress={() => !busy && send(x)}>{x}</TextLink>
+                <TextLink key={x} onPress={() => !busy && send(x)}>{x}</TextLink>
               ))}
             </View>
           )}
@@ -118,10 +120,10 @@ export default function Knox() {
               ))}
             </View>
           )}
-          <T kind="small" style={{ marginTop: 24 }}>O Knox é uma IA (Claude, da Anthropic) e pode errar. Não recebe textos da ESV nem da API.Bible.</T>
+          <T kind="small" style={{ marginTop: 24 }}>Confira as fontes das respostas. Textos da ESV e da API.Bible ficam fora da consulta.</T>
           <T kind="small" style={{ marginTop: 8 }}>
-            <Link href="https://commons.wikimedia.org/wiki/File:Portrait_of_John_Knox_%284671577%29.jpg" style={{ color: c.accent }}>Retrato de John Knox</Link>
-            {" · William Holl, c. 1860. Biblioteca Nacional do País de Gales. Domínio público."}
+            <Link href="https://commons.wikimedia.org/wiki/File:Portrait_of_John_Knox_%284671577%29.jpg" style={{ color: c.accent }}>Gravura de William Holl, c. 1860.</Link>
+            {" Biblioteca Nacional do País de Gales. Domínio público."}
           </T>
         </Page>
       </ScrollView>
@@ -131,6 +133,8 @@ export default function Knox() {
           onChangeText={setQ}
           placeholder="Sua pergunta"
           placeholderTextColor={c.muted}
+          selectionColor={c.accent}
+          underlineColorAndroid="transparent"
           multiline
           style={{ flex: 1, maxHeight: 110, fontFamily: F.sans, fontSize: 16, color: c.ink, paddingVertical: 10 }}
         />

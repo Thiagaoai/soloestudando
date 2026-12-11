@@ -8,7 +8,7 @@ export default function TabsLayout() {
     <Tabs
       screenOptions={{
         headerShown: false,
-        tabBarActiveTintColor: c.ink,
+        tabBarActiveTintColor: c.accent,
         tabBarInactiveTintColor: c.muted,
         tabBarIcon: () => null,
         tabBarIconStyle: { display: "none" },
