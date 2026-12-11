@@ -4,6 +4,7 @@ import { TranslateButton } from "@/components/TranslateButton";
 import { BOOK_BY_ID } from "@/lib/books";
 import { getCommentary, getTod, type CommentaryChapter, type TodPsalm } from "@/lib/data";
 import { COMMENTARIES, SCAN_COMMENTARIES } from "@/data/commentaries";
+import { WordStudies } from "./WordStudies";
 import { miniMarkdown, paragraphs } from "@/lib/html";
 
 function TodView({ tod, vStart, vEnd, abbr }: { tod: TodPsalm; vStart: number; vEnd: number; abbr: string }) {
@@ -125,6 +126,7 @@ export function CommentaryPanel({ bookId, chapter, vStart, vEnd }: { bookId: str
             </article>
           );
         })}
+      <WordStudies bookId={bookId} chapter={chapter} vStart={vStart} vEnd={vEnd} />
       <ScanLinks bookId={bookId} />
     </div>
   );

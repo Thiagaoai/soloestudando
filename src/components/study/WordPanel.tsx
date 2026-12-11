@@ -239,6 +239,7 @@ export function LexiconEntry({ strong, onStrong, bookId, chapter }: { strong: st
       )}
 
       {!isHeb && <LsjEntry strong={lex.key} />}
+      {!isHeb && <OpenLexLinks strongKey={lex.key} />}
 
       {(e.fam || e.par || e.kid) && <Family e={e} isHeb={isHeb} current={lex.key} onStrong={onStrong} />}
 
@@ -483,5 +484,35 @@ function OccList({ refs }: { refs: string[] }) {
       })}
       {refs.length > 200 && <li className="text-xs text-muted">… e mais {refs.length - 200}</li>}
     </ul>
+  );
+}
+
+/** Léxicos gregos clássicos de domínio público que não têm texto digital aberto e revisado para importar: só links. */
+function OpenLexLinks({ strongKey }: { strongKey: string }) {
+  const n = parseInt(strongKey.slice(1, 5), 10);
+  const links: [string, string, string][] = [
+    ["Thayer (1889)", `https://biblehub.com/thayers/${n}.htm`, "verbete pelo Strong (Bible Hub)"],
+    ["Moulton-Milligan, Vocabulary of the Greek Testament (1914–1929)", "https://archive.org/details/vocabularyofgree00mouluoft", "fac-símile (papiros; ex.: recibos com τετέλεσται)"],
+    ["Cremer, Biblico-Theological Lexicon (1895)", "https://archive.org/details/biblicotheologic00cremuoft", "fac-símile"],
+    ["Trench, Synonyms of the New Testament (1880)", "https://archive.org/details/synonymsofnewtes00tren", "fac-símile"],
+  ];
+  return (
+    <section>
+      <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">Outros léxicos (domínio público, links externos, em inglês)</h3>
+      <ul className="space-y-1 text-sm">
+        {links.map(([t, href, note]) => (
+          <li key={t}>
+            <a href={href} target="_blank" rel="noreferrer" className="text-accent hover:underline">
+              {t} ↗
+            </a>{" "}
+            <span className="text-xs text-muted">· {note}</span>
+          </li>
+        ))}
+      </ul>
+      <p className="mt-1 text-[11px] text-muted">
+        Não estão dentro do app porque não há transcrição aberta e revisada (só OCR ou sites sem licença aberta). BDAG, TDNT, NIDNTT e HALOT têm
+        direitos: só como referência.
+      </p>
+    </section>
   );
 }

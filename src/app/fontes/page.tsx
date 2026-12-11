@@ -97,6 +97,18 @@ const GROUPS: { title: string; items: Src[] }[] = [
     title: "Léxicos e morfologia",
     items: [
       {
+        name: "A. T. Robertson, Word Pictures in the New Testament (vols. 1–4)",
+        what: "Notas versículo a versículo de Mateus a Atos e das epístolas de Paulo disponíveis no CCEL (Romanos, 1–2 Coríntios, Gálatas, Efésios, Filipenses cap. 1, 1–2 Tessalonicenses e Tito), na aba Comentários. Os vols. 5 (1932) e 6 (1933) tiveram o registro renovado em 1960 e ficam de fora; Colossenses, 1–2 Timóteo e Filemom não estão no CCEL.",
+        license: "Domínio público (vols. 1–4, 1930–1931)",
+        url: "https://ccel.org/ccel/robertson_at/word",
+      },
+      {
+        name: "Thayer, Vincent, Moulton-Milligan, Cremer e Trench",
+        what: "Obras de domínio público sem transcrição aberta e revisada que permita importar (só OCR de fac-símile ou sites sem licença aberta). O app oferece links: Thayer e Vincent pelo Bible Hub; Moulton-Milligan, Cremer e Trench em fac-símile no Internet Archive.",
+        license: "Domínio público (só links)",
+        url: "https://archive.org/details/vocabularyofgree00mouluoft",
+      },
+      {
         name: "TBESG / TBESH — Translators Brief lexicon of Extended Strongs",
         what: "Glosas e números Strong estendidos/desambiguados; para o grego inclui o léxico de G. Abbott-Smith (1922, domínio público).",
         license: "CC BY 4.0 — STEPBible.org. (As definições hebraicas do Abridged BDB da Online Bible não são usadas, por exigirem permissão.)",
