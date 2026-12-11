@@ -2,18 +2,28 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
+    id: "/",
     name: "Bíblia Reformada",
     short_name: "Bíblia",
     description: "Estudo bíblico nas línguas originais, com a tradição reformada.",
     start_url: "/",
+    scope: "/",
     display: "standalone",
+    display_override: ["standalone", "minimal-ui"],
+    orientation: "portrait",
     background_color: "#fbf8f1",
     theme_color: "#7a2e1f",
     lang: "pt-BR",
+    dir: "ltr",
+    categories: ["books", "education", "lifestyle"],
     icons: [
-      { src: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
-      { src: "/icons/icon-512.png", sizes: "512x512", type: "image/png" },
+      { src: "/icons/icon-192.png", sizes: "192x192", type: "image/png", purpose: "any" },
+      { src: "/icons/icon-512.png", sizes: "512x512", type: "image/png", purpose: "any" },
       { src: "/icons/maskable-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
+    ],
+    shortcuts: [
+      { name: "Meu estudo", short_name: "Meu estudo", url: "/meu-estudo", icons: [{ src: "/icons/icon-192.png", sizes: "192x192" }] },
+      { name: "Buscar", short_name: "Buscar", url: "/busca", icons: [{ src: "/icons/icon-192.png", sizes: "192x192" }] },
     ],
   };
 }

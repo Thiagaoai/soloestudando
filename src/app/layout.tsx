@@ -5,6 +5,8 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { PwaRegister } from "@/components/Pwa";
 import { AuthCallback } from "@/components/AuthCallback";
+import { BottomNav } from "@/components/AppNav";
+import { InstallBanner } from "@/components/Install";
 import { fontSizeScript, langScript } from "@/lib/early";
 
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
@@ -17,12 +19,14 @@ export const metadata: Metadata = {
   description:
     "Estude qualquer passagem na raiz: texto hebraico e grego, léxico, morfologia, contexto histórico, comentários de Calvino, Matthew Henry e John Gill, e as confissões reformadas.",
   appleWebApp: { capable: true, title: "Bíblia", statusBarStyle: "default" },
+  formatDetection: { telephone: false },
   icons: { apple: "/icons/apple-touch-icon.png" },
 };
 
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
+  viewportFit: "cover",
   themeColor: [
     { media: "(prefers-color-scheme: light)", color: "#fbf8f1" },
     { media: "(prefers-color-scheme: dark)", color: "#15130f" },
@@ -46,6 +50,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <AuthCallback />
         <div className="flex-1">{children}</div>
         <Footer />
+        {/* espaço para a barra de baixo do celular */}
+        <div className="h-[calc(4rem+env(safe-area-inset-bottom))] xl:hidden" aria-hidden />
+        <BottomNav />
+        <InstallBanner />
         <PwaRegister />
       </body>
     </html>

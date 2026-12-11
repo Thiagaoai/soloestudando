@@ -35,7 +35,7 @@ export function AuthCallback() {
       };
       if (err) {
         clean();
-        setMsg({ ok: false, text: `Não foi possível entrar: ${err.replace(/\+/g, " ")}. Peça um novo link em Notas.` });
+        setMsg({ ok: false, text: `Não foi possível entrar: ${err.replace(/\+/g, " ")}. Peça um novo link em Entrar.` });
         return;
       }
       const sb = await getSupabase(); // cria o cliente, que lê o token do endereço (detectSessionInUrl)
@@ -56,7 +56,7 @@ export function AuthCallback() {
         window.dispatchEvent(new Event("br-auth"));
         window.dispatchEvent(new Event("br-notes"));
       } else {
-        setMsg({ ok: false, text: "O link de acesso expirou ou já foi usado. Peça um novo em Notas." });
+        setMsg({ ok: false, text: "O link de acesso expirou ou já foi usado. Peça um novo em Entrar." });
       }
     })();
   }, []);
@@ -65,8 +65,8 @@ export function AuthCallback() {
     <div role="status" className={`mx-auto mt-2 flex max-w-3xl items-start gap-2 rounded-lg border px-3 py-2 text-sm ${msg.ok ? "border-accent/40 bg-accent-soft" : "border-gold bg-hl/40"}`}>
       <span className="flex-1">
         {msg.text}{" "}
-        <Link href="/notas" className="text-accent underline">
-          Minhas notas
+        <Link href="/meu-estudo" className="text-accent underline">
+          Meu estudo
         </Link>
       </span>
       <button onClick={() => setMsg(null)} aria-label="Fechar aviso" className="text-muted">

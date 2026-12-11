@@ -2,9 +2,9 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import type { Book } from "@/lib/books";
-import { formatPassage } from "@/lib/books";
+import { formatPassage, passageHref } from "@/lib/books";
 import { parseGreekMorph, parseHebrewMorph } from "@/lib/morph";
-import { HL_COLORS, setHighlight } from "@/lib/highlights";
+import { VerseActions } from "./VerseActions";
 import { stripCantillation, type Word } from "@/lib/words";
 import { WordPanel } from "./WordPanel";
 import { ContextPanel } from "./ContextPanel";
@@ -92,20 +92,6 @@ export function VersePanel(p: Props) {
             {t("openPassageLogos")} ↗
           </a>
         </div>
-        <span className="flex items-center gap-0.5 pt-1" title={t("highlight")}>
-          {Object.entries(HL_COLORS).map(([name, c]) => (
-            <button
-              key={name}
-              aria-label={`${t("highlight")}: ${name}`}
-              onClick={() => setHighlight(bookId, chapter, range(vStart, vEnd), name)}
-              className="h-4 w-4 rounded-full border border-black/10"
-              style={{ background: c }}
-            />
-          ))}
-          <button aria-label={t("removeHighlight")} onClick={() => setHighlight(bookId, chapter, range(vStart, vEnd), null)} className="ml-0.5 rounded border border-line px-1 text-[10px] leading-4 text-muted hover:text-accent">
-            sem cor
-          </button>
-        </span>
         <Link href={`/imprimir?ref=${bookId}.${chapter}.${vStart}-${vEnd}`} className="mt-0.5 rounded border border-line px-1 text-[10px] font-semibold leading-4 text-muted hover:text-accent" title={t("exportPdf")}>
           PDF
         </Link>
@@ -113,6 +99,17 @@ export function VersePanel(p: Props) {
           ×
         </button>
       </div>
+      <VerseActions
+        bookId={bookId}
+        chapter={chapter}
+        vStart={vStart}
+        vEnd={vEnd}
+        label={label}
+        href={passageHref({ book, chapter, vStart, vEnd })}
+        text={() => `${label} — ${range(vStart, vEnd).map((v) => p.ptText(v) || "").join(" ").trim()} (Bíblia Livre)`}
+        onNote={() => setTab("notas")}
+        onAsk={() => setTab("ia")}
+      />
       <div className="flex gap-1 overflow-x-auto border-b border-line px-2 py-1.5 scrollbar-thin no-print">
         {TABS.map((t) => (
           <button

@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 import { formatPassage, passageHref, type Passage, BOOK_BY_ID } from "@/lib/books";
+import { SavedWhere } from "./VerseActions";
 import { deleteNote, listNotes, refKey, saveNote, storageMode, type Note } from "@/lib/notes";
 
 export function NotesPanel({ passage }: { passage: Passage }) {
@@ -32,7 +33,7 @@ export function NotesPanel({ passage }: { passage: Passage }) {
     if (!draft.trim()) return;
     await saveNote({ id: editing || undefined, ref: key, book: book.id, chapter, v_start: vStart ?? null, v_end: vEnd ?? vStart ?? null, text: draft });
     setSaved(true);
-    setTimeout(() => setSaved(false), 1500);
+    setTimeout(() => setSaved(false), 5000);
     load();
   }
 
@@ -51,7 +52,7 @@ export function NotesPanel({ passage }: { passage: Passage }) {
           className="w-full rounded-lg border border-line bg-bg p-2 font-reading !text-[0.95rem] outline-none focus:ring-2 focus:ring-accent/30"
         />
         <div className="mt-1 flex items-center gap-2">
-          <button onClick={save} className="rounded bg-accent px-3 py-1 text-sm text-bg hover:opacity-90">
+          <button onClick={save} className="rounded-lg bg-accent px-4 py-2 text-sm font-medium text-bg hover:opacity-90">
             Salvar
           </button>
           {editing && (
@@ -66,14 +67,13 @@ export function NotesPanel({ passage }: { passage: Passage }) {
               Excluir
             </button>
           )}
-          {saved && <span className="text-xs text-accent">Salvo ✓</span>}
-          <span className="ml-auto text-[11px] text-muted">
-            {mode === "supabase" ? "Sincronizado (Supabase)" : "Salvo neste navegador"} ·{" "}
-            <Link href="/notas" className="underline">
-              todas as notas
-            </Link>
-          </span>
+          <Link href="/meu-estudo" className="ml-auto text-xs text-muted underline">
+            todas as notas
+          </Link>
         </div>
+        <p className="mt-1 text-xs text-muted">
+          {saved ? <SavedWhere what="Nota salva" /> : mode === "supabase" ? "Suas notas ficam na sua conta." : <SavedWhere what="As notas ficam" />}
+        </p>
       </div>
       {others.length > 0 && (
         <div>

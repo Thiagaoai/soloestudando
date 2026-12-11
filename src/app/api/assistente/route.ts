@@ -30,17 +30,27 @@ export async function POST(req: Request) {
   try {
     body = await req.json();
   } catch {
-    return Response.json({ error: "Requisição inválida." }, { status: 400 });
+    return Response.json({ error: "Requisição inválida: envie JSON com question e sources." }, { status: 400 });
   }
-  const question = (body.question || "").trim().slice(0, 4000);
+  if (!body || typeof body !== "object") return Response.json({ error: "Requisição inválida." }, { status: 400 });
+  const question = String(body.question ?? "").trim().slice(0, 4000);
   if (!question) return Response.json({ error: "Escreva uma pergunta." }, { status: 400 });
-  const sources = (body.sources || []).slice(0, 60);
+  // aceita só o formato esperado; o resto é ignorado (antes, um campo fora do formato derrubava a rota com 500)
+  const str = (x: unknown, n: number) => (typeof x === "string" ? x : x == null ? "" : String(x)).slice(0, n);
+  const sources = (Array.isArray(body.sources) ? body.sources : [])
+    .filter((x): x is Source => !!x && typeof x === "object")
+    .map((x, i) => ({ id: str(x.id, 20) || `S${i + 1}`, label: str(x.label, 300) || `Fonte ${i + 1}`, text: str(x.text, 60000) }))
+    // termos da ESV API: o texto da ESV não pode ser processado por IA
+    .filter((x) => !/\bESV\b|English Standard Version/i.test(`${x.id} ${x.label}`))
+    .slice(0, 60);
   const material = sources
     .map((s) => `<fonte id="${s.id}" rotulo="${s.label.replace(/"/g, "'")}">\n${s.text}\n</fonte>`)
     .join("\n\n");
+  const passage = str(body.passage, 200) || "(não informada)";
 
   const client = new Anthropic();
-  const history: Anthropic.Beta.BetaMessageParam[] = (body.history || [])
+  const history: Anthropic.Beta.BetaMessageParam[] = (Array.isArray(body.history) ? body.history : [])
+    .filter((m) => m && (m.role === "user" || m.role === "assistant") && typeof m.content === "string" && m.content.trim())
     .slice(-8)
     .map((m) => ({ role: m.role, content: m.content.slice(0, 8000) }));
   const messages: Anthropic.Beta.BetaMessageParam[] = [
@@ -49,7 +59,7 @@ export async function POST(req: Request) {
       content: [
         {
           type: "text",
-          text: `PASSAGEM EM ESTUDO: ${body.passage}\n\nMATERIAL DE ESTUDO (as únicas fontes que você pode citar):\n\n${material}`,
+          text: `PASSAGEM EM ESTUDO: ${passage}\n\nMATERIAL DE ESTUDO (as únicas fontes que você pode citar):\n\n${material}`,
           cache_control: { type: "ephemeral" },
         },
       ],

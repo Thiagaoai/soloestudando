@@ -11,6 +11,7 @@ import { HL_COLORS, useHighlights } from "@/lib/highlights";
 import type { PanelTab } from "./VersePanel";
 import { ORIGINAL_CREDIT, READ_VERSIONS, VERSION_CREDIT, bookName, passageLabel, useLang, useT, type ReadVersion } from "@/lib/i18n";
 import { FontSizeControl } from "@/components/FontSize";
+import { addHistory } from "@/lib/history";
 
 const VersePanel = dynamic(() => import("./VersePanel").then((m) => m.VersePanel), {
   ssr: false,
@@ -53,6 +54,8 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
   const open = !!vStart;
   const focusStart = vStart ?? 1;
   const focusEnd = vEnd ?? focusStart;
+  // histórico de leitura (Meu estudo → Histórico; "Ler" na barra de baixo volta aqui)
+  useEffect(() => addHistory(book.id, chapter, vStart ?? undefined), [book.id, chapter, vStart]);
 
   // versões necessárias: na leitura, só a escolhida (+ Bíblia Livre para o painel)
   const needed = useMemo(() => {
@@ -217,7 +220,7 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
   return (
     <div className={`mx-auto px-3 py-4 sm:px-4 ${reading && !open ? "max-w-3xl" : "max-w-7xl"}`}>
       <Suspense fallback={null}>
-        <VSync onChange={setVParam} />
+        <VSync onChange={setVParam} onTab={(a) => a === "perguntar" && setTab("ia")} />
       </Suspense>
       {/* cabeçalho da passagem */}
       <div className="mb-3 flex flex-wrap items-center gap-2">
@@ -465,8 +468,13 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
   );
 }
 
-function VSync({ onChange }: { onChange: (v: string | null) => void }) {
+function VSync({ onChange, onTab }: { onChange: (v: string | null) => void; onTab?: (a: string) => void }) {
   const sp = useSearchParams();
+  const aba = sp.get("aba");
+  // ?aba=perguntar abre o painel já no assistente (botão "Perguntar" da barra de baixo)
+  useEffect(() => {
+    if (aba && onTab) onTab(aba);
+  }, [aba, onTab]);
   const v = sp.get("v");
   useEffect(() => onChange(v), [v, onChange]);
   return null;
