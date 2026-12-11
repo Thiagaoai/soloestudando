@@ -490,7 +490,7 @@ export function AssistantPanel({
           e.preventDefault();
           ask(q);
         }}
-        className={`rounded-lg border border-line bg-panel px-3.5 py-2.5 focus-within:border-accent sm:px-4 ${msgs.length ? "sticky bottom-[calc(4rem+env(safe-area-inset-bottom))] z-10 xl:bottom-2" : ""}`}
+        className={`rounded-lg border border-line bg-panel px-3.5 py-2.5 focus-within:border-accent sm:px-4 ${msgs.length && !busy ? "sticky bottom-[calc(4rem+env(safe-area-inset-bottom))] z-10 xl:bottom-2" : ""}`}
       >
         <input value={q} onChange={(e) => setQ(e.target.value)} disabled={busy} placeholder={`Pergunte sobre ${passage}…`} className="block w-full bg-transparent py-2 text-base placeholder:text-muted focus:outline-none" aria-label="Sua pergunta" />
         <div className="mt-2 flex flex-wrap items-center justify-between gap-2">
