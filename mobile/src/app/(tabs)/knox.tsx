@@ -1,9 +1,10 @@
 // Knox: assistente de estudo (o mesmo do site). Responde só com base no material da passagem e cita [S#].
-import { useLocalSearchParams } from "expo-router";
+import { Image } from "expo-image";
+import { Link, useLocalSearchParams } from "expo-router";
 import { useEffect, useRef, useState } from "react";
 import { KeyboardAvoidingView, Platform, ScrollView, Text, TextInput, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { KnoxMark, Page, T, TextLink } from "@/components/ui";
+import { Page, T, TextLink } from "@/components/ui";
 import { formatPassage, parseReference } from "@/lib/books";
 import { askKnox, buildSources, knoxEnabled, type Msg, type Source } from "@/lib/knox";
 import { F, useColors } from "@/lib/theme";
@@ -79,11 +80,14 @@ export default function Knox() {
         keyboardShouldPersistTaps="handled"
       >
         <Page>
-          <View style={{ flexDirection: "row", alignItems: "center", gap: 12 }}>
-            <KnoxMark size={30} />
-            <T kind="title">Knox</T>
+          <View style={{ flexDirection: "row", alignItems: "center", gap: 16 }}>
+            <Image source={require("@/assets/images/knox-retrato.webp")} accessible={false} style={{ width: 90, height: 108, borderRadius: 4 }} />
+            <View style={{ flex: 1 }}>
+              <T kind="title">Knox</T>
+              <T kind="muted">Assistente de estudo bíblico por IA</T>
+            </View>
           </View>
-          {!msgs.length && <T kind="muted" style={{ marginTop: 10 }}>Assistente de estudo. Responde só com o material da passagem e cita as fontes.</T>}
+          {!msgs.length && <T kind="muted" style={{ marginTop: 16 }}>Respondo com o material da passagem e indico as fontes.</T>}
           <TextInput
             value={ref}
             onChangeText={(t) => (setRef(t), setMsgs([]))}
@@ -115,6 +119,10 @@ export default function Knox() {
             </View>
           )}
           <T kind="small" style={{ marginTop: 24 }}>O Knox é uma IA (Claude, da Anthropic) e pode errar. Não recebe textos da ESV nem da API.Bible.</T>
+          <T kind="small" style={{ marginTop: 8 }}>
+            <Link href="https://commons.wikimedia.org/wiki/File:Portrait_of_John_Knox_%284671577%29.jpg" style={{ color: c.accent }}>Retrato de John Knox</Link>
+            {" · William Holl, c. 1860. Biblioteca Nacional do País de Gales. Domínio público."}
+          </T>
         </Page>
       </ScrollView>
       <View style={{ flexDirection: "row", alignItems: "center", gap: 12, paddingHorizontal: 24, paddingVertical: 10, borderTopWidth: 1, borderTopColor: c.line }}>
@@ -135,10 +143,13 @@ export default function Knox() {
 /** resposta com marcação mínima: títulos (#) viram linhas em serifada; negrito (**) é removido */
 function Answer({ text }: { text: string }) {
   const c = useColors();
-  if (!text) return <T kind="muted" style={{ marginTop: 12 }}>…</T>;
   return (
-    <View style={{ marginTop: 12 }}>
-      {text.replace(/\*\*/g, "").split("\n").map((line, k) => {
+    <View style={{ marginTop: 14 }}>
+      <View style={{ flexDirection: "row", alignItems: "center", gap: 8, marginBottom: 6 }}>
+        <Image source={require("@/assets/images/knox-avatar.webp")} accessible={false} style={{ width: 32, height: 32, borderRadius: 16 }} />
+        <T kind="small" style={{ fontFamily: F.sansMed }}>Knox</T>
+      </View>
+      {!text ? <T kind="muted">Lendo a passagem…</T> : text.replace(/\*\*/g, "").split("\n").map((line, k) => {
         const h = line.match(/^#{1,4}\s+(.*)/);
         if (h) return <Text key={k} style={{ fontFamily: F.display, fontSize: 19, lineHeight: 28, color: c.ink, marginTop: 18, marginBottom: 2 }}>{h[1]}</Text>;
         if (!line.trim()) return <View key={k} style={{ height: 8 }} />;

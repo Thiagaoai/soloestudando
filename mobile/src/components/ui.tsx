@@ -111,16 +111,6 @@ export function ReviewBadge() {
   );
 }
 
-/** Knox: só o nome com um monograma tipográfico discreto (sem mascote) */
-export function KnoxMark({ size = 28 }: { size?: number }) {
-  const c = useColors();
-  return (
-    <View style={{ width: size, height: size, borderRadius: 4, borderWidth: 1, borderColor: c.ink, alignItems: "center", justifyContent: "center" }}>
-      <Text style={{ fontFamily: F.display, fontSize: size * 0.56, lineHeight: size * 0.75, color: c.ink }}>K</Text>
-    </View>
-  );
-}
-
 export const s = StyleSheet.create({
   row: { flexDirection: "row", alignItems: "center", gap: 8 },
   wrap: { flexDirection: "row", flexWrap: "wrap", gap: 8 },

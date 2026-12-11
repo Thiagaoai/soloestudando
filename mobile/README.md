@@ -7,7 +7,7 @@ site: o `tsconfig.json` e o `eslint.config.mjs` da raiz ignoram `mobile/`, e o d
 
 Minimalista e tipográfico, próprio para usar até na igreja: papel claro (`#faf8f4`), tinta escura, um único tom de destaque
 contido (`#8e3a22`; no modo escuro `#d79a7c` sobre `#121314`). Texto bíblico e títulos em Literata (serifada); interface em Inter.
-Sem ilustrações, sem mascote, sem emojis, gradientes ou sombras: o Knox aparece só como nome com um monograma "K".
+Na conversa, o Knox usa um retrato gravado por William Holl, por volta de 1860, do acervo da Biblioteca Nacional do País de Gales.
 O ícone e a abertura usam o logo A (sarça no livro). Uma parte do estudo por tela; a home mostra só a passagem do dia,
 o botão "Estudar" e um índice discreto dos recursos.
 
