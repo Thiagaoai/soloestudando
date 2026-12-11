@@ -7,6 +7,10 @@ on:
         description: 'Execução deste repositório com o app já compilado (opcional)'
         type: string
         required: false
+      testar_conversa:
+        description: 'Enviar a primeira sugestão do Knox no iPhone e gravar a resposta'
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -101,6 +105,8 @@ jobs:
           echo "$RUNNER_TEMP/maestro-cli/maestro/bin" >> "$GITHUB_PATH"
 
       - name: Abrir Hoje e Knox no iPhone e no iPad
+        env:
+          TESTAR_CONVERSA: ${{ inputs.testar_conversa }}
         run: |
           xcrun swiftc -O "$GITHUB_WORKSPACE/.github/scripts/screenshot-matches.swift" -o "$RUNNER_TEMP/screenshot-matches"
           xcrun simctl list runtimes available -j > "$RUNNER_TEMP/runtimes.json"
@@ -152,7 +158,11 @@ jobs:
               --debug-output "$RUNNER_TEMP/diagnostico/$model" "$RUNNER_TEMP/knox.yml"
             capture "$model-knox" 'Sua pergunta|Enviar'
             xcrun simctl shutdown "$udid"
-            xcrun simctl delete "$udid"
+            if [[ "$TESTAR_CONVERSA" == true && "$model" == iphone ]]; then
+              echo "CHAT_DEVICE=$udid" >> "$GITHUB_ENV"
+            else
+              xcrun simctl delete "$udid"
+            fi
             trap - ERR
           done
 
@@ -164,6 +174,47 @@ jobs:
           path: ${{ runner.temp }}/entrega/
           if-no-files-found: error
           compression-level: 0
+
+      - name: Perguntar ao Knox depois do consentimento no iPhone
+        if: success() && inputs.testar_conversa
+        run: |
+          mkdir -p "$RUNNER_TEMP/conversa" "$RUNNER_TEMP/diagnostico/conversa"
+          xcrun simctl boot "$CHAT_DEVICE"
+          xcrun simctl bootstatus "$CHAT_DEVICE" -b
+          cat > "$RUNNER_TEMP/conversa.yml" <<'FLOW'
+          appId: com.soloestudando.app
+          ---
+          - launchApp
+          - tapOn:
+              text: '^Knox(,.*)?$'
+          - tapOn: 'O que este texto significa no contexto original.*'
+          - scrollUntilVisible:
+              element: 'Permitir e enviar'
+              direction: DOWN
+          - tapOn: 'Permitir e enviar'
+          - scrollUntilVisible:
+              element: 'Denunciar resposta'
+              direction: DOWN
+              timeout: 120000
+          - assertVisible: 'Denunciar resposta'
+          FLOW
+          xcrun simctl io "$CHAT_DEVICE" recordVideo --codec=h264 "$RUNNER_TEMP/conversa/iphone-knox.mp4" &
+          video_pid=$!
+          finish() {
+            kill -INT "$video_pid" 2>/dev/null || true
+            wait "$video_pid" || true
+          }
+          trap finish EXIT
+          MAESTRO_DRIVER_STARTUP_TIMEOUT=240000 maestro --device "$CHAT_DEVICE" test \
+            --debug-output "$RUNNER_TEMP/diagnostico/conversa" "$RUNNER_TEMP/conversa.yml"
+
+      - name: Disponibilizar evidência da conversa
+        if: ${{ !cancelled() && inputs.testar_conversa && env.CHAT_DEVICE != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: conversa-knox-iphone
+          path: ${{ runner.temp }}/conversa/*.mp4
+          if-no-files-found: warn
 
       - name: Preservar diagnóstico da tela em caso de falha
         if: failure()
