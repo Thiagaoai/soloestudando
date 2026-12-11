@@ -3,14 +3,14 @@ import { useState } from "react";
 import { requestLoginLink } from "@/lib/auth";
 
 /** Entrada sem senha: o usuário recebe um link no e-mail. */
-export function LoginForm({ compact }: { compact?: boolean }) {
+export function LoginForm({ compact, forDeletion = false }: { compact?: boolean; forDeletion?: boolean }) {
   const [email, setEmail] = useState("");
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
   async function submit(e: React.FormEvent) {
     e.preventDefault();
     setBusy(true);
-    const err = await requestLoginLink(email.trim());
+    const err = await requestLoginLink(email.trim(), forDeletion);
     setBusy(false);
     setMsg(err ? { ok: false, text: err } : { ok: true, text: `Enviamos um link de acesso para ${email.trim()}. Abra o e-mail neste aparelho e toque no link.` });
   }
@@ -25,6 +25,7 @@ export function LoginForm({ compact }: { compact?: boolean }) {
       <div className="flex gap-2">
         <input
           type="email"
+          aria-label="E-mail da conta"
           required
           autoComplete="email"
           inputMode="email"

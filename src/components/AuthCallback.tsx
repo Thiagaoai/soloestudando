@@ -11,6 +11,7 @@ export function AuthCallback() {
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
   useEffect(() => {
     if (!supabaseConfigured) return;
+    const deletion = window.location.pathname === "/excluir-conta";
     const h = window.location.hash;
     const s = new URLSearchParams(window.location.search);
     const hp = new URLSearchParams(h.startsWith("#") ? h.slice(1) : h);
@@ -18,7 +19,7 @@ export function AuthCallback() {
     const err = hp.get("error_description") || s.get("error_description");
     if (!hasToken && !err) {
       // já logado em visita anterior: traz destaques e planos da conta (uma vez por aba)
-      if (hasStoredSession() && !sessionStorage.getItem("br-synced")) {
+      if (!deletion && hasStoredSession() && !sessionStorage.getItem("br-synced")) {
         sessionStorage.setItem("br-synced", "1");
         syncOnLoad().catch(() => {});
       }
@@ -43,7 +44,10 @@ export function AuthCallback() {
       if (s.has("code")) await sb.auth.exchangeCodeForSession(s.get("code")!).catch(() => {});
       const { data } = await sb.auth.getSession();
       clean();
-      if (data.session) {
+      if (data.session && deletion) {
+        setMsg({ ok: true, text: "E-mail confirmado. Revise a conta abaixo antes de confirmar a exclusão." });
+        window.dispatchEvent(new Event("br-auth"));
+      } else if (data.session) {
         const up = await syncAfterLogin().catch(() => ({ notes: 0, hl: 0, plans: 0 }));
         sessionStorage.setItem("br-synced", "1");
         const sent = up.notes + up.hl + up.plans;

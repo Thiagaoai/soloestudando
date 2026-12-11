@@ -66,7 +66,7 @@ function AccountBox() {
         <p>
           ✓ Guardado na sua conta <b className="break-all">{email}</b>. Notas, destaques e planos aparecem em todos os aparelhos em que você entrar.
         </p>
-        <div className="mt-2 flex gap-2">
+        <div className="mt-2 flex flex-wrap gap-2">
           <button
             onClick={async () => {
               const r = await syncAfterLogin();
@@ -79,6 +79,7 @@ function AccountBox() {
           <button onClick={() => signOut()} className="rounded-lg border border-line bg-panel px-3 py-1.5">
             Sair
           </button>
+          <Link href="/excluir-conta" className="px-2 py-1.5 text-muted underline">Excluir conta</Link>
         </div>
         {msg && <p className="mt-1 text-xs text-accent">{msg}</p>}
       </div>

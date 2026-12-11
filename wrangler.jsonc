@@ -16,6 +16,8 @@
     "directory": ".open-next/assets",
     "binding": "ASSETS"
   },
+  "kv_namespaces": [{ "binding": "SUPORTE", "id": "e311084c05e94587a9c7a07a7cb5200a" }],
+  "ratelimits": [{ "name": "LIMITE_SUPORTE", "namespace_id": "2401", "simple": { "limit": 5, "period": 60 } }],
   "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "biblia-reformada" }],
   "observability": { "enabled": true }
   // Segredos (opcionais): npx wrangler secret put ANTHROPIC_API_KEY

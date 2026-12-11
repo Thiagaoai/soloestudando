@@ -8,11 +8,7 @@ export type CommentaryMeta = {
   scope: "AT" | "NT" | "ambos";
   books?: string[]; // restrito a estes livros
   note: string;
-  link: (bookUsfm: string, osis: string, slugEn: string, ch: number) => string;
 };
-
-const sl = (code: string) => (_u: string, _o: string, en: string, ch: number) =>
-  `https://www.studylight.org/commentaries/eng/${code}/${en.toLowerCase().replace(/ /g, "-").replace("song-of-songs", "song-of-solomon")}-${ch}.html`;
 
 export const COMMENTARIES: CommentaryMeta[] = [
   {
@@ -24,7 +20,6 @@ export const COMMENTARIES: CommentaryMeta[] = [
     scope: "AT",
     books: ["Psa"],
     note: "Edição Markdown CC0 (lyteword/chspurgeon-tod).",
-    link: (_u, _o, _en, ch) => `https://www.studylight.org/commentaries/eng/tod/psalms-${ch}.html`,
   },
   {
     id: "john-calvin",
@@ -34,7 +29,6 @@ export const COMMENTARIES: CommentaryMeta[] = [
     tradition: "Reformador de Genebra",
     scope: "ambos",
     note: "Calvino não comentou todos os livros (faltam p.ex. Juízes–Ester, Provérbios, Eclesiastes, Cânticos, 2–3 João e Apocalipse).",
-    link: sl("cal"),
   },
   {
     id: "matthew-henry",
@@ -44,7 +38,6 @@ export const COMMENTARIES: CommentaryMeta[] = [
     tradition: "Puritano presbiteriano (não-conformista inglês)",
     scope: "ambos",
     note: "Exposição devocional e prática, seção por seção.",
-    link: sl("mhm"),
   },
   {
     id: "john-gill",
@@ -54,7 +47,6 @@ export const COMMENTARIES: CommentaryMeta[] = [
     tradition: "Batista calvinista (particular)",
     scope: "ambos",
     note: "Versículo por versículo, com muito material rabínico e filológico.",
-    link: sl("geb"),
   },
   {
     id: "keil-delitzsch",
@@ -64,7 +56,6 @@ export const COMMENTARIES: CommentaryMeta[] = [
     tradition: "Luterano confessional (gramático-histórico; muito usado por reformados)",
     scope: "AT",
     note: "Referência técnica para o hebraico do Antigo Testamento.",
-    link: sl("kdo"),
   },
   {
     id: "geneva",
@@ -74,7 +65,6 @@ export const COMMENTARIES: CommentaryMeta[] = [
     tradition: "Reformada (círculo de Calvino e Beza)",
     scope: "ambos",
     note: "As notas marginais que formaram a piedade puritana.",
-    link: sl("gsb"),
   },
   {
     id: "jamieson-fausset-brown",
@@ -84,7 +74,6 @@ export const COMMENTARIES: CommentaryMeta[] = [
     tradition: "Evangélico (Igreja da Escócia / anglicano)",
     scope: "ambos",
     note: "Comentário crítico-explicativo conciso.",
-    link: sl("jfb"),
   },
 ];
 

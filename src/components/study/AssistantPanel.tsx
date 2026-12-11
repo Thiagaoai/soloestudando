@@ -6,6 +6,8 @@ import { getCommentary, getConfDoc, getConfIdx, getLex, getOrig, getText, getXre
 import { BOOK_CONTEXT, episodesFor } from "@/data/context";
 import { toWords } from "@/lib/words";
 import { KnoxAvatar } from "@/components/Brand";
+import { KnoxConsent } from "@/components/KnoxConsent";
+import { ReportAnswer } from "@/components/ReportAnswer";
 import { IconCopy, IconShare, IconCheck } from "@/components/Icons";
 import { newId, saveConversation, type Conversation, type KnoxMode, type KnoxMsg as Msg } from "@/lib/knox";
 import { parseGreekMorph, parseHebrewMorph } from "@/lib/morph";
@@ -74,7 +76,6 @@ async function buildSources(bookId: string, chapter: number, vStart: number, vEn
     );
   for (const e of episodesFor(bookId, chapter)) add(`Episódio: ${e.title} (${e.data})`, e.texto);
   // comentários
-  href = tab("comentarios");
   const comm: [string, string][] = [["john-calvin", "João Calvino, Comentários"], ["matthew-henry", "Matthew Henry, Comentário"], ["john-gill", "John Gill, Exposição"]];
   const results = await Promise.all(comm.map(([id]) => getCommentary(id, bookId, chapter)));
   results.forEach((c: CommentaryChapter | null, i) => {
@@ -82,6 +83,7 @@ async function buildSources(bookId: string, chapter: number, vStart: number, vEn
     const entries = c.content.filter((e) => e.type === "verse");
     const picked = entries.filter((e, k) => e.number <= vEnd && (entries[k + 1]?.number ?? 999) - 1 >= vStart);
     const text = picked.map((e) => `[v. ${e.number}] ${e.content.map((x) => (typeof x === "string" ? x : x.text || "")).join(" ")}`).join("\n\n");
+    href = `${tab("comentarios")}&autor=${comm[i][0]}`;
     add(`${comm[i][1]} sobre ${book.abbr} ${chapter} (inglês)`, text.length > 9000 ? text.slice(0, 9000) + " […trecho]" : text);
   });
   // confissões
@@ -170,7 +172,9 @@ export function AssistantPanel({
   const [enabled, setEnabled] = useState<boolean | null>(null);
   const [msgs, setMsgs] = useState<Msg[]>(conversation?.messages || []);
   const [q, setQ] = useState("");
-  const [busy, setBusy] = useState(false);
+  const [pendingQuestion, setPendingQuestion] = useState("");
+  const [phase, setPhase] = useState<"pronto" | "lendo" | "pensando">("pronto");
+  const busy = phase !== "pronto";
   const [mode, setMode] = useState<KnoxMode>(conversation?.mode || "normal");
   const [sources, setSources] = useState<Source[] | null>(null);
   const [sugs, setSugs] = useState<string[] | null>(null);
@@ -203,9 +207,15 @@ export function AssistantPanel({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [conversation]);
 
-  async function ask(question: string) {
+  async function ask(question: string, justAllowed = false) {
     if (!question.trim() || busy) return;
-    setBusy(true);
+    if (!justAllowed) {
+      let consent = false;
+      try { consent = sessionStorage.getItem("br-knox-anthropic-consent") === "1"; } catch {}
+      if (!consent) { setPendingQuestion(question); return; }
+    }
+    setPendingQuestion("");
+    setPhase("lendo");
     setQ("");
     const history = msgs;
     const withQ: Msg[] = [...history, { role: "user", content: question }];
@@ -214,6 +224,7 @@ export function AssistantPanel({
     try {
       const src = sources ?? (await buildSources(bookId, chapter, vStart, vEnd));
       setSources(src);
+      setPhase("pensando");
       const r = await fetch("/api/assistente", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -248,7 +259,7 @@ export function AssistantPanel({
     } catch (e) {
       setMsgs([...withQ, { role: "assistant", content: `Erro: ${(e as Error).message}` }]);
     } finally {
-      setBusy(false);
+      setPhase("pronto");
     }
   }
 
@@ -387,10 +398,10 @@ export function AssistantPanel({
             </div>
           ) : (
             <div key={i} className="flex gap-2">
-              <KnoxAvatar className="mt-1 self-start" />
+              <KnoxAvatar expressao={!m.content && phase !== "pronto" ? phase : "respondendo"} className="mt-1 self-start" />
               <div className="min-w-0 flex-1">
                 <div className="text-[0.975rem] leading-relaxed">
-                  {m.content ? md(m.content) : <span className="font-sans text-muted">Knox está lendo o material…</span>}
+                  {m.content ? md(m.content) : <span role="status" className="font-sans text-muted">{phase === "lendo" ? "Knox está lendo as fontes…" : "Knox está preparando a resposta…"}</span>}
                 </div>
                 {m.content && !m.content.startsWith("Erro:") && !(busy && i === last) && (
                   <>
@@ -419,13 +430,14 @@ export function AssistantPanel({
                         </details>
                       ) : null;
                     })()}
-                    <div className="mt-1.5 flex gap-1.5">
+                    <div className="mt-1.5 flex flex-wrap items-start gap-1.5">
                       <button onClick={() => copy(i)} className="inline-flex items-center gap-1 rounded px-1 py-1.5 text-xs text-muted hover:text-accent">
                         {copied === i ? <IconCheck className="h-3.5 w-3.5" /> : <IconCopy className="h-3.5 w-3.5" />} {copied === i ? "Copiado" : "Copiar"}
                       </button>
                       <button onClick={() => share(i)} className="inline-flex items-center gap-1 rounded px-1 py-1.5 text-xs text-muted hover:text-accent">
                         <IconShare className="h-3.5 w-3.5" /> Compartilhar
                       </button>
+                      <ReportAnswer resposta={m.content} passagem={passage} />
                     </div>
                   </>
                 )}
@@ -449,6 +461,15 @@ export function AssistantPanel({
         </div>
       )}
 
+      {pendingQuestion && (
+        <KnoxConsent
+          onAccept={() => {
+            try { sessionStorage.setItem("br-knox-anthropic-consent", "1"); } catch {}
+            ask(pendingQuestion, true);
+          }}
+          onCancel={() => { setQ(pendingQuestion); setPendingQuestion(""); }}
+        />
+      )}
       <form
         onSubmit={(e) => {
           e.preventDefault();

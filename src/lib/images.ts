@@ -1,4 +1,4 @@
-// Imagens do app: só obras reais de domínio público, com a fonte registrada (nada gerado por IA).
+// Obra histórica do índice de recursos da página inicial.
 export type Imagem = { src: string; small: string; largura: number; altura: number; titulo: string; autor: string; ano: string; acervo: string; licenca: string; fonte: string };
 
 export const HOME_IMAGEM: Imagem = {

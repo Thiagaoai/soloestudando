@@ -154,7 +154,7 @@ async function build(a) {
       rotulo: refLabel(c.ref),
       original: c.trecho,
       pt: c.pt,
-      href: `/estudo/${BOOK[cr.book].slug}/${cr.ch}?v=${cr.v1}&aba=comentarios`,
+      href: `/estudo/${BOOK[cr.book].slug}/${cr.ch}?v=${cr.v1}&aba=comentarios&autor=${encodeURIComponent(c.id)}`,
       fonte: `${meta.nome}, ${meta.obra}, sobre ${refLabel(c.ref)} — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)`,
     });
   }

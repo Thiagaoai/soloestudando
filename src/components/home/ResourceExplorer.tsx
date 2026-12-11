@@ -284,11 +284,7 @@ function ReformedPreview() {
           </button>
         )}
       </div>
-      <Cta
-        href={`${c.href.split("?")[0]}?${new URLSearchParams({ ...Object.fromEntries(new URLSearchParams(c.href.split("?")[1] || "")), aba: "comentarios" })}`}
-      >
-        Ler os comentários completos
-      </Cta>
+      <Cta href={c.href}>Ler o comentário completo</Cta>
     </div>
   );
 }

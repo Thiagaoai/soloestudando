@@ -144,17 +144,18 @@ const GROUPS: { title: string; items: Src[] }[] = [
     title: "Comentários (texto integral em inglês)",
     items: [
       {
+        id: "john-calvin",
         name: "João Calvino — Comentários",
-        what: "Tradução inglesa da Calvin Translation Society (1844–1856).",
+        what: "Tradução inglesa da Calvin Translation Society (1844–1856), com a coleção integral na Christian Classics Ethereal Library.",
         license: "Domínio público",
-        url: "https://bible.helloao.org/docs/",
+        url: "https://ccel.org/ccel/calvin/commentaries.html",
         note: "Servido pela Free Use Bible API (bible.helloao.org); pode ser baixado localmente com npm run data:commentaries.",
       },
-      { name: "Matthew Henry — Commentary on the Whole Bible (1708–1710)", what: "Comentário completo.", license: "Domínio público", url: "https://bible.helloao.org/docs/" },
-      { name: "John Gill — Exposition of the Entire Bible (1746–1766)", what: "Comentário versículo por versículo.", license: "Domínio público", url: "https://bible.helloao.org/docs/" },
-      { name: "Keil & Delitzsch — Commentary on the Old Testament (1861–1875)", what: "Comentário técnico do AT.", license: "Domínio público", url: "https://bible.helloao.org/docs/" },
-      { name: "Notas da Bíblia de Genebra (1560/1599)", what: "Notas marginais reformadas.", license: "Domínio público (módulo CrossWire)", url: "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=Geneva" },
-      { name: "Jamieson, Fausset & Brown (1871)", what: "Comentário crítico-explicativo.", license: "Domínio público", url: "https://bible.helloao.org/docs/" },
+      { id: "matthew-henry", name: "Matthew Henry — Commentary on the Whole Bible (1708–1710)", what: "Comentário completo.", license: "Domínio público", url: "https://bible.helloao.org/docs/" },
+      { id: "john-gill", name: "John Gill — Exposition of the Entire Bible (1746–1766)", what: "Comentário versículo por versículo.", license: "Domínio público", url: "https://bible.helloao.org/docs/" },
+      { id: "keil-delitzsch", name: "Keil & Delitzsch — Commentary on the Old Testament (1861–1875)", what: "Comentário técnico do AT.", license: "Domínio público", url: "https://bible.helloao.org/docs/" },
+      { id: "geneva", name: "Notas da Bíblia de Genebra (1560/1599)", what: "Notas marginais reformadas.", license: "Domínio público (módulo CrossWire)", url: "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=Geneva" },
+      { id: "jamieson-fausset-brown", name: "Jamieson, Fausset & Brown (1871)", what: "Comentário crítico-explicativo.", license: "Domínio público", url: "https://bible.helloao.org/docs/" },
     ],
   },
   {
@@ -162,10 +163,10 @@ const GROUPS: { title: string; items: Src[] }[] = [
     items: [
       {
         id: "retrato-knox",
-        name: "William Holl, John Knox (cerca de 1860)",
-        what: "Detalhes de uma gravura a pontilhado da coleção de retratos da Biblioteca Nacional do País de Gales, usados na apresentação e nas conversas do assistente.",
-        license: "Domínio público",
-        url: "https://commons.wikimedia.org/wiki/File:Portrait_of_John_Knox_%284671577%29.jpg",
+        name: "Knox, personagem do Solo Estudando",
+        what: "Companheiro de estudo fictício, com vestuário inspirado no período da Reforma. As quatro ilustrações criadas com IA mostram Knox acolhendo, lendo, refletindo e conversando.",
+        license: "Arte criada para o Solo Estudando",
+        url: "/assistente",
       },
       {
         name: "Rembrandt van Rijn, Velha lendo, provavelmente a profetisa Ana (1631)",
@@ -191,6 +192,7 @@ const GROUPS: { title: string; items: Src[] }[] = [
         url: "https://ccel.org/about/copyright.html",
       },
       {
+        id: "spurgeon-tod",
         name: "The Treasury of David — edição Markdown",
         what: "Comentário completo de C. H. Spurgeon aos Salmos, por versículo, com notas e sugestões ao pregador.",
         license: "CC0 (lyteword/chspurgeon-tod); texto original em domínio público",

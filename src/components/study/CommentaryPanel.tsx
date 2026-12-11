@@ -1,9 +1,11 @@
 "use client";
+import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { useEffect, useState } from "react";
 import { TranslateButton } from "@/components/TranslateButton";
 import { BOOK_BY_ID } from "@/lib/books";
 import { getCommentary, getTod, type CommentaryChapter, type TodPsalm } from "@/lib/data";
-import { COMMENTARIES, SCAN_COMMENTARIES } from "@/data/commentaries";
+import { COMMENTARIES, SCAN_COMMENTARIES, type CommentaryMeta } from "@/data/commentaries";
 import { WordStudies } from "./WordStudies";
 import { miniMarkdown, paragraphs } from "@/lib/html";
 
@@ -46,45 +48,31 @@ function TodView({ tod, vStart, vEnd, abbr }: { tod: TodPsalm; vStart: number; v
   );
 }
 
-export function CommentaryPanel({ bookId, chapter, vStart, vEnd }: { bookId: string; chapter: number; vStart: number; vEnd: number }) {
+type PassageProps = { bookId: string; chapter: number; vStart: number; vEnd: number };
+
+export function CommentaryPanel(props: PassageProps) {
+  const { bookId, chapter } = props;
   const book = BOOK_BY_ID[bookId];
   const available = COMMENTARIES.filter((c) => (c.scope === "ambos" || c.scope === book.testament) && (!c.books || c.books.includes(bookId)));
-  const [sel, setSel] = useState(available[0].id);
-  const [data, setData] = useState<CommentaryChapter | null | undefined>(undefined);
-  const meta = COMMENTARIES.find((c) => c.id === sel)!;
-
-  const [tod, setTod] = useState<TodPsalm | null>(null);
-  useEffect(() => {
-    if (sel !== "spurgeon-tod") return;
-    setTod(null);
-    getTod(chapter).then(setTod).catch(() => setTod(null));
-  }, [sel, chapter]);
-  useEffect(() => {
-    let alive = true;
-    setData(undefined);
-    if (sel === "spurgeon-tod") return;
-    getCommentary(sel, bookId, chapter).then((d) => alive && setData(d));
-    return () => {
-      alive = false;
-    };
-  }, [sel, bookId, chapter]);
-
-  // seções que cobrem o intervalo em foco
-  const entries = (data?.content || []).filter((e) => e.type === "verse");
-  const picked = entries.filter((e, i) => {
-    const start = e.number;
-    const end = (entries[i + 1]?.number ?? 999) - 1;
-    return start <= vEnd && end >= vStart;
-  });
-
+  const requestedAuthor = useSearchParams().get("autor");
+  const [lastAuthor, setLastAuthor] = useState(requestedAuthor);
+  const meta = available.find((c) => c.id === (requestedAuthor ?? lastAuthor)) ?? available[0];
+  function selectAuthor(id: string) {
+    setLastAuthor(id);
+    const url = new URL(window.location.href);
+    url.searchParams.set("aba", "comentarios");
+    url.searchParams.set("autor", id);
+    window.history.replaceState(null, "", url);
+  }
   return (
     <div className="space-y-3">
       <div className="flex flex-wrap gap-1">
         {available.map((c) => (
           <button
             key={c.id}
-            onClick={() => setSel(c.id)}
-            className={`rounded-md border px-2.5 py-0.5 text-xs ${sel === c.id ? "border-accent bg-accent text-bg" : "border-line text-muted hover:bg-accent-soft"}`}
+            aria-pressed={meta.id === c.id}
+            onClick={() => selectAuthor(c.id)}
+            className={`rounded-md border px-2.5 py-0.5 text-xs ${meta.id === c.id ? "border-accent bg-accent text-bg" : "border-line text-muted hover:bg-accent-soft"}`}
           >
             {c.author.split(" (")[0].replace("C. F. Keil", "Keil").replace(" e F. Delitzsch", "-Delitzsch").replace("Exilados ingleses em Genebra", "Genebra").replace(/R\. Jamieson.*/, "JFB")}
           </button>
@@ -93,18 +81,47 @@ export function CommentaryPanel({ bookId, chapter, vStart, vEnd }: { bookId: str
       <div className="text-xs text-muted">
         <b className="text-ink">{meta.name}</b> — {meta.author}, {meta.years}. {meta.tradition}.{" "}
         <span className="italic">Texto em inglês (domínio público).</span>{" "}
-        <a className="underline" href={meta.link(book.usfm, book.osis, book.en, chapter)} target="_blank" rel="noreferrer">
-          abrir fonte externa ↗
-        </a>
+        <Link className="underline" href={`/fontes#${meta.id}`}>Fonte da edição</Link>
       </div>
-      {sel === "spurgeon-tod" && (tod ? <TodView tod={tod} vStart={vStart} vEnd={vEnd} abbr={`${book.abbr} ${chapter}`} /> : <p className="text-sm text-muted">Carregando…</p>)}
-      {sel !== "spurgeon-tod" && data === undefined && <p className="text-sm text-muted">Carregando comentário…</p>}
-      {data === null && (
-        <p className="text-sm text-muted">
-          {meta.author.split(" (")[0]} não deixou comentário sobre {book.pt} {chapter}. {meta.note}
-        </p>
+      <CommentaryReading key={`${meta.id}.${bookId}.${chapter}`} meta={meta} {...props} />
+      <WordStudies {...props} />
+      <ScanLinks bookId={bookId} />
+    </div>
+  );
+}
+
+function CommentaryReading({ meta, bookId, chapter, vStart, vEnd }: PassageProps & { meta: CommentaryMeta }) {
+  const book = BOOK_BY_ID[bookId];
+  const [whole, setWhole] = useState(false);
+  const [data, setData] = useState<CommentaryChapter | null>();
+  const [tod, setTod] = useState<TodPsalm | null>();
+  const isPsalm = meta.id === "spurgeon-tod";
+  useEffect(() => {
+    let active = true;
+    if (isPsalm) {
+      getTod(chapter).then((d) => { if (active) setTod(d); }).catch(() => { if (active) setTod(null); });
+    } else {
+      getCommentary(meta.id, bookId, chapter).then((d) => { if (active) setData(d); });
+    }
+    return () => { active = false; };
+  }, [meta.id, bookId, chapter, isPsalm]);
+
+  const loaded = isPsalm ? tod : data;
+  if (loaded === undefined) return <p className="text-sm text-muted">Carregando comentário…</p>;
+  if (!loaded) return <p className="text-sm text-muted">Comentário indisponível nesta edição para {book.pt} {chapter}. {meta.note}</p>;
+
+  const entries = (data?.content || []).filter((e) => e.type === "verse");
+  const picked = whole ? entries : entries.filter((e, i) => e.number <= vEnd && (entries[i + 1]?.number ?? Infinity) - 1 >= vStart);
+  const lastVerse = book.verses[chapter - 1];
+  return (
+    <>
+      {(vStart > 1 || vEnd < lastVerse) && (
+        <button type="button" onClick={() => setWhole(!whole)} aria-pressed={whole} className="py-1 text-sm font-medium text-accent hover:underline">
+          {whole ? "Voltar ao trecho selecionado" : "Ler comentário do capítulo inteiro"}
+        </button>
       )}
-      {data && data.introduction && vStart <= 1 && (
+      {tod && <TodView tod={tod} vStart={whole ? 1 : vStart} vEnd={whole ? lastVerse : vEnd} abbr={`${book.abbr} ${chapter}`} />}
+      {data && data.introduction && (whole || vStart <= 1) && (
         <details className="rounded border border-line p-2 text-sm">
           <summary className="cursor-pointer text-xs font-semibold uppercase tracking-wide text-muted">Introdução ao capítulo</summary>
           <div className="prose-comm font-reading !text-[0.95rem]" dangerouslySetInnerHTML={{ __html: paragraphs(data.introduction) }} />
@@ -115,7 +132,7 @@ export function CommentaryPanel({ bookId, chapter, vStart, vEnd }: { bookId: str
         picked.map((e) => {
           let text = e.content.map((c) => (typeof c === "string" ? c : c.text || "")).join("\n");
           // a fonte perdeu a ligadura “æ” do latim de Calvino (ex.: “pr?finivit”)
-          if (sel === "john-calvin") text = text.replace(/([A-Za-z])\?([a-z])/g, "$1æ$2");
+          if (meta.id === "john-calvin") text = text.replace(/([A-Za-z])\?([a-z])/g, "$1æ$2");
           return (
             <article key={e.number} className="border-t border-line pt-2">
               <h4 className="mb-1 text-xs font-semibold text-accent">
@@ -126,9 +143,7 @@ export function CommentaryPanel({ bookId, chapter, vStart, vEnd }: { bookId: str
             </article>
           );
         })}
-      <WordStudies bookId={bookId} chapter={chapter} vStart={vStart} vEnd={vEnd} />
-      <ScanLinks bookId={bookId} />
-    </div>
+    </>
   );
 }
 

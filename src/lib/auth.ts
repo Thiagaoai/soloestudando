@@ -45,10 +45,10 @@ export async function signOut() {
 
 const MAIL_LIMIT_KEY = "br-mail-limit";
 
-export async function requestLoginLink(email: string): Promise<string | null> {
+export async function requestLoginLink(email: string, forDeletion = false): Promise<string | null> {
   const sb = await getSupabase();
   if (!sb) return "Entrada indisponível no momento.";
-  const { error } = await sb.auth.signInWithOtp({ email, options: { emailRedirectTo: `${window.location.origin}/meu-estudo` } });
+  const { error } = await sb.auth.signInWithOtp({ email, options: { emailRedirectTo: `${window.location.origin}/${forDeletion ? "excluir-conta" : "meu-estudo"}`, shouldCreateUser: !forDeletion } });
   if (!error) return null;
   // mesmo e-mail pedido há pouco: o Supabase informa os segundos que faltam
   const secs = error.message.match(/after (\d+) seconds?/i);

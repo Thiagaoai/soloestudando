@@ -99,7 +99,7 @@ export function AssistantPage() {
   return (
     <div>
       <div className="flex flex-wrap items-center gap-x-4 gap-y-2 sm:gap-x-5">
-        <Image src={knoxPortrait} alt="Retrato de John Knox, em gravura de William Holl" unoptimized loading="eager" className="h-auto w-16 shrink-0 rounded-md sm:w-20" />
+        <Image src={knoxPortrait} alt="Knox, seu companheiro de estudo, sorrindo" unoptimized loading="eager" className="h-auto w-16 shrink-0 rounded-md sm:w-20" />
         <div className="min-w-0 flex-1">
           <h1 className="text-4xl font-medium leading-tight tracking-[-0.055em] sm:text-5xl">Knox</h1>
           <p className="mt-1 text-sm text-muted">Assistente de estudo bíblico com IA</p>
@@ -167,7 +167,7 @@ export function AssistantPage() {
         />
       </div>
       <p className="mt-10 text-xs leading-relaxed text-muted">
-        O nome homenageia o reformador escocês John Knox. <Link href="/fontes#retrato-knox" className="underline underline-offset-2">Fonte do retrato</Link>
+        O nome homenageia o reformador escocês John Knox. <Link href="/fontes#retrato-knox" className="underline underline-offset-2">Sobre o personagem</Link>
       </p>
     </div>
   );

@@ -9,6 +9,8 @@ export function Footer() {
       <a className="underline" href="/fontes">
         {t("footerLink")}
       </a>
+      {" · "}<a href="/privacidade" className="underline">Privacidade</a>
+      {" · "}<a href="/suporte" className="underline">Suporte</a>
       . Soli Deo Gloria.
     </footer>
   );
