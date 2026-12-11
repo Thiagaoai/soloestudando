@@ -2,9 +2,15 @@ name: iOS · Simulador
 
 on:
   workflow_dispatch:
+    inputs:
+      build_run_id:
+        description: 'Execução deste repositório com o app já compilado (opcional)'
+        type: string
+        required: false
 
 permissions:
   contents: read
+  actions: read
 
 jobs:
   simulador:
@@ -23,12 +29,14 @@ jobs:
           persist-credentials: false
 
       - uses: actions/setup-node@v4
+        if: inputs.build_run_id == ''
         with:
           node-version: '22.x'
           cache: npm
           cache-dependency-path: mobile/package-lock.json
 
       - name: Conferir Xcode e instalar dependências
+        if: inputs.build_run_id == ''
         run: |
           test "$(uname -m)" = arm64
           xcodebuild -version
@@ -37,12 +45,14 @@ jobs:
           npx --no-install tsc --noEmit
 
       - name: Gerar o projeto iOS e instalar os pods
+        if: inputs.build_run_id == ''
         run: |
           npx --no-install expo prebuild --platform ios --no-install
           cd ios
           pod install
 
       - name: Compilar e empacotar o app Release
+        if: inputs.build_run_id == ''
         run: |
           workspaces=(ios/*.xcworkspace)
           workspace="${workspaces[0]}"
@@ -60,6 +70,36 @@ jobs:
           mkdir -p "$RUNNER_TEMP/entrega/capturas"
           ditto -c -k --keepParent "$app" "$RUNNER_TEMP/entrega/SoloEstudando-simulador-arm64.zip"
 
+      - name: Recuperar artefato da compilação escolhida
+        if: inputs.build_run_id != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: solo-estudando-ios-simulador-arm64
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.build_run_id }}
+          path: ${{ runner.temp }}/compilacao
+
+      - name: Preparar app recuperado
+        if: inputs.build_run_id != ''
+        run: |
+          mkdir -p "$RUNNER_TEMP/entrega/capturas" "$RUNNER_TEMP/app"
+          zip="$RUNNER_TEMP/compilacao/SoloEstudando-simulador-arm64.zip"
+          ditto -x -k "$zip" "$RUNNER_TEMP/app"
+          apps=("$RUNNER_TEMP"/app/*.app)
+          app="${apps[0]}"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$app/Info.plist")" = com.soloestudando.app
+          /usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$app/Info.plist"
+          cp "$zip" "$RUNNER_TEMP/entrega/"
+          echo "SIM_APP=$app" >> "$GITHUB_ENV"
+
+      - name: Instalar Maestro para tocar a aba pelo simulador
+        run: |
+          curl --fail --location --retry 3 --silent --show-error \
+            https://github.com/mobile-dev-inc/Maestro/releases/download/cli-2.13.0/maestro.zip -o "$RUNNER_TEMP/maestro.zip"
+          echo "ccc536679ed35e3a84b7e9e5c364f2371204c291fb331fec8c00e3e496dda5ff  $RUNNER_TEMP/maestro.zip" | shasum -a 256 -c -
+          unzip -q "$RUNNER_TEMP/maestro.zip" -d "$RUNNER_TEMP/maestro-cli"
+          echo "$RUNNER_TEMP/maestro-cli/maestro/bin" >> "$GITHUB_PATH"
+
       - name: Abrir Hoje e Knox no iPhone e no iPad
         run: |
           xcrun swiftc -O "$GITHUB_WORKSPACE/.github/scripts/screenshot-matches.swift" -o "$RUNNER_TEMP/screenshot-matches"
@@ -70,6 +110,20 @@ jobs:
           iphone=$(jq -er '.devicetypes[] | select(.name == "iPhone 17 Pro Max").identifier' <<< "$device_types")
           ipad=$(jq -er '[.devicetypes[] | select(.name | startswith("iPad Pro 13-inch"))] | last.identifier // empty' <<< "$device_types")
 
+          cat > "$RUNNER_TEMP/knox.yml" <<'FLOW'
+          appId: com.soloestudando.app
+          ---
+          - launchApp
+          - tapOn:
+              text: '^Knox(,.*)?$'
+          - extendedWaitUntil:
+              visible: '.*(Sua pergunta|Enviar).*'
+              timeout: 60000
+          FLOW
+          mkdir -p "$RUNNER_TEMP/diagnostico"
+          diagnostic() {
+            xcrun simctl io "$udid" screenshot "$RUNNER_TEMP/diagnostico/$model-tela.png" || true
+          }
           capture() {
             local output="$RUNNER_TEMP/entrega/capturas/$1.png"
             for attempt in {1..20}; do
@@ -86,6 +140,7 @@ jobs:
           }
           for model in iphone ipad; do
             udid=$(xcrun simctl create "Solo-$model" "${!model}" "$runtime")
+            trap diagnostic ERR
             xcrun simctl boot "$udid"
             xcrun simctl bootstatus "$udid" -b
             xcrun simctl ui "$udid" appearance light
@@ -93,10 +148,12 @@ jobs:
             xcrun simctl install "$udid" "$SIM_APP"
             xcrun simctl launch "$udid" com.soloestudando.app
             capture "$model-hoje" 'Estudar|Bíblia Livre'
-            xcrun simctl openurl "$udid" 'soloestudando://knox'
+            MAESTRO_DRIVER_STARTUP_TIMEOUT=240000 maestro --device "$udid" test \
+              --debug-output "$RUNNER_TEMP/diagnostico/$model" "$RUNNER_TEMP/knox.yml"
             capture "$model-knox" 'Sua pergunta|Enviar'
             xcrun simctl shutdown "$udid"
             xcrun simctl delete "$udid"
+            trap - ERR
           done
 
       - name: Disponibilizar app e capturas
@@ -107,3 +164,11 @@ jobs:
           path: ${{ runner.temp }}/entrega/
           if-no-files-found: error
           compression-level: 0
+
+      - name: Preservar diagnóstico da tela em caso de falha
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: diagnostico-ios-simulador
+          path: ${{ runner.temp }}/diagnostico/
+          if-no-files-found: ignore
