@@ -43,11 +43,29 @@ export async function signOut() {
   window.dispatchEvent(new Event("br-notes"));
 }
 
+const MAIL_LIMIT_KEY = "br-mail-limit";
+
 export async function requestLoginLink(email: string): Promise<string | null> {
   const sb = await getSupabase();
   if (!sb) return "Entrada indisponível no momento.";
   const { error } = await sb.auth.signInWithOtp({ email, options: { emailRedirectTo: `${window.location.origin}/meu-estudo` } });
   if (!error) return null;
-  if (/rate limit/i.test(error.message)) return "Muitos pedidos de link em pouco tempo. Aguarde alguns minutos e tente de novo.";
+  // mesmo e-mail pedido há pouco: o Supabase informa os segundos que faltam
+  const secs = error.message.match(/after (\d+) seconds?/i);
+  if (secs) return `Já enviamos um link para este e-mail há instantes. Aguarde ${secs[1]} segundos para pedir outro.`;
+  // cota do servidor de e-mail (por hora, para o projeto todo); o Supabase não informa quando libera,
+  // então contamos 60 minutos a partir da primeira recusa vista neste aparelho
+  const code = (error as { code?: string }).code;
+  if (code === "over_email_send_rate_limit" || /email rate limit/i.test(error.message)) {
+    let first = Date.now();
+    try {
+      const prev = Number(localStorage.getItem(MAIL_LIMIT_KEY) || 0);
+      if (prev && Date.now() - prev < 3600000) first = prev;
+      else localStorage.setItem(MAIL_LIMIT_KEY, String(first));
+    } catch {}
+    const min = Math.max(1, Math.ceil((3600000 - (Date.now() - first)) / 60000));
+    return `O servidor de e-mail atingiu o limite de envios por hora. Tente de novo em até ${min} minuto${min > 1 ? "s" : ""}.`;
+  }
+  if (/rate limit/i.test(error.message)) return "Muitos pedidos em pouco tempo. Aguarde alguns minutos e tente de novo.";
   return error.message;
 }
