@@ -1,0 +1,35 @@
+{
+  "date": "2027-01-07",
+  "serie": "Os livros e as suas ligações (janeiro de 2027)",
+  "titulo": "Que é isto? O pão do céu",
+  "tema": "No deserto, Deus faz chover pão do céu a um povo que murmura; Jesus diz que ele mesmo é o verdadeiro pão que desce do céu.",
+  "leitura": { "ref": "Exo.16.11-18", "foco": 15, "segunda": "Jhn.6.30-35" },
+  "ligacao": { "titulo": "Êxodo 16 ↔ João 6", "frase": "A multidão cita o maná para pedir um sinal; Jesus responde que não foi Moisés quem deu o pão do céu, e que o verdadeiro pão de Deus é ele mesmo.", "xref": ["Jhn.6.31", "Exo.16.4-15"] },
+  "palavra": {
+    "idx": 7,
+    "sentido": "Man é a pergunta “que é?”. Strong a explica como “literalmente, um ‘que-é’, isto é, o maná, assim chamado pela pergunta feita sobre ele”. Os israelitas viram a coisa no chão e disseram man hu’, “que é isto?”, porque não sabiam o que era — e o nome ficou. Henry lembra as leituras possíveis da exclamação (desprezo, espanto ou “é uma porção”), e Gill e a nota de Genebra registram outra explicação antiga: “porção, dádiva, alimento preparado”.",
+    "outras": []
+  },
+  "contexto": { "campos": ["cenario"], "lugares": false },
+  "referencias": ["Jhn.6.31-32", "Jhn.6.58", "1Co.10.3", "Deu.8.3"],
+  "tradicao": {
+    "comentarios": [
+      { "id": "matthew-henry", "ref": "Exo.16.13", "trecho": "Note, God gives us of the good things of this life, not only for necessity, but for delight, that we may not only serve him, but serve him cheerfully.", "pt": "Note: Deus nos dá as coisas boas desta vida não só por necessidade, mas para nosso deleite, para que não apenas o sirvamos, mas o sirvamos com alegria." },
+      { "id": "matthew-henry", "ref": "Exo.16.13", "trecho": "They called it manna, manhu, \"What is this?\"", "pt": "Chamaram-no maná, man hu, “Que é isto?”" },
+      { "id": "john-gill", "ref": "Exo.16.15", "trecho": "so Christ is appointed of God, and prepared in his purposes and decrees, and delivered out, by his grace as proper food for his people", "pt": "assim Cristo é designado por Deus, preparado nos seus propósitos e decretos e distribuído pela sua graça como alimento próprio para o seu povo" },
+      { "id": "geneva", "ref": "Exo.16.15", "trecho": "(f) Which signifies a part, portion, or gift: also meat prepared.", "pt": "(f) Que significa parte, porção ou dádiva; também alimento preparado." }
+    ],
+    "confissoes": []
+  },
+  "devocional": {
+    "aplicacao": "Um mês depois de sair do Egito, Israel já murmurava contra Moisés por comida. Deus responde com codornizes à tarde e, de manhã, uma coisa fina no chão que ninguém sabia o que era: “Que é isto?” Henry nota que Deus dá não só o necessário, mas também o que alegra, para que o sirvamos com alegria. O maná vinha todo dia, na medida de cada um: quem colheu muito não teve sobra, quem colheu pouco não teve falta (v. 18). Em João 6, a multidão alimentada pede um sinal e cita o maná. Jesus corrige: não foi Moisés, foi o Pai quem deu o pão do céu, e o verdadeiro pão é aquele que desce do céu e dá vida ao mundo. “Eu sou o pão da vida” (Jo 6:35). Gill aplica: Cristo é o alimento preparado pelo Pai e distribuído pela graça. O maná sustentava por um dia; Cristo sacia para sempre.",
+    "perguntas": [
+      "Sobre o que você tem murmurado nestes dias, como Israel no deserto?",
+      "O maná vinha um dia de cada vez. O que significa confiar em Deus para o pão “de hoje”?",
+      "Em que você tem buscado ser saciado além de Cristo, o pão da vida (Jo 6:35)?"
+    ],
+    "oracao": "Pai, tu alimentaste o teu povo no deserto mesmo quando ele murmurava. Obrigado por Jesus, o verdadeiro pão do céu. Perdoa a minha ingratidão e ensina-me a depender de ti a cada dia. Que eu me sacie em Cristo e o sirva com alegria. Amém.",
+    "apoio": ["Êx 16:11-18 e Jo 6:30-35 (parte 1)", "man, “que é?” (parte 2)", "cenário do Êxodo (parte 3)", "Henry, Gill e Genebra (parte 4); nenhuma confissão do app cita Êx 16:15", "Jo 6:31-32 e 1Co 10:3 (OpenBible)"]
+  },
+  "musica": null
+}

@@ -1,0 +1,252 @@
+{
+ "date": "2027-01-05",
+ "serie": "Os livros e as suas ligações (janeiro de 2027)",
+ "titulo": "Sacerdote do Deus Altíssimo",
+ "tema": "Melquisedeque, rei de Salém e sacerdote, abençoa Abraão; Hebreus o vê como figura do sacerdócio eterno de Cristo.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Gen.14.17-20",
+  "rotulo": "Gênesis 14:17-20",
+  "href": "/estudo/genesis/14?v=17-20",
+  "capitulo": "/estudo/genesis/14",
+  "foco": 18,
+  "texto": [
+   [
+    17,
+    "E saiu o rei de Sodoma a recebê-lo, quando voltava da derrota de Quedorlaomer e dos reis que com ele estavam, ao vale de Savé, que é o vale do Rei."
+   ],
+   [
+    18,
+    "Então Melquisedeque, rei de Salém, tirou pão e vinho; o qual era sacerdote do Deus altíssimo;"
+   ],
+   [
+    19,
+    "E abençoou-lhe, e disse: Bendito seja Abrão do Deus altíssimo, possuidor dos céus e da terra;"
+   ],
+   [
+    20,
+    "E bendito seja o Deus altíssimo, que entregou teus inimigos em tua mão."
+   ]
+  ],
+  "segunda": {
+   "ref": "Heb.7.1-3",
+   "rotulo": "Hebreus 7:1-3",
+   "href": "/estudo/hebreus/7?v=1-3",
+   "texto": [
+    [
+     1,
+     "Porque este Melquisedeque, rei de Salém, sacerdote do Deus Altíssimo, o qual se encontrou com Abraão, que estava retornando da matança dos reis, e o abençoou;"
+    ],
+    [
+     2,
+     "a quem também Abraão deu o dízimo de tudo; primeiramente significa Rei de justiça, e depois também rei de Salém, que é, rei de paz;"
+    ],
+    [
+     3,
+     "sem pai, sem mãe, sem genealogia, sem ter princípio de dias, nem fim de vida; porém, sendo feito semelhante ao Filho de Deus, permanece sacerdote para sempre."
+    ]
+   ]
+  },
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Gen.14.18",
+  "rotulo": "Gênesis 14:18",
+  "lingua": "hebraico",
+  "forma": "כֹהֵ֖ן",
+  "transliteracaoForma": "kho.Hen",
+  "glosaInterlinear": "[was] a priest",
+  "lema": "כֹּהֵן",
+  "transliteracao": "ko.hen",
+  "strong": "H3548",
+  "strongDef": "literally one officiating, a priest; also (by courtesy) an acting priest (although a layman)",
+  "strongKjv": "chief ruler, [idiom] own, priest, prince, principal officer.",
+  "derivacao": "active participle of H3547 (כָּהַן);",
+  "bdb": "כֹּהֵן 750 n.m. priest",
+  "abbottSmith": null,
+  "glosa": "priest",
+  "ocorrencias": 653,
+  "morfologia": {
+   "codigo": "HNcmsa",
+   "resumo": "substantivo (comum, masculino, singular, absoluto)",
+   "partes": [
+    "Tipo: comum",
+    "Gênero: masculino",
+    "Número: singular",
+    "Estado: absoluto"
+   ]
+  },
+  "sentido": "Kohen é “sacerdote”. Strong o define como “literalmente, aquele que oficia, um sacerdote”. É a primeira vez que a palavra aparece na Bíblia, e aparece antes de Arão e de Levi: Melquisedeque é sacerdote de ’El ‘Elyon, “o Deus Altíssimo”. Por isso o Salmo 110 pode prometer ao Rei davídico um sacerdócio “segundo a ordem de Melquisedeque”, e Hebreus constrói o argumento sobre isso.",
+  "outras": [
+   {
+    "ref": "Psa.110.4",
+    "rotulo": "Sl 110:4",
+    "href": "/estudo/salmos/110?v=4",
+    "texto": "O SENHOR jurou, e não se arrependerá: tu és sacerdote para sempre, segundo a ordem de Melquisedeque."
+   },
+   {
+    "ref": "Exo.19.6",
+    "rotulo": "Êx 19:6",
+    "href": "/estudo/exodo/19?v=6",
+    "texto": "E vós sereis meu reino de sacerdotes, e gente santa. Estas são as palavras que dirás aos filhos de Israel."
+   }
+  ],
+  "href": "/lexico/H3548",
+  "fontes": [
+   "Texto hebraico e morfologia: TAHOT — Tyndale House/STEPBible (CC BY 4.0), do Códice de Leningrado (WLC/OSHB)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Brown-Driver-Briggs (1906)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Cenário",
+    "texto": "Mesopotâmia (Ur, Harã), Canaã (Siquém, Betel, Hebrom, Berseba) e Egito. Os patriarcas eram pastores seminômades que viviam entre cidades-estado cananeias.",
+    "fonte": "Contexto histórico do app — Gênesis, “Cenário”"
+   },
+   {
+    "rotulo": "Contexto político e cultural",
+    "texto": "O período patriarcal corresponde à Idade do Bronze Médio (c. 2000–1550 a.C.). Costumes refletidos no texto — adoção, direitos de primogenitura, uso de serva para gerar herdeiro, tratados — têm paralelos em textos de Nuzi, Mari e no Código de Hamurabi. As narrativas da criação e do dilúvio contrastam deliberadamente com mitos mesopotâmicos (Enuma Elish, Atrahasis, Gilgamesh): um único Deus soberano cria pela palavra, sem luta entre deuses, e o homem é sua imagem, não escravo dos deuses.",
+    "fonte": "Contexto histórico do app — Gênesis, “Contexto político e cultural”"
+   }
+  ],
+  "epoca": {
+   "nome": "Patriarcas",
+   "resumo": "Abraão, Isaque, Jacó e José (Gn 12–50).",
+   "ano": -1912
+  },
+  "lugares": [],
+  "href": "/estudo/genesis/14?v=18&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: E. J. Young, An Introduction to the Old Testament (Eerdmans, 1949; ed. rev. 1964); K. A. Kitchen, On the Reliability of the Old Testament (Eerdmans, 2003); J. B. Pritchard (org.), Ancient Near Eastern Texts Relating to the Old Testament (Princeton, 3ª ed. 1969); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856); O. P. Robertson, O Cristo dos Pactos (orig. The Christ of the Covenants, 1980))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Gen.14.18",
+    "rotulo": "Gênesis 14:18",
+    "original": "Melchizedek, the chief father of the Church, having entertained Abram at a feast, blessed him, in virtue of his priesthood, and received tithes from him.",
+    "pt": "Melquisedeque, o principal pai da Igreja, depois de receber Abrão num banquete, abençoou-o em virtude do seu sacerdócio e recebeu dele os dízimos.",
+    "href": "/estudo/genesis/14?v=18&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Gênesis 14:18 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Jamieson, Fausset & Brown",
+    "obra": "Commentary Critical and Explanatory (1871)",
+    "ref": "Gen.14.18",
+    "rotulo": "Gênesis 14:18",
+    "original": "This king who was a type of the Saviour (Heb 7:1), came to bless God for the victory which had been won, and in the name of God to bless Abram",
+    "pt": "Este rei, que foi tipo do Salvador (Hb 7:1), veio bendizer a Deus pela vitória alcançada e, em nome de Deus, abençoar Abrão",
+    "href": "/estudo/genesis/14?v=18&aba=comentarios",
+    "fonte": "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Gênesis 14:18 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Bíblia de Genebra",
+    "obra": "notas da Geneva Bible (1599)",
+    "ref": "Gen.14.18",
+    "rotulo": "Gênesis 14:18",
+    "original": "(h) For Abram and his soldiers refreshment, not to offer sacrifice.",
+    "pt": "(h) Para refrigério de Abrão e dos seus soldados, não para oferecer sacrifício.",
+    "href": "/estudo/genesis/14?v=18&aba=comentarios",
+    "fonte": "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Gênesis 14:18 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "John Gill",
+    "obra": "Exposition of the Old and New Testaments (1746–1763)",
+    "ref": "Gen.14.18",
+    "rotulo": "Gênesis 14:18",
+    "original": "and especially it cannot be said of him that he was without father or mother, or that those were not known, since Shem's parentage and pedigree are famous enough",
+    "pt": "e sobretudo não se poderia dizer dele [se fosse Sem] que era sem pai nem mãe, ou que estes eram desconhecidos, já que a ascendência e a genealogia de Sem são bem conhecidas",
+    "href": "/estudo/genesis/14?v=18&aba=comentarios",
+    "fonte": "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Gênesis 14:18 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [],
+  "fontes": [
+   "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Gênesis 14:18 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Gênesis 14:18 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Gênesis 14:18 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Gênesis 14:18 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "Abraão volta da batalha e recebe duas visitas: o rei de Sodoma e um rei-sacerdote misterioso, Melquisedeque, que traz pão e vinho, bendiz o Deus Altíssimo e abençoa Abraão, que lhe dá o dízimo. Gênesis não diz mais nada sobre ele. Os comentaristas discutem quem ele era; Gill rejeita a ideia judaica de que fosse Sem, porque de Sem se conhece a genealogia. A nota de Genebra insiste que o pão e o vinho eram refrigério, não sacrifício. JFB e Calvino destacam o essencial: um sacerdote a quem o próprio Abraão se submete. Hebreus 7 usa justamente o silêncio de Gênesis: sem genealogia registrada, ele é “feito semelhante ao Filho de Deus” e permanece sacerdote para sempre. Cristo é sacerdote não por descendência de Levi, mas por juramento de Deus (Sl 110:4).",
+  "perguntas": [
+   "O que significa para a sua oração ter um sacerdote que “permanece para sempre” (Hb 7:3)?",
+   "Abraão recusou as riquezas de Sodoma (Gn 14:22-23) e honrou Melquisedeque. De quem você tem aceitado “bênçãos”?",
+   "Como o nome “rei de justiça” e “rei de paz” (Hb 7:2) descreve o que você precisa de Cristo hoje?"
+  ],
+  "oracao": "Senhor Jesus, sacerdote para sempre segundo a ordem de Melquisedeque, obrigado porque intercedes por mim junto ao Pai. Sê o meu rei de justiça e de paz. Que eu, como Abraão, honre a Deus com o que tenho e não busque bênçãos onde ele não as dá. Amém.",
+  "apoio": [
+   "Gn 14:17-20 e Hb 7:1-3 (parte 1)",
+   "kohen, “sacerdote” (parte 2)",
+   "cenário e contexto patriarcal (parte 3)",
+   "Calvino, JFB, Genebra e Gill (parte 4); nenhuma confissão do app cita Gn 14:18",
+   "Sl 110:4 e Hb 5:6 (OpenBible)"
+  ]
+ },
+ "ligacao": {
+  "titulo": "Gênesis 14 ↔ Hebreus 7",
+  "frase": "Hebreus lê os poucos versículos sobre Melquisedeque — rei de justiça, rei de paz, sacerdote que abençoa Abraão — como figura de um sacerdócio superior ao de Levi: o de Cristo.",
+  "de": {
+   "ref": "Heb.7.1",
+   "rotulo": "Hb 7:1",
+   "href": "/estudo/hebreus/7?v=1"
+  },
+  "para": {
+   "ref": "Gen.14.18-20",
+   "rotulo": "Gn 14:18-20",
+   "href": "/estudo/genesis/14?v=18-20"
+  },
+  "votos": 21,
+  "fonte": "Referência cruzada: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Psa.110.4",
+    "rotulo": "Sl 110:4",
+    "href": "/estudo/salmos/110?v=4",
+    "votos": 19,
+    "texto": "O SENHOR jurou, e não se arrependerá: tu és sacerdote para sempre, segundo a ordem de Melquisedeque."
+   },
+   {
+    "ref": "Heb.5.6",
+    "rotulo": "Hb 5:6",
+    "href": "/estudo/hebreus/5?v=6",
+    "votos": 13,
+    "texto": "Como também diz em outro [texto ] : Tu és Sacerdote para sempre, segundo a ordem de Melquisedeque."
+   },
+   {
+    "ref": "Heb.5.10",
+    "rotulo": "Hb 5:10",
+    "href": "/estudo/hebreus/5?v=10",
+    "votos": 11,
+    "texto": "e nomeado por Deus como Sumo Sacerdote, segundo a ordem de Melquisedeque."
+   },
+   {
+    "ref": "Psa.76.2",
+    "rotulo": "Sl 76:2",
+    "href": "/estudo/salmos/76?v=2",
+    "votos": 8,
+    "texto": "E em Salém está seu tabernáculo, e sua morada em Sião."
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": null
+}

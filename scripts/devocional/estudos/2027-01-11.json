@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-11",
+  "serie": "Os livros e as suas ligações (janeiro de 2027)",
+  "titulo": "Amarás o teu próximo como a ti mesmo",
+  "tema": "O mandamento que Jesus chama de segundo grande mandamento está em Levítico, ao lado de leis sobre juízo justo, calúnia e vingança.",
+  "leitura": { "ref": "Lev.19.15-18", "foco": 18, "segunda": "Mat.22.34-40" },
+  "ligacao": { "titulo": "Levítico 19 ↔ Mateus 22", "frase": "Perguntado sobre o grande mandamento, Jesus responde com Deuteronômio 6 e acrescenta Levítico 19:18: amar o próximo como a si mesmo — e diz que desses dois dependem toda a Lei e os Profetas.", "xref": ["Mat.22.39", "Lev.19.18"] },
+  "palavra": {
+    "idx": 7,
+    "sentido": "’Ahav é “amar”. Strong o define como “ter afeição por (sexualmente ou não)” — é o mesmo verbo do amor a Deus em Dt 6:5, do amor ao estrangeiro em Lv 19:34 e do amor de Deus por Israel. Em Lv 19:18 ele vem depois de duas proibições: não te vingarás (naqam) e não guardarás rancor (natar, “vigiar, guardar”). O amor ao próximo começa recusando a vingança e o ressentimento guardado.",
+    "outras": ["Deu.6.5", "Lev.19.34", "Deu.10.19"]
+  },
+  "contexto": { "campos": ["proposito"], "lugares": false },
+  "referencias": ["Mat.22.39-40", "Rom.13.9", "Luk.10.27-37", "Gal.5.14"],
+  "tradicao": {
+    "comentarios": [
+      { "id": "john-calvin", "ref": "Lev.19.18", "trecho": "for He not only restrains their hands, but requires their hearts to be pure from all hatred.", "pt": "pois ele não só contém as suas mãos, mas exige que os seus corações estejam livres de todo ódio." },
+      { "id": "john-gill", "ref": "Lev.19.18", "trecho": "not avenge ourselves on him that has done us an ill thing, but leave it to him to whom vengeance belongs, see Romans 12:19", "pt": "não nos vingarmos de quem nos fez mal, mas deixarmos isso àquele a quem pertence a vingança (Rm 12:19)" },
+      { "id": "jamieson-fausset-brown", "ref": "Lev.19.18", "trecho": "The Israelites in a later age restricted its meaning as applicable only to their own countrymen. This narrow interpretation was refuted by our Lord in a beautiful parable (Luk 10:30-37).", "pt": "Os israelitas, numa época posterior, restringiram o sentido [de “próximo”] aos seus compatriotas. Essa interpretação estreita foi refutada por nosso Senhor numa bela parábola (Lc 10:30-37)." },
+      { "id": "geneva", "ref": "Lev.19.16", "trecho": "(e) As a slanderer, backbiter, or quarrel picker.", "pt": "(e) Como caluniador, maldizente ou criador de brigas." }
+    ],
+    "confissoes": [
+      { "doc": "ch", "k": "4", "ref": "Lev.19.18", "pt": "P. Que exige de nós a lei de Deus? R. Cristo nos ensina isso em resumo em Mateus 22: Amarás o Senhor teu Deus de todo o teu coração, de toda a tua alma e de todo o teu entendimento. Este é o grande e primeiro mandamento. E o segundo, semelhante a este, é: Amarás o teu próximo como a ti mesmo. Destes dois mandamentos dependem toda a Lei e os Profetas." },
+      { "doc": "ch", "k": "105", "ref": "Lev.19.18", "trecho": "I am not to dishonour, hate, injure, or kill my neighbour by thoughts, words, or gestures, and much less by deeds", "pt": "Não devo desonrar, odiar, ferir nem matar o meu próximo por pensamentos, palavras ou gestos, e muito menos por atos" }
+    ]
+  },
+  "devocional": {
+    "aplicacao": "Levítico 19 mistura o que nós separaríamos: colheita deixada para o pobre, salário pago no mesmo dia, juízo sem favorecer rico nem pobre, nada de calúnia, e então o v. 18 — não te vingarás, não guardarás rancor, amarás o teu próximo como a ti mesmo. O refrão “eu sou o SENHOR” lembra que a santidade aparece no trato com as pessoas. Calvino nota que Deus não contém só as mãos, mas exige o coração livre de ódio; Gill aplica com Paulo: deixa a vingança a Deus (Rm 12:19). Quando perguntam a Jesus qual é o grande mandamento, ele responde com o amor a Deus e acrescenta este versículo de Levítico; Heidelberg 4 põe essa resposta como resumo de tudo o que a lei exige. JFB lembra que alguns restringiram “próximo” aos compatriotas, e Jesus respondeu com a parábola do samaritano. Ninguém cumpre esse resumo sozinho; por isso ele nos leva a Cristo e depois nos manda de volta ao próximo.",
+    "perguntas": [
+      "Há alguém contra quem você “guarda” rancor, como quem vigia uma conta não paga?",
+      "Quem você tem deixado fora da sua definição de “próximo” (Lc 10:29)?",
+      "Que gesto concreto de amor ao próximo você pode fazer hoje, no espírito de Lv 19:9-18?"
+    ],
+    "oracao": "Senhor, tu me amaste quando eu era teu inimigo. Tira do meu coração a vingança e o rancor. Ensina-me a amar o meu próximo como a mim mesmo — inclusive quem me feriu e quem é diferente de mim — porque tu és o SENHOR. Em nome de Jesus. Amém.",
+    "apoio": ["Lv 19:15-18 e Mt 22:34-40 (parte 1)", "’ahav, “amar”, e as proibições de vingança e rancor (parte 2)", "propósito de Levítico (parte 3)", "Calvino, Gill, JFB, Genebra e Heidelberg 4 e 105 (parte 4)", "Lc 10:27-37 e Rm 13:9 (OpenBible)"]
+  },
+  "musica": null
+}

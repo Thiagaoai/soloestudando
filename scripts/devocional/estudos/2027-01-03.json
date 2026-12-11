@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-03",
+  "serie": "Os livros e as suas ligações (janeiro de 2027)",
+  "titulo": "Abraão creu no SENHOR",
+  "tema": "Abraão olha as estrelas, crê na promessa e isso lhe é imputado como justiça: o texto que Paulo usa para ensinar a justificação pela fé.",
+  "leitura": { "ref": "Gen.15.1-6", "foco": 6, "segunda": "Rom.4.1-5" },
+  "ligacao": { "titulo": "Gênesis 15 ↔ Romanos 4", "frase": "Para provar que Deus justifica o ímpio pela fé, sem obras, Paulo volta a Abraão: “Abraão creu em Deus, e isso lhe foi imputado como justiça.”", "xref": ["Gen.15.6", "Rom.4.3-6"] },
+  "palavra": {
+    "idx": 0,
+    "sentido": "’Aman é o verbo de onde vem “amém”. Strong dá como sentido próprio “edificar, sustentar; criar como pai ou ama” e, figuradamente, “tornar-se firme, fiel”; no tronco causativo (hifil), como aqui, significa “crer, confiar”, isto é, apoiar-se em alguém como em algo firme. Abraão “se firmou” no SENHOR. O mesmo verbo descreve Israel crendo no SENHOR depois do mar Vermelho (Êx 14:31) e o aviso de Isaías: “se não crerdes, não sereis firmes” (Is 7:9).",
+    "outras": ["Exo.14.31", "Isa.7.9", "2Ch.20.20"]
+  },
+  "contexto": { "campos": ["cenario"], "episodio": "A aliança entre os pedaços" },
+  "referencias": ["Rom.4.3-6", "Gal.3.6-14", "Jas.2.23", "Rom.4.20-25"],
+  "tradicao": {
+    "comentarios": [
+      { "id": "john-calvin", "ref": "Gen.15.6", "trecho": "None of us would be able to conceive the rich and hidden doctrine which this passage contains, unless Paul had borne his torch before us. (Romans 4:3.)", "pt": "Nenhum de nós conseguiria conceber a rica e oculta doutrina que esta passagem contém, se Paulo não tivesse levado a sua tocha à nossa frente (Rm 4:3)." },
+      { "id": "john-calvin", "ref": "Gen.15.6", "trecho": "in all ages, Satan has labored at nothing more assiduously than to extinguish, or to smother, the gratuitous justification of faith, which is here expressly asserted.", "pt": "em todas as épocas, Satanás não se esforçou em nada com mais empenho do que em apagar ou sufocar a justificação gratuita pela fé, que aqui é afirmada expressamente." },
+      { "id": "john-gill", "ref": "Gen.15.6", "trecho": "not the act of his faith, but the object of it; and not the promise he believed, but what was promised, and his faith received, even Christ and his righteousness", "pt": "não o ato da sua fé, mas o objeto dela; não a promessa em que creu, mas o que foi prometido e a sua fé recebeu: Cristo e a sua justiça" },
+      { "id": "keil-delitzsch", "ref": "Gen.15.1", "trecho": "The divine promise to be a shield to him, that is to say, a protection against all enemies, and a reward", "pt": "A promessa divina de ser para ele um escudo, isto é, proteção contra todos os inimigos, e uma recompensa" }
+    ],
+    "confissoes": [
+      { "doc": "csh", "k": "15.4", "ref": "Gen.15.6", "trecho": "But because we receive this justification, not through any works, but through faith in the mercy of God and in Christ", "pt": "Mas, porque recebemos esta justificação não por quaisquer obras, e sim pela fé na misericórdia de Deus e em Cristo" }
+    ]
+  },
+  "devocional": {
+    "aplicacao": "Abrão tinha medo e uma queixa: nenhum filho, e um servo de Damasco como herdeiro. Deus responde primeiro com a si mesmo — “eu sou o teu escudo” — e depois com uma promessa que ele não podia verificar: “conta as estrelas”. O versículo 6 é curto: “ele creu no SENHOR, e isso lhe foi imputado como justiça”. Calvino diz que não entenderíamos a riqueza desse texto se Paulo não tivesse levado a tocha à frente, em Romanos 4; e que Satanás sempre trabalhou para apagar justamente a justificação gratuita afirmada aqui. Gill observa que o que é imputado não é o ato de crer, mas o objeto da fé: Cristo e a sua justiça. Paulo conclui: a quem não trabalha, mas crê naquele que justifica o ímpio, a sua fé é imputada como justiça (Rm 4:5). A Segunda Helvética resume: recebemos a justificação não por obras, mas pela fé na misericórdia de Deus em Cristo.",
+    "perguntas": [
+      "Que “estrela” — promessa de Deus que você não consegue verificar — você precisa crer neste começo de ano?",
+      "Em que você costuma apoiar a sua aceitação diante de Deus, além de Cristo?",
+      "Abraão fez a sua queixa a Deus antes de crer. O que você precisa colocar honestamente diante dele hoje?"
+    ],
+    "oracao": "Senhor, tu és o meu escudo e a minha grande recompensa. Eu não tenho justiça para oferecer; creio naquele que justifica o ímpio. Obrigado porque, em Cristo, a justiça me é imputada pela fé. Firma-me nas tuas promessas quando eu não puder ver o seu cumprimento. Amém.",
+    "apoio": ["Gn 15:1-6 e Rm 4:1-5 (parte 1)", "’aman no hifil, “crer” (parte 2)", "episódio “A aliança entre os pedaços” (parte 3)", "Calvino, Gill, Keil-Delitzsch e Segunda Helvética 15.4 (parte 4)", "Rm 4:3-6 e Gl 3:6-14 (OpenBible)"]
+  },
+  "musica": null
+}

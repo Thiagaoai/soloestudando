@@ -1,0 +1,300 @@
+{
+ "date": "2027-01-06",
+ "serie": "Os livros e as suas ligações (janeiro de 2027)",
+ "titulo": "Vendo eu sangue, passarei",
+ "tema": "Na noite da Páscoa, o sangue do cordeiro nos umbrais livra Israel do juízo; Paulo diz: “Cristo, nossa Páscoa, foi sacrificado por nós”.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Exo.12.1-13",
+  "rotulo": "Êxodo 12:1-13",
+  "href": "/estudo/exodo/12?v=1-13",
+  "capitulo": "/estudo/exodo/12",
+  "foco": 13,
+  "texto": [
+   [
+    1,
+    "E falou o SENHOR a Moisés e a Arão na terra do Egito, dizendo:"
+   ],
+   [
+    2,
+    "Este mês vos será o princípio dos meses; será este para vós o primeiro nos meses do ano."
+   ],
+   [
+    3,
+    "Falai a toda a congregação de Israel, dizendo: No [dia ] dez deste mês tome para si cada um um cordeiro pelas famílias dos pais, um cordeiro por família:"
+   ],
+   [
+    4,
+    "Mas se a família for pequena que não seja capaz de comer o cordeiro inteiro, então tomará a seu vizinho imediato à sua casa, e segundo o número das pessoas, cada um conforme seu comer, fareis a conta sobre o cordeiro."
+   ],
+   [
+    5,
+    "O cordeiro será sem defeito, macho de um ano; vós o tomareis das ovelhas ou das cabras:"
+   ],
+   [
+    6,
+    "E o guardareis até o dia catorze desse mês; e toda a congregação do povo de Israel o imolará ao entardecer."
+   ],
+   [
+    7,
+    "E tomarão do sangue, e o porão nos dois postes e na verga das casas em que o comerão."
+   ],
+   [
+    8,
+    "E naquela noite comerão a carne assada ao fogo, e pães sem levedura; com ervas amargas o comerão."
+   ],
+   [
+    9,
+    "Nenhuma coisa comereis dele crua, nem cozida em água, mas sim assada ao fogo; sua cabeça com seus pés e seus intestinos."
+   ],
+   [
+    10,
+    "Nenhuma coisa deixareis dele até a manhã; e o que houver restado até a manhã, queimareis no fogo."
+   ],
+   [
+    11,
+    "E assim tereis de comê-lo: cingidos vossos lombos, vossos calçados em vossos pés, e vosso bordão em vossa mão; e o comereis apressadamente: é a Páscoa do SENHOR."
+   ],
+   [
+    12,
+    "Pois eu passarei naquela noite pela terra do Egito, e ferirei todo primogênito na terra do Egito, tanto nos homens como nos animais; e executarei juízos em todos os deuses do Egito. EU SOU O SENHOR."
+   ],
+   [
+    13,
+    "E o sangue vos será por sinal nas casas onde vós estejais; e verei o sangue, e passarei de vós, e não haverá em vós praga de mortandade, quando ferirei a terra do Egito."
+   ]
+  ],
+  "segunda": {
+   "ref": "1Co.5.6-8",
+   "rotulo": "1 Coríntios 5:6-8",
+   "href": "/estudo/1-corintios/5?v=6-8",
+   "texto": [
+    [
+     6,
+     "Vosso orgulho não é bom. Não sabeis que um pouco de fermento faz levedar toda a massa?"
+    ],
+    [
+     7,
+     "Limpai pois o velho fermento, para que sejais nova massa, assim como vós sois [de fato ] sem fermento. Porque Cristo, nosso [cordeiro da ] páscoa, foi sacrificado por nós."
+    ],
+    [
+     8,
+     "Portanto façamos festa, não no velho fermento, nem no fermento do mal e da perversão, mas em pães não levedados de sinceridade e de verdade."
+    ]
+   ]
+  },
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Exo.12.13",
+  "rotulo": "Êxodo 12:13",
+  "lingua": "hebraico",
+  "forma": "וּפָסַחְתִּ֖י",
+  "transliteracaoForma": "u./fa.sach.Ti",
+  "glosaInterlinear": "and/ I will pass over",
+  "lema": "פָּסַח",
+  "transliteracao": "pa.sach",
+  "strong": "H6452A",
+  "strongDef": "to hop, i.e. (figuratively) skip over (or spare); by implication, to hesitate; also (literally) to limp, to dance",
+  "strongKjv": "halt, become lame, leap, pass over.",
+  "derivacao": "a primitive root;",
+  "bdb": "פָּסַח vb. pass or spring over",
+  "abbottSmith": null,
+  "glosa": "to pass",
+  "ocorrencias": 4,
+  "morfologia": {
+   "codigo": "Hc/Vqq1cs",
+   "resumo": "conjunção consecutiva (waw consecutivo) + verbo (Qal, perfeito consecutivo (weqatal), 1ª, comum, singular)",
+   "partes": [
+    "Tronco (binyan): Qal",
+    "Forma: perfeito consecutivo (weqatal)",
+    "Pessoa: 1ª",
+    "Gênero: comum",
+    "Número: singular"
+   ]
+  },
+  "sentido": "Pasaḥ é o verbo que dá nome à Páscoa (pesaḥ). Strong o define como “saltar, isto é, figuradamente, passar por cima, poupar”, e Gill registra a explicação de Rashi: o SENHOR “saltou” as casas dos israelitas. É raro (quatro ocorrências no índice do app) e aparece de novo no v. 23 e no v. 27, quando os pais deverão explicar aos filhos: “é o sacrifício da Páscoa do SENHOR, que passou por cima das casas”. Isaías usa a imagem para o SENHOR que protege Jerusalém “passando por cima” (Is 31:5).",
+  "outras": [
+   {
+    "ref": "Exo.12.23",
+    "rotulo": "Êx 12:23",
+    "href": "/estudo/exodo/12?v=23",
+    "texto": "Porque o SENHOR passará ferindo os egípcios; e quando vir o sangue na verga e nos dois postes, passará o SENHOR aquela porta, e não deixará entrar o feridor em vossas casas para ferir."
+   },
+   {
+    "ref": "Exo.12.27",
+    "rotulo": "Êx 12:27",
+    "href": "/estudo/exodo/12?v=27",
+    "texto": "Respondereis: É o sacrifício da Páscoa do SENHOR, que passou nas casas dos filhos de Israel no Egito, quando feriu os egípcios, e livrou nossas casas. Então o povo se inclinou e adorou."
+   },
+   {
+    "ref": "Isa.31.5",
+    "rotulo": "Is 31:5",
+    "href": "/estudo/isaias/31?v=5",
+    "texto": "Tal como as aves voam [ao redor de seu ninho ] ,assim o SENHOR dos exércitos protegerá a Jerusalém; por sua proteção ele a livrará, e por sua passagem ele a salvará."
+   }
+  ],
+  "href": "/lexico/H6452A",
+  "fontes": [
+   "Texto hebraico e morfologia: TAHOT — Tyndale House/STEPBible (CC BY 4.0), do Códice de Leningrado (WLC/OSHB)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Brown-Driver-Briggs (1906)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Data",
+    "texto": "Eventos do êxodo c. 1446 a.C. pela cronologia de 1Rs 6:1 (480 anos antes do 4º ano de Salomão, c. 966 a.C.); muitos estudiosos preferem c. 1260 a.C. (Ramsés II). Escrito durante a peregrinação no deserto.",
+    "fonte": "Contexto histórico do app — Êxodo, “Data”"
+   },
+   {
+    "rotulo": "Contexto político e cultural",
+    "texto": "Israel vivia escravizado sob faraós do Império Novo, que empregavam mão de obra estrangeira em construções (cf. cidades-armazém de Pitom e Ramessés, Êx 1:11). As pragas atingem divindades egípcias (o Nilo, as rãs ligadas a Heqet, o sol de Rá), mostrando o juízo sobre “todos os deuses do Egito” (Êx 12:12). A estrutura da aliança no Sinai (prólogo histórico, estipulações, bênçãos e maldições) segue o formato dos tratados de suserania hititas do II milênio a.C.",
+    "fonte": "Contexto histórico do app — Êxodo, “Contexto político e cultural”"
+   },
+   {
+    "rotulo": "Episódio: As pragas e a Páscoa",
+    "texto": "As pragas atingem a ordem que os deuses do Egito deveriam garantir — o Nilo, a fertilidade, a luz de Rá — e culminam na morte dos primogênitos, inclusive do faraó, tido por deus. A Páscoa institui o memorial da redenção pelo sangue do cordeiro. (Data: c. 1446 a.C. (ou séc. XIII a.C.).)",
+    "fonte": "Contexto histórico do app — episódios notáveis de Êxodo"
+   }
+  ],
+  "epoca": {
+   "nome": "Egito e Êxodo",
+   "resumo": "Escravidão, êxodo, Sinai e deserto (Êx–Dt).",
+   "ano": -1490
+  },
+  "lugares": [],
+  "href": "/estudo/exodo/12?v=13&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: E. J. Young, An Introduction to the Old Testament (Eerdmans, 1949; ed. rev. 1964); K. A. Kitchen, On the Reliability of the Old Testament (Eerdmans, 2003); J. B. Pritchard (org.), Ancient Near Eastern Texts Relating to the Old Testament (Princeton, 3ª ed. 1969); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856); G. Vos, Teologia Bíblica (orig. Biblical Theology, 1948))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "Matthew Henry",
+    "obra": "Commentary on the Whole Bible (1706–1721)",
+    "ref": "Exo.12.1",
+    "rotulo": "Êxodo 12:1",
+    "original": "Note, It is good to begin the day, and begin the year, and especially to begin our lives, with God.",
+    "pt": "Note: é bom começar o dia, começar o ano e, sobretudo, começar a vida com Deus.",
+    "href": "/estudo/exodo/12?v=1&aba=comentarios",
+    "fonte": "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Êxodo 12:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Keil & Delitzsch",
+    "obra": "Biblical Commentary on the Old Testament (1857–1878)",
+    "ref": "Exo.12.1",
+    "rotulo": "Êxodo 12:1",
+    "original": "This consecration was to be imparted by the Passover-a festival which was to lay the foundation for Israel's birth (Hos 2:5) into the new life of grace and fellowship with God",
+    "pt": "Essa consagração seria comunicada pela Páscoa — uma festa que lançaria o fundamento do nascimento de Israel (Os 2:5) para a nova vida de graça e comunhão com Deus",
+    "href": "/estudo/exodo/12?v=1&aba=comentarios",
+    "fonte": "Keil & Delitzsch, Biblical Commentary on the Old Testament (1857–1878), sobre Êxodo 12:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "John Gill",
+    "obra": "Exposition of the Old and New Testaments (1746–1763)",
+    "ref": "Exo.12.13",
+    "rotulo": "Êxodo 12:13",
+    "original": "this should be a sign or token to them of the Lord's making good his promises, to them, and so of their safety",
+    "pt": "isto seria para eles um sinal de que o Senhor cumpria as suas promessas e, portanto, da sua segurança",
+    "href": "/estudo/exodo/12?v=13&aba=comentarios",
+    "fonte": "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Êxodo 12:13 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Bíblia de Genebra",
+    "obra": "notas da Geneva Bible (1599)",
+    "ref": "Exo.12.11",
+    "rotulo": "Êxodo 12:11",
+    "original": "(g) The lamb was not the Passover, but signified it, as ordinances are not the thing itself which they represent, but rather they signify it.",
+    "pt": "(g) O cordeiro não era a Páscoa, mas a significava, assim como as ordenanças não são a própria coisa que representam, mas a significam.",
+    "href": "/estudo/exodo/12?v=11&aba=comentarios",
+    "fonte": "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Êxodo 12:11 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [],
+  "fontes": [
+   "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Êxodo 12:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Keil & Delitzsch, Biblical Commentary on the Old Testament (1857–1878), sobre Êxodo 12:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Êxodo 12:13 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Êxodo 12:11 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "Deus muda o calendário de Israel antes de mudar a sua história: “este mês vos será o princípio dos meses”. Henry tira daí uma lição para o começo do ano: é bom começar o dia, o ano e a vida com Deus. Keil e Delitzsch veem na Páscoa o nascimento de Israel para a vida de graça. A ordem é simples e estranha: um cordeiro sem defeito, morto, e o sangue nos umbrais. “Vendo eu o sangue, passarei por cima de vós” — Gill diz que o sangue era o sinal de que Deus cumpria a promessa e de que eles estavam seguros. Ninguém foi poupado por ser melhor que o egípcio; foi poupado por estar debaixo do sangue. Paulo aplica: “Cristo, nossa Páscoa, foi sacrificado por nós” (1Co 5:7), e por isso a igreja deve celebrar sem o fermento da malícia, com a sinceridade e a verdade. A nota de Genebra lembra que o sinal aponta para a realidade: o que nos salva é Cristo.",
+  "perguntas": [
+   "Em que você confia para estar “seguro” diante de Deus: no seu desempenho ou no sangue do Cordeiro?",
+   "Que “fermento” de malícia ou maldade precisa ser tirado da sua casa neste início de ano (1Co 5:8)?",
+   "Os pais deviam explicar a Páscoa aos filhos (Êx 12:26-27). Como você pode contar o evangelho a quem vem depois de você?"
+  ],
+  "oracao": "Senhor, eu mereço o mesmo juízo que caiu sobre o Egito, mas tu providenciaste um Cordeiro. Obrigado porque Cristo, nossa Páscoa, foi sacrificado por mim. Purifica-me do fermento da malícia e ajuda-me a começar este ano contigo, em sinceridade e verdade. Amém.",
+  "apoio": [
+   "Êx 12:1-13 e 1Co 5:6-8 (parte 1)",
+   "pasaḥ, “passar por cima” (parte 2)",
+   "episódio “As pragas e a Páscoa”, data e contexto (parte 3)",
+   "Henry, Keil-Delitzsch, Gill e Genebra (parte 4); nenhuma confissão do app cita Êx 12:13",
+   "Hb 11:28 e 1Jo 1:7 (OpenBible)"
+  ]
+ },
+ "ligacao": {
+  "titulo": "Êxodo 12 ↔ 1 Coríntios 5",
+  "frase": "Paulo usa a festa da Páscoa — o cordeiro sem defeito e o pão sem fermento — para dizer à igreja que Cristo é o cordeiro pascal já sacrificado e que ela deve viver sem o fermento da malícia.",
+  "de": {
+   "ref": "1Co.5.7",
+   "rotulo": "1Co 5:7",
+   "href": "/estudo/1-corintios/5?v=7"
+  },
+  "para": {
+   "ref": "Exo.12.5-6",
+   "rotulo": "Êx 12:5-6",
+   "href": "/estudo/exodo/12?v=5-6"
+  },
+  "votos": 9,
+  "fonte": "Referência cruzada: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Heb.11.28",
+    "rotulo": "Hb 11:28",
+    "href": "/estudo/hebreus/11?v=28",
+    "votos": 37,
+    "texto": "Pela fé, ele celebrou a Páscoa e o derramamento do sangue, para que o destruidor dos primogênitos não os tocasse."
+   },
+   {
+    "ref": "1Jn.1.7",
+    "rotulo": "1Jo 1:7",
+    "href": "/estudo/1-joao/1?v=7",
+    "votos": 19,
+    "texto": "Porém, se andamos na luz, como ele está na luz, temos comunhão uns com os outros, e o sangue de Jesus Cristo , seu Filho, nos purifica de todo pecado."
+   },
+   {
+    "ref": "Exo.12.23",
+    "rotulo": "Êx 12:23",
+    "href": "/estudo/exodo/12?v=23",
+    "votos": 21,
+    "texto": "Porque o SENHOR passará ferindo os egípcios; e quando vir o sangue na verga e nos dois postes, passará o SENHOR aquela porta, e não deixará entrar o feridor em vossas casas para ferir."
+   },
+   {
+    "ref": "1Th.1.10",
+    "rotulo": "1Ts 1:10",
+    "href": "/estudo/1-tessalonicenses/1?v=10",
+    "votos": 8,
+    "texto": "e para esperar dos céus o seu Filho, a quem ele ressuscitou dos mortos: Jesus, que nos livra da ira futura."
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": null
+}

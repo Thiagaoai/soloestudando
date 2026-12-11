@@ -1,0 +1,301 @@
+{
+ "date": "2027-01-02",
+ "serie": "Os livros e as suas ligações (janeiro de 2027)",
+ "titulo": "Pó és, e ao pó voltarás",
+ "tema": "A sentença sobre Adão explica a morte que reina sobre todos; Romanos 5 mostra o segundo Adão, por quem vêm a graça e a vida.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Gen.3.17-19",
+  "rotulo": "Gênesis 3:17-19",
+  "href": "/estudo/genesis/3?v=17-19",
+  "capitulo": "/estudo/genesis/3",
+  "foco": 19,
+  "texto": [
+   [
+    17,
+    "E ao homem disse: “Porque deste ouvidos à voz de tua mulher, e comeste da árvore de que te mandei dizendo, ‘Não comerás dela’, maldita será a terra por causa de ti; com dor comerás dela todos os dias da tua vida;"
+   ],
+   [
+    18,
+    "Espinhos e cardos te produzirá, e comerás erva do campo."
+   ],
+   [
+    19,
+    "No suor do teu rosto comerás o pão até que voltes à terra, porque dela foste tomado; porque pó és, e ao pó voltarás”."
+   ]
+  ],
+  "segunda": {
+   "ref": "Rom.5.12-19",
+   "rotulo": "Romanos 5:12-19",
+   "href": "/estudo/romanos/5?v=12-19",
+   "texto": [
+    [
+     12,
+     "Portanto, assim como por um homem o pecado entrou no mundo, e pelo pecado a morte, assim também a morte passou a todos os seres humanos, porque todos pecaram."
+    ],
+    [
+     13,
+     "Pois, antes da Lei, o pecado [já ] existia no mundo; porém, quando não há Lei, o pecado não é considerado."
+    ],
+    [
+     14,
+     "Mas a morte reinou desde Adão até Moisés, até sobre aqueles que não pecaram à semelhança da transgressão de Adão, o qual era uma figura daquele que estava para vir."
+    ],
+    [
+     15,
+     "Mas o dom gratuito não é como a transgressão; porque, se pela transgressão de um, muitos morreram, muito mais a graça de Deus, e o dom pela graça de um homem, Jesus Cristo, têm sido abundantes sobre muitos."
+    ],
+    [
+     16,
+     "E o dom não é como [a transgressão ] de um que pecou; porque o julgamento de uma só [transgressão ] trouxe condenação, mas o dom gratuito, de muitas transgressões, trouxe justificação."
+    ],
+    [
+     17,
+     "Pois, se pela transgressão de um, a morte reinou por causa desse, muito mais os que recebem a abundância da graça, e do dom da justiça reinarão em vida por um só, Jesus Cristo."
+    ],
+    [
+     18,
+     "Portanto, assim como uma transgressão resultou em condenação sobre todos os seres humanos, assim também um ato de justiça resultou em justificação da vida sobre todos os seres humanos."
+    ],
+    [
+     19,
+     "Pois, assim como pela desobediência de um só homem muitos foram feitos pecadores, assim também, pela obediência de um só, muitos serão justificados."
+    ]
+   ]
+  },
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Gen.3.19",
+  "rotulo": "Gênesis 3:19",
+  "lingua": "hebraico",
+  "forma": "עָפָ֣ר",
+  "transliteracaoForma": "a.Far",
+  "glosaInterlinear": "[are] dust",
+  "lema": "עָפָר",
+  "transliteracao": "a.phar",
+  "strong": "H6083",
+  "strongDef": "dust (as powdered or gray); hence, clay, earth, mud",
+  "strongKjv": "ashes, dust, earth, ground, morter, powder, rubbish.",
+  "derivacao": "from H6080 (עָפַר);",
+  "bdb": "עָפָר n.m. dry earth, dust",
+  "abbottSmith": null,
+  "glosa": "dust",
+  "ocorrencias": 103,
+  "morfologia": {
+   "codigo": "HNcmsa",
+   "resumo": "substantivo (comum, masculino, singular, absoluto)",
+   "partes": [
+    "Tipo: comum",
+    "Gênero: masculino",
+    "Número: singular",
+    "Estado: absoluto"
+   ]
+  },
+  "sentido": "‘Afar é “pó”. Strong o define como “pó (como coisa moída ou cinzenta); daí barro, terra, lama”. Aparece duas vezes no v. 19: o homem foi tomado da terra e ao pó voltará — o mesmo pó de que Deus o formou em Gn 2:7. Abraão usa a palavra para dizer quem ele é diante de Deus: “sou pó e cinza” (Gn 18:27). Gill aplica: ninguém, em nenhuma posição, está isento dessa sentença.",
+  "outras": [
+   {
+    "ref": "Gen.2.7",
+    "rotulo": "Gn 2:7",
+    "href": "/estudo/genesis/2?v=7",
+    "texto": "Formou, pois, o SENHOR Deus ao homem do pó da terra, e assoprou em seu nariz sopro de vida; e foi o homem em alma vivente."
+   },
+   {
+    "ref": "Gen.18.27",
+    "rotulo": "Gn 18:27",
+    "href": "/estudo/genesis/18?v=27",
+    "texto": "E Abraão replicou e disse: Eis que agora que comecei a falar a meu Senhor, ainda que sou pó e cinza:"
+   },
+   {
+    "ref": "Psa.103.14",
+    "rotulo": "Sl 103:14",
+    "href": "/estudo/salmos/103?v=14",
+    "texto": "Pois ele conhece nossa estrutura, lembra-se de que somos pó."
+   }
+  ],
+  "href": "/lexico/H6083",
+  "fontes": [
+   "Texto hebraico e morfologia: TAHOT — Tyndale House/STEPBible (CC BY 4.0), do Códice de Leningrado (WLC/OSHB)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Brown-Driver-Briggs (1906)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Propósito",
+    "texto": "Mostrar a origem de todas as coisas em Deus, a queda e a propagação do pecado, e a eleição graciosa de Abraão e de sua descendência como meio de bênção para todas as famílias da terra (Gn 12:3).",
+    "fonte": "Contexto histórico do app — Gênesis, “Propósito”"
+   },
+   {
+    "rotulo": "Episódio: Queda e primeira promessa",
+    "texto": "A serpente, símbolo de sabedoria e de poder em várias culturas antigas, é aqui criatura sob juízo. A maldição atinge trabalho, parto e relação, e a morte entra no mundo (Rm 5:12). Gn 3:15 é chamado “protoevangelho”: a primeira promessa do Redentor. (Data: Antes da história registrada.)",
+    "fonte": "Contexto histórico do app — episódios notáveis de Gênesis"
+   }
+  ],
+  "epoca": {
+   "nome": "Origens",
+   "resumo": "Criação, queda, dilúvio, Babel (Gn 1–11).",
+   "ano": -4003
+  },
+  "lugares": [
+   "Éden"
+  ],
+  "href": "/estudo/genesis/3?v=19&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: E. J. Young, An Introduction to the Old Testament (Eerdmans, 1949; ed. rev. 1964); K. A. Kitchen, On the Reliability of the Old Testament (Eerdmans, 2003); J. B. Pritchard (org.), Ancient Near Eastern Texts Relating to the Old Testament (Princeton, 3ª ed. 1969); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856); O. P. Robertson, O Cristo dos Pactos (orig. The Christ of the Covenants, 1980))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Gen.3.19",
+    "rotulo": "Gênesis 3:19",
+    "original": "Truly God pronounces, as from his judgment-seat, that the life of man shall henceforth be miserable",
+    "pt": "Deus declara, como do seu tribunal, que a vida do homem seria dali em diante miserável",
+    "href": "/estudo/genesis/3?v=19&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Gênesis 3:19 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Bíblia de Genebra",
+    "obra": "notas da Geneva Bible (1599)",
+    "ref": "Gen.3.18",
+    "rotulo": "Gênesis 3:18",
+    "original": "(t) These are not the natural fruit of the earth, but proceed from the corruption of sin.",
+    "pt": "(t) Estes não são fruto natural da terra, mas procedem da corrupção do pecado.",
+    "href": "/estudo/genesis/3?v=18&aba=comentarios",
+    "fonte": "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Gênesis 3:18 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "John Gill",
+    "obra": "Exposition of the Old and New Testaments (1746–1763)",
+    "ref": "Gen.3.19",
+    "rotulo": "Gênesis 3:19",
+    "original": "so that every man, let him be in what station of life he will, is not exempt, more or less, from this sentence",
+    "pt": "de modo que nenhum homem, seja qual for a sua posição na vida, está isento, em maior ou menor grau, desta sentença",
+    "href": "/estudo/genesis/3?v=19&aba=comentarios",
+    "fonte": "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Gênesis 3:19 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Jamieson, Fausset & Brown",
+    "obra": "Commentary Critical and Explanatory (1871)",
+    "ref": "Gen.3.19",
+    "rotulo": "Gênesis 3:19",
+    "original": "shows that man, made upright, fell from not being able to resist a slight temptation; and becoming guilty and miserable, plunged all his posterity into the same abyss (Rom 5:12).",
+    "pt": "mostra que o homem, criado reto, caiu por não resistir a uma tentação leve, e, tornando-se culpado e miserável, lançou toda a sua posteridade no mesmo abismo (Rm 5:12).",
+    "href": "/estudo/genesis/3?v=19&aba=comentarios",
+    "fonte": "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Gênesis 3:19 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [
+   {
+    "documento": "Confissão Belga",
+    "sigla": "CB",
+    "ano": 1561,
+    "secao": "Art. 14 — The Creation and Fall of Humanity",
+    "pergunta": null,
+    "original": "We believe that God created human beings from the dust of the earth and made and formed them in his image and likeness- good, just, and holy",
+    "pt": "Cremos que Deus criou o ser humano do pó da terra e o fez e formou à sua imagem e semelhança — bom, justo e santo",
+    "href": "/confissoes/cb#s-14",
+    "fonte": "Confissão Belga (1561), Art. 14 — cita Gênesis 3:19 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/belgic_confession.pdf"
+   },
+   {
+    "documento": "Confissão de Fé de Westminster",
+    "sigla": "CFW",
+    "ano": 1647,
+    "secao": "32.1 — Of the State of Men after Death, and of the Resurrection of the Dead",
+    "pergunta": null,
+    "original": "The bodies of men, after death, return to dust, and see corruption",
+    "pt": "Os corpos dos homens, depois da morte, voltam ao pó e veem a corrupção",
+    "href": "/confissoes/cfw#s-32.1",
+    "fonte": "Confissão de Fé de Westminster (1647), 32.1 — cita Gênesis 3:19 como texto-prova; https://archive.org/details/humbleadviceofas00west/mode/2up"
+   }
+  ],
+  "fontes": [
+   "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Gênesis 3:19 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Gênesis 3:18 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Gênesis 3:19 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Gênesis 3:19 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Confissão Belga (1561), Art. 14 — cita Gênesis 3:19 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/belgic_confession.pdf",
+   "Confissão de Fé de Westminster (1647), 32.1 — cita Gênesis 3:19 como texto-prova; https://archive.org/details/humbleadviceofas00west/mode/2up"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "Gênesis 3 termina com uma sentença: trabalho com suor, terra com espinhos e um fim certo — “pó és, e ao pó voltarás”. Calvino diz que Deus fala aqui como juiz, do seu tribunal; a nota de Genebra lembra que os espinhos não são fruto natural da terra, mas da corrupção do pecado. JFB vê no capítulo a única explicação verdadeira dos males físicos e morais do mundo, e cita Rm 5:12. É exatamente o texto que Paulo desenvolve: por um homem o pecado entrou no mundo, e pelo pecado a morte. Mas Paulo não para ali: “muito mais” a graça de Deus e o dom pela graça de um só homem, Jesus Cristo, abundaram para muitos (Rm 5:15). A Confissão Belga lembra a dignidade original — o pó foi formado à imagem de Deus — e Westminster, o fim do corpo no pó. Entre Adão e Cristo está a nossa história inteira.",
+  "perguntas": [
+   "Onde você sente hoje os “espinhos e cardos” do v. 18 — no trabalho, no corpo, nos relacionamentos?",
+   "Como lembrar que você é pó (Sl 103:14) pode ser humilhante e consolador ao mesmo tempo?",
+   "O que muda em pertencer ao “segundo Adão” e não apenas ao primeiro (Rm 5:17-19)?"
+  ],
+  "oracao": "Senhor, eu sou pó, e tu sabes disso. Confesso que o pecado de Adão também é o meu. Obrigado porque, pela obediência de um só homem, Jesus, muitos são feitos justos. Sustenta-me no trabalho cansativo deste dia e dá-me esperança da ressurreição. Amém.",
+  "apoio": [
+   "Gn 3:17-19 e Rm 5:12-19 (parte 1)",
+   "‘afar, “pó” (parte 2)",
+   "episódio da Queda e propósito de Gênesis (parte 3)",
+   "Calvino, Genebra, Gill, JFB, Confissão Belga 14 e CFW 32.1 (parte 4)",
+   "1Co 15:21-22 (OpenBible)"
+  ]
+ },
+ "ligacao": {
+  "titulo": "Gênesis 3 ↔ Romanos 5",
+  "frase": "Paulo lê a queda de Gênesis 3 como a porta por onde o pecado e a morte entraram no mundo por um homem — para anunciar que, por um homem, Jesus Cristo, a graça reina para a vida.",
+  "de": {
+   "ref": "Rom.5.12",
+   "rotulo": "Rm 5:12",
+   "href": "/estudo/romanos/5?v=12"
+  },
+  "para": {
+   "ref": "Gen.3.19",
+   "rotulo": "Gn 3:19",
+   "href": "/estudo/genesis/3?v=19"
+  },
+  "votos": 19,
+  "fonte": "Referência cruzada: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "1Co.15.21-22",
+    "rotulo": "1Co 15:21-22",
+    "href": "/estudo/1-corintios/15?v=21-22",
+    "votos": 6,
+    "texto": "Pois dado que a morte [veio ] por um homem, também por um homem [veio ] a ressurreição dos mortos."
+   },
+   {
+    "ref": "Ecc.12.7",
+    "rotulo": "Ec 12:7",
+    "href": "/estudo/eclesiastes/12?v=7",
+    "votos": 26,
+    "texto": "E o pó volte à terra, assim como era; e o espírito volte a Deus, que o deu."
+   },
+   {
+    "ref": "Psa.90.3",
+    "rotulo": "Sl 90:3",
+    "href": "/estudo/salmos/90?v=3",
+    "votos": 10,
+    "texto": "Tu fazes voltar o ser humano ao pó, e dizes: “Retornai, ó filhos dos homens”."
+   },
+   {
+    "ref": "Gen.2.7",
+    "rotulo": "Gn 2:7",
+    "href": "/estudo/genesis/2?v=7",
+    "votos": 13,
+    "texto": "Formou, pois, o SENHOR Deus ao homem do pó da terra, e assoprou em seu nariz sopro de vida; e foi o homem em alma vivente."
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": null
+}

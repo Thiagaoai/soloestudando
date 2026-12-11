@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-02",
+  "serie": "Os livros e as suas ligações (janeiro de 2027)",
+  "titulo": "Pó és, e ao pó voltarás",
+  "tema": "A sentença sobre Adão explica a morte que reina sobre todos; Romanos 5 mostra o segundo Adão, por quem vêm a graça e a vida.",
+  "leitura": { "ref": "Gen.3.17-19", "foco": 19, "segunda": "Rom.5.12-19" },
+  "ligacao": { "titulo": "Gênesis 3 ↔ Romanos 5", "frase": "Paulo lê a queda de Gênesis 3 como a porta por onde o pecado e a morte entraram no mundo por um homem — para anunciar que, por um homem, Jesus Cristo, a graça reina para a vida.", "xref": ["Rom.5.12", "Gen.3.19"] },
+  "palavra": {
+    "idx": 12,
+    "sentido": "‘Afar é “pó”. Strong o define como “pó (como coisa moída ou cinzenta); daí barro, terra, lama”. Aparece duas vezes no v. 19: o homem foi tomado da terra e ao pó voltará — o mesmo pó de que Deus o formou em Gn 2:7. Abraão usa a palavra para dizer quem ele é diante de Deus: “sou pó e cinza” (Gn 18:27). Gill aplica: ninguém, em nenhuma posição, está isento dessa sentença.",
+    "outras": ["Gen.2.7", "Gen.18.27", "Psa.103.14"]
+  },
+  "contexto": { "campos": ["proposito"], "episodio": "Queda e primeira promessa" },
+  "referencias": ["1Co.15.21-22", "Ecc.12.7", "Psa.90.3", "Gen.2.7"],
+  "tradicao": {
+    "comentarios": [
+      { "id": "john-calvin", "ref": "Gen.3.19", "trecho": "Truly God pronounces, as from his judgment-seat, that the life of man shall henceforth be miserable", "pt": "Deus declara, como do seu tribunal, que a vida do homem seria dali em diante miserável" },
+      { "id": "geneva", "ref": "Gen.3.18", "trecho": "(t) These are not the natural fruit of the earth, but proceed from the corruption of sin.", "pt": "(t) Estes não são fruto natural da terra, mas procedem da corrupção do pecado." },
+      { "id": "john-gill", "ref": "Gen.3.19", "trecho": "so that every man, let him be in what station of life he will, is not exempt, more or less, from this sentence", "pt": "de modo que nenhum homem, seja qual for a sua posição na vida, está isento, em maior ou menor grau, desta sentença" },
+      { "id": "jamieson-fausset-brown", "ref": "Gen.3.19", "trecho": "shows that man, made upright, fell from not being able to resist a slight temptation; and becoming guilty and miserable, plunged all his posterity into the same abyss (Rom 5:12).", "pt": "mostra que o homem, criado reto, caiu por não resistir a uma tentação leve, e, tornando-se culpado e miserável, lançou toda a sua posteridade no mesmo abismo (Rm 5:12)." }
+    ],
+    "confissoes": [
+      { "doc": "cb", "k": "14", "ref": "Gen.3.19", "trecho": "We believe that God created human beings from the dust of the earth and made and formed them in his image and likeness- good, just, and holy", "pt": "Cremos que Deus criou o ser humano do pó da terra e o fez e formou à sua imagem e semelhança — bom, justo e santo" },
+      { "doc": "cfw", "k": "32.1", "ref": "Gen.3.19", "trecho": "The bodies of men, after death, return to dust, and see corruption", "pt": "Os corpos dos homens, depois da morte, voltam ao pó e veem a corrupção" }
+    ]
+  },
+  "devocional": {
+    "aplicacao": "Gênesis 3 termina com uma sentença: trabalho com suor, terra com espinhos e um fim certo — “pó és, e ao pó voltarás”. Calvino diz que Deus fala aqui como juiz, do seu tribunal; a nota de Genebra lembra que os espinhos não são fruto natural da terra, mas da corrupção do pecado. JFB vê no capítulo a única explicação verdadeira dos males físicos e morais do mundo, e cita Rm 5:12. É exatamente o texto que Paulo desenvolve: por um homem o pecado entrou no mundo, e pelo pecado a morte. Mas Paulo não para ali: “muito mais” a graça de Deus e o dom pela graça de um só homem, Jesus Cristo, abundaram para muitos (Rm 5:15). A Confissão Belga lembra a dignidade original — o pó foi formado à imagem de Deus — e Westminster, o fim do corpo no pó. Entre Adão e Cristo está a nossa história inteira.",
+    "perguntas": [
+      "Onde você sente hoje os “espinhos e cardos” do v. 18 — no trabalho, no corpo, nos relacionamentos?",
+      "Como lembrar que você é pó (Sl 103:14) pode ser humilhante e consolador ao mesmo tempo?",
+      "O que muda em pertencer ao “segundo Adão” e não apenas ao primeiro (Rm 5:17-19)?"
+    ],
+    "oracao": "Senhor, eu sou pó, e tu sabes disso. Confesso que o pecado de Adão também é o meu. Obrigado porque, pela obediência de um só homem, Jesus, muitos são feitos justos. Sustenta-me no trabalho cansativo deste dia e dá-me esperança da ressurreição. Amém.",
+    "apoio": ["Gn 3:17-19 e Rm 5:12-19 (parte 1)", "‘afar, “pó” (parte 2)", "episódio da Queda e propósito de Gênesis (parte 3)", "Calvino, Genebra, Gill, JFB, Confissão Belga 14 e CFW 32.1 (parte 4)", "1Co 15:21-22 (OpenBible)"]
+  },
+  "musica": null
+}

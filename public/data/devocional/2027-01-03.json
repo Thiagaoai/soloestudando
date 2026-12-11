@@ -1,0 +1,292 @@
+{
+ "date": "2027-01-03",
+ "serie": "Os livros e as suas ligações (janeiro de 2027)",
+ "titulo": "Abraão creu no SENHOR",
+ "tema": "Abraão olha as estrelas, crê na promessa e isso lhe é imputado como justiça: o texto que Paulo usa para ensinar a justificação pela fé.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Gen.15.1-6",
+  "rotulo": "Gênesis 15:1-6",
+  "href": "/estudo/genesis/15?v=1-6",
+  "capitulo": "/estudo/genesis/15",
+  "foco": 6,
+  "texto": [
+   [
+    1,
+    "Depois destas coisas, a palavra do SENHOR veio a Abrão em visão, dizendo: Não temas, Abrão; eu sou o teu escudo; a tua recompensa será muito grande."
+   ],
+   [
+    2,
+    "Abrão respondeu: Senhor DEUS, que me darás, sendo que não tenho filho, e o herdeiro da minha casa é Eliézer de Damasco?"
+   ],
+   [
+    3,
+    "Disse mais Abrão: Eis que não me deste descendência, e eis que meu herdeiro é um nascido em minha casa."
+   ],
+   [
+    4,
+    "E logo a palavra do SENHOR veio a ele dizendo: Não esse não herdará de ti, mas sim o que sairá de tuas entranhas será o que de ti herdará."
+   ],
+   [
+    5,
+    "E o levou para fora, e disse: “Olha agora aos céus, e conta as estrelas, se as podes contar.” E lhe disse: “Assim será a tua descendência.”"
+   ],
+   [
+    6,
+    "E ele creu no SENHOR, que considerou-lhe isso por justiça."
+   ]
+  ],
+  "segunda": {
+   "ref": "Rom.4.1-5",
+   "rotulo": "Romanos 4:1-5",
+   "href": "/estudo/romanos/4?v=1-5",
+   "texto": [
+    [
+     1,
+     "Portanto, o que diremos que Abraão, nosso ancestral segundo a carne, obteve?"
+    ],
+    [
+     2,
+     "Pois, se Abraão foi justificado pelas obras, ele tem do que se orgulhar, mas não diante de Deus."
+    ],
+    [
+     3,
+     "Pois o que diz a Escritura? Abraão creu em Deus, e isso lhe foi lhe imputado como justiça."
+    ],
+    [
+     4,
+     "Ora, ao que trabalha, seu pagamento não é considerado um favor, mas sim, uma dívida."
+    ],
+    [
+     5,
+     "Porém, ao que não tem obra, mas crê naquele que torna justo o ímpio, sua fé lhe é reputada como justiça."
+    ]
+   ]
+  },
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Gen.15.6",
+  "rotulo": "Gênesis 15:6",
+  "lingua": "hebraico",
+  "forma": "וְהֶאֱמִ֖ן",
+  "transliteracaoForma": "ve./he.'e.Min",
+  "glosaInterlinear": "and/ he believed",
+  "lema": "אָמַן",
+  "transliteracao": "a.man",
+  "strong": "H0539",
+  "strongDef": "properly, to build up or support; to foster as a parent or nurse; figuratively to render (or be) firm or faithful, to trust or believe, to be permanent or quiet; morally to be true or certain;",
+  "strongKjv": "hence, assurance, believe, bring up, establish, [phrase] fail, be faithful (of long continuance, stedfast, sure, surely, trusty, verified), nurse, (-ing father), (put), trust, turn to the right.",
+  "derivacao": "a primitive root; (Isaiah 30:21; interchangeable with H541 (אָמַן), to go to the right hand)",
+  "bdb": "[אָמַן] vb. confirm, support Qal 1. as vb. support, nourish 2. as subst. foster-father 3. foster-mother, nurse 4. pillars, supporters of the door Niph. 1. carried by nurse 2. made firm, sure, lasting 3. confirmed, established, sure 4. verified, confirmed 5. reliable, faithful, trusty Hiph. 1. stand firm 2. trust, believe",
+  "abbottSmith": null,
+  "glosa": "be faithful",
+  "ocorrencias": 100,
+  "morfologia": {
+   "codigo": "Hc/Vhq3ms",
+   "resumo": "conjunção consecutiva (waw consecutivo) + verbo (Hifil, perfeito consecutivo (weqatal), 3ª, masculino, singular)",
+   "partes": [
+    "Tronco (binyan): Hifil",
+    "Forma: perfeito consecutivo (weqatal)",
+    "Pessoa: 3ª",
+    "Gênero: masculino",
+    "Número: singular"
+   ]
+  },
+  "sentido": "’Aman é o verbo de onde vem “amém”. Strong dá como sentido próprio “edificar, sustentar; criar como pai ou ama” e, figuradamente, “tornar-se firme, fiel”; no tronco causativo (hifil), como aqui, significa “crer, confiar”, isto é, apoiar-se em alguém como em algo firme. Abraão “se firmou” no SENHOR. O mesmo verbo descreve Israel crendo no SENHOR depois do mar Vermelho (Êx 14:31) e o aviso de Isaías: “se não crerdes, não sereis firmes” (Is 7:9).",
+  "outras": [
+   {
+    "ref": "Exo.14.31",
+    "rotulo": "Êx 14:31",
+    "href": "/estudo/exodo/14?v=31",
+    "texto": "E viu Israel aquele grande feito que o SENHOR executou contra os egípcios: e o povo temeu ao SENHOR, e creram no SENHOR e em Moisés seu servo."
+   },
+   {
+    "ref": "Isa.7.9",
+    "rotulo": "Is 7:9",
+    "href": "/estudo/isaias/7?v=9",
+    "texto": "E a cabeça de Efraim é Samaria, e o cabeça de Samaria é o filho de Remalias. Se não crerdes, não ficareis firmes."
+   },
+   {
+    "ref": "2Ch.20.20",
+    "rotulo": "2Cr 20:20",
+    "href": "/estudo/2-cronicas/20?v=20",
+    "texto": "E pela manhã cedo se levantaram e saíram ao deserto de Tecoa. E enquanto eles estavam saindo, Josafá se pôs em pé e disse: “Ouvi-me, ó Judá e vós, moradores de Jerusalém. Crede no SENHOR, vosso Deus, e estareis seguros; crede em seus profetas, e sereis bem-sucedidos.”"
+   }
+  ],
+  "href": "/lexico/H0539",
+  "fontes": [
+   "Texto hebraico e morfologia: TAHOT — Tyndale House/STEPBible (CC BY 4.0), do Códice de Leningrado (WLC/OSHB)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Brown-Driver-Briggs (1906)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Cenário",
+    "texto": "Mesopotâmia (Ur, Harã), Canaã (Siquém, Betel, Hebrom, Berseba) e Egito. Os patriarcas eram pastores seminômades que viviam entre cidades-estado cananeias.",
+    "fonte": "Contexto histórico do app — Gênesis, “Cenário”"
+   },
+   {
+    "rotulo": "Episódio: A aliança entre os pedaços",
+    "texto": "Cortar animais e passar entre as metades era um rito de juramento conhecido (cf. Jr 34:18; textos de Mari). Só Deus passa entre as partes — a aliança depende unilateralmente dele. Gn 15:6 é o texto de Paulo para a justificação pela fé (Rm 4:3). (Data: c. 2080 a.C..)",
+    "fonte": "Contexto histórico do app — episódios notáveis de Gênesis"
+   }
+  ],
+  "epoca": {
+   "nome": "Patriarcas",
+   "resumo": "Abraão, Isaque, Jacó e José (Gn 12–50).",
+   "ano": -1910
+  },
+  "lugares": [
+   "Damasco",
+   "Egito",
+   "Eufrates",
+   "Ur of the Chaldees"
+  ],
+  "href": "/estudo/genesis/15?v=6&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: E. J. Young, An Introduction to the Old Testament (Eerdmans, 1949; ed. rev. 1964); K. A. Kitchen, On the Reliability of the Old Testament (Eerdmans, 2003); J. B. Pritchard (org.), Ancient Near Eastern Texts Relating to the Old Testament (Princeton, 3ª ed. 1969); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856); O. P. Robertson, O Cristo dos Pactos (orig. The Christ of the Covenants, 1980))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Gen.15.6",
+    "rotulo": "Gênesis 15:6",
+    "original": "None of us would be able to conceive the rich and hidden doctrine which this passage contains, unless Paul had borne his torch before us. (Romans 4:3.)",
+    "pt": "Nenhum de nós conseguiria conceber a rica e oculta doutrina que esta passagem contém, se Paulo não tivesse levado a sua tocha à nossa frente (Rm 4:3).",
+    "href": "/estudo/genesis/15?v=6&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Gênesis 15:6 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Gen.15.6",
+    "rotulo": "Gênesis 15:6",
+    "original": "in all ages, Satan has labored at nothing more assiduously than to extinguish, or to smother, the gratuitous justification of faith, which is here expressly asserted.",
+    "pt": "em todas as épocas, Satanás não se esforçou em nada com mais empenho do que em apagar ou sufocar a justificação gratuita pela fé, que aqui é afirmada expressamente.",
+    "href": "/estudo/genesis/15?v=6&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Gênesis 15:6 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "John Gill",
+    "obra": "Exposition of the Old and New Testaments (1746–1763)",
+    "ref": "Gen.15.6",
+    "rotulo": "Gênesis 15:6",
+    "original": "not the act of his faith, but the object of it; and not the promise he believed, but what was promised, and his faith received, even Christ and his righteousness",
+    "pt": "não o ato da sua fé, mas o objeto dela; não a promessa em que creu, mas o que foi prometido e a sua fé recebeu: Cristo e a sua justiça",
+    "href": "/estudo/genesis/15?v=6&aba=comentarios",
+    "fonte": "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Gênesis 15:6 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Keil & Delitzsch",
+    "obra": "Biblical Commentary on the Old Testament (1857–1878)",
+    "ref": "Gen.15.1",
+    "rotulo": "Gênesis 15:1",
+    "original": "The divine promise to be a shield to him, that is to say, a protection against all enemies, and a reward",
+    "pt": "A promessa divina de ser para ele um escudo, isto é, proteção contra todos os inimigos, e uma recompensa",
+    "href": "/estudo/genesis/15?v=1&aba=comentarios",
+    "fonte": "Keil & Delitzsch, Biblical Commentary on the Old Testament (1857–1878), sobre Gênesis 15:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [
+   {
+    "documento": "Segunda Confissão Helvética",
+    "sigla": "2CH",
+    "ano": 1566,
+    "secao": "15.4 — Of the True Justification of the Faithful",
+    "pergunta": null,
+    "original": "But because we receive this justification, not through any works, but through faith in the mercy of God and in Christ",
+    "pt": "Mas, porque recebemos esta justificação não por quaisquer obras, e sim pela fé na misericórdia de Deus e em Cristo",
+    "href": "/confissoes/csh#s-15.4",
+    "fonte": "Segunda Confissão Helvética (1566), 15.4 — cita Gênesis 15:6 como texto-prova; https://www.ccel.org/creeds/helvetic.htm"
+   }
+  ],
+  "fontes": [
+   "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Gênesis 15:6 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Gênesis 15:6 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Keil & Delitzsch, Biblical Commentary on the Old Testament (1857–1878), sobre Gênesis 15:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Segunda Confissão Helvética (1566), 15.4 — cita Gênesis 15:6 como texto-prova; https://www.ccel.org/creeds/helvetic.htm"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "Abrão tinha medo e uma queixa: nenhum filho, e um servo de Damasco como herdeiro. Deus responde primeiro com a si mesmo — “eu sou o teu escudo” — e depois com uma promessa que ele não podia verificar: “conta as estrelas”. O versículo 6 é curto: “ele creu no SENHOR, e isso lhe foi imputado como justiça”. Calvino diz que não entenderíamos a riqueza desse texto se Paulo não tivesse levado a tocha à frente, em Romanos 4; e que Satanás sempre trabalhou para apagar justamente a justificação gratuita afirmada aqui. Gill observa que o que é imputado não é o ato de crer, mas o objeto da fé: Cristo e a sua justiça. Paulo conclui: a quem não trabalha, mas crê naquele que justifica o ímpio, a sua fé é imputada como justiça (Rm 4:5). A Segunda Helvética resume: recebemos a justificação não por obras, mas pela fé na misericórdia de Deus em Cristo.",
+  "perguntas": [
+   "Que “estrela” — promessa de Deus que você não consegue verificar — você precisa crer neste começo de ano?",
+   "Em que você costuma apoiar a sua aceitação diante de Deus, além de Cristo?",
+   "Abraão fez a sua queixa a Deus antes de crer. O que você precisa colocar honestamente diante dele hoje?"
+  ],
+  "oracao": "Senhor, tu és o meu escudo e a minha grande recompensa. Eu não tenho justiça para oferecer; creio naquele que justifica o ímpio. Obrigado porque, em Cristo, a justiça me é imputada pela fé. Firma-me nas tuas promessas quando eu não puder ver o seu cumprimento. Amém.",
+  "apoio": [
+   "Gn 15:1-6 e Rm 4:1-5 (parte 1)",
+   "’aman no hifil, “crer” (parte 2)",
+   "episódio “A aliança entre os pedaços” (parte 3)",
+   "Calvino, Gill, Keil-Delitzsch e Segunda Helvética 15.4 (parte 4)",
+   "Rm 4:3-6 e Gl 3:6-14 (OpenBible)"
+  ]
+ },
+ "ligacao": {
+  "titulo": "Gênesis 15 ↔ Romanos 4",
+  "frase": "Para provar que Deus justifica o ímpio pela fé, sem obras, Paulo volta a Abraão: “Abraão creu em Deus, e isso lhe foi imputado como justiça.”",
+  "de": {
+   "ref": "Gen.15.6",
+   "rotulo": "Gn 15:6",
+   "href": "/estudo/genesis/15?v=6"
+  },
+  "para": {
+   "ref": "Rom.4.3-6",
+   "rotulo": "Rm 4:3-6",
+   "href": "/estudo/romanos/4?v=3-6"
+  },
+  "votos": 51,
+  "fonte": "Referência cruzada: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Rom.4.3-6",
+    "rotulo": "Rm 4:3-6",
+    "href": "/estudo/romanos/4?v=3-6",
+    "votos": 51,
+    "texto": "Pois o que diz a Escritura? Abraão creu em Deus, e isso lhe foi lhe imputado como justiça."
+   },
+   {
+    "ref": "Gal.3.6-14",
+    "rotulo": "Gl 3:6-14",
+    "href": "/estudo/galatas/3?v=6-14",
+    "votos": 61,
+    "texto": "Assim como “Abraão creu em Deus, e foi lhe reputado como justiça”,"
+   },
+   {
+    "ref": "Jas.2.23",
+    "rotulo": "Tg 2:23",
+    "href": "/estudo/tiago/2?v=23",
+    "votos": 88,
+    "texto": "E cumpriu-se a Escritura que diz: “E Abraão creu em Deus, e isso lhe foi considerado como justiça”, e ele foi chamado amigo de Deus."
+   },
+   {
+    "ref": "Rom.4.20-25",
+    "rotulo": "Rm 4:20-25",
+    "href": "/estudo/romanos/4?v=20-25",
+    "votos": 53,
+    "texto": "nem duvidou da promessa de Deus; pelo contrário, fortaleceu-se na fé, dando glória a Deus;"
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": null
+}

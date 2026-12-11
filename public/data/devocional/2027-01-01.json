@@ -1,0 +1,290 @@
+{
+ "date": "2027-01-01",
+ "serie": "Os livros e as suas ligações (janeiro de 2027)",
+ "titulo": "No princípio",
+ "tema": "O Deus que cria pela palavra (Gn 1) é revelado no Verbo por quem todas as coisas foram feitas (Jo 1).",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Gen.1.1-5",
+  "rotulo": "Gênesis 1:1-5",
+  "href": "/estudo/genesis/1?v=1-5",
+  "capitulo": "/estudo/genesis/1",
+  "foco": 1,
+  "texto": [
+   [
+    1,
+    "No princípio criou Deus os céus e a terra."
+   ],
+   [
+    2,
+    "E a terra estava desordenada e vazia, e as trevas estavam sobre a face do abismo, e o Espírito de Deus se movia sobre a face das águas."
+   ],
+   [
+    3,
+    "E disse Deus: Haja luz; e houve luz."
+   ],
+   [
+    4,
+    "E viu Deus que a luz era boa: e separou Deus a luz das trevas."
+   ],
+   [
+    5,
+    "E chamou Deus à luz Dia, e às trevas chamou Noite: e foi a tarde e a manhã o primeiro dia."
+   ]
+  ],
+  "segunda": {
+   "ref": "Jhn.1.1-5",
+   "rotulo": "João 1:1-5",
+   "href": "/estudo/joao/1?v=1-5",
+   "texto": [
+    [
+     1,
+     "No princípio era a Palavra, e a Palavra estava com Deus, e a Palavra era Deus."
+    ],
+    [
+     2,
+     "Esta estava no princípio com Deus."
+    ],
+    [
+     3,
+     "Por esta foram feitas todas as coisas, e sem ela não se fez coisa nenhuma do que foi feito."
+    ],
+    [
+     4,
+     "Nela estava a vida, e a vida era a luz dos seres humanos."
+    ],
+    [
+     5,
+     "E a luz brilha nas trevas; e as trevas não a compreenderam."
+    ]
+   ]
+  },
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Gen.1.1",
+  "rotulo": "Gênesis 1:1",
+  "lingua": "hebraico",
+  "forma": "בָּרָ֣א",
+  "transliteracaoForma": "ba.Ra'",
+  "glosaInterlinear": "he created",
+  "lema": "בָּרָא",
+  "transliteracao": "ba.ra",
+  "strong": "H1254A",
+  "strongDef": "(absolutely) to create; (qualified) to cut down (a wood), select, feed (as formative processes)",
+  "strongKjv": "choose, create (creator), cut down, dispatch, do, make (fat).",
+  "derivacao": "a primitive root;",
+  "bdb": "בָּרָא 53 vb. shape, create Qal Pf.—shape, fashion, create Niph.—Pass. 1. be created 2. with reference to birth 3. of something new, astonishing Pi. 1. cut down 2. cut out",
+  "abbottSmith": null,
+  "glosa": "to create",
+  "ocorrencias": 45,
+  "morfologia": {
+   "codigo": "HVqp3ms",
+   "resumo": "verbo (Qal, perfeito (qatal), 3ª, masculino, singular)",
+   "partes": [
+    "Tronco (binyan): Qal",
+    "Forma: perfeito (qatal)",
+    "Pessoa: 3ª",
+    "Gênero: masculino",
+    "Número: singular"
+   ]
+  },
+  "sentido": "Bara’ é “criar”. Strong o define como “criar (em sentido absoluto)” e, em sentido derivado, “cortar, formar”. Calvino observa que Moisés não usou yatsar, “moldar, formar”, mas bara’, e conclui que o mundo foi feito do nada. No Antigo Testamento o sujeito desse verbo é sempre Deus; ele volta na criação do homem (Gn 1:27) e na oração do Salmo 51: “cria em mim um coração puro”.",
+  "outras": [
+   {
+    "ref": "Gen.1.27",
+    "rotulo": "Gn 1:27",
+    "href": "/estudo/genesis/1?v=27",
+    "texto": "E criou Deus o ser humano à sua imagem, à imagem de Deus o criou; macho e fêmea os criou."
+   },
+   {
+    "ref": "Psa.51.10",
+    "rotulo": "Sl 51:10",
+    "href": "/estudo/salmos/51?v=10",
+    "texto": "Cria em mim um coração puro, ó Deus; e renova dentro de mim um espírito firme."
+   },
+   {
+    "ref": "Isa.65.17",
+    "rotulo": "Is 65:17",
+    "href": "/estudo/isaias/65?v=17",
+    "texto": "Porque eis que eu crio novos céus e nova terra; e não haverá [mais ] lembrança das coisas passadas, nem mais virão à mente."
+   }
+  ],
+  "href": "/lexico/H1254A",
+  "fontes": [
+   "Texto hebraico e morfologia: TAHOT — Tyndale House/STEPBible (CC BY 4.0), do Códice de Leningrado (WLC/OSHB)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Brown-Driver-Briggs (1906)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Data",
+    "texto": "Composto no período do êxodo e da peregrinação (c. 1446–1406 a.C., cronologia de 1Rs 6:1; alguns preferem o séc. XIII a.C.). Narra desde a criação até a morte de José (c. 1800 a.C.).",
+    "fonte": "Contexto histórico do app — Gênesis, “Data”"
+   },
+   {
+    "rotulo": "Destinatários",
+    "texto": "Israel redimido do Egito, a caminho de Canaã, que precisava conhecer a origem do mundo, do pecado, das nações e da aliança de Deus com seus pais.",
+    "fonte": "Contexto histórico do app — Gênesis, “Destinatários”"
+   },
+   {
+    "rotulo": "Episódio: Criação",
+    "texto": "O relato é uma polêmica contra as cosmogonias do Antigo Oriente: não há teogonia nem combate entre deuses; o sol e a lua, adorados como divindades, são apenas “luminares” criados. O homem é imagem de Deus e vice-regente, não escravo dos deuses como em Atrahasis. O sábado encerra a semana da criação. (Data: “No princípio”.)",
+    "fonte": "Contexto histórico do app — episódios notáveis de Gênesis"
+   }
+  ],
+  "epoca": {
+   "nome": "Origens",
+   "resumo": "Criação, queda, dilúvio, Babel (Gn 1–11).",
+   "ano": -4003
+  },
+  "lugares": [],
+  "href": "/estudo/genesis/1?v=1&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: E. J. Young, An Introduction to the Old Testament (Eerdmans, 1949; ed. rev. 1964); K. A. Kitchen, On the Reliability of the Old Testament (Eerdmans, 2003); J. B. Pritchard (org.), Ancient Near Eastern Texts Relating to the Old Testament (Princeton, 3ª ed. 1969); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856); O. P. Robertson, O Cristo dos Pactos (orig. The Christ of the Covenants, 1980))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Gen.1.1",
+    "rotulo": "Gênesis 1:1",
+    "original": "Therefore his meaning is, that the world was made out of nothing.",
+    "pt": "Portanto, o sentido é que o mundo foi feito do nada.",
+    "href": "/estudo/genesis/1?v=1&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Gênesis 1:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Keil & Delitzsch",
+    "obra": "Biblical Commentary on the Old Testament (1857–1878)",
+    "ref": "Gen.1.1",
+    "rotulo": "Gênesis 1:1",
+    "original": "is used absolutely, like ἐν ἀρχῇ in Joh 1:1, and מראשׁיח in Isa 46:10.",
+    "pt": "é usado de modo absoluto, como ἐν ἀρχῇ em Jo 1:1 e “desde o princípio” em Is 46:10.",
+    "href": "/estudo/genesis/1?v=1&aba=comentarios",
+    "fonte": "Keil & Delitzsch, Biblical Commentary on the Old Testament (1857–1878), sobre Gênesis 1:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Matthew Henry",
+    "obra": "Commentary on the Whole Bible (1706–1721)",
+    "ref": "Gen.1.1",
+    "rotulo": "Gênesis 1:1",
+    "original": "we find, to our comfort, the first article of our creed, that God the Father Almighty is the Maker of heaven and earth, and as such we believe in him.",
+    "pt": "encontramos, para nosso consolo, o primeiro artigo do nosso credo: que Deus Pai Todo-poderoso é o Criador do céu e da terra, e como tal cremos nele.",
+    "href": "/estudo/genesis/1?v=1&aba=comentarios",
+    "fonte": "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Gênesis 1:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [
+   {
+    "documento": "Confissão Belga",
+    "sigla": "CB",
+    "ano": 1561,
+    "secao": "Art. 12 — The Creation of All Things",
+    "pergunta": null,
+    "original": "created heaven and earth and all other creatures from nothing, by the Word- that is to say, by the Son.",
+    "pt": "[o Pai] criou o céu, a terra e todas as demais criaturas do nada, pela Palavra — isto é, pelo Filho.",
+    "href": "/confissoes/cb#s-12",
+    "fonte": "Confissão Belga (1561), Art. 12 — cita Gênesis 1:1 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/belgic_confession.pdf"
+   },
+   {
+    "documento": "Confissão de Fé de Westminster",
+    "sigla": "CFW",
+    "ano": 1647,
+    "secao": "4.1 — Of Creation",
+    "pergunta": null,
+    "original": "It pleased God the Father, Son, and Holy Ghost,[1] for the manifestation of the glory of his eternal power, wisdom, and goodness,[2] in the beginning, to create or make of nothing the world",
+    "pt": "Aprouve a Deus Pai, Filho e Espírito Santo, para manifestação da glória do seu eterno poder, sabedoria e bondade, criar ou fazer do nada, no princípio, o mundo",
+    "href": "/confissoes/cfw#s-4.1",
+    "fonte": "Confissão de Fé de Westminster (1647), 4.1 — cita Gênesis 1:2 como texto-prova; https://archive.org/details/humbleadviceofas00west/mode/2up"
+   }
+  ],
+  "fontes": [
+   "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Gênesis 1:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Keil & Delitzsch, Biblical Commentary on the Old Testament (1857–1878), sobre Gênesis 1:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Gênesis 1:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Confissão Belga (1561), Art. 12 — cita Gênesis 1:1 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/belgic_confession.pdf",
+   "Confissão de Fé de Westminster (1647), 4.1 — cita Gênesis 1:2 como texto-prova; https://archive.org/details/humbleadviceofas00west/mode/2up"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "O ano começa onde a Bíblia começa: “No princípio criou Deus os céus e a terra.” Gênesis foi escrito para um Israel recém-saído do Egito, que precisava saber de onde vinham o mundo e o próprio povo; o episódio da Criação no app lembra que o relato desmonta os mitos do Antigo Oriente: não há guerra entre deuses, só um Deus que fala. Calvino tira do verbo bara’ a conclusão de que tudo foi feito do nada; Keil e Delitzsch notam que “no princípio” é usado como em Jo 1:1. É ali que João começa: o Verbo estava com Deus, e todas as coisas foram feitas por ele. A Confissão Belga junta os dois textos: o Pai criou tudo do nada pela Palavra, isto é, pelo Filho. Henry chama Gn 1:1 de primeiro artigo do nosso credo. Num primeiro de janeiro, antes de qualquer plano nosso, vale lembrar que o mundo e o ano começam pela palavra de Deus.",
+  "perguntas": [
+   "Que “caos e vazio” (v. 2) você traz para este novo ano, e o que significa entregá-lo ao Deus que cria pela palavra?",
+   "Como saber que tudo foi feito por meio do Filho (Jo 1:3) muda o modo de olhar para o seu trabalho e para a criação?",
+   "Que palavra de Deus você quer que “ilumine” os primeiros dias deste ano (Gn 1:3; Jo 1:4-5)?"
+  ],
+  "oracao": "Deus Criador, no princípio tu falaste e houve luz. Obrigado porque o Verbo, por quem tudo foi feito, se fez carne para nos salvar. Coloco este novo ano diante de ti: põe ordem no meu caos e faz brilhar a tua luz nas minhas trevas. Em nome de Jesus. Amém.",
+  "apoio": [
+   "Gn 1:1-5 e Jo 1:1-5 (parte 1)",
+   "bara’, “criar” (parte 2)",
+   "episódio da Criação, data e destinatários de Gênesis (parte 3)",
+   "Calvino, Keil-Delitzsch, Henry, Confissão Belga 12 e CFW 4.1 (parte 4)",
+   "Jo 1:1-3 e Hb 11:3 (OpenBible)"
+  ]
+ },
+ "ligacao": {
+  "titulo": "Gênesis 1 ↔ João 1",
+  "frase": "João abre o seu Evangelho com as mesmas palavras de Gênesis — “no princípio” — para mostrar que o Deus que criou pela palavra criou por meio do Verbo, que se fez carne.",
+  "de": {
+   "ref": "Gen.1.1",
+   "rotulo": "Gn 1:1",
+   "href": "/estudo/genesis/1?v=1"
+  },
+  "para": {
+   "ref": "Jhn.1.1-3",
+   "rotulo": "Jo 1:1-3",
+   "href": "/estudo/joao/1?v=1-3"
+  },
+  "votos": 390,
+  "fonte": "Referência cruzada: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Jhn.1.1-3",
+    "rotulo": "Jo 1:1-3",
+    "href": "/estudo/joao/1?v=1-3",
+    "votos": 390,
+    "texto": "No princípio era a Palavra, e a Palavra estava com Deus, e a Palavra era Deus."
+   },
+   {
+    "ref": "Heb.11.3",
+    "rotulo": "Hb 11:3",
+    "href": "/estudo/hebreus/11?v=3",
+    "votos": 281,
+    "texto": "Pela fé entendemos que as eras foram postas em ordem pela palavra de Deus, de maneira que as coisas que se veem não foram feitas de algo visível."
+   },
+   {
+    "ref": "Col.1.16-17",
+    "rotulo": "Cl 1:16-17",
+    "href": "/estudo/colossenses/1?v=16-17",
+    "votos": 179,
+    "texto": "porque nele foram criadas todas as coisas que há nos céus e na terra, visíveis e invisíveis, sejam tronos, sejam domínios, sejam principados, sejam autoridades; todas as coisas foram criadas por ele e para ele."
+   },
+   {
+    "ref": "Rev.4.11",
+    "rotulo": "Ap 4:11",
+    "href": "/estudo/apocalipse/4?v=11",
+    "votos": 209,
+    "texto": "“Digno és tu, Senhor, de receberes glória, honra e poder; porque tu criaste todas as coisas, e por causa da tua vontade elas são e foram criadas!”"
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": null
+}

@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-08",
+  "serie": "Os livros e as suas ligações (janeiro de 2027)",
+  "titulo": "Não matarás",
+  "tema": "Os Dez Mandamentos começam com a redenção (“te tirei do Egito”); no Sermão do Monte, Jesus leva o “não matarás” até a ira do coração.",
+  "leitura": { "ref": "Exo.20.1-17", "foco": 13, "segunda": "Mat.5.21-24" },
+  "ligacao": { "titulo": "Êxodo 20 ↔ Mateus 5", "frase": "Jesus cita o sexto mandamento — “não matarás” — e mostra que ele já é quebrado pela ira e pelo desprezo contra o irmão, chamando à reconciliação antes da oferta.", "xref": ["Mat.5.21", "Exo.20.13"] },
+  "palavra": {
+    "idx": 1,
+    "sentido": "Ratsaḥ é “matar, assassinar”. Strong o define como “propriamente, despedaçar; isto é, matar (um ser humano), especialmente assassinar”. Não é o verbo genérico de matar animais nem o de executar uma sentença; Gill lembra que o mandamento trata de tirar injustamente a vida humana. O mesmo verbo volta na repetição do Decálogo em Dt 5:17. Keil e Delitzsch observam que a segunda tábua avança da ação até o desejo (“não cobiçarás”), sinal de que a lei alcança o coração — exatamente o que Jesus mostra em Mt 5.",
+    "outras": ["Deu.5.17", "Num.35.16"]
+  },
+  "contexto": { "campos": ["contexto"], "episodio": "A aliança do Sinai e o Decálogo", "lugares": false },
+  "referencias": ["Mat.5.21-22", "Rom.13.9", "1Jn.3.12-15", "Jas.2.11"],
+  "tradicao": {
+    "comentarios": [
+      { "id": "john-calvin", "ref": "Exo.20.13", "trecho": "The sum of this Commandment is, that we should not unjustly do violence to any one.", "pt": "A suma deste mandamento é que não façamos violência injusta a ninguém." },
+      { "id": "john-calvin", "ref": "Exo.20.13", "trecho": "Undoubtedly God would have the remains of His image, which still shine forth in men, to continue in some estimation, so that all might feel that every homicide is an offense against Him", "pt": "Sem dúvida Deus quer que os restos da sua imagem, que ainda brilham nos homens, continuem a ser estimados, para que todos sintam que todo homicídio é uma ofensa contra ele" },
+      { "id": "keil-delitzsch", "ref": "Exo.20.13", "trecho": "the subsequent advance to the prohibition of desire is a proof that the deed is not to be separated from the disposition", "pt": "o avanço seguinte, até a proibição do desejo, é prova de que o ato não deve ser separado da disposição interior" },
+      { "id": "geneva", "ref": "Exo.20.13", "trecho": "(i) But love and preserve your brother's life.", "pt": "(i) Mas ama e preserva a vida do teu irmão." }
+    ],
+    "confissoes": [
+      { "doc": "bcw", "k": "43", "ref": "Exo.20.2", "pt": "P. Qual é o prefácio dos Dez Mandamentos? R. O prefácio dos Dez Mandamentos está nestas palavras: Eu sou o Senhor teu Deus, que te tirei da terra do Egito, da casa da servidão." },
+      { "doc": "bcw", "k": "67", "ref": "Exo.20.13", "pt": "P. Qual é o sexto mandamento? R. O sexto mandamento é: Não matarás." }
+    ]
+  },
+  "devocional": {
+    "aplicacao": "Os mandamentos não começam com uma ordem, mas com um fato: “Eu sou o SENHOR teu Deus, que te tirei da terra do Egito”. O Breve Catecismo chama isso de prefácio: a lei é dada a um povo já redimido. O episódio do Sinai no app lembra que a estrutura segue os tratados do segundo milênio: o grande Rei se apresenta, recorda o que fez e então estabelece as cláusulas. Calvino resume o sexto mandamento: não fazer violência injusta a ninguém, porque em cada pessoa ainda brilham restos da imagem de Deus. A nota de Genebra vira a proibição em dever: ama e preserva a vida do teu irmão. Keil e Delitzsch notam que a lei avança até o desejo; Jesus faz o mesmo: quem se ira contra o irmão ou o despreza já está sob juízo, e a reconciliação vem antes da oferta (Mt 5:21-24). Ninguém passa nesse teste — e por isso precisamos do Redentor que o prefácio anuncia.",
+    "perguntas": [
+      "Com quem você precisa se reconciliar antes de “levar a sua oferta” ao altar (Mt 5:23-24)?",
+      "Que palavras de desprezo — como “tolo” — você tem usado contra alguém, em voz alta ou no coração?",
+      "Como lembrar que a lei foi dada a um povo já libertado muda a sua maneira de obedecer?"
+    ],
+    "oracao": "Senhor, tu me tiraste da escravidão antes de me dar os teus mandamentos. Confesso a ira e o desprezo que guardo no coração. Ensina-me a amar e preservar a vida do meu próximo, e dá-me coragem para buscar a reconciliação hoje. Em nome de Jesus. Amém.",
+    "apoio": ["Êx 20:1-17 e Mt 5:21-24 (parte 1)", "ratsaḥ, “assassinar” (parte 2)", "episódio do Sinai e contexto do Êxodo (parte 3)", "Calvino, Keil-Delitzsch, Genebra e Breve Catecismo 43 e 67 (parte 4)", "Mt 5:21-22 e 1Jo 3:15 (OpenBible)"]
+  },
+  "musica": null
+}

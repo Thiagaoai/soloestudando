@@ -1,0 +1,35 @@
+{
+  "date": "2027-01-05",
+  "serie": "Os livros e as suas ligações (janeiro de 2027)",
+  "titulo": "Sacerdote do Deus Altíssimo",
+  "tema": "Melquisedeque, rei de Salém e sacerdote, abençoa Abraão; Hebreus o vê como figura do sacerdócio eterno de Cristo.",
+  "leitura": { "ref": "Gen.14.17-20", "foco": 18, "segunda": "Heb.7.1-3" },
+  "ligacao": { "titulo": "Gênesis 14 ↔ Hebreus 7", "frase": "Hebreus lê os poucos versículos sobre Melquisedeque — rei de justiça, rei de paz, sacerdote que abençoa Abraão — como figura de um sacerdócio superior ao de Levi: o de Cristo.", "xref": ["Heb.7.1", "Gen.14.18-20"] },
+  "palavra": {
+    "idx": 8,
+    "sentido": "Kohen é “sacerdote”. Strong o define como “literalmente, aquele que oficia, um sacerdote”. É a primeira vez que a palavra aparece na Bíblia, e aparece antes de Arão e de Levi: Melquisedeque é sacerdote de ’El ‘Elyon, “o Deus Altíssimo”. Por isso o Salmo 110 pode prometer ao Rei davídico um sacerdócio “segundo a ordem de Melquisedeque”, e Hebreus constrói o argumento sobre isso.",
+    "outras": ["Psa.110.4", "Exo.19.6"]
+  },
+  "contexto": { "campos": ["cenario", "contexto"], "lugares": false },
+  "referencias": ["Psa.110.4", "Heb.5.6", "Heb.5.10", "Psa.76.2"],
+  "tradicao": {
+    "comentarios": [
+      { "id": "john-calvin", "ref": "Gen.14.18", "trecho": "Melchizedek, the chief father of the Church, having entertained Abram at a feast, blessed him, in virtue of his priesthood, and received tithes from him.", "pt": "Melquisedeque, o principal pai da Igreja, depois de receber Abrão num banquete, abençoou-o em virtude do seu sacerdócio e recebeu dele os dízimos." },
+      { "id": "jamieson-fausset-brown", "ref": "Gen.14.18", "trecho": "This king who was a type of the Saviour (Heb 7:1), came to bless God for the victory which had been won, and in the name of God to bless Abram", "pt": "Este rei, que foi tipo do Salvador (Hb 7:1), veio bendizer a Deus pela vitória alcançada e, em nome de Deus, abençoar Abrão" },
+      { "id": "geneva", "ref": "Gen.14.18", "trecho": "(h) For Abram and his soldiers refreshment, not to offer sacrifice.", "pt": "(h) Para refrigério de Abrão e dos seus soldados, não para oferecer sacrifício." },
+      { "id": "john-gill", "ref": "Gen.14.18", "trecho": "and especially it cannot be said of him that he was without father or mother, or that those were not known, since Shem's parentage and pedigree are famous enough", "pt": "e sobretudo não se poderia dizer dele [se fosse Sem] que era sem pai nem mãe, ou que estes eram desconhecidos, já que a ascendência e a genealogia de Sem são bem conhecidas" }
+    ],
+    "confissoes": []
+  },
+  "devocional": {
+    "aplicacao": "Abraão volta da batalha e recebe duas visitas: o rei de Sodoma e um rei-sacerdote misterioso, Melquisedeque, que traz pão e vinho, bendiz o Deus Altíssimo e abençoa Abraão, que lhe dá o dízimo. Gênesis não diz mais nada sobre ele. Os comentaristas discutem quem ele era; Gill rejeita a ideia judaica de que fosse Sem, porque de Sem se conhece a genealogia. A nota de Genebra insiste que o pão e o vinho eram refrigério, não sacrifício. JFB e Calvino destacam o essencial: um sacerdote a quem o próprio Abraão se submete. Hebreus 7 usa justamente o silêncio de Gênesis: sem genealogia registrada, ele é “feito semelhante ao Filho de Deus” e permanece sacerdote para sempre. Cristo é sacerdote não por descendência de Levi, mas por juramento de Deus (Sl 110:4).",
+    "perguntas": [
+      "O que significa para a sua oração ter um sacerdote que “permanece para sempre” (Hb 7:3)?",
+      "Abraão recusou as riquezas de Sodoma (Gn 14:22-23) e honrou Melquisedeque. De quem você tem aceitado “bênçãos”?",
+      "Como o nome “rei de justiça” e “rei de paz” (Hb 7:2) descreve o que você precisa de Cristo hoje?"
+    ],
+    "oracao": "Senhor Jesus, sacerdote para sempre segundo a ordem de Melquisedeque, obrigado porque intercedes por mim junto ao Pai. Sê o meu rei de justiça e de paz. Que eu, como Abraão, honre a Deus com o que tenho e não busque bênçãos onde ele não as dá. Amém.",
+    "apoio": ["Gn 14:17-20 e Hb 7:1-3 (parte 1)", "kohen, “sacerdote” (parte 2)", "cenário e contexto patriarcal (parte 3)", "Calvino, JFB, Genebra e Gill (parte 4); nenhuma confissão do app cita Gn 14:18", "Sl 110:4 e Hb 5:6 (OpenBible)"]
+  },
+  "musica": null
+}

@@ -1,0 +1,35 @@
+{
+  "date": "2027-01-10",
+  "serie": "Os livros e as suas ligações (janeiro de 2027)",
+  "titulo": "Expiação para purificar-vos",
+  "tema": "Uma vez por ano, no Dia da Expiação, o sumo sacerdote fazia expiação por todo o povo; Hebreus mostra Cristo entrando uma vez por todas com o próprio sangue.",
+  "leitura": { "ref": "Lev.16.29-34", "foco": 30, "segunda": "Heb.9.6-14" },
+  "ligacao": { "titulo": "Levítico 16 ↔ Hebreus 9", "frase": "Hebreus lembra que só o sumo sacerdote entrava no Santo dos Santos, uma vez por ano, com sangue; Cristo entrou de uma vez por todas, com o próprio sangue, e obteve eterna redenção.", "xref": ["Heb.9.7", "Lev.16.34"] },
+  "palavra": {
+    "idx": 3,
+    "sentido": "Kipper é o verbo da expiação (de onde vem Yom Kippur, “Dia da Expiação”). Strong o define como “cobrir (especificamente com betume); figuradamente, expiar ou perdoar, aplacar ou cancelar”. No v. 30 a expiação tem um alvo: “para purificar-vos; de todos os vossos pecados sereis purificados diante do SENHOR”. Gill vê aí o tipo do sacrifício de Cristo, cujo sangue purifica de todo pecado.",
+    "outras": ["Lev.17.11", "Exo.30.10"]
+  },
+  "contexto": { "campos": ["contexto", "proposito"], "episodio": "O Dia da Expiação" },
+  "referencias": ["Heb.9.13-14", "1Jn.1.7-9", "Heb.10.1-2", "Psa.51.2"],
+  "tradicao": {
+    "comentarios": [
+      { "id": "john-calvin", "ref": "Lev.16.29", "trecho": "that the external ceremony might be a most unmistakable sign of that atonement, whereby, in the fullness of time, they were to be reconciled to God.", "pt": "para que a cerimônia exterior fosse um sinal inconfundível daquela expiação pela qual, na plenitude do tempo, eles seriam reconciliados com Deus." },
+      { "id": "john-gill", "ref": "Lev.16.30", "trecho": "typical of the sacrifice of Christ, whose soul was made an offering for sin whereby atonement is made for it, and whose blood cleanses from all sin.", "pt": "figura do sacrifício de Cristo, cuja alma foi feita oferta pelo pecado, pela qual se faz expiação por ele, e cujo sangue purifica de todo pecado." },
+      { "id": "john-gill", "ref": "Lev.16.30", "trecho": "on the day of atonement only by the high priest, who was a type of Christ our high priest", "pt": "no Dia da Expiação, somente pelo sumo sacerdote, que era figura de Cristo, o nosso sumo sacerdote" },
+      { "id": "jamieson-fausset-brown", "ref": "Lev.16.29", "trecho": "This day of annual expiation for all the sins, irreverences, and impurities of all classes in Israel during the previous year, was to be observed as a solemn fast", "pt": "Este dia de expiação anual por todos os pecados, irreverências e impurezas de todas as classes em Israel durante o ano anterior devia ser guardado como um jejum solene" }
+    ],
+    "confissoes": []
+  },
+  "devocional": {
+    "aplicacao": "Levítico responde a uma pergunta: como um povo pecador pode se aproximar do Deus santo? O Dia da Expiação era a resposta mais solene: um dia por ano, jejum, nenhum trabalho, e o sumo sacerdote entrando no Santo dos Santos com sangue, enquanto o bode emissário levava os pecados para o deserto. JFB lembra que era expiação por todos os pecados, irreverências e impurezas de todas as classes do povo durante o ano. Calvino chama a cerimônia de sinal inconfundível da expiação pela qual, na plenitude do tempo, seriam reconciliados com Deus. Hebreus 9 lê o mesmo dia e destaca as diferenças: lá, todo ano; aqui, uma vez por todas. Lá, sangue de bodes; aqui, o próprio sangue de Cristo, que purifica a consciência das obras mortas para servirmos ao Deus vivo (Hb 9:14). O alvo do v. 30 se cumpre em Cristo: “de todos os vossos pecados sereis purificados diante do SENHOR”.",
+    "perguntas": [
+      "Há algum pecado que você ainda trata como se precisasse ser expiado de novo, todo ano, por você mesmo?",
+      "O que significa ter a consciência purificada “das obras mortas” (Hb 9:14) na sua rotina desta semana?",
+      "Israel “afligia a alma” no Dia da Expiação. Que lugar a confissão sincera tem na sua vida com Deus?"
+    ],
+    "oracao": "Senhor, eu não poderia entrar na tua presença com os meus pecados. Obrigado porque Cristo, o nosso sumo sacerdote, entrou uma vez por todas com o próprio sangue. Purifica a minha consciência das obras mortas para que eu te sirva, Deus vivo, com alegria. Amém.",
+    "apoio": ["Lv 16:29-34 e Hb 9:6-14 (parte 1)", "kipper, “expiar” (parte 2)", "episódio “O Dia da Expiação”, contexto e propósito de Levítico (parte 3)", "Calvino, Gill e JFB (parte 4); nenhuma confissão do app cita Lv 16:30", "Hb 9:13-14 e 1Jo 1:7-9 (OpenBible)"]
+  },
+  "musica": null
+}

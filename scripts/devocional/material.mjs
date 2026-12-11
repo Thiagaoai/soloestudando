@@ -18,6 +18,11 @@ for (const [v, t] of passageText(ref)) console.log(`${v} ${t}`);
 const { lang, words } = origWords(r.book, r.ch, focus);
 console.log(`\n## Original v.${focus} (${lang})`);
 console.log(words.map((w, i) => `${i}:${w[0]}=${w[2]}[${mainStrong(w, lang)}|${w[4]}]`).join("  "));
+if (process.env.LEXALL) for (const [i, w] of words.entries()) {
+  const L = lex(mainStrong(w, lang));
+  if (!L || L.occ.length > 1500) continue;
+  console.log(`  ${i} ${L.key} ${L.entry.l} (${L.entry.t}) n=${L.occ.length} g=${L.entry.g} | ${(L.entry.s?.def || "").slice(0, 110)}`);
+}
 for (const a of rest.filter((a) => /^[HG]\d/.test(a))) {
   const L = lex(a);
   if (!L) continue;
@@ -60,6 +65,10 @@ console.log(`\n## Comentários v.${focus}`);
 const ids = Object.keys(COMMENTARIES).filter((id) => !(id === "keil-delitzsch" && BOOK[r.book].testament === "NT"));
 for (const id of ids) {
   const ch = await commentary(id, r.book, r.ch).catch(() => null);
-  const t = commentaryVerse(ch, focus);
+  let t = commentaryVerse(ch, focus);
+  if (!t && ch) {
+    const keys = ch.content.filter((c) => c.type === "verse").map((c) => c.number).filter((n) => n <= focus);
+    if (keys.length) t = `[seção v${keys[keys.length - 1]}] ` + commentaryVerse(ch, keys[keys.length - 1]);
+  }
   if (t) console.log(`\n### ${id}\n${t.slice(0, commMax)}`);
 }

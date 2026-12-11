@@ -1,0 +1,258 @@
+{
+ "date": "2027-01-07",
+ "serie": "Os livros e as suas ligações (janeiro de 2027)",
+ "titulo": "Que é isto? O pão do céu",
+ "tema": "No deserto, Deus faz chover pão do céu a um povo que murmura; Jesus diz que ele mesmo é o verdadeiro pão que desce do céu.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Exo.16.11-18",
+  "rotulo": "Êxodo 16:11-18",
+  "href": "/estudo/exodo/16?v=11-18",
+  "capitulo": "/estudo/exodo/16",
+  "foco": 15,
+  "texto": [
+   [
+    11,
+    "E o SENHOR falou a Moisés, dizendo:"
+   ],
+   [
+    12,
+    "Eu ouvi as murmurações dos filhos de Israel; fala-lhes, dizendo: Ao entardecer comereis carne, e pela manhã vos fartareis de pão, e sabereis que eu sou o SENHOR vosso Deus."
+   ],
+   [
+    13,
+    "E vinda a tarde subiram codornizes que cobriram o acampamento; e à manhã desceu orvalho em derredor do acampamento."
+   ],
+   [
+    14,
+    "E quando o orvalho cessou de descer, eis sobre a face do deserto uma coisa miúda, redonda, miúda como uma geada sobre a terra."
+   ],
+   [
+    15,
+    "E vendo-o os filhos de Israel, se disseram uns aos outros: Que é isto? porque não sabiam que era. Então Moisés lhes disse: É o pão que o SENHOR vos dá para comer."
+   ],
+   [
+    16,
+    "Isto é o que o SENHOR mandou: Colhereis dele cada um segundo puder comer; um gômer por cabeça, conforme o número de vossas pessoas, tomareis cada um para os que estão em sua tenda."
+   ],
+   [
+    17,
+    "E os filhos de Israel o fizeram assim: e recolheram uns mais, outros menos:"
+   ],
+   [
+    18,
+    "E mediam-no por gômer, e não sobrava ao que havia recolhido muito, nem faltava ao que havia recolhido pouco: cada um recolheu conforme o que havia de comer."
+   ]
+  ],
+  "segunda": {
+   "ref": "Jhn.6.30-35",
+   "rotulo": "João 6:30-35",
+   "href": "/estudo/joao/6?v=30-35",
+   "texto": [
+    [
+     30,
+     "Disseram-lhe pois: “Que sinal, pois, tu realizas para que o vejamos, e creiamos em ti? Que obra tu fazes?"
+    ],
+    [
+     31,
+     "Nossos pais comeram o maná no deserto, como está escrito: ‘Ele lhes deu pão do céu para comer.’”"
+    ],
+    [
+     32,
+     "Então Jesus lhes disse: “Em verdade, em verdade vos digo, que não foi Moisés que vos deu o pão do céu; mas meu Pai vos dá o verdadeiro pão do céu."
+    ],
+    [
+     33,
+     "Pois o pão de Deus é aquele que desce do céu e dá vida ao mundo”."
+    ],
+    [
+     34,
+     "Disseram-lhe, pois: “Senhor, dá-nos sempre deste pão”."
+    ],
+    [
+     35,
+     "E Jesus lhes disse: “Eu sou o pão da vida; quem vem a mim jamais terá fome, e quem crê em mim nunca terá sede."
+    ]
+   ]
+  },
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Exo.16.15",
+  "rotulo": "Êxodo 16:15",
+  "lingua": "hebraico",
+  "forma": "מָ֣ן",
+  "transliteracaoForma": "man",
+  "glosaInterlinear": "what?",
+  "lema": "מָן",
+  "transliteracao": "man",
+  "strong": "H4478B",
+  "strongDef": "literally a whatness (so to speak), i.e. manna (so called from the question about it)",
+  "strongKjv": "manna.",
+  "derivacao": "from H4100 (מָה);",
+  "bdb": "מָן in Ex 16:15 (with reference to the manna), most prob. ‘What is it?’ the question being intended as a popular etym. of מָן ‘manna’",
+  "abbottSmith": null,
+  "glosa": "What?",
+  "ocorrencias": 1,
+  "morfologia": {
+   "codigo": "HPi",
+   "resumo": "pronome (interrogativo)",
+   "partes": [
+    "Tipo: interrogativo"
+   ]
+  },
+  "sentido": "Man é a pergunta “que é?”. Strong a explica como “literalmente, um ‘que-é’, isto é, o maná, assim chamado pela pergunta feita sobre ele”. Os israelitas viram a coisa no chão e disseram man hu’, “que é isto?”, porque não sabiam o que era — e o nome ficou. Henry lembra as leituras possíveis da exclamação (desprezo, espanto ou “é uma porção”), e Gill e a nota de Genebra registram outra explicação antiga: “porção, dádiva, alimento preparado”.",
+  "outras": [],
+  "href": "/lexico/H4478B",
+  "fontes": [
+   "Texto hebraico e morfologia: TAHOT — Tyndale House/STEPBible (CC BY 4.0), do Códice de Leningrado (WLC/OSHB)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Brown-Driver-Briggs (1906)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Cenário",
+    "texto": "Egito (delta do Nilo, terra de Gósen), travessia do mar, deserto do Sinai e o monte Sinai (Horebe), onde Israel permanece cerca de um ano.",
+    "fonte": "Contexto histórico do app — Êxodo, “Cenário”"
+   }
+  ],
+  "epoca": {
+   "nome": "Egito e Êxodo",
+   "resumo": "Escravidão, êxodo, Sinai e deserto (Êx–Dt).",
+   "ano": -1490
+  },
+  "lugares": [],
+  "href": "/estudo/exodo/16?v=15&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: E. J. Young, An Introduction to the Old Testament (Eerdmans, 1949; ed. rev. 1964); K. A. Kitchen, On the Reliability of the Old Testament (Eerdmans, 2003); J. B. Pritchard (org.), Ancient Near Eastern Texts Relating to the Old Testament (Princeton, 3ª ed. 1969); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856); G. Vos, Teologia Bíblica (orig. Biblical Theology, 1948))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "Matthew Henry",
+    "obra": "Commentary on the Whole Bible (1706–1721)",
+    "ref": "Exo.16.13",
+    "rotulo": "Êxodo 16:13",
+    "original": "Note, God gives us of the good things of this life, not only for necessity, but for delight, that we may not only serve him, but serve him cheerfully.",
+    "pt": "Note: Deus nos dá as coisas boas desta vida não só por necessidade, mas para nosso deleite, para que não apenas o sirvamos, mas o sirvamos com alegria.",
+    "href": "/estudo/exodo/16?v=13&aba=comentarios",
+    "fonte": "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Êxodo 16:13 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Matthew Henry",
+    "obra": "Commentary on the Whole Bible (1706–1721)",
+    "ref": "Exo.16.13",
+    "rotulo": "Êxodo 16:13",
+    "original": "They called it manna, manhu, \"What is this?\"",
+    "pt": "Chamaram-no maná, man hu, “Que é isto?”",
+    "href": "/estudo/exodo/16?v=13&aba=comentarios",
+    "fonte": "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Êxodo 16:13 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "John Gill",
+    "obra": "Exposition of the Old and New Testaments (1746–1763)",
+    "ref": "Exo.16.15",
+    "rotulo": "Êxodo 16:15",
+    "original": "so Christ is appointed of God, and prepared in his purposes and decrees, and delivered out, by his grace as proper food for his people",
+    "pt": "assim Cristo é designado por Deus, preparado nos seus propósitos e decretos e distribuído pela sua graça como alimento próprio para o seu povo",
+    "href": "/estudo/exodo/16?v=15&aba=comentarios",
+    "fonte": "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Êxodo 16:15 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Bíblia de Genebra",
+    "obra": "notas da Geneva Bible (1599)",
+    "ref": "Exo.16.15",
+    "rotulo": "Êxodo 16:15",
+    "original": "(f) Which signifies a part, portion, or gift: also meat prepared.",
+    "pt": "(f) Que significa parte, porção ou dádiva; também alimento preparado.",
+    "href": "/estudo/exodo/16?v=15&aba=comentarios",
+    "fonte": "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Êxodo 16:15 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [],
+  "fontes": [
+   "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Êxodo 16:13 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Êxodo 16:15 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Êxodo 16:15 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "Um mês depois de sair do Egito, Israel já murmurava contra Moisés por comida. Deus responde com codornizes à tarde e, de manhã, uma coisa fina no chão que ninguém sabia o que era: “Que é isto?” Henry nota que Deus dá não só o necessário, mas também o que alegra, para que o sirvamos com alegria. O maná vinha todo dia, na medida de cada um: quem colheu muito não teve sobra, quem colheu pouco não teve falta (v. 18). Em João 6, a multidão alimentada pede um sinal e cita o maná. Jesus corrige: não foi Moisés, foi o Pai quem deu o pão do céu, e o verdadeiro pão é aquele que desce do céu e dá vida ao mundo. “Eu sou o pão da vida” (Jo 6:35). Gill aplica: Cristo é o alimento preparado pelo Pai e distribuído pela graça. O maná sustentava por um dia; Cristo sacia para sempre.",
+  "perguntas": [
+   "Sobre o que você tem murmurado nestes dias, como Israel no deserto?",
+   "O maná vinha um dia de cada vez. O que significa confiar em Deus para o pão “de hoje”?",
+   "Em que você tem buscado ser saciado além de Cristo, o pão da vida (Jo 6:35)?"
+  ],
+  "oracao": "Pai, tu alimentaste o teu povo no deserto mesmo quando ele murmurava. Obrigado por Jesus, o verdadeiro pão do céu. Perdoa a minha ingratidão e ensina-me a depender de ti a cada dia. Que eu me sacie em Cristo e o sirva com alegria. Amém.",
+  "apoio": [
+   "Êx 16:11-18 e Jo 6:30-35 (parte 1)",
+   "man, “que é?” (parte 2)",
+   "cenário do Êxodo (parte 3)",
+   "Henry, Gill e Genebra (parte 4); nenhuma confissão do app cita Êx 16:15",
+   "Jo 6:31-32 e 1Co 10:3 (OpenBible)"
+  ]
+ },
+ "ligacao": {
+  "titulo": "Êxodo 16 ↔ João 6",
+  "frase": "A multidão cita o maná para pedir um sinal; Jesus responde que não foi Moisés quem deu o pão do céu, e que o verdadeiro pão de Deus é ele mesmo.",
+  "de": {
+   "ref": "Jhn.6.31",
+   "rotulo": "Jo 6:31",
+   "href": "/estudo/joao/6?v=31"
+  },
+  "para": {
+   "ref": "Exo.16.4-15",
+   "rotulo": "Êx 16:4-15",
+   "href": "/estudo/exodo/16?v=4-15"
+  },
+  "votos": 9,
+  "fonte": "Referência cruzada: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Jhn.6.31-32",
+    "rotulo": "Jo 6:31-32",
+    "href": "/estudo/joao/6?v=31-32",
+    "votos": 8,
+    "texto": "Nossos pais comeram o maná no deserto, como está escrito: ‘Ele lhes deu pão do céu para comer.’”"
+   },
+   {
+    "ref": "Jhn.6.58",
+    "rotulo": "Jo 6:58",
+    "href": "/estudo/joao/6?v=58",
+    "votos": 8,
+    "texto": "Este é o pão que desceu do céu; não como vossos pais, que comeram o maná, e morreram; quem comer este pão viverá para sempre”."
+   },
+   {
+    "ref": "1Co.10.3",
+    "rotulo": "1Co 10:3",
+    "href": "/estudo/1-corintios/10?v=3",
+    "votos": 6,
+    "texto": "E todos comeram de um mesmo alimento espiritual;"
+   },
+   {
+    "ref": "Deu.8.3",
+    "rotulo": "Dt 8:3",
+    "href": "/estudo/deuteronomio/8?v=3",
+    "votos": 6,
+    "texto": "E te afligiu, e te fez ter fome, e te sustentou com maná, comida que não conhecias tu, nem teus pais a conheciam; para fazer-te saber que o homem não viverá de só pão, mas de tudo o que sai da boca do SENHOR viverá o homem."
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": null
+}

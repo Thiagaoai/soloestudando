@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "serie": "Os livros e as suas ligações (janeiro de 2027)",
+  "titulo": "No princípio",
+  "tema": "O Deus que cria pela palavra (Gn 1) é revelado no Verbo por quem todas as coisas foram feitas (Jo 1).",
+  "leitura": { "ref": "Gen.1.1-5", "foco": 1, "segunda": "Jhn.1.1-5" },
+  "ligacao": { "titulo": "Gênesis 1 ↔ João 1", "frase": "João abre o seu Evangelho com as mesmas palavras de Gênesis — “no princípio” — para mostrar que o Deus que criou pela palavra criou por meio do Verbo, que se fez carne.", "xref": ["Gen.1.1", "Jhn.1.1-3"] },
+  "palavra": {
+    "idx": 1,
+    "sentido": "Bara’ é “criar”. Strong o define como “criar (em sentido absoluto)” e, em sentido derivado, “cortar, formar”. Calvino observa que Moisés não usou yatsar, “moldar, formar”, mas bara’, e conclui que o mundo foi feito do nada. No Antigo Testamento o sujeito desse verbo é sempre Deus; ele volta na criação do homem (Gn 1:27) e na oração do Salmo 51: “cria em mim um coração puro”.",
+    "outras": ["Gen.1.27", "Psa.51.10", "Isa.65.17"]
+  },
+  "contexto": { "campos": ["data", "destinatarios"], "episodio": "Criação" },
+  "referencias": ["Jhn.1.1-3", "Heb.11.3", "Col.1.16-17", "Rev.4.11"],
+  "tradicao": {
+    "comentarios": [
+      { "id": "john-calvin", "ref": "Gen.1.1", "trecho": "Therefore his meaning is, that the world was made out of nothing.", "pt": "Portanto, o sentido é que o mundo foi feito do nada." },
+      { "id": "keil-delitzsch", "ref": "Gen.1.1", "trecho": "is used absolutely, like ἐν ἀρχῇ in Joh 1:1, and מראשׁיח in Isa 46:10.", "pt": "é usado de modo absoluto, como ἐν ἀρχῇ em Jo 1:1 e “desde o princípio” em Is 46:10." },
+      { "id": "matthew-henry", "ref": "Gen.1.1", "trecho": "we find, to our comfort, the first article of our creed, that God the Father Almighty is the Maker of heaven and earth, and as such we believe in him.", "pt": "encontramos, para nosso consolo, o primeiro artigo do nosso credo: que Deus Pai Todo-poderoso é o Criador do céu e da terra, e como tal cremos nele." }
+    ],
+    "confissoes": [
+      { "doc": "cb", "k": "12", "ref": "Gen.1.1", "trecho": "created heaven and earth and all other creatures from nothing, by the Word- that is to say, by the Son.", "pt": "[o Pai] criou o céu, a terra e todas as demais criaturas do nada, pela Palavra — isto é, pelo Filho." },
+      { "doc": "cfw", "k": "4.1", "ref": "Gen.1.2", "trecho": "It pleased God the Father, Son, and Holy Ghost,[1] for the manifestation of the glory of his eternal power, wisdom, and goodness,[2] in the beginning, to create or make of nothing the world", "pt": "Aprouve a Deus Pai, Filho e Espírito Santo, para manifestação da glória do seu eterno poder, sabedoria e bondade, criar ou fazer do nada, no princípio, o mundo" }
+    ]
+  },
+  "devocional": {
+    "aplicacao": "O ano começa onde a Bíblia começa: “No princípio criou Deus os céus e a terra.” Gênesis foi escrito para um Israel recém-saído do Egito, que precisava saber de onde vinham o mundo e o próprio povo; o episódio da Criação no app lembra que o relato desmonta os mitos do Antigo Oriente: não há guerra entre deuses, só um Deus que fala. Calvino tira do verbo bara’ a conclusão de que tudo foi feito do nada; Keil e Delitzsch notam que “no princípio” é usado como em Jo 1:1. É ali que João começa: o Verbo estava com Deus, e todas as coisas foram feitas por ele. A Confissão Belga junta os dois textos: o Pai criou tudo do nada pela Palavra, isto é, pelo Filho. Henry chama Gn 1:1 de primeiro artigo do nosso credo. Num primeiro de janeiro, antes de qualquer plano nosso, vale lembrar que o mundo e o ano começam pela palavra de Deus.",
+    "perguntas": [
+      "Que “caos e vazio” (v. 2) você traz para este novo ano, e o que significa entregá-lo ao Deus que cria pela palavra?",
+      "Como saber que tudo foi feito por meio do Filho (Jo 1:3) muda o modo de olhar para o seu trabalho e para a criação?",
+      "Que palavra de Deus você quer que “ilumine” os primeiros dias deste ano (Gn 1:3; Jo 1:4-5)?"
+    ],
+    "oracao": "Deus Criador, no princípio tu falaste e houve luz. Obrigado porque o Verbo, por quem tudo foi feito, se fez carne para nos salvar. Coloco este novo ano diante de ti: põe ordem no meu caos e faz brilhar a tua luz nas minhas trevas. Em nome de Jesus. Amém.",
+    "apoio": ["Gn 1:1-5 e Jo 1:1-5 (parte 1)", "bara’, “criar” (parte 2)", "episódio da Criação, data e destinatários de Gênesis (parte 3)", "Calvino, Keil-Delitzsch, Henry, Confissão Belga 12 e CFW 4.1 (parte 4)", "Jo 1:1-3 e Hb 11:3 (OpenBible)"]
+  },
+  "musica": null
+}

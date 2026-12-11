@@ -42,8 +42,29 @@ async function build(a) {
     capitulo: `/estudo/${book.slug}/${r.ch}`,
     foco,
     texto,
+    segunda: a.leitura.segunda
+      ? { ref: a.leitura.segunda, rotulo: refLabel(a.leitura.segunda), href: refHref(a.leitura.segunda), texto: passageText(a.leitura.segunda) }
+      : null,
     fontes: [BLIVRE],
   };
+  if (leitura.segunda?.texto.some(([, t]) => !t)) fail(d, `texto vazio em ${a.leitura.segunda}`);
+
+  // ligação AT ↔ NT (série de janeiro): tem de existir nas referências cruzadas do app
+  let ligacao = null;
+  if (a.ligacao) {
+    const [from, to] = a.ligacao.xref;
+    const fr = from.split(".");
+    const hit = xrefs(fr[0], +fr[1], +fr[2]).find(([x]) => x === to);
+    if (!hit) fail(d, `ligação ${from} → ${to} não está no OpenBible do app`);
+    ligacao = {
+      titulo: a.ligacao.titulo,
+      frase: a.ligacao.frase,
+      de: { ref: from, rotulo: xrefLabel(from), href: xrefHref(from) },
+      para: { ref: to, rotulo: xrefLabel(to), href: xrefHref(to) },
+      votos: hit ? hit[1] : 0,
+      fonte: "Referência cruzada: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge",
+    };
+  }
 
   // 2. palavra
   const P = a.palavra;
@@ -190,6 +211,7 @@ async function build(a) {
     contexto,
     tradicao,
     devocional,
+    ligacao,
     referencias: xsel.length ? { itens: xsel, fonte: "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge" } : null,
     musica: a.musica || null,
   };

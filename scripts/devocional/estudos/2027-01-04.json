@@ -1,0 +1,85 @@
+{
+  "date": "2027-01-04",
+  "serie": "Os livros e as suas ligações (janeiro de 2027)",
+  "titulo": "Deus proverá o cordeiro",
+  "tema": "No monte Moriá, Abraão oferece Isaque crendo que Deus proveria; Hebreus diz que ele considerou que Deus era poderoso até para ressuscitar.",
+  "leitura": {
+    "ref": "Gen.22.1-14",
+    "foco": 8,
+    "segunda": "Heb.11.17-19"
+  },
+  "ligacao": {
+    "titulo": "Gênesis 22 ↔ Hebreus 11",
+    "frase": "Hebreus lê a prova de Abraão como fé na ressurreição: ele recebeu Isaque de volta “como figura”.",
+    "xref": [
+      "Heb.11.17",
+      "Gen.22.1-12"
+    ]
+  },
+  "palavra": {
+    "idx": 3,
+    "sentido": "Ra’ah é o verbo comum de “ver”. Strong o define como “ver, literal ou figuradamente, em numerosas aplicações”, e o léxico do app separa aqui o sentido “ver, escolher/providenciar”. Literalmente Abraão diz: “Deus verá para si o cordeiro”. O mesmo verbo dá nome ao lugar no v. 14 — YHWH yir’eh, “o SENHOR proverá (verá)” —, de onde veio o ditado “no monte do SENHOR se proverá”. O léxico do app põe no mesmo sentido José aconselhando Faraó a “prover-se” de um homem sábio (Gn 41:33) e Deus dizendo a Samuel: “provi para mim um rei” entre os filhos de Jessé (1Sm 16:1). Prover, nessa língua, é ver antes e escolher.",
+    "outras": [
+      "Gen.41.33",
+      "1Sa.16.1"
+    ]
+  },
+  "contexto": {
+    "campos": [
+      "cenario"
+    ],
+    "episodio": "O sacrifício de Isaque (Aqedá)"
+  },
+  "referencias": [
+    "Jhn.1.29",
+    "Jhn.1.36",
+    "1Pe.1.19-20",
+    "Rev.5.12"
+  ],
+  "tradicao": {
+    "comentarios": [
+      {
+        "id": "geneva",
+        "ref": "Gen.22.8",
+        "trecho": "(d) The only way to overcome all temptation is to rest on God's providence.",
+        "pt": "(d) O único modo de vencer toda tentação é descansar na providência de Deus."
+      },
+      {
+        "id": "john-gill",
+        "ref": "Gen.22.8",
+        "trecho": "In which answer Abraham may have respect to the Messiah, the Lamb of God, John 1:29",
+        "pt": "Nesta resposta Abraão pode ter em vista o Messias, o Cordeiro de Deus (Jo 1:29)"
+      },
+      {
+        "id": "jamieson-fausset-brown",
+        "ref": "Gen.22.4",
+        "trecho": "It has been supposed that the design of this extraordinary transaction was to show him, by action instead of words, the way in which all the families of the earth should be blessed; and that in his answer to Isaac, he anticipated some substitution. It is more likely that his words were spoken evasively to his son in ignorance",
+        "pt": "Supõe-se que o propósito deste acontecimento extraordinário foi mostrar-lhe, por ação e não por palavras, o modo como todas as famílias da terra seriam abençoadas, e que na resposta a Isaque ele antecipava alguma substituição. É mais provável que as suas palavras tenham sido ditas ao filho de modo evasivo, sem saber"
+      },
+      {
+        "id": "john-calvin",
+        "ref": "Gen.22.8",
+        "trecho": "Here we perceive both the constancy of Abraham, and the modesty of his son.",
+        "pt": "Aqui percebemos tanto a constância de Abraão quanto a modéstia do seu filho."
+      }
+    ],
+    "confissoes": []
+  },
+  "devocional": {
+    "aplicacao": "Deus pede a Abraão o filho da promessa. Os dois sobem o monte, Isaque levando a lenha, e a pergunta corta: “onde está o cordeiro?” A resposta é “Deus verá para si o cordeiro”. Os comentaristas não concordam sobre o quanto Abraão sabia: Gill pensa que ele tinha em vista o Messias, o Cordeiro de Deus; JFB acha mais provável que ele falasse sem saber como Deus agiria. Hebreus dá a chave: Abraão considerou que Deus era poderoso até para ressuscitar Isaque dentre os mortos, e o recebeu de volta como figura (Hb 11:19). A nota de Genebra aplica a todos nós: o único modo de vencer a tentação é descansar na providência de Deus. Deus proveu um carneiro no lugar de Isaque; João Batista apontará para Jesus e dirá: “Eis o Cordeiro de Deus” (Jo 1:29). No monte do SENHOR se proverá.",
+    "perguntas": [
+      "O que Deus pode estar pedindo que você coloque no altar neste começo de ano?",
+      "Como a fé de Abraão na ressurreição (Hb 11:19) muda a forma de encarar uma perda?",
+      "Em que situação você precisa repetir hoje: “o SENHOR proverá”?"
+    ],
+    "oracao": "Deus que provês, tu viste antes de nós e preparaste o Cordeiro. Obrigado porque não poupaste o teu próprio Filho. Ajuda-me a confiar em ti quando a ordem for difícil e a resposta ainda não estiver à vista. Que eu descanse na tua providência. Em nome de Jesus. Amém.",
+    "apoio": [
+      "Gn 22:1-14 e Hb 11:17-19 (parte 1)",
+      "ra’ah, “ver / prover” (parte 2)",
+      "episódio da Aqedá (parte 3)",
+      "Genebra, Gill, JFB e Calvino (parte 4); nenhuma confissão do app cita Gn 22:8",
+      "Jo 1:29 (OpenBible)"
+    ]
+  },
+  "musica": null
+}

@@ -1,0 +1,295 @@
+{
+ "date": "2027-01-11",
+ "serie": "Os livros e as suas ligações (janeiro de 2027)",
+ "titulo": "Amarás o teu próximo como a ti mesmo",
+ "tema": "O mandamento que Jesus chama de segundo grande mandamento está em Levítico, ao lado de leis sobre juízo justo, calúnia e vingança.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Lev.19.15-18",
+  "rotulo": "Levítico 19:15-18",
+  "href": "/estudo/levitico/19?v=15-18",
+  "capitulo": "/estudo/levitico/19",
+  "foco": 18,
+  "texto": [
+   [
+    15,
+    "Não farás injustiça no juízo: não favorecerás deslealmente ao pobre, nem honrarás a face do poderoso: com justiça julgarás a teu próximo."
+   ],
+   [
+    16,
+    "Não andarás propagando boatos em teus povos. Não te porás contra o sangue de teu próximo: Eu sou o SENHOR."
+   ],
+   [
+    17,
+    "Não aborrecerás a teu irmão em teu coração: francamente repreenderás a teu próximo, e não consentirás sobre ele pecado."
+   ],
+   [
+    18,
+    "Não te vingarás, nem guardarás rancor aos filhos de teu povo: mas amarás a teu próximo como a ti mesmo: Eu sou o SENHOR."
+   ]
+  ],
+  "segunda": {
+   "ref": "Mat.22.34-40",
+   "rotulo": "Mateus 22:34-40",
+   "href": "/estudo/mateus/22?v=34-40",
+   "texto": [
+    [
+     34,
+     "E os fariseus, ouvindo que ele havia feito calar os saduceus, reuniram-se."
+    ],
+    [
+     35,
+     "E um deles, especialista da Lei, testando-o, perguntou-lhe, dizendo:"
+    ],
+    [
+     36,
+     "“Mestre, qual é o grande mandamento na Lei?"
+    ],
+    [
+     37,
+     "E Jesus lhe disse: “‘Amarás o Senhor teu Deus de todo o teu coração, de toda a tua alma, e de todo o teu entendimento’."
+    ],
+    [
+     38,
+     "Este é o primeiro e grande mandamento."
+    ],
+    [
+     39,
+     "E o segundo, semelhante a este, [é ] : ‘Amarás teu próximo como a ti mesmo’."
+    ],
+    [
+     40,
+     "Destes dois mandamentos dependem toda a Lei e os profetas”."
+    ]
+   ]
+  },
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Lev.19.18",
+  "rotulo": "Levítico 19:18",
+  "lingua": "hebraico",
+  "forma": "וְאָֽהַבְתָּ֥",
+  "transliteracaoForma": "ve./'a.hav.Ta",
+  "glosaInterlinear": "and/ you will love",
+  "lema": "אָהֵב",
+  "transliteracao": "a.hav",
+  "strong": "H0157G",
+  "strongDef": "to have affection for (sexually or otherwise)",
+  "strongKjv": "(be-) love(-d, -ly, -r), like, friend.",
+  "derivacao": "or אָהֵב ; a primitive root;",
+  "bdb": "אָהֵב 216 vb. love Qal 1. human love to human object 2. less oft. of appetite 3. love to God 4. esp. Pt. 5. of divine love Niph. Pt. pl. lovely, loveable Pi. 1. friends 2. lovers",
+  "abbottSmith": null,
+  "glosa": "to love: lover",
+  "ocorrencias": 184,
+  "morfologia": {
+   "codigo": "Hc/Vqq2ms",
+   "resumo": "conjunção consecutiva (waw consecutivo) + verbo (Qal, perfeito consecutivo (weqatal), 2ª, masculino, singular)",
+   "partes": [
+    "Tronco (binyan): Qal",
+    "Forma: perfeito consecutivo (weqatal)",
+    "Pessoa: 2ª",
+    "Gênero: masculino",
+    "Número: singular"
+   ]
+  },
+  "sentido": "’Ahav é “amar”. Strong o define como “ter afeição por (sexualmente ou não)” — é o mesmo verbo do amor a Deus em Dt 6:5, do amor ao estrangeiro em Lv 19:34 e do amor de Deus por Israel. Em Lv 19:18 ele vem depois de duas proibições: não te vingarás (naqam) e não guardarás rancor (natar, “vigiar, guardar”). O amor ao próximo começa recusando a vingança e o ressentimento guardado.",
+  "outras": [
+   {
+    "ref": "Deu.6.5",
+    "rotulo": "Dt 6:5",
+    "href": "/estudo/deuteronomio/6?v=5",
+    "texto": "E amarás ao SENHOR, teu Deus, com todo o teu coração, com toda a tua alma, e com todo o teu poder."
+   },
+   {
+    "ref": "Lev.19.34",
+    "rotulo": "Lv 19:34",
+    "href": "/estudo/levitico/19?v=34",
+    "texto": "Como a um natural de vós tereis ao estrangeiro que peregrinar entre vós; e ama-o como a ti mesmo; porque peregrinos fostes na terra do Egito: Eu sou o SENHOR vosso Deus."
+   },
+   {
+    "ref": "Deu.10.19",
+    "rotulo": "Dt 10:19",
+    "href": "/estudo/deuteronomio/10?v=19",
+    "texto": "Amareis pois ao estrangeiro: porque estrangeiros fostes vós em terra do Egito."
+   }
+  ],
+  "href": "/lexico/H0157G",
+  "fontes": [
+   "Texto hebraico e morfologia: TAHOT — Tyndale House/STEPBible (CC BY 4.0), do Códice de Leningrado (WLC/OSHB)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Brown-Driver-Briggs (1906)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Propósito",
+    "texto": "Ensinar como um povo pecador pode aproximar-se do Deus santo e viver como nação santa: “Sereis santos, porque eu sou santo” (Lv 11:44).",
+    "fonte": "Contexto histórico do app — Levítico, “Propósito”"
+   }
+  ],
+  "epoca": {
+   "nome": "Egito e Êxodo",
+   "resumo": "Escravidão, êxodo, Sinai e deserto (Êx–Dt).",
+   "ano": -1489
+  },
+  "lugares": [],
+  "href": "/estudo/levitico/19?v=18&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: E. J. Young, An Introduction to the Old Testament (Eerdmans, 1949; ed. rev. 1964); R. B. Dillard & T. Longman III, An Introduction to the Old Testament (Zondervan, 1994; 2ª ed. 2006); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856); G. Vos, Teologia Bíblica (orig. Biblical Theology, 1948))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Lev.19.18",
+    "rotulo": "Levítico 19:18",
+    "original": "for He not only restrains their hands, but requires their hearts to be pure from all hatred.",
+    "pt": "pois ele não só contém as suas mãos, mas exige que os seus corações estejam livres de todo ódio.",
+    "href": "/estudo/levitico/19?v=18&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Levítico 19:18 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "John Gill",
+    "obra": "Exposition of the Old and New Testaments (1746–1763)",
+    "ref": "Lev.19.18",
+    "rotulo": "Levítico 19:18",
+    "original": "not avenge ourselves on him that has done us an ill thing, but leave it to him to whom vengeance belongs, see Romans 12:19",
+    "pt": "não nos vingarmos de quem nos fez mal, mas deixarmos isso àquele a quem pertence a vingança (Rm 12:19)",
+    "href": "/estudo/levitico/19?v=18&aba=comentarios",
+    "fonte": "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Levítico 19:18 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Jamieson, Fausset & Brown",
+    "obra": "Commentary Critical and Explanatory (1871)",
+    "ref": "Lev.19.18",
+    "rotulo": "Levítico 19:18",
+    "original": "The Israelites in a later age restricted its meaning as applicable only to their own countrymen. This narrow interpretation was refuted by our Lord in a beautiful parable (Luk 10:30-37).",
+    "pt": "Os israelitas, numa época posterior, restringiram o sentido [de “próximo”] aos seus compatriotas. Essa interpretação estreita foi refutada por nosso Senhor numa bela parábola (Lc 10:30-37).",
+    "href": "/estudo/levitico/19?v=18&aba=comentarios",
+    "fonte": "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Levítico 19:18 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Bíblia de Genebra",
+    "obra": "notas da Geneva Bible (1599)",
+    "ref": "Lev.19.16",
+    "rotulo": "Levítico 19:16",
+    "original": "(e) As a slanderer, backbiter, or quarrel picker.",
+    "pt": "(e) Como caluniador, maldizente ou criador de brigas.",
+    "href": "/estudo/levitico/19?v=16&aba=comentarios",
+    "fonte": "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Levítico 19:16 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [
+   {
+    "documento": "Catecismo de Heidelberg",
+    "sigla": "CH",
+    "ano": 1563,
+    "secao": "P. 4",
+    "pergunta": "What does God's law require of us?",
+    "original": "Christ teaches us this in a summary in Matthew 22: You shall love the LORD your God with all your heart, and with all your soul, and with all your mind.[1] This is the great and first commandment. And a second is like it, You shall love your neighbour as yourself. On these two commandments depend all the law and the prophets.[2]",
+    "pt": "P. Que exige de nós a lei de Deus? R. Cristo nos ensina isso em resumo em Mateus 22: Amarás o Senhor teu Deus de todo o teu coração, de toda a tua alma e de todo o teu entendimento. Este é o grande e primeiro mandamento. E o segundo, semelhante a este, é: Amarás o teu próximo como a ti mesmo. Destes dois mandamentos dependem toda a Lei e os Profetas.",
+    "href": "/confissoes/ch#s-4",
+    "fonte": "Catecismo de Heidelberg (1563), P. 4 — cita Levítico 19:18 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf"
+   },
+   {
+    "documento": "Catecismo de Heidelberg",
+    "sigla": "CH",
+    "ano": 1563,
+    "secao": "P. 105",
+    "pergunta": null,
+    "original": "I am not to dishonour, hate, injure, or kill my neighbour by thoughts, words, or gestures, and much less by deeds",
+    "pt": "Não devo desonrar, odiar, ferir nem matar o meu próximo por pensamentos, palavras ou gestos, e muito menos por atos",
+    "href": "/confissoes/ch#s-105",
+    "fonte": "Catecismo de Heidelberg (1563), P. 105 — cita Levítico 19:18 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf"
+   }
+  ],
+  "fontes": [
+   "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Levítico 19:18 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Levítico 19:18 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Levítico 19:18 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Levítico 19:16 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Catecismo de Heidelberg (1563), P. 4 — cita Levítico 19:18 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf",
+   "Catecismo de Heidelberg (1563), P. 105 — cita Levítico 19:18 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "Levítico 19 mistura o que nós separaríamos: colheita deixada para o pobre, salário pago no mesmo dia, juízo sem favorecer rico nem pobre, nada de calúnia, e então o v. 18 — não te vingarás, não guardarás rancor, amarás o teu próximo como a ti mesmo. O refrão “eu sou o SENHOR” lembra que a santidade aparece no trato com as pessoas. Calvino nota que Deus não contém só as mãos, mas exige o coração livre de ódio; Gill aplica com Paulo: deixa a vingança a Deus (Rm 12:19). Quando perguntam a Jesus qual é o grande mandamento, ele responde com o amor a Deus e acrescenta este versículo de Levítico; Heidelberg 4 põe essa resposta como resumo de tudo o que a lei exige. JFB lembra que alguns restringiram “próximo” aos compatriotas, e Jesus respondeu com a parábola do samaritano. Ninguém cumpre esse resumo sozinho; por isso ele nos leva a Cristo e depois nos manda de volta ao próximo.",
+  "perguntas": [
+   "Há alguém contra quem você “guarda” rancor, como quem vigia uma conta não paga?",
+   "Quem você tem deixado fora da sua definição de “próximo” (Lc 10:29)?",
+   "Que gesto concreto de amor ao próximo você pode fazer hoje, no espírito de Lv 19:9-18?"
+  ],
+  "oracao": "Senhor, tu me amaste quando eu era teu inimigo. Tira do meu coração a vingança e o rancor. Ensina-me a amar o meu próximo como a mim mesmo — inclusive quem me feriu e quem é diferente de mim — porque tu és o SENHOR. Em nome de Jesus. Amém.",
+  "apoio": [
+   "Lv 19:15-18 e Mt 22:34-40 (parte 1)",
+   "’ahav, “amar”, e as proibições de vingança e rancor (parte 2)",
+   "propósito de Levítico (parte 3)",
+   "Calvino, Gill, JFB, Genebra e Heidelberg 4 e 105 (parte 4)",
+   "Lc 10:27-37 e Rm 13:9 (OpenBible)"
+  ]
+ },
+ "ligacao": {
+  "titulo": "Levítico 19 ↔ Mateus 22",
+  "frase": "Perguntado sobre o grande mandamento, Jesus responde com Deuteronômio 6 e acrescenta Levítico 19:18: amar o próximo como a si mesmo — e diz que desses dois dependem toda a Lei e os Profetas.",
+  "de": {
+   "ref": "Mat.22.39",
+   "rotulo": "Mt 22:39",
+   "href": "/estudo/mateus/22?v=39"
+  },
+  "para": {
+   "ref": "Lev.19.18",
+   "rotulo": "Lv 19:18",
+   "href": "/estudo/levitico/19?v=18"
+  },
+  "votos": 59,
+  "fonte": "Referência cruzada: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Mat.22.39-40",
+    "rotulo": "Mt 22:39-40",
+    "href": "/estudo/mateus/22?v=39-40",
+    "votos": 56,
+    "texto": "E o segundo, semelhante a este, [é ] : ‘Amarás teu próximo como a ti mesmo’."
+   },
+   {
+    "ref": "Rom.13.9",
+    "rotulo": "Rm 13:9",
+    "href": "/estudo/romanos/13?v=9",
+    "votos": 55,
+    "texto": "Porque estes [mandamentos ] : não adulterarás, não matarás, não roubarás, não dirás falso testemunho, não cobiçarás; e qualquer outro mandamento que há, nesta frase se resumem: “Amarás ao teu próximo como a ti mesmo”."
+   },
+   {
+    "ref": "Luk.10.27-37",
+    "rotulo": "Lc 10:27-37",
+    "href": "/estudo/lucas/10?v=27-37",
+    "votos": 45,
+    "texto": "E ele, respondendo, disse: “Amarás o Senhor teu Deus de todo o teu coração, de toda a tua alma, de todas as tuas forças, e de todo o teu entendimento; e [amarás ] o teu próximo como a ti mesmo”."
+   },
+   {
+    "ref": "Gal.5.14",
+    "rotulo": "Gl 5:14",
+    "href": "/estudo/galatas/5?v=14",
+    "votos": 31,
+    "texto": "Pois toda a Lei se cumpre em uma só regra, que é: Amarás ao teu próximo como a ti mesmo."
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": null
+}

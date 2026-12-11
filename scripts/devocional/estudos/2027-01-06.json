@@ -1,0 +1,35 @@
+{
+  "date": "2027-01-06",
+  "serie": "Os livros e as suas ligações (janeiro de 2027)",
+  "titulo": "Vendo eu sangue, passarei",
+  "tema": "Na noite da Páscoa, o sangue do cordeiro nos umbrais livra Israel do juízo; Paulo diz: “Cristo, nossa Páscoa, foi sacrificado por nós”.",
+  "leitura": { "ref": "Exo.12.1-13", "foco": 13, "segunda": "1Co.5.6-8" },
+  "ligacao": { "titulo": "Êxodo 12 ↔ 1 Coríntios 5", "frase": "Paulo usa a festa da Páscoa — o cordeiro sem defeito e o pão sem fermento — para dizer à igreja que Cristo é o cordeiro pascal já sacrificado e que ela deve viver sem o fermento da malícia.", "xref": ["1Co.5.7", "Exo.12.5-6"] },
+  "palavra": {
+    "idx": 12,
+    "sentido": "Pasaḥ é o verbo que dá nome à Páscoa (pesaḥ). Strong o define como “saltar, isto é, figuradamente, passar por cima, poupar”, e Gill registra a explicação de Rashi: o SENHOR “saltou” as casas dos israelitas. É raro (quatro ocorrências no índice do app) e aparece de novo no v. 23 e no v. 27, quando os pais deverão explicar aos filhos: “é o sacrifício da Páscoa do SENHOR, que passou por cima das casas”. Isaías usa a imagem para o SENHOR que protege Jerusalém “passando por cima” (Is 31:5).",
+    "outras": ["Exo.12.23", "Exo.12.27", "Isa.31.5"]
+  },
+  "contexto": { "campos": ["data", "contexto"], "episodio": "As pragas e a Páscoa", "lugares": false },
+  "referencias": ["Heb.11.28", "1Jn.1.7", "Exo.12.23", "1Th.1.10"],
+  "tradicao": {
+    "comentarios": [
+      { "id": "matthew-henry", "ref": "Exo.12.1", "trecho": "Note, It is good to begin the day, and begin the year, and especially to begin our lives, with God.", "pt": "Note: é bom começar o dia, começar o ano e, sobretudo, começar a vida com Deus." },
+      { "id": "keil-delitzsch", "ref": "Exo.12.1", "trecho": "This consecration was to be imparted by the Passover-a festival which was to lay the foundation for Israel's birth (Hos 2:5) into the new life of grace and fellowship with God", "pt": "Essa consagração seria comunicada pela Páscoa — uma festa que lançaria o fundamento do nascimento de Israel (Os 2:5) para a nova vida de graça e comunhão com Deus" },
+      { "id": "john-gill", "ref": "Exo.12.13", "trecho": "this should be a sign or token to them of the Lord's making good his promises, to them, and so of their safety", "pt": "isto seria para eles um sinal de que o Senhor cumpria as suas promessas e, portanto, da sua segurança" },
+      { "id": "geneva", "ref": "Exo.12.11", "trecho": "(g) The lamb was not the Passover, but signified it, as ordinances are not the thing itself which they represent, but rather they signify it.", "pt": "(g) O cordeiro não era a Páscoa, mas a significava, assim como as ordenanças não são a própria coisa que representam, mas a significam." }
+    ],
+    "confissoes": []
+  },
+  "devocional": {
+    "aplicacao": "Deus muda o calendário de Israel antes de mudar a sua história: “este mês vos será o princípio dos meses”. Henry tira daí uma lição para o começo do ano: é bom começar o dia, o ano e a vida com Deus. Keil e Delitzsch veem na Páscoa o nascimento de Israel para a vida de graça. A ordem é simples e estranha: um cordeiro sem defeito, morto, e o sangue nos umbrais. “Vendo eu o sangue, passarei por cima de vós” — Gill diz que o sangue era o sinal de que Deus cumpria a promessa e de que eles estavam seguros. Ninguém foi poupado por ser melhor que o egípcio; foi poupado por estar debaixo do sangue. Paulo aplica: “Cristo, nossa Páscoa, foi sacrificado por nós” (1Co 5:7), e por isso a igreja deve celebrar sem o fermento da malícia, com a sinceridade e a verdade. A nota de Genebra lembra que o sinal aponta para a realidade: o que nos salva é Cristo.",
+    "perguntas": [
+      "Em que você confia para estar “seguro” diante de Deus: no seu desempenho ou no sangue do Cordeiro?",
+      "Que “fermento” de malícia ou maldade precisa ser tirado da sua casa neste início de ano (1Co 5:8)?",
+      "Os pais deviam explicar a Páscoa aos filhos (Êx 12:26-27). Como você pode contar o evangelho a quem vem depois de você?"
+    ],
+    "oracao": "Senhor, eu mereço o mesmo juízo que caiu sobre o Egito, mas tu providenciaste um Cordeiro. Obrigado porque Cristo, nossa Páscoa, foi sacrificado por mim. Purifica-me do fermento da malícia e ajuda-me a começar este ano contigo, em sinceridade e verdade. Amém.",
+    "apoio": ["Êx 12:1-13 e 1Co 5:6-8 (parte 1)", "pasaḥ, “passar por cima” (parte 2)", "episódio “As pragas e a Páscoa”, data e contexto (parte 3)", "Henry, Keil-Delitzsch, Gill e Genebra (parte 4); nenhuma confissão do app cita Êx 12:13", "Hb 11:28 e 1Jo 1:7 (OpenBible)"]
+  },
+  "musica": null
+}

@@ -11,7 +11,11 @@ export type Devocional = {
   titulo: string;
   tema: string;
   minutos: number;
-  leitura: { minutos: number; ref: string; rotulo: string; href: string; capitulo: string; foco: number; texto: [number, string][]; fontes: string[] };
+  leitura: {
+    minutos: number; ref: string; rotulo: string; href: string; capitulo: string; foco: number; texto: [number, string][]; fontes: string[];
+    segunda?: { ref: string; rotulo: string; href: string; texto: [number, string][] } | null;
+  };
+  ligacao?: { titulo: string; frase: string; de: Link; para: Link; votos: number; fonte: string } | null;
   palavra: {
     minutos: number; ref: string; rotulo: string; lingua: "hebraico" | "grego"; forma: string; transliteracaoForma: string; glosaInterlinear: string;
     lema: string; transliteracao: string; strong: string; strongDef: string | null; strongKjv: string | null; derivacao: string | null;

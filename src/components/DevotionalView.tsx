@@ -73,6 +73,33 @@ export function DevotionalView({ d }: { d: Devocional }) {
         </div>
       </div>
 
+      {d.ligacao && (
+        <section className="mt-4 rounded-2xl border border-gold/60 bg-panel p-4 shadow-sm">
+          <p className="text-xs font-semibold uppercase tracking-[0.15em] text-gold">A ligação de hoje</p>
+          <h2 className="mt-1 font-serif text-lg font-semibold">{d.ligacao.titulo}</h2>
+          <p className="mt-1 leading-relaxed">{d.ligacao.frase}</p>
+          <p className="mt-2 text-sm">
+            {d.ligacao.de.href ? (
+              <Link href={d.ligacao.de.href} className="font-semibold text-accent hover:underline">
+                {d.ligacao.de.rotulo}
+              </Link>
+            ) : (
+              <b>{d.ligacao.de.rotulo}</b>
+            )}{" "}
+            →{" "}
+            {d.ligacao.para.href ? (
+              <Link href={d.ligacao.para.href} className="font-semibold text-accent hover:underline">
+                {d.ligacao.para.rotulo}
+              </Link>
+            ) : (
+              <b>{d.ligacao.para.rotulo}</b>
+            )}{" "}
+            <span className="text-muted">· {d.ligacao.votos} votos na OpenBible</span>
+          </p>
+          <p className="mt-1 text-xs text-muted">{d.ligacao.fonte}</p>
+        </section>
+      )}
+
       {/* sumário com tempo de cada parte */}
       <nav aria-label="Partes do estudo" className="no-print -mx-4 mt-4 overflow-x-auto px-4 py-1">
         <ol className="flex gap-2 text-sm">
@@ -97,10 +124,24 @@ export function DevotionalView({ d }: { d: Devocional }) {
               </p>
             ))}
           </div>
-          <p className="text-xs text-muted">Versículo em destaque: {d.leitura.foco}. Texto da Bíblia Livre.</p>
+          {d.leitura.segunda && (
+            <div className="mt-4 border-t border-line pt-3">
+              <h3 className="mb-2 text-sm font-semibold uppercase tracking-wide text-muted">E no Novo Testamento: {d.leitura.segunda.rotulo}</h3>
+              <div className="font-serif text-[17px] leading-relaxed">
+                {d.leitura.segunda.texto.map(([v, t]) => (
+                  <p key={v} className="mb-2">
+                    <sup className="mr-1 font-sans text-xs font-semibold text-accent">{v}</sup>
+                    {t}
+                  </p>
+                ))}
+              </div>
+            </div>
+          )}
+          <p className="text-xs text-muted">Versículo em destaque: {d.leitura.foco} ({d.leitura.rotulo}). Texto da Bíblia Livre.</p>
           <div className="flex flex-wrap gap-x-4">
             <MoreLink href={d.leitura.href}>Estudar a passagem no app</MoreLink>
             <MoreLink href={d.leitura.capitulo}>Ler o capítulo inteiro</MoreLink>
+            {d.leitura.segunda && <MoreLink href={d.leitura.segunda.href}>Estudar {d.leitura.segunda.rotulo}</MoreLink>}
           </div>
           <Sources items={d.leitura.fontes} />
         </Part>

@@ -1,0 +1,333 @@
+{
+ "date": "2027-01-08",
+ "serie": "Os livros e as suas ligações (janeiro de 2027)",
+ "titulo": "Não matarás",
+ "tema": "Os Dez Mandamentos começam com a redenção (“te tirei do Egito”); no Sermão do Monte, Jesus leva o “não matarás” até a ira do coração.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Exo.20.1-17",
+  "rotulo": "Êxodo 20:1-17",
+  "href": "/estudo/exodo/20?v=1-17",
+  "capitulo": "/estudo/exodo/20",
+  "foco": 13,
+  "texto": [
+   [
+    1,
+    "E falou Deus todas estas palavras, dizendo:"
+   ],
+   [
+    2,
+    "Eu sou o SENHOR teu Deus, que te tirei da terra do Egito, de casa de servos."
+   ],
+   [
+    3,
+    "Não terás deuses alheios diante de mim."
+   ],
+   [
+    4,
+    "Não te farás imagem, nem nenhuma semelhança de coisa que esteja acima no céu, nem abaixo na terra, nem nas águas debaixo da terra:"
+   ],
+   [
+    5,
+    "Não te inclinarás a elas, nem as honrarás; porque eu sou o SENHOR teu Deus, forte, zeloso, que visito a maldade dos pais sobre os filhos, sobre os terceiros e sobre os quartos, aos que me aborrecem,"
+   ],
+   [
+    6,
+    "E que faço misericórdia em milhares aos que me amam, e guardam meus mandamentos."
+   ],
+   [
+    7,
+    "Não tomarás o nome do SENHOR teu Deus em vão; porque não dará por inocente o SENHOR ao que tomar seu nome em vão."
+   ],
+   [
+    8,
+    "Tu te lembrarás do dia do repouso, para santificá-lo:"
+   ],
+   [
+    9,
+    "Seis dias trabalharás, e farás toda tua obra;"
+   ],
+   [
+    10,
+    "Mas o sétimo dia será repouso para o SENHOR teu Deus: não faças nele obra alguma, tu, nem teu filho, nem tua filha, nem teu servo, nem tua criada, nem teu animal, nem teu estrangeiro que está dentro de tuas portas:"
+   ],
+   [
+    11,
+    "Porque em seis dias fez o SENHOR os céus e a terra, o mar e todas as coisas que neles há, e repousou no sétimo dia: portanto o SENHOR abençoou o dia do repouso e o santificou."
+   ],
+   [
+    12,
+    "Honra a teu pai e a tua mãe, para que teus dias se alarguem na terra que o SENHOR teu Deus te dá."
+   ],
+   [
+    13,
+    "Não cometerás homicídio."
+   ],
+   [
+    14,
+    "Não cometerás adultério."
+   ],
+   [
+    15,
+    "Não furtarás."
+   ],
+   [
+    16,
+    "Não falarás contra teu próximo falso testemunho."
+   ],
+   [
+    17,
+    "Não cobiçarás a casa de teu próximo, não cobiçarás a mulher de teu próximo, nem seu servo, nem sua criada, nem seu boi, nem seu asno, nem coisa alguma de teu próximo."
+   ]
+  ],
+  "segunda": {
+   "ref": "Mat.5.21-24",
+   "rotulo": "Mateus 5:21-24",
+   "href": "/estudo/mateus/5?v=21-24",
+   "texto": [
+    [
+     21,
+     "Vós ouvistes o que foi dito aos antigos: ‘Não cometerás homicídio’; ‘mas qualquer que cometer homicídio será réu de julgamento’."
+    ],
+    [
+     22,
+     "Porém eu vos digo que qualquer que se irar contra seu irmão sem razão será réu de julgamento. E qualquer que disser a seu irmão: “Idiota!” será réu do supremo conselho. E qualquer que [lhe ] disser: “Louco!” será réu do fogo do inferno."
+    ],
+    [
+     23,
+     "Portanto, se trouxeres tua oferta ao altar, e ali te lembrares que teu irmão tem algo contra ti,"
+    ],
+    [
+     24,
+     "deixa tua oferta ali diante do altar, e vai primeiro reconciliar-te com teu irmão, e depois vem oferecer tua oferta."
+    ]
+   ]
+  },
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Exo.20.13",
+  "rotulo": "Êxodo 20:13",
+  "lingua": "hebraico",
+  "forma": "תִּֿרְצָֽ֖ח׃ ס",
+  "transliteracaoForma": "tre.Tzach",
+  "glosaInterlinear": "you must murder",
+  "lema": "רָצַח",
+  "transliteracao": "ra.tsach",
+  "strong": "H7523",
+  "strongDef": "properly, to dash in pieces, i.e. kill (a human being), especially to murder",
+  "strongKjv": "put to death, kill, (man-) slay(-er), murder(-er).",
+  "derivacao": "a primitive root;",
+  "bdb": "רָצַח vb. murder, slay Qal murder, slay, with premeditation Niph. I shall be slain Pi. (intens.) murder, assassinate Pu. ye murder",
+  "abbottSmith": null,
+  "glosa": "to murder",
+  "ocorrencias": 40,
+  "morfologia": {
+   "codigo": "HVqi2ms",
+   "resumo": "verbo (Qal, imperfeito (yiqtol), 2ª, masculino, singular)",
+   "partes": [
+    "Tronco (binyan): Qal",
+    "Forma: imperfeito (yiqtol)",
+    "Pessoa: 2ª",
+    "Gênero: masculino",
+    "Número: singular"
+   ]
+  },
+  "sentido": "Ratsaḥ é “matar, assassinar”. Strong o define como “propriamente, despedaçar; isto é, matar (um ser humano), especialmente assassinar”. Não é o verbo genérico de matar animais nem o de executar uma sentença; Gill lembra que o mandamento trata de tirar injustamente a vida humana. O mesmo verbo volta na repetição do Decálogo em Dt 5:17. Keil e Delitzsch observam que a segunda tábua avança da ação até o desejo (“não cobiçarás”), sinal de que a lei alcança o coração — exatamente o que Jesus mostra em Mt 5.",
+  "outras": [
+   {
+    "ref": "Deu.5.17",
+    "rotulo": "Dt 5:17",
+    "href": "/estudo/deuteronomio/5?v=17",
+    "texto": "Não cometerás homicídio."
+   },
+   {
+    "ref": "Num.35.16",
+    "rotulo": "Nm 35:16",
+    "href": "/estudo/numeros/35?v=16",
+    "texto": "E se com instrumento de ferro o ferir e morrer, homicida é; o homicida morrerá:"
+   }
+  ],
+  "href": "/lexico/H7523",
+  "fontes": [
+   "Texto hebraico e morfologia: TAHOT — Tyndale House/STEPBible (CC BY 4.0), do Códice de Leningrado (WLC/OSHB)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Brown-Driver-Briggs (1906)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Contexto político e cultural",
+    "texto": "Israel vivia escravizado sob faraós do Império Novo, que empregavam mão de obra estrangeira em construções (cf. cidades-armazém de Pitom e Ramessés, Êx 1:11). As pragas atingem divindades egípcias (o Nilo, as rãs ligadas a Heqet, o sol de Rá), mostrando o juízo sobre “todos os deuses do Egito” (Êx 12:12). A estrutura da aliança no Sinai (prólogo histórico, estipulações, bênçãos e maldições) segue o formato dos tratados de suserania hititas do II milênio a.C.",
+    "fonte": "Contexto histórico do app — Êxodo, “Contexto político e cultural”"
+   },
+   {
+    "rotulo": "Episódio: A aliança do Sinai e o Decálogo",
+    "texto": "A estrutura segue os tratados de vassalagem do II milênio: o Grande Rei se apresenta (“Eu sou o SENHOR teu Deus”), recorda o benefício (“que te tirei do Egito”), impõe estipulações e ratifica com sangue (Êx 24:8; cf. Mt 26:28). A lei é dada a um povo já redimido. (Data: c. 1446/1445 a.C..)",
+    "fonte": "Contexto histórico do app — episódios notáveis de Êxodo"
+   }
+  ],
+  "epoca": {
+   "nome": "Egito e Êxodo",
+   "resumo": "Escravidão, êxodo, Sinai e deserto (Êx–Dt).",
+   "ano": -1490
+  },
+  "lugares": [],
+  "href": "/estudo/exodo/20?v=13&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: E. J. Young, An Introduction to the Old Testament (Eerdmans, 1949; ed. rev. 1964); K. A. Kitchen, On the Reliability of the Old Testament (Eerdmans, 2003); J. B. Pritchard (org.), Ancient Near Eastern Texts Relating to the Old Testament (Princeton, 3ª ed. 1969); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856); G. Vos, Teologia Bíblica (orig. Biblical Theology, 1948))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Exo.20.13",
+    "rotulo": "Êxodo 20:13",
+    "original": "The sum of this Commandment is, that we should not unjustly do violence to any one.",
+    "pt": "A suma deste mandamento é que não façamos violência injusta a ninguém.",
+    "href": "/estudo/exodo/20?v=13&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Êxodo 20:13 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Exo.20.13",
+    "rotulo": "Êxodo 20:13",
+    "original": "Undoubtedly God would have the remains of His image, which still shine forth in men, to continue in some estimation, so that all might feel that every homicide is an offense against Him",
+    "pt": "Sem dúvida Deus quer que os restos da sua imagem, que ainda brilham nos homens, continuem a ser estimados, para que todos sintam que todo homicídio é uma ofensa contra ele",
+    "href": "/estudo/exodo/20?v=13&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Êxodo 20:13 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Keil & Delitzsch",
+    "obra": "Biblical Commentary on the Old Testament (1857–1878)",
+    "ref": "Exo.20.13",
+    "rotulo": "Êxodo 20:13",
+    "original": "the subsequent advance to the prohibition of desire is a proof that the deed is not to be separated from the disposition",
+    "pt": "o avanço seguinte, até a proibição do desejo, é prova de que o ato não deve ser separado da disposição interior",
+    "href": "/estudo/exodo/20?v=13&aba=comentarios",
+    "fonte": "Keil & Delitzsch, Biblical Commentary on the Old Testament (1857–1878), sobre Êxodo 20:13 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Bíblia de Genebra",
+    "obra": "notas da Geneva Bible (1599)",
+    "ref": "Exo.20.13",
+    "rotulo": "Êxodo 20:13",
+    "original": "(i) But love and preserve your brother's life.",
+    "pt": "(i) Mas ama e preserva a vida do teu irmão.",
+    "href": "/estudo/exodo/20?v=13&aba=comentarios",
+    "fonte": "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Êxodo 20:13 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [
+   {
+    "documento": "Breve Catecismo de Westminster",
+    "sigla": "BCW",
+    "ano": 1647,
+    "secao": "P. 43",
+    "pergunta": "What is the preface to the ten commandments?",
+    "original": "The preface to the ten commandments is in these words, I am the Lord thy God, which have brought thee out of the land of Egypt, out of the house of bondage.",
+    "pt": "P. Qual é o prefácio dos Dez Mandamentos? R. O prefácio dos Dez Mandamentos está nestas palavras: Eu sou o Senhor teu Deus, que te tirei da terra do Egito, da casa da servidão.",
+    "href": "/confissoes/bcw#s-43",
+    "fonte": "Breve Catecismo de Westminster (1647), P. 43 — cita Êxodo 20:2 como texto-prova; https://archive.org/details/bim_early-english-books-1641-1700_the-humble-advice-of-the_westminster-assembly-of-_1647_0"
+   },
+   {
+    "documento": "Breve Catecismo de Westminster",
+    "sigla": "BCW",
+    "ano": 1647,
+    "secao": "P. 67",
+    "pergunta": "Which is the sixth commandment?",
+    "original": "The sixth commandment is, Thou shalt not kill.",
+    "pt": "P. Qual é o sexto mandamento? R. O sexto mandamento é: Não matarás.",
+    "href": "/confissoes/bcw#s-67",
+    "fonte": "Breve Catecismo de Westminster (1647), P. 67 — cita Êxodo 20:13 como texto-prova; https://archive.org/details/bim_early-english-books-1641-1700_the-humble-advice-of-the_westminster-assembly-of-_1647_0"
+   }
+  ],
+  "fontes": [
+   "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Êxodo 20:13 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Keil & Delitzsch, Biblical Commentary on the Old Testament (1857–1878), sobre Êxodo 20:13 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Êxodo 20:13 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Breve Catecismo de Westminster (1647), P. 43 — cita Êxodo 20:2 como texto-prova; https://archive.org/details/bim_early-english-books-1641-1700_the-humble-advice-of-the_westminster-assembly-of-_1647_0",
+   "Breve Catecismo de Westminster (1647), P. 67 — cita Êxodo 20:13 como texto-prova; https://archive.org/details/bim_early-english-books-1641-1700_the-humble-advice-of-the_westminster-assembly-of-_1647_0"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "Os mandamentos não começam com uma ordem, mas com um fato: “Eu sou o SENHOR teu Deus, que te tirei da terra do Egito”. O Breve Catecismo chama isso de prefácio: a lei é dada a um povo já redimido. O episódio do Sinai no app lembra que a estrutura segue os tratados do segundo milênio: o grande Rei se apresenta, recorda o que fez e então estabelece as cláusulas. Calvino resume o sexto mandamento: não fazer violência injusta a ninguém, porque em cada pessoa ainda brilham restos da imagem de Deus. A nota de Genebra vira a proibição em dever: ama e preserva a vida do teu irmão. Keil e Delitzsch notam que a lei avança até o desejo; Jesus faz o mesmo: quem se ira contra o irmão ou o despreza já está sob juízo, e a reconciliação vem antes da oferta (Mt 5:21-24). Ninguém passa nesse teste — e por isso precisamos do Redentor que o prefácio anuncia.",
+  "perguntas": [
+   "Com quem você precisa se reconciliar antes de “levar a sua oferta” ao altar (Mt 5:23-24)?",
+   "Que palavras de desprezo — como “tolo” — você tem usado contra alguém, em voz alta ou no coração?",
+   "Como lembrar que a lei foi dada a um povo já libertado muda a sua maneira de obedecer?"
+  ],
+  "oracao": "Senhor, tu me tiraste da escravidão antes de me dar os teus mandamentos. Confesso a ira e o desprezo que guardo no coração. Ensina-me a amar e preservar a vida do meu próximo, e dá-me coragem para buscar a reconciliação hoje. Em nome de Jesus. Amém.",
+  "apoio": [
+   "Êx 20:1-17 e Mt 5:21-24 (parte 1)",
+   "ratsaḥ, “assassinar” (parte 2)",
+   "episódio do Sinai e contexto do Êxodo (parte 3)",
+   "Calvino, Keil-Delitzsch, Genebra e Breve Catecismo 43 e 67 (parte 4)",
+   "Mt 5:21-22 e 1Jo 3:15 (OpenBible)"
+  ]
+ },
+ "ligacao": {
+  "titulo": "Êxodo 20 ↔ Mateus 5",
+  "frase": "Jesus cita o sexto mandamento — “não matarás” — e mostra que ele já é quebrado pela ira e pelo desprezo contra o irmão, chamando à reconciliação antes da oferta.",
+  "de": {
+   "ref": "Mat.5.21",
+   "rotulo": "Mt 5:21",
+   "href": "/estudo/mateus/5?v=21"
+  },
+  "para": {
+   "ref": "Exo.20.13",
+   "rotulo": "Êx 20:13",
+   "href": "/estudo/exodo/20?v=13"
+  },
+  "votos": 23,
+  "fonte": "Referência cruzada: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Mat.5.21-22",
+    "rotulo": "Mt 5:21-22",
+    "href": "/estudo/mateus/5?v=21-22",
+    "votos": 10,
+    "texto": "Vós ouvistes o que foi dito aos antigos: ‘Não cometerás homicídio’; ‘mas qualquer que cometer homicídio será réu de julgamento’."
+   },
+   {
+    "ref": "Rom.13.9",
+    "rotulo": "Rm 13:9",
+    "href": "/estudo/romanos/13?v=9",
+    "votos": 42,
+    "texto": "Porque estes [mandamentos ] : não adulterarás, não matarás, não roubarás, não dirás falso testemunho, não cobiçarás; e qualquer outro mandamento que há, nesta frase se resumem: “Amarás ao teu próximo como a ti mesmo”."
+   },
+   {
+    "ref": "1Jn.3.12-15",
+    "rotulo": "1Jo 3:12-15",
+    "href": "/estudo/1-joao/3?v=12-15",
+    "votos": 8,
+    "texto": "Não [sejamos ] como Caim, [que ] era do maligno, e matou o seu irmão. E por que o matou? Porque as suas obras eram más, e as do seu irmão justas."
+   },
+   {
+    "ref": "Jas.2.11",
+    "rotulo": "Tg 2:11",
+    "href": "/estudo/tiago/2?v=11",
+    "votos": 8,
+    "texto": "Porque aquele que disse: “Não cometerás adultério”, também disse: “Não matarás”. Portanto, se não cometeres adultério, mas matares, te tornaste um transgressor da lei."
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": null
+}
