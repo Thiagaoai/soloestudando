@@ -1,0 +1,21 @@
+{
+ "installErrors": [],
+ "manifest": {
+  "errors": [],
+  "url": "https://biblia-reformada.dockplusai.workers.dev/manifest.webmanifest"
+ },
+ "sw": true,
+ "bip": false,
+ "iosMeta": {
+  "capable": "yes",
+  "title": "Bíblia",
+  "icon": "/icons/apple-touch-icon.png",
+  "manifest": "/manifest.webmanifest",
+  "viewport": "width=device-width, initial-scale=1, viewport-fit=cover"
+ },
+ "answer": "o feita\", completa a ponto de nada precisar nem poder ser acrescentado, e realizada sem auxílio humano. **Catecismo de Heidelberg, P. 80** (que cita este versículo) [S10]: temos perdão completo \"pelo único sacrifício de Jesus Cristo, que Ele mesmo realizou na cruz **uma vez por todas**\". Por isso a missa é tratada como negação desse único sacrifício. ## 5. Em resumo Τετέλεσται declara, no perfeito, que a obra que o Pai confiou ao Filho foi **levada a termo e permanece concluída**. Na leitura reformada do material, isso significa que o sacrifício é suficiente e definitivo, que as sombras da Lei foram cumpridas e que nada se acrescenta à obra de Cristo [S7; S9; S10]. **Para aprofundar no app:** as referências cruzadas Jo 17:4, Dn 9:24, Is 53:10, Cl 2:14-17 e Hb 12:2 [S11] estão diretamente ligadas ao tema do \"consumar\". Vale abri-las para comparar o vocabulário. Fontes enviadas (11) Enviar",
+ "bottomAsk": {
+  "url": "/estudo/joao/19?v=30&aba=perguntar",
+  "tab": "Assistente"
+ }
+}
