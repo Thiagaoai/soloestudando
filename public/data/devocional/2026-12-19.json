@@ -1,0 +1,257 @@
+{
+ "date": "2026-12-19",
+ "serie": "Advento e Natal 2026",
+ "titulo": "O Servo que levou as nossas dores",
+ "tema": "O Natal aponta para a cruz: o renovo sem formosura foi ferido pelas nossas transgressões, e por suas feridas fomos curados.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Isa.53.1-6",
+  "rotulo": "Isaías 53:1-6",
+  "href": "/estudo/isaias/53?v=1-6",
+  "capitulo": "/estudo/isaias/53",
+  "foco": 4,
+  "texto": [
+   [
+    1,
+    "Quem creu em nossa pregação? E a quem se manifestou o braço do SENHOR?"
+   ],
+   [
+    2,
+    "Pois foi crescendo como renovo perante ele, e como raiz de terra seca; não tinha boa aparência nem formosura; e quando olhávamos para ele, não havia [nele ] boa aparência, para que o desejássemos."
+   ],
+   [
+    3,
+    "Ele era desprezado e rejeitado entre os homens, era homem de dores, e experiente em enfermidade; ele era como alguém de quem [os outros ] escondiam o rosto; era desprezado, e não lhe estimávamos."
+   ],
+   [
+    4,
+    "Verdadeiramente ele tomou sobre si nossas enfermidades, e nossas dores levou sobre si; e nós o considerávamos como afligido, ferido por Deus, e oprimido."
+   ],
+   [
+    5,
+    "Porém ele foi ferido por nossas transgressões, [e ] esmagado por nossas perversidades; o castigo que nos traz a paz estava sobre ele, e por suas feridas fomos curados."
+   ],
+   [
+    6,
+    "Todos nós andávamos sem rumo como ovelhas; cada um se desviava por seu caminho; porém o SENHOR fez vir sobre ele a perversidade de todos nós."
+   ]
+  ],
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Isa.53.4",
+  "rotulo": "Isaías 53:4",
+  "lingua": "hebraico",
+  "forma": "נָשָׂ֔א",
+  "transliteracaoForma": "na.Sa'",
+  "glosaInterlinear": "he bore",
+  "lema": "נָשָׂא",
+  "transliteracao": "na.sa",
+  "strong": "H5375H",
+  "strongDef": "to lift, in a great variety of applications, literal and figurative, absolute and relative",
+  "strongKjv": "accept, advance, arise, (able to, (armor), suffer to) bear(-er, up), bring (forth), burn, carry (away), cast, contain, desire, ease, exact, exalt (self), extol, fetch, forgive, furnish, further, give, go on, help, high, hold up, honorable ([phrase] man), lade, lay, lift (self) up, lofty, marry, magnify, [idiom] needs, obtain, pardon, raise (up), receive, regard, respect, set (up), spare, stir up, [phrase] swear, take (away, up), [idiom] utterly, wear, yield.",
+  "derivacao": "or נָסָה; (Psalm 4:6 (H7 (אֲבַד))), a primitive root;",
+  "bdb": "נָשָׂא 656 vb. lift, carry, take Qal 1. lift, lift up 2. Bear, carry 3. Take, take away Niph. 1. be lifted up 2. refl. lift oneself up = rise up, of י׳, to display power in judgment 3. be borne, carried 4. be taken away, carried off Pi. 1. lift up = exalt 2. fig. = desire, long 3. carry, bear continuously 4. take, take away Hithp. lift oneself up Hiph. 1. cause one to bear iniquity 2. appar. cause",
+  "abbottSmith": null,
+  "glosa": "to lift: bear",
+  "ocorrencias": 207,
+  "morfologia": {
+   "codigo": "HVqp3ms",
+   "resumo": "verbo (Qal, perfeito (qatal), 3ª, masculino, singular)",
+   "partes": [
+    "Tronco (binyan): Qal",
+    "Forma: perfeito (qatal)",
+    "Pessoa: 3ª",
+    "Gênero: masculino",
+    "Número: singular"
+   ]
+  },
+  "sentido": "Nasa’ é um verbo muito comum, com o sentido básico de “levantar” — Strong diz “levantar, numa grande variedade de aplicações” —, mas o BDB distingue três usos no tronco simples: “levantar”, “carregar, levar” e “tirar, levar embora”. Em Is 53:4, “ele levou (nasa’) as nossas enfermidades”, o paralelo é saval, “carregar um fardo”. JFB vê aqui as duas ideias juntas: ele tomou sobre si, em nosso lugar, e assim tirou. O mesmo verbo descreve o bode que “levará sobre si todas as iniquidades” no Dia da Expiação (Lv 16:22) e volta no v. 12: “ele levou o pecado de muitos”; e Isaías o usa para o Deus que carrega o seu povo (Is 46:4; 63:9).",
+  "outras": [
+   {
+    "ref": "Isa.46.4",
+    "rotulo": "Is 46:4",
+    "href": "/estudo/isaias/46?v=4",
+    "texto": "E até [vossa ] velhice eu serei o mesmo, e ainda até [à idade dos ] cabelos grisalhos eu [vos ] carregarei; eu [vos ] fiz, e eu [vos ] levarei; eu [vos ] carregarei e [vos ] livrarei."
+   },
+   {
+    "ref": "Isa.63.9",
+    "rotulo": "Is 63:9",
+    "href": "/estudo/isaias/63?v=9",
+    "texto": "Em toda a angústia deles, ele [também ] se angustiou, e o anjo de sua presença os salvou; por seu amor e por sua piedade ele os redimiu; e os tomou, e os carregou [em ] todos os dias antigos."
+   },
+   {
+    "ref": "Isa.40.11",
+    "rotulo": "Is 40:11",
+    "href": "/estudo/isaias/40?v=11",
+    "texto": "Como pastor ele apascentará seu rebanho; em seus braços recolherá aos cordeirinhos, e os levará em seu colo; ele guiará mansamente as que tiveram filhotes."
+   }
+  ],
+  "href": "/lexico/H5375H",
+  "fontes": [
+   "Texto hebraico e morfologia: TAHOT — Tyndale House/STEPBible (CC BY 4.0), do Códice de Leningrado (WLC/OSHB)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Brown-Driver-Briggs (1906)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Propósito",
+    "texto": "Proclamar o Santo de Israel que julga e salva, chamar ao arrependimento e anunciar a redenção por meio do Messias Rei e do Servo sofredor.",
+    "fonte": "Contexto histórico do app — Isaías, “Propósito”"
+   },
+   {
+    "rotulo": "Episódio: O Servo sofredor",
+    "texto": "O quarto cântico do Servo descreve um inocente que sofre substitutivamente pelos pecados de muitos e é exaltado. O grande rolo de Isaías de Qumran (1QIsa, c. 125 a.C.) atesta o texto antes de Cristo. O NT o aplica a Jesus (At 8:32-35; 1Pe 2:22-25). (Data: Profecia do séc. VIII a.C..)",
+    "fonte": "Contexto histórico do app — episódios notáveis de Isaías"
+   }
+  ],
+  "epoca": {
+   "nome": "Reino dividido",
+   "resumo": "Israel e Judá; profetas pré-exílicos; queda de Samaria.",
+   "ano": -711
+  },
+  "lugares": [],
+  "href": "/estudo/isaias/53?v=4&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: E. J. Young, An Introduction to the Old Testament (Eerdmans, 1949; ed. rev. 1964); E. J. Young, The Book of Isaiah (3 vols., 1965–1972); J. Bright, História de Israel (Paulus; orig. A History of Israel, 4ª ed. 2000); J. B. Pritchard (org.), Ancient Near Eastern Texts Relating to the Old Testament (Princeton, 3ª ed. 1969); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Isa.53.4",
+    "rotulo": "Isaías 53:4",
+    "original": "for it is a monstrous thing that he to whom God has given supreme authority over all the creatures should be thus trampled on and scorned; and if the reason were not assigned, it would have been universally pronounced to be ridiculous. The reason, therefore, of the weakness, pains, and shame of Christ is, that \"he carried our sicknesses.\"",
+    "pt": "pois é algo monstruoso que aquele a quem Deus deu autoridade suprema sobre todas as criaturas seja assim pisado e escarnecido; e, se a razão não fosse dada, todos o julgariam ridículo. A razão, portanto, da fraqueza, das dores e da vergonha de Cristo é que “ele carregou as nossas enfermidades”.",
+    "href": "/estudo/isaias/53?v=4&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Isaías 53:4 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Bíblia de Genebra",
+    "obra": "notas da Geneva Bible (1599)",
+    "ref": "Isa.53.4",
+    "rotulo": "Isaías 53:4",
+    "original": "(f) That is, the punishment due to our sins, for which he has both suffered and made satisfaction, Mt 8:17, 1Pe 2:24. (g) We judge evil, thinking that he was punished for his own sins, and not for ours.",
+    "pt": "(f) Isto é, o castigo devido aos nossos pecados, pelo qual ele sofreu e deu satisfação (Mt 8:17; 1Pe 2:24). (g) Julgamos mal, pensando que ele era castigado pelos próprios pecados, e não pelos nossos.",
+    "href": "/estudo/isaias/53?v=4&aba=comentarios",
+    "fonte": "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Isaías 53:4 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Jamieson, Fausset & Brown",
+    "obra": "Commentary Critical and Explanatory (1871)",
+    "ref": "Isa.53.4",
+    "rotulo": "Isaías 53:4",
+    "original": "carried . . . sorrows--The notion of substitution strictly. \"Carried,\" namely, as a burden.",
+    "pt": "levou... as dores — a ideia de substituição em sentido estrito. “Levou”, isto é, como um fardo.",
+    "href": "/estudo/isaias/53?v=4&aba=comentarios",
+    "fonte": "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Isaías 53:4 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Matthew Henry",
+    "obra": "Commentary on the Whole Bible (1706–1721)",
+    "ref": "Isa.53.4",
+    "rotulo": "Isaías 53:4",
+    "original": "He bore them, and blamed not his lot; he carried them, and did neither shrink from them, nor sink under them.",
+    "pt": "Ele as suportou e não culpou a sua sorte; carregou-as, sem fugir delas e sem sucumbir debaixo delas.",
+    "href": "/estudo/isaias/53?v=4&aba=comentarios",
+    "fonte": "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Isaías 53:4 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [
+   {
+    "documento": "Confissão Belga",
+    "sigla": "CB",
+    "ano": 1561,
+    "secao": "Art. 21 — The Atonement",
+    "pergunta": null,
+    "original": "and that he presented himself in our name before his Father, to appease his Father's wrath with full satisfaction by offering himself on the tree of the cross and pouring out his precious blood for the cleansing of our sins, as the prophets had predicted.",
+    "pt": "e que ele se apresentou em nosso nome diante do Pai, para aplacar a ira do Pai com plena satisfação, oferecendo-se a si mesmo no madeiro da cruz e derramando o seu precioso sangue para a purificação dos nossos pecados, como os profetas haviam predito.",
+    "href": "/confissoes/cb#s-21",
+    "fonte": "Confissão Belga (1561), Art. 21 — cita Isaías 53:4 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/belgic_confession.pdf"
+   },
+   {
+    "documento": "Breve Catecismo de Westminster",
+    "sigla": "BCW",
+    "ano": 1647,
+    "secao": "P. 27",
+    "pergunta": "Wherein did Christ’s humiliation consist?",
+    "original": "Christ’s humiliation consisted in his being born, and that in a low condition, made under the law, undergoing the miseries of this life, the wrath of God, and the cursed death of the cross; in being buried, and continuing under the power of death for a time.",
+    "pt": "P. Em que consistiu a humilhação de Cristo? R. A humilhação de Cristo consistiu em ele nascer, e isso em condição humilde; ser feito sob a lei; sofrer as misérias desta vida, a ira de Deus e a maldita morte de cruz; ser sepultado e permanecer sob o poder da morte por algum tempo.",
+    "href": "/confissoes/bcw#s-27",
+    "fonte": "Breve Catecismo de Westminster (1647), P. 27 — cita Isaías 53:2 como texto-prova; https://archive.org/details/bim_early-english-books-1641-1700_the-humble-advice-of-the_westminster-assembly-of-_1647_0"
+   }
+  ],
+  "fontes": [
+   "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Isaías 53:4 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Isaías 53:4 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Isaías 53:4 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Isaías 53:4 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Confissão Belga (1561), Art. 21 — cita Isaías 53:4 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/belgic_confession.pdf",
+   "Breve Catecismo de Westminster (1647), P. 27 — cita Isaías 53:2 como texto-prova; https://archive.org/details/bim_early-english-books-1641-1700_the-humble-advice-of-the_westminster-assembly-of-_1647_0"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "No meio do Advento, Isaías 53 lembra para que o menino veio. Ele cresceu “como renovo”, mas “como raiz de terra seca”, sem formosura (v. 2) — o mesmo broto do tronco de Jessé que vimos no dia 16. O Breve Catecismo une as duas pontas: a humilhação de Cristo começou no nascimento em condição humilde e foi até a morte de cruz. O verbo do dia, nasa’, é o verbo do bode que levava as iniquidades no Dia da Expiação; JFB diz que aqui está a ideia de substituição em sentido estrito. Calvino nota o escândalo: aquele a quem Deus deu autoridade sobre todas as criaturas foi pisado e escarnecido — e a única explicação é “ele carregou as nossas enfermidades”. A nota de Genebra aponta o nosso erro: julgávamos que ele sofria pelos próprios pecados. Pedro resume: “levando ele mesmo em seu corpo os nossos pecados sobre o madeiro” (1Pe 2:24).",
+  "perguntas": [
+   "Que dor ou culpa você ainda carrega sozinho, como se o Servo não a tivesse levado?",
+   "O v. 6 diz que “cada um se desviava por seu caminho”. Em que caminho próprio você tem andado nestes dias?",
+   "Como olhar para a manjedoura sabendo que ela leva à cruz muda o seu modo de celebrar o Natal?"
+  ],
+  "oracao": "Senhor Jesus, tu nasceste sem formosura aos olhos do mundo e levaste sobre ti as nossas dores. Eu me desviei como ovelha, e o Pai fez cair sobre ti a minha iniquidade. Obrigado porque, por tuas feridas, fui curado. Ensina-me a deixar contigo o que tu já carregaste e a viver para a justiça. Amém.",
+  "apoio": [
+   "Is 53:1-6 (parte 1)",
+   "nasa’, “levar, carregar, tirar” (parte 2)",
+   "episódio “O Servo sofredor” e propósito de Isaías (parte 3)",
+   "Calvino, Genebra, JFB, Henry, Confissão Belga 21 e Breve Catecismo 27 (parte 4)",
+   "1Pe 2:24 e Gl 3:13 (OpenBible)"
+  ]
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "1Pe.2.24",
+    "rotulo": "1Pe 2:24",
+    "href": "/estudo/1-pedro/2?v=24",
+    "votos": 84,
+    "texto": "Ele levou nossos pecados em seu próprio corpo sobre o madeiro; para que nós, estando mortos para os pecados, vivamos para a justiça. Pela ferida dele fostes sarados."
+   },
+   {
+    "ref": "Mat.8.17",
+    "rotulo": "Mt 8:17",
+    "href": "/estudo/mateus/8?v=17",
+    "votos": 77,
+    "texto": "para que se cumprisse o que foi dito pelo profeta Isaías, que disse: “Ele tomou sobre si nossas enfermidades, e levou nossas doenças”."
+   },
+   {
+    "ref": "Gal.3.13",
+    "rotulo": "Gl 3:13",
+    "href": "/estudo/galatas/3?v=13",
+    "votos": 46,
+    "texto": "Cristo nos resgatou da maldição da Lei ao se fazer maldição para o nosso benefício (pois está escrito: Maldito todo aquele que for pendurado em um madeiro.)"
+   },
+   {
+    "ref": "Heb.9.28",
+    "rotulo": "Hb 9:28",
+    "href": "/estudo/hebreus/9?v=28",
+    "votos": 24,
+    "texto": "assim também Cristo, que se ofereceu uma vez para tirar os pecados de muitos, aparecerá pela segunda vez, sem pecado, aos que o esperam, para a salvação."
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": null
+}

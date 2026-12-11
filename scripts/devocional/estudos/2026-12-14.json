@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-14",
+  "serie": "Advento e Natal 2026",
+  "titulo": "O sinal do Emanuel",
+  "tema": "Acaz recusa o sinal; Deus mesmo dá um sinal à casa de Davi: a virgem conceberá um filho chamado Emanuel, “Deus conosco”.",
+  "leitura": { "ref": "Isa.7.10-14", "foco": 14 },
+  "palavra": {
+    "idx": 7,
+    "sentido": "‘Almah é substantivo feminino raro (7 ocorrências no índice do app). Strong a define como “moça (como velada ou recatada)” e registra as traduções da KJV “donzela, moça, virgem”; o BDB dá “mulher jovem (em idade de casar; donzela ou recém-casada)”. No v. 14 vem com o artigo: “a ‘almah”. A Septuaginta, no próprio app, traduz por hē parthenos, “a virgem”, e é essa leitura que Mateus cita ao anunciar o nascimento de Jesus (Mt 1:23). JFB comenta que o artigo aponta para “uma determinada” jovem, e Henry vê no nascimento de uma virgem o sinal do poder e da pureza divinos.",
+    "outras": ["Gen.24.43", "Exo.2.8", "Psa.68.25"],
+    "fontesExtra": ["Septuaginta (Brenton, domínio público), Is 7:14: “ἡ παρθένος”"]
+  },
+  "contexto": { "campos": ["contexto", "cenario"], "episodio": "O sinal do Emanuel" },
+  "referencias": ["Mat.1.23", "Luk.1.31", "Isa.9.6", "Jhn.1.14"],
+  "tradicao": {
+    "comentarios": [
+      {
+        "id": "john-calvin",
+        "ref": "Isa.7.14",
+        "trecho": "Ahaz had already refused the sign which the Lord offered to him, when the Prophet remonstrated against his rebellion and ingratitude; yet the Prophet declares that this will not prevent God from giving the sign which he had promised and appointed for the Jews.",
+        "pt": "Acaz já tinha recusado o sinal que o Senhor lhe oferecera, quando o profeta o repreendeu por sua rebeldia e ingratidão; ainda assim, o profeta declara que isso não impedirá Deus de dar o sinal que havia prometido e designado para os judeus."
+      },
+      {
+        "id": "matthew-henry",
+        "ref": "Isa.7.10",
+        "trecho": "he shall be born of a virgin, which will signify both the divine power and the divine purity with which he shall be brought into the world",
+        "pt": "ele nascerá de uma virgem, o que mostrará tanto o poder divino quanto a pureza divina com que será trazido ao mundo"
+      },
+      {
+        "id": "geneva",
+        "ref": "Isa.7.14",
+        "trecho": "(m) Forasmuch as you are unworthy, the Lord for his own promise sake will give a sign which will be that Christ the Saviour of his Church and the effect of all signs and miracles will be revealed.",
+        "pt": "(m) Já que sois indignos, o Senhor, por amor da sua própria promessa, dará um sinal: Cristo, o Salvador da sua Igreja e o alvo de todos os sinais e milagres, será revelado."
+      },
+      {
+        "id": "jamieson-fausset-brown",
+        "ref": "Isa.7.14",
+        "trecho": "you--for the sake of the house of believing \"David\" (God remembering His everlasting covenant with David), not for unbelieving Ahaz' sake.",
+        "pt": "vos — por amor da casa do Davi que creu (Deus lembrando-se da sua aliança eterna com Davi), e não por amor do incrédulo Acaz."
+      }
+    ],
+    "confissoes": [
+      {
+        "doc": "ch",
+        "k": "15",
+        "ref": "Isa.7.14",
+        "pt": "P. Que mediador e libertador devemos buscar? R. Um que seja verdadeiro e justo homem e, ainda assim, mais poderoso que todas as criaturas; isto é, que seja ao mesmo tempo verdadeiro Deus."
+      },
+      {
+        "doc": "cb",
+        "k": "18",
+        "ref": "Isa.7.14",
+        "trecho": "being conceived in the womb of the blessed virgin Mary by the power of the Holy Spirit, without male participation.",
+        "pt": "sendo concebido no ventre da bem-aventurada virgem Maria pelo poder do Espírito Santo, sem participação de homem."
+      }
+    ]
+  },
+  "devocional": {
+    "aplicacao": "Era o ano de 734 a.C. Damasco e Samaria marchavam contra Jerusalém, e Acaz já tinha decidido comprar a ajuda da Assíria. Quando Deus lhe oferece um sinal “das profundezas ou das alturas”, ele se esconde atrás de uma frase piedosa: “Não porei teste ao SENHOR”. Calvino observa que a recusa do rei não impede Deus de dar o sinal prometido; JFB lembra que ele é dado por amor da aliança com Davi, não por causa de Acaz. O sinal é um filho chamado Emanuel, “Deus conosco”. Mateus o vê cumprido em Jesus, nascido da virgem Maria, e o Catecismo de Heidelberg explica por que isso importa: precisávamos de um mediador que fosse verdadeiro homem e, ao mesmo tempo, verdadeiro Deus. O Natal não é Deus nos dando um conselho para resolver nossas crises; é Deus vindo estar conosco dentro delas.",
+    "perguntas": [
+      "Quando você usa uma linguagem piedosa, como a de Acaz, para esconder que já decidiu confiar em outra coisa?",
+      "Que crise de hoje precisa ouvir o nome “Emanuel, Deus conosco” mais do que uma solução rápida?",
+      "Por que importa, para a sua salvação, que Jesus seja verdadeiro homem e verdadeiro Deus (Heidelberg 15)?"
+    ],
+    "oracao": "Senhor, tu deste um sinal quando o rei não quis pedir. Obrigado porque o Emanuel veio, nascido da virgem, verdadeiro Deus e verdadeiro homem. Perdoa as vezes em que busco a minha Assíria em vez de ti. Lembra-me hoje de que tu estás conosco, e firma o meu coração na tua promessa. Em nome de Jesus. Amém.",
+    "apoio": ["Is 7:10-14 (parte 1)", "‘almah e a Septuaginta parthenos (parte 2)", "episódio “O sinal do Emanuel”, guerra siro-efraimita (parte 3)", "Calvino, Henry, Genebra, JFB, Heidelberg 15 e Confissão Belga 18 (parte 4)", "Mt 1:23 (OpenBible)"]
+  },
+  "musica": null
+}

@@ -21,7 +21,7 @@ const { CONTEXT, EPISODES, morph, ptName, eraOf } = await tsModules();
 
 const CTX_LABEL = { autor: "Autor", data: "Data", destinatarios: "Destinatários", cenario: "Cenário", contexto: "Contexto político e cultural", proposito: "Propósito", cristo: "Leitura histórico-redentiva" };
 const BLIVRE = "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)";
-const norm = (s) => s.replace(/\s+/g, " ").replace(/[’‘]/g, "'").replace(/[“”]/g, '"').trim();
+const norm = (s) => s.normalize("NFC").replace(/\s+/g, " ").replace(/[’‘]/g, "'").replace(/[“”]/g, '"').trim();
 const errors = [];
 const fail = (d, m) => errors.push(`${d}: ${m}`);
 
@@ -84,9 +84,13 @@ async function build(a) {
       lang === "he" ? "Texto hebraico e morfologia: TAHOT — Tyndale House/STEPBible (CC BY 4.0), do Códice de Leningrado (WLC/OSHB)" : "Texto grego e morfologia: TAGNT — Tyndale House/STEPBible (CC BY 4.0)",
       "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0)" + (e.bdb ? ", Brown-Driver-Briggs (1906)" : "") + (e.d ? ", Abbott-Smith (1922)" : ""),
       "Ocorrências: índice do app sobre o texto original",
+      ...(P.fontesExtra || []),
     ],
   };
-  for (const x of P.outras || []) if (!verseOf(x)) fail(d, `outra ocorrência sem texto: ${x}`);
+  for (const x of P.outras || []) {
+    if (!verseOf(x)) fail(d, `outra ocorrência sem texto: ${x}`);
+    if (L && !L.occ.includes(x)) fail(d, `${x} não é ocorrência de ${L.key} no índice do app`);
+  }
 
   // 3. contexto
   const C = CONTEXT[r.book];

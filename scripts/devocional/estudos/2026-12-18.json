@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-18",
+  "serie": "Advento e Natal 2026",
+  "titulo": "Consolai o meu povo",
+  "tema": "Deus manda falar ao coração de Jerusalém: a guerra acabou, o pecado está perdoado, e uma voz prepara no deserto o caminho do SENHOR.",
+  "leitura": { "ref": "Isa.40.1-11", "foco": 1 },
+  "palavra": {
+    "idx": 0,
+    "sentido": "Naḥam é o verbo de “consolar”. Strong registra o sentido básico de “suspirar, respirar fundo” e daí “ter pena, consolar”; o BDB mostra que no tronco piel, como aqui, significa “consolar, confortar”. O campo semântico do app confirma: “comfort”, “comforted”, “comforter” são as traduções mais comuns. Em Is 40:1 o imperativo vem no plural e repetido — naḥamu, naḥamu —, e Henry comenta que a ordem é dobrada porque às vezes as almas do povo de Deus recusam ser consoladas.",
+    "outras": ["Isa.51.12", "Isa.66.13", "Psa.23.4"]
+  },
+  "contexto": { "campos": ["contexto", "proposito"] },
+  "referencias": ["2Co.1.4", "Isa.51.12", "Isa.49.13-16", "Zep.3.14-17"],
+  "tradicao": {
+    "comentarios": [
+      {
+        "id": "john-calvin",
+        "ref": "Isa.40.1",
+        "trecho": "he turns to posterity, in order to declare that the people who shall be humbled under the cross will experience no want of consolation even amidst the severest distresses.",
+        "pt": "ele se volta para a posteridade, para declarar que o povo que for humilhado sob a cruz não terá falta de consolo, mesmo no meio das aflições mais severas."
+      },
+      {
+        "id": "matthew-henry",
+        "ref": "Isa.40.1",
+        "trecho": "the charge is doubled, Comfort you, comfort you - not because the prophets are unwilling to do it (no, it is the most pleasant part of their work), but because sometimes the souls of God's people refuse to be comforted",
+        "pt": "a ordem é dobrada, “Consolai, consolai” — não porque os profetas não queiram fazê-lo (não: é a parte mais agradável do seu trabalho), mas porque às vezes as almas do povo de Deus recusam ser consoladas"
+      },
+      {
+        "id": "john-gill",
+        "ref": "Isa.40.1",
+        "trecho": "Here begins the more evangelical and spiritual part of this prophecy, which reaches to and includes the whole Gospel dispensation, from the coming of John the Baptist to the second coming of Christ.",
+        "pt": "Aqui começa a parte mais evangélica e espiritual desta profecia, que alcança e inclui toda a dispensação do Evangelho, desde a vinda de João Batista até a segunda vinda de Cristo."
+      },
+      {
+        "id": "geneva",
+        "ref": "Isa.40.1",
+        "trecho": "(a) This is a consolation for the Church, assuring them that they will never be destitute of prophets",
+        "pt": "(a) Este é um consolo para a Igreja, assegurando-lhe que nunca ficará sem profetas"
+      }
+    ],
+    "confissoes": []
+  },
+  "devocional": {
+    "aplicacao": "Isaías profetiza quando a Assíria domina o mundo, e o anúncio do exílio na Babilônia já foi feito (Is 39). Mesmo assim, o capítulo 40 começa com duas palavras repetidas: “Consolai, consolai”. Calvino diz que o profeta se volta para os que seriam humilhados sob a cruz, para que não lhes faltasse consolo nas aflições mais duras. O consolo tem conteúdo: a guerra acabou e o pecado foi perdoado (v. 2). Depois vem uma voz no deserto preparando o caminho do SENHOR (v. 3) — a voz que os Evangelhos ouvem em João Batista, o que Gill chama de começo da parte “mais evangélica” da profecia. Toda carne é erva, mas a palavra de Deus permanece (v. 8), e o Deus que vem com poder carrega os cordeiros no colo (v. 11). Henry lembra que a ordem é dobrada porque às vezes recusamos o consolo. Paulo diz que Deus nos consola para que possamos consolar outros (2Co 1:4).",
+    "perguntas": [
+      "Qual “consolo” de Deus você tem recusado, preferindo ficar com a sua tristeza ou culpa?",
+      "O v. 8 contrasta a erva que seca com a palavra que permanece. Em que “erva” você tem confiado?",
+      "Quem, perto de você, precisa ouvir hoje um “consolai” — e como você pode ser essa voz (2Co 1:4)?"
+    ],
+    "oracao": "Deus de toda consolação, tu mandaste falar ao coração do teu povo. Obrigado porque em Jesus a minha guerra terminou e o meu pecado está perdoado. Quando eu recusar o consolo, repete a tua palavra até que ela me alcance. Carrega-me no teu colo como cordeiro, e faz de mim um consolador dos que sofrem. Em nome de Jesus. Amém.",
+    "apoio": ["Is 40:1-11 (parte 1)", "naḥam no piel, imperativo repetido (parte 2)", "contexto assírio e propósito de Isaías (parte 3)", "Calvino, Henry, Gill e Genebra (parte 4); nenhuma confissão do app cita Is 40:1-11", "2Co 1:4 (OpenBible)"]
+  },
+  "musica": {
+    "titulo": "Comfort, Oh Comfort",
+    "artista": "Caroline Cobb",
+    "ano": 2020,
+    "album": "A Seed, A Sunrise: Advent to Christmas Songs",
+    "lingua": "inglês",
+    "url": "https://open.spotify.com/track/2DnGb3gOoS16s3fT9pELXm",
+    "plataforma": "Spotify",
+    "tema": "Canção de Advento tirada de Isaías: o consolo de Deus chega aos lugares secos e escuros e faz novas todas as coisas."
+  }
+}

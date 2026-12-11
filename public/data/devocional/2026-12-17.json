@@ -1,0 +1,242 @@
+{
+ "date": "2026-12-17",
+ "serie": "Advento e Natal 2026",
+ "titulo": "Belém, pequena entre as famílias de Judá",
+ "tema": "Da menor das vilas de Judá sairá o governador de Israel, cujas origens vêm dos dias da eternidade.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Mic.5.2-5",
+  "rotulo": "Miqueias 5:2-5",
+  "href": "/estudo/miqueias/5?v=2-5",
+  "capitulo": "/estudo/miqueias/5",
+  "foco": 2,
+  "texto": [
+   [
+    2,
+    "Porém tu, Belém Efrata, [ainda que ] sejas pequena entre as famílias de Judá, de ti me sairá o que será governador em Israel; e suas saídas são desde o princípio, desde os dias antigos."
+   ],
+   [
+    3,
+    "Por isso ele os entregará até o tempo em que a que estiver de parto der à luz; então o restante de seus irmãos voltarão a estar com os filhos de Israel."
+   ],
+   [
+    4,
+    "E eles se levantará, e governará com a força do SENHOR, com a grandeza do nome do SENHOR seu Deus; e eles habitarão [seguros ] , porque agora ele será engrandecido até os confins da terra."
+   ],
+   [
+    5,
+    "E este será nossa paz; quando a Assíria vier a nossa terra, e quando pisar nossos palácios, então levantaremos contra ela sete pastores, e oito príncipes dentre os homens;"
+   ]
+  ],
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Mic.5.2",
+  "rotulo": "Miqueias 5:2",
+  "lingua": "hebraico",
+  "forma": "וּמוֹצָאֹתָ֥יו",
+  "transliteracaoForma": "u./mo.tza.'o.Ta/v",
+  "glosaInterlinear": "and/ origins/ his",
+  "lema": "מוֹצָאָה",
+  "transliteracao": "mo.tsa.ah",
+  "strong": "H4163",
+  "strongDef": "a family descent; also a sewer",
+  "strongKjv": "draught house; going forth.",
+  "derivacao": "feminine of H4161 (מוֹצָא); (marg.; compare H6675 (צוֹאָה))",
+  "bdb": "[מוֹצָאָה] n.f. only pl. a. (of future ruler out of Bethlehem), his origin. b. place of going out to, i.e. a privy",
+  "abbottSmith": null,
+  "glosa": "going forth",
+  "ocorrencias": 2,
+  "morfologia": {
+   "codigo": "HC/Ncfpc/Sp3ms",
+   "resumo": "conjunção + substantivo (comum, feminino, plural, construto) + sufixo (pronominal, 3ª, masculino, singular)",
+   "partes": [
+    "Tipo: comum",
+    "Gênero: feminino",
+    "Número: plural",
+    "Estado: construto",
+    "Tipo: pronominal",
+    "Pessoa: 3ª",
+    "Gênero: masculino",
+    "Número: singular"
+   ]
+  },
+  "sentido": "Motsa’ah vem do verbo yatsa’, “sair”, o mesmo que aparece antes no versículo (“de ti me sairá”). É raríssima: no plural, o BDB a explica aqui como “a origem dele”, falando do futuro governante que sairia de Belém; Strong a define como “descendência familiar” (KJV: “saídas”). O profeta junta dois movimentos: o governante “sairá” de Belém, mas as suas “saídas” são “desde o princípio, desde os dias antigos” (mi-qedem, mi-yemê ‘olam). Keil e Delitzsch traduzem “desde a antiguidade, desde os dias da eternidade”, e a nota de Genebra lê que a vinda de Cristo e todos os seus caminhos foram designados por Deus desde a eternidade.",
+  "outras": [],
+  "href": "/lexico/H4163",
+  "fontes": [
+   "Texto hebraico e morfologia: TAHOT — Tyndale House/STEPBible (CC BY 4.0), do Códice de Leningrado (WLC/OSHB)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Brown-Driver-Briggs (1906)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Data",
+    "texto": "c. 735–700 a.C. (Jotão, Acaz, Ezequias); Jr 26:18 cita Mq 3:12.",
+    "fonte": "Contexto histórico do app — Miqueias, “Data”"
+   },
+   {
+    "rotulo": "Cenário",
+    "texto": "A região rural de Judá (Sefelá), ameaçada pela Assíria.",
+    "fonte": "Contexto histórico do app — Miqueias, “Cenário”"
+   },
+   {
+    "rotulo": "Contexto político e cultural",
+    "texto": "Profeta do campo, denuncia os latifundiários que tomavam terras, os juízes corruptos e os falsos profetas. A invasão de Senaqueribe (701 a.C.) devastou as cidades da Sefelá, como Laquis.",
+    "fonte": "Contexto histórico do app — Miqueias, “Contexto político e cultural”"
+   }
+  ],
+  "epoca": {
+   "nome": "Reino dividido",
+   "resumo": "Israel e Judá; profetas pré-exílicos; queda de Samaria.",
+   "ano": -709
+  },
+  "lugares": [
+   "Assíria",
+   "Bethlehem Ephrathah",
+   "Nimrod"
+  ],
+  "href": "/estudo/miqueias/5?v=2&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: E. J. Young, An Introduction to the Old Testament (Eerdmans, 1949; ed. rev. 1964); J. Bright, História de Israel (Paulus; orig. A History of Israel, 4ª ed. 2000); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "Keil & Delitzsch",
+    "obra": "Biblical Commentary on the Old Testament (1857–1878)",
+    "ref": "Mic.5.2",
+    "rotulo": "Miqueias 5:2",
+    "original": "The previous announcement of the glory to which Zion is eventually to attain, is now completed by the announcement of the birth of the great Ruler, who through His government will lead Israel to this, the goal of its divine calling.",
+    "pt": "O anúncio anterior da glória que Sião há de alcançar completa-se agora com o anúncio do nascimento do grande Governante, que pelo seu governo conduzirá Israel a esse alvo da sua vocação divina.",
+    "href": "/estudo/miqueias/5?v=2&aba=comentarios",
+    "fonte": "Keil & Delitzsch, Biblical Commentary on the Old Testament (1857–1878), sobre Miqueias 5:2 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Jamieson, Fausset & Brown",
+    "obra": "Commentary Critical and Explanatory (1871)",
+    "ref": "Mic.5.2",
+    "rotulo": "Miqueias 5:2",
+    "original": "Little in worldly importance, thou art not least (that is, far from least, yea, the very greatest) among the thousands, of princes of Judah, in the spiritual significance of being the birthplace of Messiah (Joh 7:42). God chooses the little things",
+    "pt": "Pequena em importância mundana, não és a menor (isto é, longe de ser a menor; antes, a maior de todas) entre os milhares, os príncipes de Judá, no sentido espiritual de ser o lugar de nascimento do Messias (Jo 7:42). Deus escolhe as coisas pequenas",
+    "href": "/estudo/miqueias/5?v=2&aba=comentarios",
+    "fonte": "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Miqueias 5:2 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "John Gill",
+    "obra": "Exposition of the Old and New Testaments (1746–1763)",
+    "ref": "Mic.5.2",
+    "rotulo": "Miqueias 5:2",
+    "original": "the former signifies \"the house of bread\", and a proper place for Christ to be born in, who is the bread of life",
+    "pt": "o primeiro nome significa “casa do pão”, lugar apropriado para nascer Cristo, que é o pão da vida",
+    "href": "/estudo/miqueias/5?v=2&aba=comentarios",
+    "fonte": "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Miqueias 5:2 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Bíblia de Genebra",
+    "obra": "notas da Geneva Bible (1599)",
+    "ref": "Mic.5.2",
+    "rotulo": "Miqueias 5:2",
+    "original": "(c) He shows that the coming of Christ and all his ways were appointed by God from all eternity.",
+    "pt": "(c) Ele mostra que a vinda de Cristo e todos os seus caminhos foram designados por Deus desde toda a eternidade.",
+    "href": "/estudo/miqueias/5?v=2&aba=comentarios",
+    "fonte": "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Miqueias 5:2 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [
+   {
+    "documento": "Segunda Confissão Helvética",
+    "sigla": "2CH",
+    "ano": 1566,
+    "secao": "11.1 — Of Jesus Christ, True God and Man, the Only Savior of the World",
+    "pergunta": null,
+    "original": "And we believe that he was born, not only when he assumed flesh of the Virgin Mary, and not only before the foundation of the world was laid, but by the Father before all eternity in an inexpressible manner.",
+    "pt": "E cremos que ele nasceu não apenas quando assumiu a carne da Virgem Maria, nem apenas antes de lançados os fundamentos do mundo, mas que foi gerado pelo Pai antes de toda a eternidade, de modo inexprimível.",
+    "href": "/confissoes/csh#s-11.1",
+    "fonte": "Segunda Confissão Helvética (1566), 11.1 — cita Miqueias 5:2 como texto-prova; https://www.ccel.org/creeds/helvetic.htm"
+   },
+   {
+    "documento": "Confissão Belga",
+    "sigla": "CB",
+    "ano": 1561,
+    "secao": "Art. 10 — The Deity of Christ",
+    "pergunta": null,
+    "original": "Jesus Christ is the Son of God not only from the time he assumed our nature but from all eternity",
+    "pt": "Jesus Cristo é o Filho de Deus não apenas desde o momento em que assumiu a nossa natureza, mas desde toda a eternidade",
+    "href": "/confissoes/cb#s-10",
+    "fonte": "Confissão Belga (1561), Art. 10 — cita Miqueias 5:2 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/belgic_confession.pdf"
+   }
+  ],
+  "fontes": [
+   "Keil & Delitzsch, Biblical Commentary on the Old Testament (1857–1878), sobre Miqueias 5:2 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Miqueias 5:2 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Miqueias 5:2 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Miqueias 5:2 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Segunda Confissão Helvética (1566), 11.1 — cita Miqueias 5:2 como texto-prova; https://www.ccel.org/creeds/helvetic.htm",
+   "Confissão Belga (1561), Art. 10 — cita Miqueias 5:2 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/belgic_confession.pdf"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "Miqueias era profeta do campo, da Sefelá que a Assíria devastaria. Ele olha para Belém, uma vila tão pequena que, segundo JFB, nem aparece na lista das cidades de Judá em Josué 15. Dali — e não de Jerusalém — sairá o governador de Israel. Gill lembra que Belém quer dizer “casa do pão”, lugar próprio para nascer o pão da vida. Mas o mesmo versículo diz que as “saídas” desse governante vêm “dos dias da eternidade”: ele nasce em Belém, mas não começa em Belém. A Segunda Confissão Helvética e a Confissão Belga confessam exatamente isso: o Filho foi gerado pelo Pai antes de toda a eternidade e assumiu a nossa carne no tempo. Quando os magos perguntarem onde nasceria o Cristo, os escribas abrirão Miqueias (Mt 2:6). Deus escolhe as coisas pequenas — e nos encontra no lugar pequeno em que vivemos.",
+  "perguntas": [
+   "Em que aspecto você se sente “pequeno demais entre os milhares de Judá” para que Deus aja por meio de você?",
+   "O que muda na sua adoração saber que o bebê de Belém tem origens “desde os dias da eternidade”?",
+   "O v. 5 diz: “este será nossa paz”. Que ameaça (a sua “Assíria”) você precisa enfrentar hoje confiando nele?"
+  ],
+  "oracao": "Deus eterno, tu escolheste a pequena Belém para que dela saísse o nosso Rei. Obrigado porque o teu Filho, gerado antes de todos os séculos, nasceu na casa do pão para ser o pão da vida. Ensina-me a não desprezar o que é pequeno e a descansar em Jesus como a minha paz. Em nome dele. Amém.",
+  "apoio": [
+   "Mq 5:2-5 (parte 1)",
+   "motsa’ah, “origens” (parte 2)",
+   "data, cenário e contexto de Miqueias (parte 3)",
+   "Keil-Delitzsch, JFB, Gill, Genebra, Segunda Helvética 11.1 e Confissão Belga 10 (parte 4)",
+   "Mt 2:6 e Jo 7:42 (OpenBible)"
+  ]
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Mat.2.6",
+    "rotulo": "Mt 2:6",
+    "href": "/estudo/mateus/2?v=6",
+    "votos": 76,
+    "texto": "‘E tu, Belém, terra de Judá, de maneira nenhuma és a menor entre as principais de Judá, porque de ti sairá o Guia que apascentará meu povo Israel’”."
+   },
+   {
+    "ref": "Jhn.7.42",
+    "rotulo": "Jo 7:42",
+    "href": "/estudo/joao/7?v=42",
+    "votos": 39,
+    "texto": "A Escritura não diz que o Cristo virá da descendência de Davi, e da aldeia de Belém, de onde era Davi?”"
+   },
+   {
+    "ref": "Luk.2.4-7",
+    "rotulo": "Lc 2:4-7",
+    "href": "/estudo/lucas/2?v=4-7",
+    "votos": 6,
+    "texto": "E José também subiu da Galileia, da cidade de Nazaré, à Judeia, à cidade de Davi, chamada Belém; (porque ele era da casa e família de Davi.)"
+   },
+   {
+    "ref": "Col.1.17",
+    "rotulo": "Cl 1:17",
+    "href": "/estudo/colossenses/1?v=17",
+    "votos": 11,
+    "texto": "Ele existe antes de todas as coisas, e nele todas as coisas se mantêm."
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": null
+}

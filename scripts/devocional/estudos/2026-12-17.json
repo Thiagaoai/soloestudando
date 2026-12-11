@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-17",
+  "serie": "Advento e Natal 2026",
+  "titulo": "Belém, pequena entre as famílias de Judá",
+  "tema": "Da menor das vilas de Judá sairá o governador de Israel, cujas origens vêm dos dias da eternidade.",
+  "leitura": { "ref": "Mic.5.2-5", "foco": 2 },
+  "palavra": {
+    "idx": 14,
+    "sentido": "Motsa’ah vem do verbo yatsa’, “sair”, o mesmo que aparece antes no versículo (“de ti me sairá”). É raríssima: no plural, o BDB a explica aqui como “a origem dele”, falando do futuro governante que sairia de Belém; Strong a define como “descendência familiar” (KJV: “saídas”). O profeta junta dois movimentos: o governante “sairá” de Belém, mas as suas “saídas” são “desde o princípio, desde os dias antigos” (mi-qedem, mi-yemê ‘olam). Keil e Delitzsch traduzem “desde a antiguidade, desde os dias da eternidade”, e a nota de Genebra lê que a vinda de Cristo e todos os seus caminhos foram designados por Deus desde a eternidade.",
+    "outras": []
+  },
+  "contexto": { "campos": ["data", "cenario", "contexto"] },
+  "referencias": ["Mat.2.6", "Jhn.7.42", "Luk.2.4-7", "Col.1.17"],
+  "tradicao": {
+    "comentarios": [
+      {
+        "id": "keil-delitzsch",
+        "ref": "Mic.5.2",
+        "trecho": "The previous announcement of the glory to which Zion is eventually to attain, is now completed by the announcement of the birth of the great Ruler, who through His government will lead Israel to this, the goal of its divine calling.",
+        "pt": "O anúncio anterior da glória que Sião há de alcançar completa-se agora com o anúncio do nascimento do grande Governante, que pelo seu governo conduzirá Israel a esse alvo da sua vocação divina."
+      },
+      {
+        "id": "jamieson-fausset-brown",
+        "ref": "Mic.5.2",
+        "trecho": "Little in worldly importance, thou art not least (that is, far from least, yea, the very greatest) among the thousands, of princes of Judah, in the spiritual significance of being the birthplace of Messiah (Joh 7:42). God chooses the little things",
+        "pt": "Pequena em importância mundana, não és a menor (isto é, longe de ser a menor; antes, a maior de todas) entre os milhares, os príncipes de Judá, no sentido espiritual de ser o lugar de nascimento do Messias (Jo 7:42). Deus escolhe as coisas pequenas"
+      },
+      {
+        "id": "john-gill",
+        "ref": "Mic.5.2",
+        "trecho": "the former signifies \"the house of bread\", and a proper place for Christ to be born in, who is the bread of life",
+        "pt": "o primeiro nome significa “casa do pão”, lugar apropriado para nascer Cristo, que é o pão da vida"
+      },
+      {
+        "id": "geneva",
+        "ref": "Mic.5.2",
+        "trecho": "(c) He shows that the coming of Christ and all his ways were appointed by God from all eternity.",
+        "pt": "(c) Ele mostra que a vinda de Cristo e todos os seus caminhos foram designados por Deus desde toda a eternidade."
+      }
+    ],
+    "confissoes": [
+      {
+        "doc": "csh",
+        "k": "11.1",
+        "ref": "Mic.5.2",
+        "trecho": "And we believe that he was born, not only when he assumed flesh of the Virgin Mary, and not only before the foundation of the world was laid, but by the Father before all eternity in an inexpressible manner.",
+        "pt": "E cremos que ele nasceu não apenas quando assumiu a carne da Virgem Maria, nem apenas antes de lançados os fundamentos do mundo, mas que foi gerado pelo Pai antes de toda a eternidade, de modo inexprimível."
+      },
+      {
+        "doc": "cb",
+        "k": "10",
+        "ref": "Mic.5.2",
+        "trecho": "Jesus Christ is the Son of God not only from the time he assumed our nature but from all eternity",
+        "pt": "Jesus Cristo é o Filho de Deus não apenas desde o momento em que assumiu a nossa natureza, mas desde toda a eternidade"
+      }
+    ]
+  },
+  "devocional": {
+    "aplicacao": "Miqueias era profeta do campo, da Sefelá que a Assíria devastaria. Ele olha para Belém, uma vila tão pequena que, segundo JFB, nem aparece na lista das cidades de Judá em Josué 15. Dali — e não de Jerusalém — sairá o governador de Israel. Gill lembra que Belém quer dizer “casa do pão”, lugar próprio para nascer o pão da vida. Mas o mesmo versículo diz que as “saídas” desse governante vêm “dos dias da eternidade”: ele nasce em Belém, mas não começa em Belém. A Segunda Confissão Helvética e a Confissão Belga confessam exatamente isso: o Filho foi gerado pelo Pai antes de toda a eternidade e assumiu a nossa carne no tempo. Quando os magos perguntarem onde nasceria o Cristo, os escribas abrirão Miqueias (Mt 2:6). Deus escolhe as coisas pequenas — e nos encontra no lugar pequeno em que vivemos.",
+    "perguntas": [
+      "Em que aspecto você se sente “pequeno demais entre os milhares de Judá” para que Deus aja por meio de você?",
+      "O que muda na sua adoração saber que o bebê de Belém tem origens “desde os dias da eternidade”?",
+      "O v. 5 diz: “este será nossa paz”. Que ameaça (a sua “Assíria”) você precisa enfrentar hoje confiando nele?"
+    ],
+    "oracao": "Deus eterno, tu escolheste a pequena Belém para que dela saísse o nosso Rei. Obrigado porque o teu Filho, gerado antes de todos os séculos, nasceu na casa do pão para ser o pão da vida. Ensina-me a não desprezar o que é pequeno e a descansar em Jesus como a minha paz. Em nome dele. Amém.",
+    "apoio": ["Mq 5:2-5 (parte 1)", "motsa’ah, “origens” (parte 2)", "data, cenário e contexto de Miqueias (parte 3)", "Keil-Delitzsch, JFB, Gill, Genebra, Segunda Helvética 11.1 e Confissão Belga 10 (parte 4)", "Mt 2:6 e Jo 7:42 (OpenBible)"]
+  },
+  "musica": null
+}

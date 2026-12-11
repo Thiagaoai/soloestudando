@@ -45,13 +45,16 @@ if (m) {
 console.log(`\n## Referências cruzadas v.${focus}`);
 console.log(xrefs(r.book, r.ch, focus).slice(0, 25).map(([x, n]) => `${x}(${xrefLabel(x)},${n})`).join(" "));
 console.log(`\n## Confissões que citam ${r.ch}:${focus}`);
-for (let v = r.v1; v <= r.v2; v++)
+const seenC = new Set();
+for (const v of [focus, ...Array.from({ length: r.v2 - r.v1 + 1 }, (_, i) => r.v1 + i).filter((x) => x !== focus)])
   for (const [doc, k] of confIdx(r.book, r.ch, v)) {
+    if (seenC.has(doc + k)) continue;
+    seenC.add(doc + k);
     const d = confDoc(doc);
     const s = d?.sections.find((s) => s.k === k);
     if (!s) continue;
     const body = (s.q ? `P: ${s.q} R: ${s.a}` : s.text || "").replace(/\s+/g, " ");
-    console.log(`- [v${v}] ${doc}#${k} ${d.abbr} ${s.label} ${s.title || ""}: ${body.slice(0, 600)}`);
+    console.log(`- [v${v}] ${doc}#${k} ${d.abbr} ${s.label} ${s.title || ""}: ${body.slice(0, +(process.env.CONF || 450))}`);
   }
 console.log(`\n## Comentários v.${focus}`);
 const ids = Object.keys(COMMENTARIES).filter((id) => !(id === "keil-delitzsch" && BOOK[r.book].testament === "NT"));

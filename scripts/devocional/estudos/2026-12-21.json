@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-21",
+  "serie": "Advento e Natal 2026",
+  "titulo": "O mensageiro e o Senhor do templo",
+  "tema": "Deus responde aos que perguntam “onde está o Deus do juízo?”: enviará um mensageiro adiante dele, e de repente o Senhor virá ao seu templo.",
+  "leitura": {
+    "ref": "Mal.3.1-4",
+    "foco": 1
+  },
+  "palavra": {
+    "idx": 2,
+    "sentido": "Mal’akh é “mensageiro”. Strong o define como “mensageiro; especificamente de Deus, isto é, um anjo (também um profeta, sacerdote ou mestre)”, e o BDB distingue três usos: mensageiro humano, anjo como mensageiro de Deus e o anjo teofânico. O nome do próprio profeta, Mal’akhi, quer dizer “meu mensageiro”, como Henry observa. Em Ml 3:1 a palavra aparece duas vezes: “o meu mensageiro”, que prepara o caminho, e “o mensageiro da aliança”, que vem ao templo. A nota de Genebra distingue os dois: o primeiro é João Batista (Lc 7:27); o segundo é Cristo, por quem a aliança foi feita e ratificada.",
+    "outras": [
+      "Mal.2.7",
+      "Isa.42.19",
+      "Isa.44.26"
+    ]
+  },
+  "contexto": {
+    "campos": [
+      "data",
+      "cenario",
+      "contexto"
+    ],
+    "lugares": false
+  },
+  "referencias": [
+    "Mrk.1.2-3",
+    "Luk.1.76",
+    "Mat.11.10-11",
+    "Isa.40.3-5"
+  ],
+  "tradicao": {
+    "comentarios": [
+      {
+        "id": "geneva",
+        "ref": "Mal.3.1",
+        "trecho": "(a) This is meant of John the Baptist, as Christ interprets it; Lu 7:27. (b) Meaning, the Messiah, as in Ps 40:17; Da 9:17,25. (c) That is, Christ, by whom the covenant was made and ratified, who is called the angel or messenger of the covenant, because he reconciles us to his Father",
+        "pt": "(a) Isto se refere a João Batista, como Cristo o interpreta (Lc 7:27). (b) Isto é, o Messias, como em Sl 40:17; Dn 9:17, 25. (c) Isto é, Cristo, por quem a aliança foi feita e ratificada, que é chamado anjo ou mensageiro da aliança porque nos reconcilia com o seu Pai"
+      },
+      {
+        "id": "john-calvin",
+        "ref": "Mal.3.1",
+        "trecho": "his covenant shall not be in vain.",
+        "pt": "a sua aliança não será em vão."
+      },
+      {
+        "id": "matthew-henry",
+        "ref": "Mal.3.1",
+        "trecho": "\"Here he is; he is just at the door; the long-expected Messiah is ready to appear",
+        "pt": "“Aqui está ele; está à porta; o Messias tão esperado está pronto para aparecer"
+      },
+      {
+        "id": "john-gill",
+        "ref": "Mal.3.1",
+        "trecho": "the same that is called Elijah the prophet, Malachi 4:5 and is no other than John the Baptist, as is clear from Matthew 11:10",
+        "pt": "o mesmo que é chamado o profeta Elias em Ml 4:5, e não é outro senão João Batista, como fica claro em Mt 11:10"
+      }
+    ],
+    "confissoes": [
+      {
+        "doc": "cfl",
+        "k": "15",
+        "ref": "Mal.3.1",
+        "trecho": "Touching the Prophesy of Christ, it is that whereby he hath [1] perfectly revealed the whole will of God out of the bosom of the Father, that is needful for his servants to know, believe, and obey; and therefore is called not only a Prophet and [2] a Doctor, and the [3] Apostle of our profession, and the [4] Angel of the Covenant",
+        "pt": "Quanto ao ofício profético de Cristo, é aquele pelo qual ele revelou perfeitamente, do seio do Pai, toda a vontade de Deus que os seus servos precisam conhecer, crer e obedecer; por isso é chamado não só Profeta e Doutor, e Apóstolo da nossa confissão, e Anjo da Aliança"
+      }
+    ]
+  },
+  "devocional": {
+    "aplicacao": "Malaquias fala uns 450 anos antes de Cristo, a uma comunidade que voltou do exílio, reconstruiu o templo e esfriou. As promessas de glória pareciam não se cumprir, e o povo perguntava com ironia: “Onde está o Deus do juízo?” (2:17). Henry ouve a resposta no começo do capítulo 3: “Aqui está ele; está à porta”. Calvino diz que a incredulidade deles não tornaria vã a aliança de Deus. Primeiro vem um mensageiro preparar o caminho — os Evangelhos o identificam com João Batista (Mc 1:2-3; Mt 11:10) —, e depois o próprio Senhor vem ao seu templo como mensageiro da aliança. Mas a vinda não é só doce: ele vem como fogo de ourives e sabão de lavandeiro (v. 2), para purificar. O Natal traz o Senhor que buscávamos; ele vem para nos limpar, não para nos deixar como estamos.",
+    "perguntas": [
+      "Em que você tem perguntado, como o povo de Malaquias, “onde está Deus?”, com o coração frio ou cansado?",
+      "O que o Senhor, como “fogo de ourives”, precisa refinar em você neste Advento?",
+      "Como você pode “preparar o caminho”, como João, para que outros recebam Jesus neste Natal?"
+    ],
+    "oracao": "Senhor dos exércitos, tu não esqueceste a tua aliança quando o teu povo duvidou. Obrigado por enviares o mensageiro e por vires tu mesmo, em Jesus, ao teu templo. Purifica-me como o ourives purifica a prata, para que a minha vida seja uma oferta agradável a ti. Em nome de Jesus. Amém.",
+    "apoio": [
+      "Ml 3:1-4 (parte 1)",
+      "mal’akh, “mensageiro” (parte 2)",
+      "data, cenário e contexto persa (parte 3)",
+      "Genebra, Calvino, Henry, Gill e Confissão de Londres 1644 art. 15 (parte 4)",
+      "Mc 1:2-3 e Mt 11:10 (OpenBible)"
+    ]
+  },
+  "musica": null
+}

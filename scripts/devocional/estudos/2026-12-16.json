@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-16",
+  "serie": "Advento e Natal 2026",
+  "titulo": "O renovo do tronco de Jessé",
+  "tema": "Quando a casa de Davi parecer um toco cortado, dela brotará um ramo sobre o qual repousa o Espírito do SENHOR.",
+  "leitura": { "ref": "Isa.11.1-5", "foco": 1 },
+  "palavra": {
+    "idx": 4,
+    "sentido": "Nétser é “broto, renovo”: Strong o define como “rebento, descendente”, e o BDB como “broto, ramo”. A palavra é rara no Antigo Testamento e aparece em paralelo com ḥoṭer, “vara, galho”, na mesma linha do v. 1. Henry observa que alguns ligam este Nétser a Mt 2:23, onde se diz que os profetas anunciaram que o Messias seria chamado “Nazareno”. A imagem só faz sentido junto com o “tronco cortado” (geza‘): Keil e Delitzsch explicam que a casa de Davi seria como o toco de uma árvore derrubada.",
+    "outras": ["Isa.60.21", "Dan.11.7"]
+  },
+  "contexto": { "campos": ["contexto"], "lugares": false },
+  "referencias": ["Rev.22.16", "Jer.23.5", "Act.13.22-23", "Rom.15.12"],
+  "tradicao": {
+    "comentarios": [
+      {
+        "id": "keil-delitzsch",
+        "ref": "Isa.11.1",
+        "trecho": "the house of David, on the other hand, because of its apostasy, is like the stump of a felled tree (geza‛, truncus, from gâza‛, truncare), like a root without stem, branches, or crown.",
+        "pt": "a casa de Davi, por outro lado, por causa da sua apostasia, é como o toco de uma árvore derrubada (geza‘, “tronco”, de gaza‘, “cortar”), como uma raiz sem caule, sem ramos e sem copa."
+      },
+      {
+        "id": "john-calvin",
+        "ref": "Isa.11.1",
+        "trecho": "As the description of such dreadful calamities might terrify the godly, and give them reason for despair, it was necessary to hold out consolation",
+        "pt": "Como a descrição de calamidades tão terríveis poderia aterrorizar os piedosos e dar-lhes motivo para desespero, era necessário oferecer-lhes consolo"
+      },
+      {
+        "id": "matthew-henry",
+        "ref": "Isa.11.1",
+        "trecho": "the word is Netzer, which some think is referred to in Mat 2:23, where it is said to be spoken by the prophets of the Messiah that he should be called a Nazarene.",
+        "pt": "a palavra é Nétser, à qual alguns pensam que se refere Mt 2:23, onde se diz que os profetas falaram do Messias que ele seria chamado Nazareno."
+      },
+      {
+        "id": "geneva",
+        "ref": "Isa.11.1",
+        "trecho": "for as David came out of Jesse, a man without dignity, so Christ would come of a poor carpenter's house as out of a dead stock, Isa 53:2.",
+        "pt": "pois, assim como Davi saiu de Jessé, um homem sem posição, assim Cristo viria da casa pobre de um carpinteiro, como de um tronco morto (Is 53:2)."
+      }
+    ],
+    "confissoes": [
+      {
+        "doc": "cfl",
+        "k": "11",
+        "ref": "Isa.11.2",
+        "trecho": "God having without measure poured the Spirit upon him.",
+        "pt": "tendo Deus derramado sobre ele o Espírito sem medida."
+      },
+      {
+        "doc": "cb",
+        "k": "18",
+        "ref": "Isa.11.1",
+        "trecho": "truly assuming a real human nature, with all its weaknesses, except for sin",
+        "pt": "assumindo de fato uma verdadeira natureza humana, com todas as suas fraquezas, exceto o pecado"
+      }
+    ]
+  },
+  "devocional": {
+    "aplicacao": "O capítulo 10 termina com uma floresta derrubada a machado; o 11 começa com um broto num toco. Calvino explica por quê: depois de anunciar calamidades tão terríveis, era preciso consolar os piedosos. Keil e Delitzsch dizem que a casa de Davi, por sua apostasia, ficaria como uma raiz sem caule, sem ramos e sem copa — e é dali, não do cedro imponente, que Deus faz brotar o seu Rei. A nota de Genebra aplica a imagem a Cristo, vindo “da casa pobre de um carpinteiro, como de um tronco morto”. Sobre esse renovo repousa o Espírito de sabedoria, conselho e temor do SENHOR (v. 2), e ele julga os pobres com justiça (v. 4). Deus costuma começar o novo onde nós só vemos o fim.",
+    "perguntas": [
+      "Que área da sua vida, família ou igreja parece hoje um “tronco cortado”, sem sinal de vida?",
+      "O que o v. 2 — o Espírito repousando sobre o renovo — diz sobre onde buscar sabedoria e conselho nesta semana?",
+      "O Rei de Is 11 julga “os pobres com justiça”. Como isso afeta o modo como você trata os humildes ao seu redor?"
+    ],
+    "oracao": "Senhor, tu fizeste brotar um renovo do tronco de Jessé quando tudo parecia perdido. Obrigado por Jesus, sobre quem repousou o teu Espírito sem medida. Onde eu só vejo tocos e cinzas, dá-me olhos para esperar o teu broto. Enche-me do teu Espírito de sabedoria e de temor, e faz-me justo com os humildes. Em nome de Jesus. Amém.",
+    "apoio": ["Is 11:1-5 (parte 1)", "nétser e o tronco cortado (parte 2)", "contexto assírio (parte 3)", "Keil-Delitzsch, Calvino, Henry, Genebra, Londres 1644 art. 11 e Confissão Belga 18 (parte 4)", "Ap 22:16 e At 13:22-23 (OpenBible)"]
+  },
+  "musica": {
+    "titulo": "Oh Righteous Branch",
+    "artista": "Caroline Cobb (feat. Andrew Osenga)",
+    "ano": 2020,
+    "album": "A Seed, A Sunrise: Advent to Christmas Songs",
+    "lingua": "inglês",
+    "url": "https://open.spotify.com/track/7pDqvMWrxlLKrVk4b2lWbB",
+    "plataforma": "Spotify",
+    "tema": "Oração de Advento ao “ramo justo da raiz de Jessé”, o Filho de Davi, baseada em Isaías 11 e Jeremias."
+  }
+}

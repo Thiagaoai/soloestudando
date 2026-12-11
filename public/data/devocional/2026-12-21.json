@@ -1,0 +1,245 @@
+{
+ "date": "2026-12-21",
+ "serie": "Advento e Natal 2026",
+ "titulo": "O mensageiro e o Senhor do templo",
+ "tema": "Deus responde aos que perguntam “onde está o Deus do juízo?”: enviará um mensageiro adiante dele, e de repente o Senhor virá ao seu templo.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Mal.3.1-4",
+  "rotulo": "Malaquias 3:1-4",
+  "href": "/estudo/malaquias/3?v=1-4",
+  "capitulo": "/estudo/malaquias/3",
+  "foco": 1,
+  "texto": [
+   [
+    1,
+    "Eis que eu enviarei o meu mensageiro, que preparará o caminho adiante de mim; e de repente virá a seu templo o Senhor a quem vós buscais, o mensageiro do pacto a quem vós desejais. Eis que ele vem, diz o SENHOR dos exércitos."
+   ],
+   [
+    2,
+    "Mas quem poderá suportar o dia de sua vinda? Quem conseguirá ficar de pé quando ele aparecer? Porque ele será como fogo do ourives, e como o sabão de lavandeiros."
+   ],
+   [
+    3,
+    "E ele se sentará como refinador e purificador da prata; pois ele limpará os filhos de Levi, e os refinará como o ouro e como a prata; então trarão ao SENHOR oferta com justiça."
+   ],
+   [
+    4,
+    "E a oferta de Judá e de Jerusalém será suave ao SENHOR, como nos dias antigos, e como nos anos passados."
+   ]
+  ],
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Mal.3.1",
+  "rotulo": "Malaquias 3:1",
+  "lingua": "hebraico",
+  "forma": "מַלְאָכִ֔י",
+  "transliteracaoForma": "mal.'a.Kh/i",
+  "glosaInterlinear": "messenger/ my",
+  "lema": "מַלְאָךְ",
+  "transliteracao": "ma.le.akh",
+  "strong": "H4397G",
+  "strongDef": "a messenger; specifically, of God, i.e. an angel (also a prophet, priest or teacher)",
+  "strongKjv": "ambassador, angel, king, messenger.",
+  "derivacao": "from an unused root meaning to despatch as a deputy;",
+  "bdb": "מַלְאָךְ 214 n.m. messenger 1. messenger 2. angel, as messenger of God 3. the theophanic angel",
+  "abbottSmith": null,
+  "glosa": "messenger",
+  "ocorrencias": 96,
+  "morfologia": {
+   "codigo": "HNcmsc/Sp1bs",
+   "resumo": "substantivo (comum, masculino, singular, construto) + sufixo (pronominal, 1ª, ambos os gêneros, singular)",
+   "partes": [
+    "Tipo: comum",
+    "Gênero: masculino",
+    "Número: singular",
+    "Estado: construto",
+    "Tipo: pronominal",
+    "Pessoa: 1ª",
+    "Gênero: ambos os gêneros",
+    "Número: singular"
+   ]
+  },
+  "sentido": "Mal’akh é “mensageiro”. Strong o define como “mensageiro; especificamente de Deus, isto é, um anjo (também um profeta, sacerdote ou mestre)”, e o BDB distingue três usos: mensageiro humano, anjo como mensageiro de Deus e o anjo teofânico. O nome do próprio profeta, Mal’akhi, quer dizer “meu mensageiro”, como Henry observa. Em Ml 3:1 a palavra aparece duas vezes: “o meu mensageiro”, que prepara o caminho, e “o mensageiro da aliança”, que vem ao templo. A nota de Genebra distingue os dois: o primeiro é João Batista (Lc 7:27); o segundo é Cristo, por quem a aliança foi feita e ratificada.",
+  "outras": [
+   {
+    "ref": "Mal.2.7",
+    "rotulo": "Ml 2:7",
+    "href": "/estudo/malaquias/2?v=7",
+    "texto": "Porque os lábios do sacerdote devem guardar o conhecimento, e de sua boca devem buscar a lei; porque ele é mensageiro do SENHOR dos exércitos."
+   },
+   {
+    "ref": "Isa.42.19",
+    "rotulo": "Is 42:19",
+    "href": "/estudo/isaias/42?v=19",
+    "texto": "Quem é cego, senão o meu servo? Ou surdo, como o meu mensageiro, a quem envio? Quem é cego como o aliançado, e cego como o servo do SENHOR?"
+   },
+   {
+    "ref": "Isa.44.26",
+    "rotulo": "Is 44:26",
+    "href": "/estudo/isaias/44?v=26",
+    "texto": "[Sou aquele ] que confirma a palavra de seu servo, e cumpre o conselho de seus mensageiros; que diz a Jerusalém: Tu serás habitada; E às cidades de Judá: Sereis reconstruídas; e eu erguerei seus lugares arruinados."
+   }
+  ],
+  "href": "/lexico/H4397G",
+  "fontes": [
+   "Texto hebraico e morfologia: TAHOT — Tyndale House/STEPBible (CC BY 4.0), do Códice de Leningrado (WLC/OSHB)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Brown-Driver-Briggs (1906)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Data",
+    "texto": "c. 450–430 a.C., contemporâneo de Neemias (problemas semelhantes: dízimos, casamentos mistos, sacerdotes negligentes).",
+    "fonte": "Contexto histórico do app — Malaquias, “Data”"
+   },
+   {
+    "rotulo": "Cenário",
+    "texto": "Jerusalém, com o templo reconstruído mas o culto frio.",
+    "fonte": "Contexto histórico do app — Malaquias, “Cenário”"
+   },
+   {
+    "rotulo": "Contexto político e cultural",
+    "texto": "Sob o governo persa, a comunidade enfrentava desânimo; as profecias de glória não pareciam cumprir-se. O livro usa um estilo de disputa (pergunta e resposta).",
+    "fonte": "Contexto histórico do app — Malaquias, “Contexto político e cultural”"
+   }
+  ],
+  "epoca": {
+   "nome": "Período intertestamentário",
+   "resumo": "Pérsia, Grécia, macabeus, Roma.",
+   "ano": -396
+  },
+  "lugares": [],
+  "href": "/estudo/malaquias/3?v=1&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: E. J. Young, An Introduction to the Old Testament (Eerdmans, 1949; ed. rev. 1964); J. Bright, História de Israel (Paulus; orig. A History of Israel, 4ª ed. 2000); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "Bíblia de Genebra",
+    "obra": "notas da Geneva Bible (1599)",
+    "ref": "Mal.3.1",
+    "rotulo": "Malaquias 3:1",
+    "original": "(a) This is meant of John the Baptist, as Christ interprets it; Lu 7:27. (b) Meaning, the Messiah, as in Ps 40:17; Da 9:17,25. (c) That is, Christ, by whom the covenant was made and ratified, who is called the angel or messenger of the covenant, because he reconciles us to his Father",
+    "pt": "(a) Isto se refere a João Batista, como Cristo o interpreta (Lc 7:27). (b) Isto é, o Messias, como em Sl 40:17; Dn 9:17, 25. (c) Isto é, Cristo, por quem a aliança foi feita e ratificada, que é chamado anjo ou mensageiro da aliança porque nos reconcilia com o seu Pai",
+    "href": "/estudo/malaquias/3?v=1&aba=comentarios",
+    "fonte": "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Malaquias 3:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Mal.3.1",
+    "rotulo": "Malaquias 3:1",
+    "original": "his covenant shall not be in vain.",
+    "pt": "a sua aliança não será em vão.",
+    "href": "/estudo/malaquias/3?v=1&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Malaquias 3:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Matthew Henry",
+    "obra": "Commentary on the Whole Bible (1706–1721)",
+    "ref": "Mal.3.1",
+    "rotulo": "Malaquias 3:1",
+    "original": "\"Here he is; he is just at the door; the long-expected Messiah is ready to appear",
+    "pt": "“Aqui está ele; está à porta; o Messias tão esperado está pronto para aparecer",
+    "href": "/estudo/malaquias/3?v=1&aba=comentarios",
+    "fonte": "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Malaquias 3:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "John Gill",
+    "obra": "Exposition of the Old and New Testaments (1746–1763)",
+    "ref": "Mal.3.1",
+    "rotulo": "Malaquias 3:1",
+    "original": "the same that is called Elijah the prophet, Malachi 4:5 and is no other than John the Baptist, as is clear from Matthew 11:10",
+    "pt": "o mesmo que é chamado o profeta Elias em Ml 4:5, e não é outro senão João Batista, como fica claro em Mt 11:10",
+    "href": "/estudo/malaquias/3?v=1&aba=comentarios",
+    "fonte": "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Malaquias 3:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [
+   {
+    "documento": "Primeira Confissão de Fé Batista de Londres (1644)",
+    "sigla": "CFL 1644",
+    "ano": 1644,
+    "secao": "Art. 15",
+    "pergunta": null,
+    "original": "Touching the Prophesy of Christ, it is that whereby he hath [1] perfectly revealed the whole will of God out of the bosom of the Father, that is needful for his servants to know, believe, and obey; and therefore is called not only a Prophet and [2] a Doctor, and the [3] Apostle of our profession, and the [4] Angel of the Covenant",
+    "pt": "Quanto ao ofício profético de Cristo, é aquele pelo qual ele revelou perfeitamente, do seio do Pai, toda a vontade de Deus que os seus servos precisam conhecer, crer e obedecer; por isso é chamado não só Profeta e Doutor, e Apóstolo da nossa confissão, e Anjo da Aliança",
+    "href": "/confissoes/cfl#s-15",
+    "fonte": "Primeira Confissão de Fé Batista de Londres (1644) (1644), Art. 15 — cita Malaquias 3:1 como texto-prova; https://www.reformedreader.org/history/pugh/appendice01.htm"
+   }
+  ],
+  "fontes": [
+   "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Malaquias 3:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Malaquias 3:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Malaquias 3:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Malaquias 3:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Primeira Confissão de Fé Batista de Londres (1644) (1644), Art. 15 — cita Malaquias 3:1 como texto-prova; https://www.reformedreader.org/history/pugh/appendice01.htm"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "Malaquias fala uns 450 anos antes de Cristo, a uma comunidade que voltou do exílio, reconstruiu o templo e esfriou. As promessas de glória pareciam não se cumprir, e o povo perguntava com ironia: “Onde está o Deus do juízo?” (2:17). Henry ouve a resposta no começo do capítulo 3: “Aqui está ele; está à porta”. Calvino diz que a incredulidade deles não tornaria vã a aliança de Deus. Primeiro vem um mensageiro preparar o caminho — os Evangelhos o identificam com João Batista (Mc 1:2-3; Mt 11:10) —, e depois o próprio Senhor vem ao seu templo como mensageiro da aliança. Mas a vinda não é só doce: ele vem como fogo de ourives e sabão de lavandeiro (v. 2), para purificar. O Natal traz o Senhor que buscávamos; ele vem para nos limpar, não para nos deixar como estamos.",
+  "perguntas": [
+   "Em que você tem perguntado, como o povo de Malaquias, “onde está Deus?”, com o coração frio ou cansado?",
+   "O que o Senhor, como “fogo de ourives”, precisa refinar em você neste Advento?",
+   "Como você pode “preparar o caminho”, como João, para que outros recebam Jesus neste Natal?"
+  ],
+  "oracao": "Senhor dos exércitos, tu não esqueceste a tua aliança quando o teu povo duvidou. Obrigado por enviares o mensageiro e por vires tu mesmo, em Jesus, ao teu templo. Purifica-me como o ourives purifica a prata, para que a minha vida seja uma oferta agradável a ti. Em nome de Jesus. Amém.",
+  "apoio": [
+   "Ml 3:1-4 (parte 1)",
+   "mal’akh, “mensageiro” (parte 2)",
+   "data, cenário e contexto persa (parte 3)",
+   "Genebra, Calvino, Henry, Gill e Confissão de Londres 1644 art. 15 (parte 4)",
+   "Mc 1:2-3 e Mt 11:10 (OpenBible)"
+  ]
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Mrk.1.2-3",
+    "rotulo": "Mc 1:2-3",
+    "href": "/estudo/marcos/1?v=2-3",
+    "votos": 15,
+    "texto": "Como está escrito nos profetas : “Eis que eu envio meu mensageiro diante de tua face, que preparará teu caminho diante de ti ”."
+   },
+   {
+    "ref": "Luk.1.76",
+    "rotulo": "Lc 1:76",
+    "href": "/estudo/lucas/1?v=76",
+    "votos": 18,
+    "texto": "E tu, menino, serás chamado profeta do Altíssimo; porque tu irás adiante da face do Senhor, para preparar os seus caminhos,"
+   },
+   {
+    "ref": "Mat.11.10-11",
+    "rotulo": "Mt 11:10-11",
+    "href": "/estudo/mateus/11?v=10-11",
+    "votos": 10,
+    "texto": "Porque este é aquele sobre o qual está escrito: ‘Eis que diante de tua face envio o meu mensageiro, que preparará o teu caminho diante de ti.’"
+   },
+   {
+    "ref": "Isa.40.3-5",
+    "rotulo": "Is 40:3-5",
+    "href": "/estudo/isaias/40?v=3-5",
+    "votos": 7,
+    "texto": "Voz do que clama no deserto: Preparai o caminho do SENHOR; endireitai na terra estéril vereda ao nosso Deus."
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": null
+}

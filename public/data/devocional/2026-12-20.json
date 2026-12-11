@@ -1,0 +1,227 @@
+{
+ "date": "2026-12-20",
+ "serie": "Advento e Natal 2026",
+ "titulo": "O SENHOR, justiça nossa",
+ "tema": "Quando os reis de Judá falham, Deus promete levantar para Davi um Renovo justo cujo nome será “O SENHOR é nossa justiça”.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Jer.23.5-6",
+  "rotulo": "Jeremias 23:5-6",
+  "href": "/estudo/jeremias/23?v=5-6",
+  "capitulo": "/estudo/jeremias/23",
+  "foco": 6,
+  "texto": [
+   [
+    5,
+    "Eis que vêm os dias, diz o SENHOR, que levantarei por Davi um justo Renovo, e sendo rei, reinará; o qual prosperará, e fará juízo e justiça na terra."
+   ],
+   [
+    6,
+    "Em seus dias Judá será salvo, e Israel habitará em segurança; e este será seu nome com que o chamarão: O SENHOR é nossa justiça."
+   ]
+  ],
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Jer.23.6",
+  "rotulo": "Jeremias 23:6",
+  "lingua": "hebraico",
+  "forma": "צִדְקֵֽנוּ׃ ס",
+  "transliteracaoForma": "tzid.Ke./nu",
+  "glosaInterlinear": "[is] righteousness/ our",
+  "lema": "צֶ֫דֶק",
+  "transliteracao": "tse.deq",
+  "strong": "H6664H",
+  "strongDef": "the right (natural, moral or legal); also (abstractly) equity or (figuratively) prosperity",
+  "strongKjv": "[idiom] even, ([idiom] that which is altogether) just(-ice), (un-)right(-eous) (cause, -ly, -ness).",
+  "derivacao": "from H6663 (צָדַק);",
+  "bdb": "צֶ֫דֶק n.m. rightness, righteousness 1. what is right, just, normal; rightness, justness, of weights and measures 2. righteousness, in government 3. righteousness, justice, in a case or cause 4. rightness, in speech 5. righteousness, as ethically right 6. righteousness, as vindicated, justification in controversy with enemies and troubles, deliverance, victory, prosperity",
+  "abbottSmith": null,
+  "glosa": "Righteousness",
+  "ocorrencias": 2,
+  "morfologia": {
+   "codigo": "HNcmsc/Sp1bp",
+   "resumo": "substantivo (comum, masculino, singular, construto) + sufixo (pronominal, 1ª, ambos os gêneros, plural)",
+   "partes": [
+    "Tipo: comum",
+    "Gênero: masculino",
+    "Número: singular",
+    "Estado: construto",
+    "Tipo: pronominal",
+    "Pessoa: 1ª",
+    "Gênero: ambos os gêneros",
+    "Número: plural"
+   ]
+  },
+  "sentido": "Tsedeq é “justiça, retidão”. Strong o define como “o que é reto (natural, moral ou legal); também equidade”, e o BDB distingue vários usos: o que é justo e normal (até pesos e medidas), a justiça no governo e nos tribunais, a retidão ética e, por fim, a justiça como vindicação e livramento. No v. 6 vem com o sufixo “nossa”: YHWH tsidqenu, “o SENHOR, nossa justiça”. JFB lê os dois elementos do nome: “nossa” aponta para a humanidade do Renovo, e “justiça” para a sua divindade, porque só Deus justifica o ímpio (Rm 4:5). O léxico do app separa este uso como nome próprio — “Justiça” —, que só aparece aqui e na promessa repetida de Jr 33:16.",
+  "outras": [
+   {
+    "ref": "Jer.33.16",
+    "rotulo": "Jr 33:16",
+    "href": "/estudo/jeremias/33?v=16",
+    "texto": "Naqueles dias Judá será salvo, e Jerusalém habitará em segurança, e isto é o que a chamarão: O SENHOR [é ] a nossa justiça."
+   }
+  ],
+  "href": "/lexico/H6664H",
+  "fontes": [
+   "Texto hebraico e morfologia: TAHOT — Tyndale House/STEPBible (CC BY 4.0), do Códice de Leningrado (WLC/OSHB)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Brown-Driver-Briggs (1906)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Data",
+    "texto": "Ministério de 627 a.C. (13º ano de Josias) até depois de 586 a.C.",
+    "fonte": "Contexto histórico do app — Jeremias, “Data”"
+   },
+   {
+    "rotulo": "Contexto político e cultural",
+    "texto": "A Assíria entra em colapso (Nínive cai em 612 a.C.); Egito e Babilônia disputam a Síria-Palestina. Josias morre em Megido (609 a.C.); Jeoaquim, Joaquim e Zedequias oscilam entre o Egito e Babilônia. As cartas de Laquis (c. 588 a.C.) ilustram os últimos dias de Judá.",
+    "fonte": "Contexto histórico do app — Jeremias, “Contexto político e cultural”"
+   }
+  ],
+  "epoca": {
+   "nome": "Reino dividido",
+   "resumo": "Israel e Judá; profetas pré-exílicos; queda de Samaria.",
+   "ano": -604
+  },
+  "lugares": [
+   "Egito",
+   "Gomorra",
+   "Jerusalém",
+   "Samaria",
+   "Sodoma"
+  ],
+  "href": "/estudo/jeremias/23?v=6&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: E. J. Young, An Introduction to the Old Testament (Eerdmans, 1949; ed. rev. 1964); J. Bright, História de Israel (Paulus; orig. A History of Israel, 4ª ed. 2000); J. B. Pritchard (org.), Ancient Near Eastern Texts Relating to the Old Testament (Princeton, 3ª ed. 1969); Cartas de Laquis (c. 588 a.C.))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Jer.23.5",
+    "rotulo": "Jeremias 23:5",
+    "original": "And it was usual with all the prophets, whenever they gave the people the hope of salvation, to bring forward the coming of the Messiah, for in him have God's promises always been, yea, and amen.",
+    "pt": "E era costume de todos os profetas, sempre que davam ao povo a esperança da salvação, apresentar a vinda do Messias, pois nele as promessas de Deus sempre foram sim e amém.",
+    "href": "/estudo/jeremias/23?v=5&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Jeremias 23:5 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Jamieson, Fausset & Brown",
+    "obra": "Commentary Critical and Explanatory (1871)",
+    "ref": "Jer.23.6",
+    "rotulo": "Jeremias 23:6",
+    "original": "our--marks His manhood, which is also implied in His being a Branch raised unto David, whence His human title, \"Son of David\" (compare Mat 22:42-45).\nRighteousness--marks His Godhead, for God alone can justify the ungodly (compare Rom 4:5; Isa 45:17, Isa 45:24-25).",
+    "pt": "nossa — indica a sua humanidade, também implícita em ser um Renovo levantado a Davi, de onde vem o seu título humano, “Filho de Davi” (cf. Mt 22:42-45). Justiça — indica a sua divindade, pois só Deus pode justificar o ímpio (cf. Rm 4:5; Is 45:17, 24-25).",
+    "href": "/estudo/jeremias/23?v=6&aba=comentarios",
+    "fonte": "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Jeremias 23:6 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "John Gill",
+    "obra": "Exposition of the Old and New Testaments (1746–1763)",
+    "ref": "Jer.23.6",
+    "rotulo": "Jeremias 23:6",
+    "original": "for all the salvation and safety of the Lord's people are owing to the righteousness of Christ; the effect of which is peace, quietness, and assurance for ever",
+    "pt": "pois toda a salvação e segurança do povo do Senhor se devem à justiça de Cristo, cujo efeito é paz, sossego e segurança para sempre",
+    "href": "/estudo/jeremias/23?v=6&aba=comentarios",
+    "fonte": "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Jeremias 23:6 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [
+   {
+    "documento": "Confissão de Fé de Westminster",
+    "sigla": "CFW",
+    "ano": 1647,
+    "secao": "11.1 — Of Justification",
+    "pergunta": null,
+    "original": "Those whom God effectually calleth he also freely justifieth;[1] not by infusing righteousness into them, but by pardoning their sins, and by accounting and accepting their persons as righteous: not for anything wrought in them, or done by them, but for Christ's sake alone",
+    "pt": "Aqueles a quem Deus chama eficazmente, ele também justifica gratuitamente; não infundindo neles justiça, mas perdoando os seus pecados e considerando e aceitando as suas pessoas como justas — não por algo operado neles ou feito por eles, mas somente por causa de Cristo",
+    "href": "/confissoes/cfw#s-11.1",
+    "fonte": "Confissão de Fé de Westminster (1647), 11.1 — cita Jeremias 23:6 como texto-prova; https://archive.org/details/humbleadviceofas00west/mode/2up"
+   },
+   {
+    "documento": "Confissão Belga",
+    "sigla": "CB",
+    "ano": 1561,
+    "secao": "Art. 22 — The Righteousness of Faith",
+    "pergunta": null,
+    "original": "For it must necessarily follow that either all that is required for our salvation is not in Christ or, if all is in him, then those who have Christ by faith have his salvation entirely.",
+    "pt": "Pois necessariamente se segue que, ou nem tudo o que é necessário para a nossa salvação está em Cristo, ou, se tudo está nele, então os que têm Cristo pela fé têm nele a salvação inteira.",
+    "href": "/confissoes/cb#s-22",
+    "fonte": "Confissão Belga (1561), Art. 22 — cita Jeremias 23:6 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/belgic_confession.pdf"
+   }
+  ],
+  "fontes": [
+   "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Jeremias 23:5 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Jeremias 23:6 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Jeremias 23:6 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Confissão de Fé de Westminster (1647), 11.1 — cita Jeremias 23:6 como texto-prova; https://archive.org/details/humbleadviceofas00west/mode/2up",
+   "Confissão Belga (1561), Art. 22 — cita Jeremias 23:6 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/belgic_confession.pdf"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "Jeremias fala nos últimos anos de Judá: Josias morreu em Megido, e Jeoaquim, Joaquim e Zedequias oscilam entre o Egito e a Babilônia. O capítulo 23 começa com um “ai” contra os pastores que dispersam o rebanho. A resposta de Deus é levantar para Davi um Renovo justo, que fará juízo e justiça. Calvino observa que os profetas, sempre que davam esperança, apontavam para a vinda do Messias, porque nele as promessas de Deus são sim e amém. O nome do Rei é o centro: “O SENHOR é nossa justiça”. A Confissão de Westminster explica como essa justiça se torna nossa: Deus não a infunde em nós, mas perdoa os nossos pecados e nos aceita como justos somente por causa de Cristo. A Confissão Belga tira a conclusão: se tudo está em Cristo, quem tem Cristo pela fé tem a salvação inteira. Paulo diz que Cristo se tornou para nós justiça (1Co 1:30).",
+  "perguntas": [
+   "Em que você costuma buscar a sua “justiça” diante de Deus, além de Cristo?",
+   "O que muda no seu dia saber que, em Cristo, você tem “a salvação inteira” (Confissão Belga 22)?",
+   "O Rei de Jr 23 “fará juízo e justiça na terra”. Onde você pode praticar justiça concreta nesta semana?"
+  ],
+  "oracao": "Senhor, nossa justiça, eu não tenho justiça própria para apresentar diante de ti. Obrigado porque Jesus, o Renovo justo de Davi, é a minha justiça. Livra-me de buscar outra segurança fora dele, e faz-me viver com retidão e misericórdia entre os que me cercam. Em nome de Jesus. Amém.",
+  "apoio": [
+   "Jr 23:5-6 (parte 1)",
+   "tsedeq e o nome YHWH tsidqenu (parte 2)",
+   "data e contexto de Jeremias (parte 3)",
+   "Calvino, JFB, Gill, CFW 11.1 e Confissão Belga 22 (parte 4)",
+   "1Co 1:30 e Fp 3:9 (OpenBible)"
+  ]
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "1Co.1.30",
+    "rotulo": "1Co 1:30",
+    "href": "/estudo/1-corintios/1?v=30",
+    "votos": 20,
+    "texto": "Mas vós sois dele em Cristo Jesus, o qual, por parte de Deus, tornou-se para nós sabedoria, justiça, santificação, e resgate;"
+   },
+   {
+    "ref": "Php.3.9",
+    "rotulo": "Fp 3:9",
+    "href": "/estudo/filipenses/3?v=9",
+    "votos": 19,
+    "texto": "e que eu seja achado nele, não tendo a minha justiça proveniente da Lei, mas sim a que é pela fé em Cristo, a justiça da parte de Deus pela fé;"
+   },
+   {
+    "ref": "2Co.5.21",
+    "rotulo": "2Co 5:21",
+    "href": "/estudo/2-corintios/5?v=21",
+    "votos": 7,
+    "texto": "Pois ele fez com que aquele que não conheceu pecado [se tornasse ] pecado por nós; para que nós nele fôssemos feitos justiça de Deus."
+   },
+   {
+    "ref": "Jer.33.16",
+    "rotulo": "Jr 33:16",
+    "href": "/estudo/jeremias/33?v=16",
+    "votos": 16,
+    "texto": "Naqueles dias Judá será salvo, e Jerusalém habitará em segurança, e isto é o que a chamarão: O SENHOR [é ] a nossa justiça."
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": null
+}
