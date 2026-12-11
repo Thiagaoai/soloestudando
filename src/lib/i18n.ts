@@ -52,7 +52,7 @@ const pt: Dict = {
   language: "Idioma", theme: "Tema claro/escuro", menu: "Menu",
   footer: "Textos e dados de fontes abertas e de domínio público — veja", footerLink: "Fontes e licenças",
   // leitura
-  version: "Versão", mode: "Modo de exibição", modeRead: "Leitura", modeParallel: "Paralelo", modeInterlinear: "Interlinear (glosas em inglês)", chapter: "cap.",
+  version: "Versão", mode: "Modo de exibição", modeRead: "Leitura", modeParallel: "Paralelo", modeInterlinear: "Interlinear", chapter: "cap.",
   prevChapter: "Capítulo anterior", nextChapter: "Próximo capítulo", loading: "Carregando…", tapVerse: "Toque num versículo para ver o texto original, a raiz das palavras e o estudo.",
   accents: "Acentos", fontSize: "Tamanho da letra", fontSmaller: "Diminuir a letra", fontLarger: "Aumentar a letra", loadingStudy: "Carregando o estudo…",
   // painel
