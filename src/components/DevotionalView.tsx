@@ -63,7 +63,7 @@ function MusicBlock({ d }: { d: Devocional }) {
             href={m.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-2 inline-flex items-center gap-1 text-sm font-medium text-accent hover:underline"
+            className="mt-3 block text-sm font-medium text-accent hover:underline"
           >
             Abrir no app do {m.plataforma.split(" ")[0]} ↗
           </a>
@@ -72,12 +72,12 @@ function MusicBlock({ d }: { d: Devocional }) {
               href={m.alt.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="ml-4 mt-2 inline-flex items-center gap-1 text-sm font-medium text-accent hover:underline"
+              className="mt-1 block text-sm font-medium text-accent hover:underline"
             >
               Também no {m.alt.plataforma} ↗
             </a>
           )}
-          <p className="mt-2 text-xs text-muted">Link oficial ({m.plataforma}). A letra não é reproduzida aqui por direitos autorais.</p>
+          <p className="mt-2 text-xs text-muted">Vídeo do {m.plataforma.replace(/^YouTube \((.*)\)$/, "$1")}. A letra não é reproduzida aqui por direitos autorais.</p>
         </>
       ) : (
         <>
