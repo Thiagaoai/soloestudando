@@ -2,8 +2,8 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { BOOK_BY_ID, formatPassage, passageHref, type Passage } from "@/lib/books";
-import { pullHighlights } from "@/lib/highlights";
-import { getSupabase, listNotes, storageMode, supabaseConfigured, syncLocalToCloud, type Note } from "@/lib/notes";
+import { syncAfterLogin } from "@/lib/sync";
+import { getSupabase, listNotes, storageMode, supabaseConfigured, type Note } from "@/lib/notes";
 
 export function NotesList() {
   const [notes, setNotes] = useState<Note[] | null>(null);
@@ -36,9 +36,8 @@ export function NotesList() {
     load();
   }
   async function sync() {
-    const n = await syncLocalToCloud();
-    const h = await pullHighlights();
-    setMsg(`${n} nota(s) locais enviadas para a nuvem; ${h} destaque(s) sincronizado(s).`);
+    const r = await syncAfterLogin();
+    setMsg(`Sincronizado: ${r.notes} nota(s), ${r.hl} destaque(s) e ${r.plans} plano(s) deste aparelho enviados; destaques e planos da conta baixados.`);
     load();
   }
   function exportJson() {
@@ -55,7 +54,7 @@ export function NotesList() {
       <div className="rounded-lg border border-line bg-panel p-3 text-sm">
         {mode === "supabase" ? (
           <div className="flex flex-wrap items-center gap-2">
-            <span>Notas sincronizadas na sua conta (Supabase).</span>
+            <span>Notas, destaques e planos sincronizados na sua conta.</span>
             <button onClick={sync} className="rounded border border-line px-2 py-1 hover:bg-accent-soft">
               Sincronizar
             </button>
@@ -65,7 +64,7 @@ export function NotesList() {
           </div>
         ) : supabaseConfigured ? (
           <form onSubmit={login} className="flex flex-wrap items-center gap-2">
-            <span>Notas salvas neste navegador. Entre para sincronizar entre dispositivos:</span>
+            <span>Notas, destaques e planos ficam salvos neste navegador. Entre com seu e-mail para guardá-los na sua conta e vê-los em outros aparelhos (enviamos um link de acesso, sem senha):</span>
             <input
               type="email"
               required
@@ -78,7 +77,7 @@ export function NotesList() {
           </form>
         ) : (
           <p>
-            Notas salvas neste navegador (localStorage). Para sincronizar entre dispositivos, configure o Supabase (veja o README).
+            Notas, destaques e planos ficam salvos neste navegador. A entrada com e-mail para sincronizar entre aparelhos está temporariamente indisponível.
           </p>
         )}
         {msg && <p className="mt-1 text-xs text-accent">{msg}</p>}

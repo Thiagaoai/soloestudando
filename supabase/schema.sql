@@ -27,3 +27,15 @@ create table if not exists public.highlights (
 );
 alter table public.highlights enable row level security;
 create policy "dono gerencia destaques" on public.highlights for all using (auth.uid() = user_id) with check (auth.uid() = user_id);
+
+-- Progresso dos planos de leitura
+create table if not exists public.plan_progress (
+  user_id uuid not null references auth.users (id) on delete cascade default auth.uid(),
+  plan_id text not null,
+  start date not null,
+  done int[] not null default '{}',
+  updated_at timestamptz not null default now(),
+  primary key (user_id, plan_id)
+);
+alter table public.plan_progress enable row level security;
+create policy "dono gerencia planos" on public.plan_progress for all using ((select auth.uid()) = user_id) with check ((select auth.uid()) = user_id);

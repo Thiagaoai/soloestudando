@@ -61,14 +61,26 @@ export async function setHighlight(book: string, chapter: number, vs: number[], 
   } catch {}
 }
 
-/** Baixa os destaques da nuvem (após login) e mescla com os locais. */
+/** Ao entrar: envia para a conta os destaques feitos neste navegador antes do login. */
+export async function pushLocalHighlights(): Promise<number> {
+  const sb = await getSupabase();
+  const user = sb && (await sb.auth.getUser()).data.user;
+  if (!sb || !user) return 0;
+  const rows = Object.entries(read()).map(([ref, color]) => ({ user_id: user.id, ref, color }));
+  if (!rows.length) return 0;
+  const { error } = await sb.from("highlights").upsert(rows);
+  return error ? 0 : rows.length;
+}
+
+/** Com login, a nuvem é a referência: os destaques locais passam a ser os da conta
+ *  (toda mudança feita logado já vai direto para a nuvem). */
 export async function pullHighlights() {
   const sb = await getSupabase();
   const user = sb && (await sb.auth.getUser()).data.user;
   if (!sb || !user) return 0;
-  const { data } = await sb.from("highlights").select("ref,color");
-  if (!data) return 0;
-  const s = { ...read() };
+  const { data, error } = await sb.from("highlights").select("ref,color");
+  if (error || !data) return 0;
+  const s: Store = {};
   for (const r of data as { ref: string; color: string }[]) s[r.ref] = r.color;
   cache = s;
   localStorage.setItem(KEY, JSON.stringify(s));

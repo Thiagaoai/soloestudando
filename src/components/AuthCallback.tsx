@@ -5,6 +5,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { getSupabase, supabaseConfigured } from "@/lib/notes";
+import { hasStoredSession, syncAfterLogin, syncOnLoad } from "@/lib/sync";
 
 export function AuthCallback() {
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
@@ -15,7 +16,14 @@ export function AuthCallback() {
     const hp = new URLSearchParams(h.startsWith("#") ? h.slice(1) : h);
     const hasToken = hp.has("access_token") || s.has("code");
     const err = hp.get("error_description") || s.get("error_description");
-    if (!hasToken && !err) return;
+    if (!hasToken && !err) {
+      // já logado em visita anterior: traz destaques e planos da conta (uma vez por aba)
+      if (hasStoredSession() && !sessionStorage.getItem("br-synced")) {
+        sessionStorage.setItem("br-synced", "1");
+        syncOnLoad().catch(() => {});
+      }
+      return;
+    }
     (async () => {
       const clean = () => {
         s.delete("code");
@@ -36,7 +44,15 @@ export function AuthCallback() {
       const { data } = await sb.auth.getSession();
       clean();
       if (data.session) {
-        setMsg({ ok: true, text: `Você entrou como ${data.session.user.email}. Suas notas e destaques agora sincronizam entre dispositivos.` });
+        const up = await syncAfterLogin().catch(() => ({ notes: 0, hl: 0, plans: 0 }));
+        sessionStorage.setItem("br-synced", "1");
+        const sent = up.notes + up.hl + up.plans;
+        setMsg({
+          ok: true,
+          text:
+            `Você entrou como ${data.session.user.email}. Notas, destaques e planos agora sincronizam entre dispositivos.` +
+            (sent ? ` Enviados deste aparelho: ${up.notes} nota(s), ${up.hl} destaque(s), ${up.plans} plano(s).` : ""),
+        });
         window.dispatchEvent(new Event("br-auth"));
         window.dispatchEvent(new Event("br-notes"));
       } else {

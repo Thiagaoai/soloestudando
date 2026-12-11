@@ -3,20 +3,11 @@ import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { PLANS, morningEvening } from "@/data/plans";
 import { getLibToc } from "@/lib/data";
+import { loadPlan, savePlan, type Progress } from "@/lib/plans";
 
-type Progress = { start: string; done: number[] };
-const KEY = (id: string) => `br-plan-${id}`;
-function load(id: string): Progress | null {
-  try {
-    return JSON.parse(localStorage.getItem(KEY(id)) || "null");
-  } catch {
-    return null;
-  }
-}
-function save(id: string, p: Progress | null) {
-  if (p) localStorage.setItem(KEY(id), JSON.stringify(p));
-  else localStorage.removeItem(KEY(id));
-}
+// progresso salvo localmente e, com login, na conta (src/lib/plans.ts)
+const load = loadPlan;
+const save = (id: string, p: Progress | null) => void savePlan(id, p);
 const dayIndex = (start: string) => Math.floor((Date.now() - new Date(start).getTime()) / 86400000) + 1;
 
 function DailySpurgeon() {
@@ -40,7 +31,10 @@ function DailySpurgeon() {
 export function PlansIndex() {
   const [prog, setProg] = useState<Record<string, Progress | null>>({});
   useEffect(() => {
-    setProg(Object.fromEntries(PLANS.map((p) => [p.id, load(p.id)])));
+    const r = () => setProg(Object.fromEntries(PLANS.map((p) => [p.id, load(p.id)])));
+    r();
+    window.addEventListener("br-plans", r);
+    return () => window.removeEventListener("br-plans", r);
   }, []);
   return (
     <div className="mt-4 space-y-4">
@@ -75,7 +69,10 @@ export function PlanView({ id }: { id: string }) {
   const [prog, setProg] = useState<Progress | null>(null);
   const [showAll, setShowAll] = useState(false);
   useEffect(() => {
-    setProg(load(id));
+    const r = () => setProg(load(id));
+    r();
+    window.addEventListener("br-plans", r);
+    return () => window.removeEventListener("br-plans", r);
   }, [id]);
   if (!plan) return <p className="text-muted">Plano não encontrado.</p>;
   const update = (p: Progress | null) => {
