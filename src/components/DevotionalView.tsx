@@ -1,6 +1,7 @@
 // Página de um "Estudo do dia" (renderizada no build a partir de public/data/devocional/AAAA-MM-DD.json).
 import Link from "next/link";
-import { IconAsk, IconMusic } from "./Icons";
+import { IconMusic } from "./Icons";
+import { KnoxAvatar } from "./Brand";
 import { ReviewBadge } from "./ReviewBadge";
 import { DoneButton, DoneChip, ReadProgress } from "./DevotionalClient";
 import { DEV_INDEX, fmtDate, fmtShort, type Devocional } from "@/lib/devocional-data";
@@ -9,8 +10,8 @@ function Part({ n, title, min, id, children }: { n: number; title: string; min: 
   return (
     <section id={id} className="scroll-mt-16 rounded-2xl border border-line bg-panel p-4 shadow-sm sm:p-6">
       <header className="mb-3 flex items-center gap-3">
-        <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-accent font-serif text-base font-semibold text-bg">{n}</span>
-        <h2 className="flex-1 font-serif text-xl font-semibold leading-tight">{title}</h2>
+        <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-ember font-serif text-base font-extrabold text-white">{n}</span>
+        <h2 className="flex-1 font-serif text-xl font-extrabold leading-tight tracking-tight">{title}</h2>
         <span className="shrink-0 rounded-full border border-line px-2 py-0.5 text-xs text-muted">{min} min</span>
       </header>
       {children}
@@ -57,7 +58,7 @@ export function DevotionalView({ d }: { d: Devocional }) {
     <main className="mx-auto max-w-2xl px-4 pb-10 pt-5 sm:pt-8">
       <ReadProgress />
       {/* capa */}
-      <div className="rounded-3xl bg-gradient-to-br from-accent to-[#4f1d13] p-5 text-[#fbf8f1] shadow-md dark:from-[#3a2a22] dark:to-[#1d1a15] sm:p-7">
+      <div className="rounded-3xl bg-gradient-to-br from-navy via-[#22324f] to-[#3a2232] p-5 text-[#fbf7f2] shadow-[0_10px_30px_rgba(22,34,58,0.25)] sm:p-7">
         <div className="flex flex-wrap items-center gap-2 text-xs uppercase tracking-[0.18em] opacity-90">
           <span>Estudo do dia</span>
           <span aria-hidden>·</span>
@@ -366,11 +367,9 @@ export function DevotionalView({ d }: { d: Devocional }) {
           href={`/assistente?ref=${encodeURIComponent(d.leitura.rotulo)}`}
           className="flex items-center gap-3 rounded-2xl border-2 border-accent/40 bg-panel p-4 hover:border-accent"
         >
-          <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-accent text-bg">
-            <IconAsk className="h-6 w-6" />
-          </span>
+          <KnoxAvatar mood="pensando" size={56} />
           <span className="flex-1">
-            <span className="block font-semibold">Tirar dúvida com o Knox</span>
+            <span className="block font-serif text-lg font-extrabold tracking-tight">Tirar dúvida com o Knox</span>
             <span className="block text-sm text-muted">Pergunte sobre {d.leitura.rotulo}: original, contexto, comentários e confissões.</span>
           </span>
           <span aria-hidden>→</span>
