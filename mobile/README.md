@@ -7,7 +7,7 @@ site: o `tsconfig.json` e o `eslint.config.mjs` da raiz ignoram `mobile/`, e o d
 
 O tema claro combina branco suave e verde mineral. No escuro, links e ações usam jade sobre azul-noite.
 O texto bíblico usa Literata e a interface usa Inter.
-O Knox é um personagem fictício do Solo Estudando, inspirado no vestuário da Reforma. As ilustrações foram criadas com IA. Quando uma pergunta é enviada, Knox abre a Bíblia e continua lendo até chegar o primeiro trecho da resposta. Ele então se volta para o leitor. A animação é silenciosa. Com a opção de reduzir movimento do aparelho, cada etapa usa um retrato estático. Os créditos ficam em [Fontes](https://soloestudando.com/fontes#retrato-knox).
+O Knox é um personagem fictício do Solo Estudando, inspirado no vestuário da Reforma. As ilustrações foram criadas com IA. Quando uma pergunta é enviada, Knox abre a Bíblia e continua lendo até chegar o primeiro trecho da resposta. Ele então se volta para o leitor. A animação é silenciosa. Com a opção de reduzir movimento do aparelho, cada etapa usa um retrato estático. Os créditos ficam em [Fontes](https://soloestudando.com/fontes#retrato-knox). [Vídeo de uma pergunta no Android](docs/prints/android-knox-abrindo-a-biblia.mp4).
 
 ## O que é nativo e o que abre o site
 
