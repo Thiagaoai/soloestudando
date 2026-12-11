@@ -1,0 +1,269 @@
+{
+ "date": "2027-01-21",
+ "serie": "Os livros e as suas ligações (janeiro de 2027)",
+ "titulo": "A Galileia dos gentios viu uma grande luz",
+ "tema": "Isaías promete luz à terra de Zebulom e Naftali, a primeira a cair diante da Assíria; Mateus mostra Jesus começando ali o seu ministério.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Isa.9.1-2",
+  "rotulo": "Isaías 9:1-2",
+  "href": "/estudo/isaias/9?v=1-2",
+  "capitulo": "/estudo/isaias/9",
+  "foco": 2,
+  "texto": [
+   [
+    1,
+    "Mas não [haverá ] escuridão para aquela que foi angustiada tal como nos primeiros tempos, [quando ] ele afligiu a terra de Zebulom e a terra de Naftali; mas depois ele [a ] honrará junto ao caminho do mar, dalém do Jordão, a Galileia das nações."
+   ],
+   [
+    2,
+    "O povo que andava em trevas viu uma grande luz; os que habitavam em terra de sombra de morte, uma luz brilhou sobre eles."
+   ]
+  ],
+  "segunda": {
+   "ref": "Mat.4.12-17",
+   "rotulo": "Mateus 4:12-17",
+   "href": "/estudo/mateus/4?v=12-17",
+   "texto": [
+    [
+     12,
+     "Jesus, porém, ouvindo que João estava preso, voltou para a Galileia."
+    ],
+    [
+     13,
+     "E, deixando Nazaré, veio a morar em Cafarnaum, [cidade ] marítima, nos limites de Zebulom e Naftali,"
+    ],
+    [
+     14,
+     "para que se cumprisse o que foi anunciado pelo profeta Isaías, que disse:"
+    ],
+    [
+     15,
+     "“A terra de Zebulom e a terra de Naftali, ao caminho do mar, além do Jordão, a Galileia dos gentios;"
+    ],
+    [
+     16,
+     "O povo assentado em trevas viu uma grande luz; aos que se assentavam na região e sombra da morte, a luz lhes apareceu”."
+    ],
+    [
+     17,
+     "Desde então Jesus começou a pregar e a dizer: “Arrependei-vos, porque perto está o Reino dos céus”."
+    ]
+   ]
+  },
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Isa.9.2",
+  "rotulo": "Isaías 9:2",
+  "lingua": "hebraico",
+  "forma": "א֣וֹר",
+  "transliteracaoForma": "'or",
+  "glosaInterlinear": "a light",
+  "lema": "אוֹר",
+  "transliteracao": "or",
+  "strong": "H0216",
+  "strongDef": "illumination or (concrete) luminary (in every sense, including lightning, happiness, etc.)",
+  "strongKjv": "bright, clear, [phrase] day, light (-ning), morning, sun.",
+  "derivacao": "from H215 (אוֹר);",
+  "bdb": "אוֹר 121 n.m. light 1. light as diffused in nature, light of day 2. morning light, dawn 3. light of the heavenly luminaries 4. daylight 5. lightning 6. light of lamp 7. light of life 8. light of prosperity 9. light of instruction 10. light of face 11. Yahweh",
+  "abbottSmith": null,
+  "glosa": "light",
+  "ocorrencias": 110,
+  "morfologia": {
+   "codigo": "HNcfsa",
+   "resumo": "substantivo (comum, feminino, singular, absoluto)",
+   "partes": [
+    "Tipo: comum",
+    "Gênero: feminino",
+    "Número: singular",
+    "Estado: absoluto"
+   ]
+  },
+  "sentido": "’Or é “luz”. Strong o define como “iluminação ou (concretamente) luminar, em todo sentido, inclusive relâmpago, felicidade”. Aparece duas vezes no v. 2, contra ḥoshekh, “trevas”, e tsalmavet, “sombra de morte”. É a mesma palavra do primeiro dia da criação — “haja luz” (Gn 1:3) — e a de Is 60:1: “levanta-te, resplandece, porque vem a tua luz”.",
+  "outras": [
+   {
+    "ref": "Gen.1.3",
+    "rotulo": "Gn 1:3",
+    "href": "/estudo/genesis/1?v=3",
+    "texto": "E disse Deus: Haja luz; e houve luz."
+   },
+   {
+    "ref": "Isa.60.1",
+    "rotulo": "Is 60:1",
+    "href": "/estudo/isaias/60?v=1",
+    "texto": "Levanta-te! Brilha! Porque é chegada a tua luz; e a glória do SENHOR já está raiando sobre ti."
+   },
+   {
+    "ref": "Psa.27.1",
+    "rotulo": "Sl 27:1",
+    "href": "/estudo/salmos/27?v=1",
+    "texto": "Salmo de Davi: O SENHOR é minha luz e minha salvação; a quem temerei? O SENHOR é a força da minha vida; de quem terei medo?"
+   }
+  ],
+  "href": "/lexico/H0216",
+  "fontes": [
+   "Texto hebraico e morfologia: TAHOT — Tyndale House/STEPBible (CC BY 4.0), do Códice de Leningrado (WLC/OSHB)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Brown-Driver-Briggs (1906)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Contexto político e cultural",
+    "texto": "A Assíria domina o Oriente Próximo. Na guerra siro-efraimita (734 a.C.), Acaz busca ajuda assíria em vez de confiar em Deus (Is 7). Samaria cai (722 a.C.) e Senaqueribe cerca Jerusalém (701 a.C.), que é livrada (Is 36–37). Isaías anuncia também o exílio babilônico e a libertação por Ciro (Is 44:28; 45:1).",
+    "fonte": "Contexto histórico do app — Isaías, “Contexto político e cultural”"
+   },
+   {
+    "rotulo": "Episódio: O sinal do Emanuel",
+    "texto": "Na guerra siro-efraimita, Rezim (Damasco) e Peca (Israel) atacam Judá para forçá-lo a uma coalizão antiassíria. Acaz recusa o sinal e compra a ajuda de Tiglate-Pileser III. O sinal da virgem (Is 7:14) cumpre-se plenamente em Cristo (Mt 1:23). (Data: c. 734 a.C..)",
+    "fonte": "Contexto histórico do app — episódios notáveis de Isaías"
+   }
+  ],
+  "epoca": {
+   "nome": "Reino dividido",
+   "resumo": "Israel e Judá; profetas pré-exílicos; queda de Samaria.",
+   "ano": -739
+  },
+  "lugares": [
+   "Galileia",
+   "Jordão",
+   "Midiã",
+   "Naftali",
+   "Samaria",
+   "Zebulom"
+  ],
+  "href": "/estudo/isaias/9?v=2&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: E. J. Young, An Introduction to the Old Testament (Eerdmans, 1949; ed. rev. 1964); E. J. Young, The Book of Isaiah (3 vols., 1965–1972); J. Bright, História de Israel (Paulus; orig. A History of Israel, 4ª ed. 2000); J. B. Pritchard (org.), Ancient Near Eastern Texts Relating to the Old Testament (Princeton, 3ª ed. 1969); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Isa.9.2",
+    "rotulo": "Isaías 9:2",
+    "original": "He speaks of future events in the past tense, and thus brings them before the immediate view of the people",
+    "pt": "Ele fala de acontecimentos futuros no passado e assim os coloca diante dos olhos do povo",
+    "href": "/estudo/isaias/9?v=2&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Isaías 9:2 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Keil & Delitzsch",
+    "obra": "Biblical Commentary on the Old Testament (1857–1878)",
+    "ref": "Isa.9.2",
+    "rotulo": "Isaías 9:2",
+    "original": "Salvation would not break forth till it had become utterly dark along the horizon of Israel",
+    "pt": "A salvação não irromperia até que o horizonte de Israel estivesse completamente escuro",
+    "href": "/estudo/isaias/9?v=2&aba=comentarios",
+    "fonte": "Keil & Delitzsch, Biblical Commentary on the Old Testament (1857–1878), sobre Isaías 9:2 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "John Gill",
+    "obra": "Exposition of the Old and New Testaments (1746–1763)",
+    "ref": "Isa.9.2",
+    "rotulo": "Isaías 9:2",
+    "original": "but the inhabitants of Galilee in the times of Christ; see Matthew 4:16",
+    "pt": "mas os habitantes da Galileia no tempo de Cristo (Mt 4:16)",
+    "href": "/estudo/isaias/9?v=2&aba=comentarios",
+    "fonte": "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Isaías 9:2 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Bíblia de Genebra",
+    "obra": "notas da Geneva Bible (1599)",
+    "ref": "Isa.9.2",
+    "rotulo": "Isaías 9:2",
+    "original": "(f) This captivity and deliverance were figures of our captivity by sin and of our deliverance by Christ through the preaching of the Gospel, Mt 4:15,16.",
+    "pt": "(f) Este cativeiro e este livramento eram figuras do nosso cativeiro pelo pecado e do nosso livramento por Cristo, mediante a pregação do evangelho (Mt 4:15-16).",
+    "href": "/estudo/isaias/9?v=2&aba=comentarios",
+    "fonte": "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Isaías 9:2 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [],
+  "fontes": [
+   "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Isaías 9:2 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Keil & Delitzsch, Biblical Commentary on the Old Testament (1857–1878), sobre Isaías 9:2 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Isaías 9:2 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Isaías 9:2 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "Zebulom e Naftali, no norte de Israel, foram os primeiros a sentir o peso da Assíria; o episódio do app lembra a guerra siro-efraimita e a ajuda que Acaz comprou de Tiglate-Pileser III. Isaías promete que essa terra humilhada seria honrada: “o povo que andava em trevas viu uma grande luz”. Calvino nota que o profeta fala do futuro no passado, como coisa já vista. Keil e Delitzsch observam que a salvação só irromperia quando o horizonte estivesse completamente escuro. Mateus aponta o cumprimento com geografia precisa: depois da prisão de João, Jesus deixa Nazaré e vai morar em Cafarnaum, junto ao mar, nos limites de Zebulom e Naftali. Dali começa a pregar: “Arrependei-vos, porque está próximo o reino dos céus”. Gill e a nota de Genebra leem a luz como o próprio Cristo e a pregação do evangelho. A luz não começou em Jerusalém, mas na região mais desprezada.",
+  "perguntas": [
+   "Que área da sua vida parece hoje a “terra de sombra de morte”, onde você precisa da luz de Cristo?",
+   "Jesus começou o ministério numa região desprezada. Quem, perto de você, é visto como “Galileia dos gentios”?",
+   "Como a pregação de Jesus — “arrependei-vos” — chega até você hoje?"
+  ],
+  "oracao": "Senhor Jesus, luz do mundo, tu brilhaste primeiro sobre quem estava em trevas. Ilumina as minhas sombras e leva-me ao arrependimento. Faz de mim alguém que leva a tua luz aos lugares esquecidos. Amém.",
+  "apoio": [
+   "Is 9:1-2 e Mt 4:12-17 (parte 1)",
+   "’or, “luz” (parte 2)",
+   "episódio “O sinal do Emanuel” e contexto assírio (parte 3)",
+   "Calvino, Keil-Delitzsch, Gill e Genebra (parte 4); nenhuma confissão do app cita Is 9:2",
+   "Mt 4:16 e Jo 8:12 (OpenBible)"
+  ]
+ },
+ "ligacao": {
+  "titulo": "Isaías 9 ↔ Mateus 4",
+  "frase": "Quando Jesus deixa Nazaré e vai morar em Cafarnaum, Mateus cita Isaías 9: a Galileia dos gentios, que andava em trevas, vê uma grande luz — e Jesus começa a pregar o arrependimento.",
+  "de": {
+   "ref": "Mat.4.15",
+   "rotulo": "Mt 4:15",
+   "href": "/estudo/mateus/4?v=15"
+  },
+  "para": {
+   "ref": "Isa.9.1",
+   "rotulo": "Is 9:1",
+   "href": "/estudo/isaias/9?v=1"
+  },
+  "votos": 38,
+  "fonte": "Referência cruzada: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Mat.4.16",
+    "rotulo": "Mt 4:16",
+    "href": "/estudo/mateus/4?v=16",
+    "votos": 72,
+    "texto": "O povo assentado em trevas viu uma grande luz; aos que se assentavam na região e sombra da morte, a luz lhes apareceu”."
+   },
+   {
+    "ref": "Jhn.8.12",
+    "rotulo": "Jo 8:12",
+    "href": "/estudo/joao/8?v=12",
+    "votos": 49,
+    "texto": "Então Jesus falou-lhes outra vez, dizendo: “Eu sou a luz do mundo; quem me segue não andará em trevas, mas terá a luz da vida”."
+   },
+   {
+    "ref": "Luk.1.78-79",
+    "rotulo": "Lc 1:78-79",
+    "href": "/estudo/lucas/1?v=78-79",
+    "votos": 38,
+    "texto": "por causa da profunda misericórdia do nosso Deus. Por ela, o raiar da manhã nos visitou ,"
+   },
+   {
+    "ref": "Eph.5.8",
+    "rotulo": "Ef 5:8",
+    "href": "/estudo/efesios/5?v=8",
+    "votos": 54,
+    "texto": "Pois antes vós éreis trevas, mas agora [sois ] luz no Senhor; andai como filhos da luz"
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": null
+}

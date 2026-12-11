@@ -1,0 +1,35 @@
+{
+  "date": "2027-01-15",
+  "serie": "Os livros e as suas ligações (janeiro de 2027)",
+  "titulo": "A palavra está perto de ti",
+  "tema": "Moisés diz que o mandamento não está no céu nem além do mar, mas perto, na boca e no coração; Paulo lê isso como a palavra da fé que pregamos.",
+  "leitura": { "ref": "Deu.30.11-14", "foco": 14, "segunda": "Rom.10.5-10" },
+  "ligacao": { "titulo": "Deuteronômio 30 ↔ Romanos 10", "frase": "Paulo retoma as perguntas de Moisés — quem subirá ao céu? quem descerá ao abismo? — para dizer que não é preciso trazer Cristo do céu nem dos mortos: a palavra da fé está perto, na boca e no coração.", "xref": ["Rom.10.6", "Deu.30.11-14"] },
+  "palavra": {
+    "idx": 1,
+    "sentido": "Qarov é “perto”. Strong o define como “próximo (em lugar, parentesco ou tempo)”. Moisés põe a palavra no extremo oposto do céu e do além-mar: ela está “muito perto” — na boca e no coração. O mesmo adjetivo descreve Deus “perto dos que têm o coração quebrantado” (Sl 34:18) e “perto de todos os que o invocam” (Sl 145:18).",
+    "outras": ["Psa.34.18", "Psa.145.18", "Isa.55.6"]
+  },
+  "contexto": { "campos": ["proposito"], "lugares": false },
+  "referencias": ["Rom.10.8-10", "Mat.7.21", "Heb.2.1-3", "Jhn.5.46"],
+  "tradicao": {
+    "comentarios": [
+      { "id": "john-calvin", "ref": "Deu.30.11", "trecho": "because God does not propound to us obscure enigmas to keep our minds in suspense, and to torment us with difficulties, but teaches familiarly whatever is necessary", "pt": "porque Deus não nos propõe enigmas obscuros para deixar as nossas mentes em suspense e nos atormentar com dificuldades, mas ensina com familiaridade tudo o que é necessário" },
+      { "id": "keil-delitzsch", "ref": "Deu.30.11", "trecho": "God had done everything to render the observance of His commandments possible to Israel.", "pt": "Deus tinha feito tudo para tornar possível a Israel a observância dos seus mandamentos." },
+      { "id": "john-gill", "ref": "Deu.30.14", "trecho": "in the mouth by confession, being not ashamed to own it, and profess it before men; and in the heart, where it is come with power", "pt": "na boca pela confissão, sem se envergonhar de reconhecê-la e professá-la diante dos homens; e no coração, onde ela chegou com poder" },
+      { "id": "geneva", "ref": "Deu.30.14", "trecho": "(k) Even the law and the gospel. (l) By faith in Christ.", "pt": "(k) Isto é, a lei e o evangelho. (l) Pela fé em Cristo." }
+    ],
+    "confissoes": []
+  },
+  "devocional": {
+    "aplicacao": "Deuteronômio termina chamando Israel a escolher a vida (Dt 30:19). Antes disso, Moisés tira uma desculpa: o mandamento não é difícil de achar. Não está no céu, para que alguém precise subir e trazê-lo; nem além do mar. Está perto, na boca e no coração. Calvino diz que Deus não nos dá enigmas para nos atormentar, mas ensina com familiaridade o que é necessário. Paulo, em Romanos 10, faz uma leitura surpreendente: as mesmas perguntas valem para Cristo. Não é preciso subir ao céu para trazê-lo, nem descer ao abismo para tirá-lo dos mortos: Deus já fez as duas coisas. A palavra perto de nós é a palavra da fé — se confessares com a boca que Jesus é Senhor e creres no coração que Deus o ressuscitou, serás salvo (Rm 10:9). A nota de Genebra resume em três palavras: pela fé em Cristo. Gill aplica: na boca pela confissão sem vergonha, no coração com poder.",
+    "perguntas": [
+      "Que “subida ao céu” você tenta fazer para se sentir aceito por Deus, em vez de receber a palavra que já está perto?",
+      "Há algum lugar onde você tem vergonha de confessar com a boca que Jesus é Senhor?",
+      "O que significa ter a palavra “no coração” nesta semana, e não só na memória?"
+    ],
+    "oracao": "Senhor, tu não escondeste de mim o caminho da vida; trouxeste a tua palavra para perto. Creio no meu coração que ressuscitaste Jesus e confesso com a minha boca que ele é Senhor. Guarda essa palavra na minha boca e no meu coração todos os dias. Amém.",
+    "apoio": ["Dt 30:11-14 e Rm 10:5-10 (parte 1)", "qarov, “perto” (parte 2)", "propósito de Deuteronômio (parte 3)", "Calvino, Keil-Delitzsch, Gill e Genebra (parte 4); nenhuma confissão do app cita Dt 30:14", "Rm 10:8-10 (OpenBible)"]
+  },
+  "musica": null
+}

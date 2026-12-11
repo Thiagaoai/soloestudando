@@ -1,0 +1,282 @@
+{
+ "date": "2027-01-13",
+ "serie": "Os livros e as suas ligações (janeiro de 2027)",
+ "titulo": "Nem só de pão",
+ "tema": "Deus humilhou Israel com fome no deserto para ensinar que o homem vive de toda palavra que sai da sua boca; Jesus, tentado no deserto, responde com o mesmo texto.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Deu.8.1-6",
+  "rotulo": "Deuteronômio 8:1-6",
+  "href": "/estudo/deuteronomio/8?v=1-6",
+  "capitulo": "/estudo/deuteronomio/8",
+  "foco": 3,
+  "texto": [
+   [
+    1,
+    "Cuidareis de pôr por obra todo mandamento que eu vos ordeno hoje, para que vivais, e sejais multiplicados, e entreis, e possuais a terra, da qual jurou o SENHOR a vossos pais."
+   ],
+   [
+    2,
+    "E te lembrarás de todo o caminho por onde te trouxe o SENHOR teu Deus estes quarenta anos no deserto, para afligir-te, para provar-te, para saber o que estava em teu coração, se havias de guardar ou não seus mandamentos."
+   ],
+   [
+    3,
+    "E te afligiu, e te fez ter fome, e te sustentou com maná, comida que não conhecias tu, nem teus pais a conheciam; para fazer-te saber que o homem não viverá de só pão, mas de tudo o que sai da boca do SENHOR viverá o homem."
+   ],
+   [
+    4,
+    "Tua roupa nunca se envelheceu sobre ti, nem o pé se te inchou por estes quarenta anos."
+   ],
+   [
+    5,
+    "Reconhece assim em teu coração, que como castiga o homem a seu filho, assim o SENHOR teu Deus te castiga."
+   ],
+   [
+    6,
+    "Guardarás, pois, os mandamentos do SENHOR teu Deus, andando em seus caminhos, e temendo-o."
+   ]
+  ],
+  "segunda": {
+   "ref": "Mat.4.1-4",
+   "rotulo": "Mateus 4:1-4",
+   "href": "/estudo/mateus/4?v=1-4",
+   "texto": [
+    [
+     1,
+     "Então Jesus foi levado pelo Espírito ao deserto, para ser tentado pelo diabo."
+    ],
+    [
+     2,
+     "E havendo jejuado quarenta dias e quarenta noites, depois teve fome."
+    ],
+    [
+     3,
+     "E o tentador, aproximando-se dele, disse : “Se tu és o Filho de Deus, manda que estas pedras se tornem pães”."
+    ],
+    [
+     4,
+     "Porém Jesus respondeu, dizendo: “Está escrito: ‘Não só de pão viverá o ser humano, mas de toda a palavra que sai da boca de Deus’”."
+    ]
+   ]
+  },
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Deu.8.3",
+  "rotulo": "Deuteronômio 8:3",
+  "lingua": "hebraico",
+  "forma": "וַֽיְעַנְּךָ֮",
+  "transliteracaoForma": "va/y.'a.ne./Kha",
+  "glosaInterlinear": "and/ he humbled/ you",
+  "lema": "עָנָה",
+  "transliteracao": "a.nah",
+  "strong": "H6031B",
+  "strongDef": "to depress literally or figuratively, transitive or intransitive (in various applications, as follows)",
+  "strongKjv": "abase self, afflict(-ion, self), answer (by mistake for H6030 (עָנָה)), chasten self, deal hardly with, defile, exercise, force, gentleness, humble (self), hurt, ravish, sing (by mistake for H6030 (עָנָה)), speak (by mistake for H6030 (עָנָה)), submit self, weaken, [idiom] in any wise.",
+  "derivacao": "a primitive root (possibly rather identical with H6030 (עָנָה) through the idea of looking down or browbeating);",
+  "bdb": "[עָנָה] vb. be bowed down, afflicted Qal 1. be put down or become low, of song of triumph 2. be depressed, downcast 3. be afflicted Niph. 1. humble oneself 2. be afflicted Pi. 1. humble, mishandle, afflict 2. humble, a woman by cohabit. 3. afflict as a discipline 4. humble, weaken Pu. 1. be afflicted, in discipline by God 2. be humbled by fasting Hiph. afflict, in discipline Hithp. 1. humble onese",
+  "abbottSmith": null,
+  "glosa": "to afflict",
+  "ocorrencias": 76,
+  "morfologia": {
+   "codigo": "Hc/Vpw3ms/Sp2ms",
+   "resumo": "conjunção consecutiva (waw consecutivo) + verbo (Piel, imperfeito consecutivo (wayyiqtol), 3ª, masculino, singular) + sufixo (pronominal, 2ª, masculino, singular)",
+   "partes": [
+    "Tronco (binyan): Piel",
+    "Forma: imperfeito consecutivo (wayyiqtol)",
+    "Pessoa: 3ª",
+    "Gênero: masculino",
+    "Número: singular",
+    "Tipo: pronominal",
+    "Pessoa: 2ª",
+    "Gênero: masculino",
+    "Número: singular"
+   ]
+  },
+  "sentido": "‘Anah é “humilhar, afligir”. Strong o define como “abaixar, literal ou figuradamente”. É o primeiro verbo do v. 3 e já aparece no v. 2: Deus guiou Israel quarenta anos no deserto “para te humilhar e te provar”. Keil e Delitzsch explicam que humilhar aqui é levar, por meio de privações, a sentir a necessidade de ajuda e a dependência de Deus. O mesmo verbo volta no v. 16 e no Salmo 119: “foi-me bom ter sido afligido, para que aprendesse os teus estatutos”.",
+  "outras": [
+   {
+    "ref": "Deu.8.16",
+    "rotulo": "Dt 8:16",
+    "href": "/estudo/deuteronomio/8?v=16",
+    "texto": "Que te sustentou com maná no deserto, comida que teus pais não conheciam, afligindo-te e provando-te, para ao fim fazer-te bem;"
+   },
+   {
+    "ref": "Psa.119.71",
+    "rotulo": "Sl 119:71",
+    "href": "/estudo/salmos/119?v=71",
+    "texto": "Foi bom pra mim eu ter sido afligido, para que aprendesse os teus estatutos."
+   }
+  ],
+  "href": "/lexico/H6031B",
+  "fontes": [
+   "Texto hebraico e morfologia: TAHOT — Tyndale House/STEPBible (CC BY 4.0), do Códice de Leningrado (WLC/OSHB)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Brown-Driver-Briggs (1906)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Cenário",
+    "texto": "Planícies de Moabe, a leste do Jordão, em frente a Jericó; Moisés morre no monte Nebo.",
+    "fonte": "Contexto histórico do app — Deuteronômio, “Cenário”"
+   },
+   {
+    "rotulo": "Contexto político e cultural",
+    "texto": "O livro é uma renovação da aliança em forma de discursos, seguindo a estrutura dos tratados de vassalagem: preâmbulo, prólogo histórico (1–4), estipulações (5–26), bênçãos e maldições (27–28), testemunhas e sucessão (29–34). Canaã era uma região de cidades-estado sob influência egípcia, com culto a Baal e Aserá que Israel devia destruir (Dt 12).",
+    "fonte": "Contexto histórico do app — Deuteronômio, “Contexto político e cultural”"
+   }
+  ],
+  "epoca": {
+   "nome": "Conquista e Juízes",
+   "resumo": "Josué, juízes, Rute (Js–Rt).",
+   "ano": -1450
+  },
+  "lugares": [],
+  "href": "/estudo/deuteronomio/8?v=3&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: E. J. Young, An Introduction to the Old Testament (Eerdmans, 1949; ed. rev. 1964); K. A. Kitchen, On the Reliability of the Old Testament (Eerdmans, 2003); R. B. Dillard & T. Longman III, An Introduction to the Old Testament (Zondervan, 1994; 2ª ed. 2006); M. G. Kline, Treaty of the Great King (Eerdmans, 1963); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "Keil & Delitzsch",
+    "obra": "Biblical Commentary on the Old Testament (1857–1878)",
+    "ref": "Deu.8.1",
+    "rotulo": "Deuteronômio 8:1",
+    "original": "Humiliation was the way to prove their attitude towards God.",
+    "pt": "A humilhação era o caminho para provar a atitude deles para com Deus.",
+    "href": "/estudo/deuteronomio/8?v=1&aba=comentarios",
+    "fonte": "Keil & Delitzsch, Biblical Commentary on the Old Testament (1857–1878), sobre Deuteronômio 8:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Matthew Henry",
+    "obra": "Commentary on the Whole Bible (1706–1721)",
+    "ref": "Deu.8.1",
+    "rotulo": "Deuteronômio 8:1",
+    "original": "The wilderness was the school in which they had been for forty years boarded and taught, under tutors and governors",
+    "pt": "O deserto foi a escola em que estiveram por quarenta anos internados e ensinados, sob tutores e governadores",
+    "href": "/estudo/deuteronomio/8?v=1&aba=comentarios",
+    "fonte": "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Deuteronômio 8:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "John Gill",
+    "obra": "Exposition of the Old and New Testaments (1746–1763)",
+    "ref": "Deu.8.3",
+    "rotulo": "Deuteronômio 8:3",
+    "original": "Thus the Lord humbles his people by his Spirit and grace, and brings them to see themselves to be in want, and creates in them desires after spiritual food",
+    "pt": "Assim o Senhor humilha o seu povo pelo seu Espírito e pela sua graça, leva-o a ver-se necessitado e cria nele o desejo do alimento espiritual",
+    "href": "/estudo/deuteronomio/8?v=3&aba=comentarios",
+    "fonte": "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Deuteronômio 8:3 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Bíblia de Genebra",
+    "obra": "notas da Geneva Bible (1599)",
+    "ref": "Deu.8.3",
+    "rotulo": "Deuteronômio 8:3",
+    "original": "(c) Man does not live by meat only, but by the power of God, who gives it strength to nourish us.",
+    "pt": "(c) O homem não vive só de comida, mas pelo poder de Deus, que lhe dá força para nos nutrir.",
+    "href": "/estudo/deuteronomio/8?v=3&aba=comentarios",
+    "fonte": "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Deuteronômio 8:3 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [
+   {
+    "documento": "Catecismo de Heidelberg",
+    "sigla": "CH",
+    "ano": 1563,
+    "secao": "P. 125",
+    "pergunta": null,
+    "original": "Provide us with all our bodily needs[1] so that we may acknowledge that Thou art the only fountain of all good",
+    "pt": "Supre todas as nossas necessidades do corpo, para que reconheçamos que tu és a única fonte de todo bem",
+    "href": "/confissoes/ch#s-125",
+    "fonte": "Catecismo de Heidelberg (1563), P. 125 — cita Deuteronômio 8:3 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf"
+   }
+  ],
+  "fontes": [
+   "Keil & Delitzsch, Biblical Commentary on the Old Testament (1857–1878), sobre Deuteronômio 8:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Deuteronômio 8:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Deuteronômio 8:3 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Deuteronômio 8:3 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Catecismo de Heidelberg (1563), P. 125 — cita Deuteronômio 8:3 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "Deuteronômio é a renovação da aliança nas planícies de Moabe, antes de entrar na terra. Moisés manda lembrar o caminho: quarenta anos de deserto para humilhar e provar Israel. Henry chama o deserto de escola; Keil e Delitzsch dizem que a humilhação era o caminho para revelar o que havia no coração. Deus deixou o povo sentir fome e então o alimentou com um pão que ninguém conhecia, para ensinar que o homem não vive só de pão, mas de tudo o que sai da boca do SENHOR. Mateus mostra Jesus no deserto, com fome depois de quarenta dias, ouvindo do tentador: transforma estas pedras em pão. Ele responde com Dt 8:3. Onde Israel falhou, o Filho obedece, e vence por nós. A nota de Genebra lembra que até a comida só nutre pelo poder de Deus; Heidelberg ensina a pedir o pão de cada dia reconhecendo que ele é a única fonte de todo bem.",
+  "perguntas": [
+   "Que “deserto” deste ano pode ser uma escola de Deus para mostrar o que está no seu coração?",
+   "De que “pão” você tem tentado viver sem a palavra de Deus?",
+   "Que palavra da Escritura você vai guardar hoje para responder à tentação, como Jesus fez?"
+  ],
+  "oracao": "Pai, tu me sustentas a cada dia, e mesmo a fome pode ser lição do teu amor. Obrigado porque Jesus venceu a tentação onde eu falho. Ensina-me a viver de toda palavra que sai da tua boca e a reconhecer que és a única fonte de todo bem. Amém.",
+  "apoio": [
+   "Dt 8:1-6 e Mt 4:1-4 (parte 1)",
+   "‘anah, “humilhar” (parte 2)",
+   "cenário e contexto de Deuteronômio (parte 3)",
+   "Keil-Delitzsch, Henry, Gill, Genebra e Heidelberg 125 (parte 4)",
+   "Mt 4:4 e Lc 4:4 (OpenBible)"
+  ]
+ },
+ "ligacao": {
+  "titulo": "Deuteronômio 8 ↔ Mateus 4",
+  "frase": "Depois de quarenta dias no deserto, Jesus vence a primeira tentação citando Deuteronômio 8:3: onde Israel murmurou em quarenta anos, o Filho confia na palavra do Pai.",
+  "de": {
+   "ref": "Mat.4.4",
+   "rotulo": "Mt 4:4",
+   "href": "/estudo/mateus/4?v=4"
+  },
+  "para": {
+   "ref": "Deu.8.3",
+   "rotulo": "Dt 8:3",
+   "href": "/estudo/deuteronomio/8?v=3"
+  },
+  "votos": 399,
+  "fonte": "Referência cruzada: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Mat.4.4",
+    "rotulo": "Mt 4:4",
+    "href": "/estudo/mateus/4?v=4",
+    "votos": 73,
+    "texto": "Porém Jesus respondeu, dizendo: “Está escrito: ‘Não só de pão viverá o ser humano, mas de toda a palavra que sai da boca de Deus’”."
+   },
+   {
+    "ref": "Luk.4.4",
+    "rotulo": "Lc 4:4",
+    "href": "/estudo/lucas/4?v=4",
+    "votos": 47,
+    "texto": "Jesus lhe respondeu: “Está escrito: ‘Não só de pão viverá o ser humano , mas de toda palavra de Deus ’”."
+   },
+   {
+    "ref": "1Co.10.3",
+    "rotulo": "1Co 10:3",
+    "href": "/estudo/1-corintios/10?v=3",
+    "votos": 15,
+    "texto": "E todos comeram de um mesmo alimento espiritual;"
+   },
+   {
+    "ref": "Heb.13.5-6",
+    "rotulo": "Hb 13:5-6",
+    "href": "/estudo/hebreus/13?v=5-6",
+    "votos": 17,
+    "texto": "A [vossa ] conduta seja sem ganância, contentando-vos com as coisas que tendes, porque ele disse: “Não te deixarei, nem te desampararei.”"
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": null
+}

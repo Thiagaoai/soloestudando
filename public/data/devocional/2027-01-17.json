@@ -1,0 +1,331 @@
+{
+ "date": "2027-01-17",
+ "serie": "Os livros e as suas ligações (janeiro de 2027)",
+ "titulo": "Contra o SENHOR e o seu Ungido",
+ "tema": "As nações se amotinam contra Deus e o seu Ungido, mas o Rei está posto em Sião; a igreja perseguida ora com o Salmo 2.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Psa.2.1-12",
+  "rotulo": "Salmos 2:1-12",
+  "href": "/estudo/salmos/2?v=1-12",
+  "capitulo": "/estudo/salmos/2",
+  "foco": 2,
+  "texto": [
+   [
+    1,
+    "Por que as nações se alvoroçam, e os povos imaginam em vão?"
+   ],
+   [
+    2,
+    "Os reis da terra se levantam, e os príncipes juntamente consultam contra o SENHOR, e contra seu Ungido:"
+   ],
+   [
+    3,
+    "“Rompamos seus amarras, e lancemos de nós suas cordas”."
+   ],
+   [
+    4,
+    "Aquele que se assenta nos céus ri; o Senhor zomba deles."
+   ],
+   [
+    5,
+    "Então lhes fala em sua ira; e em seu furor os atemoriza,"
+   ],
+   [
+    6,
+    "“Eu, porém, ungi meu Rei sobre Sião, o meu santo monte”."
+   ],
+   [
+    7,
+    "Eu recitarei o decreto: O SENHOR me disse: “Tu és meu Filho; eu hoje te gerei."
+   ],
+   [
+    8,
+    "Pede-me, e te darei as nações por herança, e os confins da terra por posse."
+   ],
+   [
+    9,
+    "Com cetro de ferro tu os quebrarás; como vaso de oleiro tu os despedaçarás”."
+   ],
+   [
+    10,
+    "Agora, pois, reis, sede prudentes; vós, juízes da terra, recebei instrução."
+   ],
+   [
+    11,
+    "Servi ao SENHOR com temor; e alegrai-vos com tremor."
+   ],
+   [
+    12,
+    "Beijai o Filho, para que não se ire, e pereçais no caminho; porque depressa sua ira se acenderá. Bem-aventurados são todos os que nele confiam."
+   ]
+  ],
+  "segunda": {
+   "ref": "Act.4.23-28",
+   "rotulo": "Atos 4:23-28",
+   "href": "/estudo/atos/4?v=23-28",
+   "texto": [
+    [
+     23,
+     "E eles, depois de soltos, vieram aos seus [companheiros ] , e contaram tudo o que os chefes dos sacerdotes e os anciãos lhes tinham dito."
+    ],
+    [
+     24,
+     "E quando eles ouviram [isso ] , levantaram concordantes a voz a Deus, e disseram: “Senhor, tu és o Deus que fizeste o céu, a terra, o mar, e todas as coisas que neles há;"
+    ],
+    [
+     25,
+     "que pela boca do teu servo Davi, disseste: ‘Por que os gentios se enfurecem, e os povos pensam coisas vãs?"
+    ],
+    [
+     26,
+     "Os reis da terra se levantaram, e os príncipes se ajuntaram unidos contra o Senhor, e contra o seu Ungido’."
+    ],
+    [
+     27,
+     "Porque verdadeiramente contra o teu Santo Filho Jesus, que tu ungiste, se ajuntaram, não só Herodes, mas também Pôncio Pilatos, com os gentios e os povos de Israel;"
+    ],
+    [
+     28,
+     "para fazerem tudo o que tua mão e teu conselho tinham desde antes determinado a acontecer."
+    ]
+   ]
+  },
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Psa.2.2",
+  "rotulo": "Salmos 2:2",
+  "lingua": "hebraico",
+  "forma": "מְשִׁיחֽוֹ׃",
+  "transliteracaoForma": "me.shi.Ch/o",
+  "glosaInterlinear": "anointed/ his",
+  "lema": "מָשִׁיחַ",
+  "transliteracao": "ma.shi.ach",
+  "strong": "H4899",
+  "strongDef": "anointed; usually a consecrated person (as a king, priest, or saint); specifically, the Messiah",
+  "strongKjv": "anointed, Messiah.",
+  "derivacao": "from H4886 (מָשַׁח);",
+  "bdb": "מָשִׁיחַ n.m. anointed 1. king of Israel anointed by divine command 2. high priest of Israel 3. Cyrus as commissioned by י׳ 4. Messianic prince 5. patriarchs, regarded as anointed kings",
+  "abbottSmith": null,
+  "glosa": "anointed",
+  "ocorrencias": 38,
+  "morfologia": {
+   "codigo": "HNcmsc/Sp3ms",
+   "resumo": "substantivo (comum, masculino, singular, construto) + sufixo (pronominal, 3ª, masculino, singular)",
+   "partes": [
+    "Tipo: comum",
+    "Gênero: masculino",
+    "Número: singular",
+    "Estado: construto",
+    "Tipo: pronominal",
+    "Pessoa: 3ª",
+    "Gênero: masculino",
+    "Número: singular"
+   ]
+  },
+  "sentido": "Mashiaḥ é “ungido”. Strong o define como “ungido; geralmente uma pessoa consagrada (como rei, sacerdote ou santo); especificamente, o Messias”. JFB lembra que a unção era dada a profetas, sacerdotes e reis, e que a palavra corresponde a “Cristo” em grego (Jo 1:41). Davi é chamado ungido do SENHOR (1Sm 16:6 fala de Eliabe, que Samuel achou que seria o ungido), e Daniel anuncia um “Ungido, o Príncipe”.",
+  "outras": [
+   {
+    "ref": "1Sa.16.6",
+    "rotulo": "1Sm 16:6",
+    "href": "/estudo/1-samuel/16?v=6",
+    "texto": "E aconteceu que quando eles vieram, ele viu a Eliabe, e disse: De certo diante do SENHOR está seu ungido."
+   },
+   {
+    "ref": "Psa.18.50",
+    "rotulo": "Sl 18:50",
+    "href": "/estudo/salmos/18?v=50",
+    "texto": "ele dá grandes livramentos a seu rei, e usa de leal bondade com o seu ungido, com Davi e sua descendência, para sempre."
+   },
+   {
+    "ref": "Dan.9.26",
+    "rotulo": "Dn 9:26",
+    "href": "/estudo/daniel/9?v=26",
+    "texto": "E depois das sessenta e duas semanas o Messias será exterminado, e nada terá para si; e o povo do príncipe que virá destruirá à cidade e o santuário; o fim dela será com inundação, e até o fim da guerra estão determinadas assolações."
+   }
+  ],
+  "href": "/lexico/H4899",
+  "fontes": [
+   "Texto hebraico e morfologia: TAHOT — Tyndale House/STEPBible (CC BY 4.0), do Códice de Leningrado (WLC/OSHB)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Brown-Driver-Briggs (1906)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Contexto político e cultural",
+    "texto": "A poesia hebraica usa paralelismo, acrósticos (Sl 119) e títulos com indicações musicais. Os salmos reais e de entronização refletem a monarquia davídica; há paralelos de forma com a poesia ugarítica, mas o conteúdo exalta exclusivamente o SENHOR.",
+    "fonte": "Contexto histórico do app — Salmos, “Contexto político e cultural”"
+   },
+   {
+    "rotulo": "Propósito",
+    "texto": "Ensinar o povo a louvar, lamentar, confessar, confiar e esperar — “anatomia de todas as partes da alma” (Calvino, prefácio ao comentário).",
+    "fonte": "Contexto histórico do app — Salmos, “Propósito”"
+   }
+  ],
+  "epoca": {
+   "nome": "Reino unido",
+   "resumo": "Samuel, Saul, Davi, Salomão.",
+   "ano": -1041
+  },
+  "lugares": [],
+  "href": "/estudo/salmos/2?v=2&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: E. J. Young, An Introduction to the Old Testament (Eerdmans, 1949; ed. rev. 1964); R. B. Dillard & T. Longman III, An Introduction to the Old Testament (Zondervan, 1994; 2ª ed. 2006); J. Calvino, prefácio ao Comentário dos Salmos (1557); C. H. Spurgeon, The Treasury of David (1869–1885))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "Matthew Henry",
+    "obra": "Commentary on the Whole Bible (1706–1721)",
+    "ref": "Psa.2.1",
+    "rotulo": "Salmos 2:1",
+    "original": "We have here a very great struggle about the kingdom of Christ, hell and heaven contesting it",
+    "pt": "Temos aqui uma grande luta em torno do reino de Cristo, com o inferno e o céu disputando-o",
+    "href": "/estudo/salmos/2?v=1&aba=comentarios",
+    "fonte": "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Salmos 2:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "John Gill",
+    "obra": "Exposition of the Old and New Testaments (1746–1763)",
+    "ref": "Psa.2.2",
+    "rotulo": "Salmos 2:2",
+    "original": "as Herod the great, king of Judea, who very early bestirred himself, and sought to take away the life of Jesus in his infancy",
+    "pt": "como Herodes, o Grande, rei da Judeia, que cedo se agitou e procurou tirar a vida de Jesus na infância",
+    "href": "/estudo/salmos/2?v=2&aba=comentarios",
+    "fonte": "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Salmos 2:2 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Jamieson, Fausset & Brown",
+    "obra": "Commentary Critical and Explanatory (1871)",
+    "ref": "Psa.2.2",
+    "rotulo": "Salmos 2:2",
+    "original": "Anointing, as an emblem of the gifts of the Holy Spirit, was conferred on prophets (Isa 6:1); priests (Exo 30:30); and kings (Sa1 10:1; Sa1 16:13; Kg1 1:39). Hence this title well suited Him who holds all these offices",
+    "pt": "A unção, como emblema dos dons do Espírito Santo, era conferida a profetas, sacerdotes (Êx 30:30) e reis (1Sm 10:1; 16:13; 1Rs 1:39). Por isso o título convinha bem àquele que exerce todos esses ofícios",
+    "href": "/estudo/salmos/2?v=2&aba=comentarios",
+    "fonte": "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Salmos 2:2 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Bíblia de Genebra",
+    "obra": "notas da Geneva Bible (1599)",
+    "ref": "Psa.2.1",
+    "rotulo": "Salmos 2:1",
+    "original": "(a) The conspiracy of the Gentiles, the murmuring of the Jews and power of kings cannot prevail against Christ.",
+    "pt": "(a) A conspiração dos gentios, a murmuração dos judeus e o poder dos reis não podem prevalecer contra Cristo.",
+    "href": "/estudo/salmos/2?v=1&aba=comentarios",
+    "fonte": "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Salmos 2:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [
+   {
+    "documento": "Confissão de Fé de Westminster",
+    "sigla": "CFW",
+    "ano": 1647,
+    "secao": "8.1 — Of Christ the Mediator",
+    "pergunta": null,
+    "original": "to be the Mediator between God and man,[1] the Prophet,[2] Priest,[3] and King",
+    "pt": "[escolher e ordenar o Senhor Jesus] para ser o Mediador entre Deus e o homem, o Profeta, Sacerdote e Rei",
+    "href": "/confissoes/cfw#s-8.1",
+    "fonte": "Confissão de Fé de Westminster (1647), 8.1 — cita Salmos 2:6 como texto-prova; https://archive.org/details/humbleadviceofas00west/mode/2up"
+   },
+   {
+    "documento": "Catecismo de Heidelberg",
+    "sigla": "CH",
+    "ano": 1563,
+    "secao": "P. 51",
+    "pergunta": null,
+    "original": "Second, by His power He defends and preserves us against all enemies.",
+    "pt": "Segundo, pelo seu poder ele nos defende e nos preserva contra todos os inimigos.",
+    "href": "/confissoes/ch#s-51",
+    "fonte": "Catecismo de Heidelberg (1563), P. 51 — cita Salmos 2:9 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf"
+   }
+  ],
+  "fontes": [
+   "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Salmos 2:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Salmos 2:2 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Salmos 2:2 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Salmos 2:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Confissão de Fé de Westminster (1647), 8.1 — cita Salmos 2:6 como texto-prova; https://archive.org/details/humbleadviceofas00west/mode/2up",
+   "Catecismo de Heidelberg (1563), P. 51 — cita Salmos 2:9 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "O Salmo 2 começa com barulho: nações em tumulto, reis e príncipes reunidos contra o SENHOR e o seu Ungido, querendo romper as suas cordas. Depois vem o riso de Deus no céu e uma frase tranquila: “Eu, porém, ungi o meu Rei sobre Sião”. Henry descreve o salmo como a luta entre o céu e o inferno pelo reino de Cristo; a nota de Genebra garante o resultado: nenhuma conspiração prevalece contra ele. Em Atos 4, Pedro e João, recém-soltos e ameaçados, não pedem que a perseguição acabe. A igreja ora com o Salmo 2, identifica os reis e príncipes com Herodes e Pôncio Pilatos, e vê que fizeram apenas o que a mão e o conselho de Deus haviam determinado. Depois pede ousadia. Westminster confessa Cristo como Profeta, Sacerdote e Rei; Heidelberg, que pelo seu poder ele nos defende contra todos os inimigos. O salmo termina com um convite: bem-aventurados todos os que nele se refugiam.",
+  "perguntas": [
+   "Que “tumulto” de hoje — nas notícias, no trabalho, na família — precisa ser lido à luz do “Eu, porém, ungi o meu Rei”?",
+   "Diante da oposição, você costuma pedir que ela acabe ou pedir ousadia, como em At 4:29?",
+   "O que significa, concretamente, “beijar o Filho” e refugiar-se nele (Sl 2:12)?"
+  ],
+  "oracao": "Soberano Senhor, as nações se agitam, mas o teu Rei está assentado em Sião. Obrigado porque nem Herodes nem Pilatos frustraram o teu plano. Dá-me ousadia para falar a tua palavra e paz para me refugiar em Cristo. Amém.",
+  "apoio": [
+   "Sl 2 e At 4:23-28 (parte 1)",
+   "mashiaḥ, “ungido” (parte 2)",
+   "contexto e propósito dos Salmos (parte 3)",
+   "Henry, Gill, JFB, Genebra, CFW 8.1 e Heidelberg 51 (parte 4)",
+   "Mt 27:1 e Lc 23:11-12 (OpenBible)"
+  ]
+ },
+ "ligacao": {
+  "titulo": "Salmo 2 ↔ Atos 4",
+  "frase": "Ameaçados pelo sinédrio, os apóstolos oram citando o Salmo 2 e veem nele Herodes, Pilatos, os gentios e Israel reunidos contra Jesus — tudo dentro do que a mão de Deus tinha determinado.",
+  "de": {
+   "ref": "Act.4.25",
+   "rotulo": "At 4:25",
+   "href": "/estudo/atos/4?v=25"
+  },
+  "para": {
+   "ref": "Psa.2.1-6",
+   "rotulo": "Sl 2:1-6",
+   "href": "/estudo/salmos/2?v=1-6"
+  },
+  "votos": 23,
+  "fonte": "Referência cruzada: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Mat.27.1",
+    "rotulo": "Mt 27:1",
+    "href": "/estudo/mateus/27?v=1",
+    "votos": 16,
+    "texto": "E, chegada a manhã, todos os chefes dos sacerdotes e anciãos do povo formavam juntamente conselho contra Jesus, para o matarem."
+   },
+   {
+    "ref": "Luk.23.11-12",
+    "rotulo": "Lc 23:11-12",
+    "href": "/estudo/lucas/23?v=11-12",
+    "votos": 8,
+    "texto": "E Herodes, com os seus soldados, desprezando-o, e escarnecendo dele, vestiu-o com uma roupa de luxo, e o enviou de volta a Pilatos."
+   },
+   {
+    "ref": "Jhn.1.41",
+    "rotulo": "Jo 1:41",
+    "href": "/estudo/joao/1?v=41",
+    "votos": 5,
+    "texto": "Este achou primeiro seu irmão Simão, e disse-lhe: “Já achamos o Messias” (que traduzido é, o Cristo)."
+   },
+   {
+    "ref": "Act.10.38",
+    "rotulo": "At 10:38",
+    "href": "/estudo/atos/10?v=38",
+    "votos": 6,
+    "texto": "[acerca de ] Jesus de Nazaré, como Deus o ungiu com o Espírito Santo e com poder; ele andou fazendo o bem, e curando todos os oprimidos pelo diabo, porque Deus era com ele."
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": null
+}

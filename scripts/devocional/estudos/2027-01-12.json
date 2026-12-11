@@ -1,0 +1,35 @@
+{
+  "date": "2027-01-12",
+  "serie": "Os livros e as suas ligações (janeiro de 2027)",
+  "titulo": "Olhou e viveu",
+  "tema": "Picados por serpentes depois de murmurar, os israelitas são curados olhando para a serpente de bronze; Jesus diz que assim importa que o Filho do Homem seja levantado.",
+  "leitura": { "ref": "Num.21.4-9", "foco": 9, "segunda": "Jhn.3.14-16" },
+  "ligacao": { "titulo": "Números 21 ↔ João 3", "frase": "Jesus explica a Nicodemos a cruz com a serpente do deserto: como Moisés levantou a serpente, o Filho do Homem precisa ser levantado, para que todo o que nele crê tenha a vida eterna.", "xref": ["Jhn.3.14", "Num.21.7-9"] },
+  "palavra": {
+    "idx": 13,
+    "sentido": "Navat é “olhar”. Strong o define como “examinar, isto é, olhar atentamente; por implicação, considerar com agrado, favor ou cuidado”. A cura não exigia remédio, esforço nem mérito: quem fora mordido “olhava” para a serpente de bronze e vivia. O mesmo verbo aparece no Salmo 34: “olharam para ele e foram iluminados” — e Jesus traduz esse olhar em fé: “todo aquele que nele crê” (Jo 3:15).",
+    "outras": ["Psa.34.5", "Zec.12.10"]
+  },
+  "contexto": { "campos": ["cenario", "proposito"], "lugares": false },
+  "referencias": ["Jhn.3.14-15", "Jhn.12.32", "Heb.12.2", "2Ki.18.4"],
+  "tradicao": {
+    "comentarios": [
+      { "id": "john-gill", "ref": "Num.21.9", "trecho": "the lifting up of this serpent on a pole for such a purpose was a figure of the lifting up of Christ, either upon the cross, or in the ministry of the word", "pt": "o levantamento desta serpente numa haste com tal propósito era figura do levantamento de Cristo, seja na cruz, seja no ministério da palavra" },
+      { "id": "matthew-henry", "ref": "Num.21.4", "trecho": "Those that are of a fretful discontented spirit will always find something or other to make them uneasy.", "pt": "Os que têm espírito irritadiço e descontente sempre acharão alguma coisa que os inquiete." },
+      { "id": "jamieson-fausset-brown", "ref": "Num.21.7", "trecho": "The severity of the scourge and the appalling extent of mortality brought them to a sense of sin", "pt": "A severidade do flagelo e a assustadora quantidade de mortes os levaram a reconhecer o seu pecado" },
+      { "id": "geneva", "ref": "Num.21.6", "trecho": "(d) For they that were bitten by them were so inflamed by the poison of them, that they died.", "pt": "(d) Pois os que eram mordidos ficavam tão inflamados pelo veneno que morriam." }
+    ],
+    "confissoes": []
+  },
+  "devocional": {
+    "aplicacao": "Números mostra a fidelidade de Deus apesar da incredulidade do povo. Em Nm 21 Israel está cansado do desvio ao redor de Edom e despreza o maná como “pão vil”. Henry observa que um espírito descontente sempre acha motivo para se inquietar. Vêm as serpentes, a morte e, como diz JFB, a consciência do pecado: “pecamos”. Deus não remove as serpentes de imediato; manda fazer uma serpente de bronze e levantá-la. Quem olhasse vivia. A palavra do dia, navat, é só isso: olhar. Gill vê na haste a figura de Cristo levantado na cruz e na pregação. Jesus usa a mesma imagem com Nicodemos: o Filho do Homem precisa ser levantado, para que todo o que crê tenha a vida eterna — e logo vem o versículo mais conhecido da Bíblia, Jo 3:16. A cura veio pela figura do próprio mal levantada; Paulo dirá que Deus fez pecado por nós aquele que não conheceu pecado (2Co 5:21). O remédio é olhar para Cristo, não para a mordida.",
+    "perguntas": [
+      "Que “pão vil” você tem desprezado — uma bênção diária de Deus que virou motivo de queixa?",
+      "Onde você tem olhado para a mordida (culpa, medo) em vez de olhar para Cristo levantado?",
+      "Ezequias destruiu a serpente de bronze quando virou objeto de culto (2Rs 18:4). Que meio de graça você corre o risco de idolatrar?"
+    ],
+    "oracao": "Senhor, eu murmurei e fui mordido pelo meu pecado. Obrigado porque o teu Filho foi levantado na cruz para que eu, olhando para ele com fé, tenha vida eterna. Tira os meus olhos de mim e fixa-os em Jesus. Amém.",
+    "apoio": ["Nm 21:4-9 e Jo 3:14-16 (parte 1)", "navat, “olhar” (parte 2)", "cenário e propósito de Números (parte 3)", "Gill, Henry, JFB e Genebra (parte 4); nenhuma confissão do app cita Nm 21:9", "Jo 3:14-15 e Jo 12:32 (OpenBible)"]
+  },
+  "musica": null
+}

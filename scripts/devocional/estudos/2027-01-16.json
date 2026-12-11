@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-16",
+  "serie": "Os livros e as suas ligações (janeiro de 2027)",
+  "titulo": "Eu lhe serei Pai",
+  "tema": "Deus promete ao descendente de Davi: “eu lhe serei pai, e ele me será filho”; Hebreus aplica essas palavras ao Filho, superior aos anjos.",
+  "leitura": { "ref": "2Sa.7.12-14", "foco": 14, "segunda": "Heb.1.1-5" },
+  "ligacao": { "titulo": "2 Samuel 7 ↔ Hebreus 1", "frase": "Para mostrar que o Filho é maior que os anjos, Hebreus cita a promessa feita a Davi — “eu lhe serei Pai, e ele me será Filho” —, porque a nenhum anjo Deus disse isso.", "xref": ["Heb.1.5", "2Sa.7.14"] },
+  "palavra": {
+    "idx": 3,
+    "sentido": "’Av é “pai”. Strong o define como “pai, em aplicação literal e imediata ou figurada e remota”. Em 2Sm 7:14 Deus se compromete a ser pai do rei, e o rei a ser filho: uma relação de aliança, com cuidado e também correção (“o castigarei com vara de homens”). O Salmo 89, que canta essa aliança, põe na boca do rei: “Tu és meu Pai”. Hebreus mostra que a promessa só cabe por inteiro naquele que é Filho desde a eternidade.",
+    "outras": ["Psa.89.26", "Psa.103.13"]
+  },
+  "contexto": { "campos": ["contexto"], "episodio": "A aliança davídica", "lugares": false },
+  "referencias": ["Heb.1.5", "1Ch.17.13", "Psa.89.20-37", "Heb.12.5-11"],
+  "tradicao": {
+    "comentarios": [
+      { "id": "john-gill", "ref": "2Sa.7.14", "trecho": "This is applied to Christ, the antitypical Solomon, who was, in an higher sense, the Son of God, even by natural and eternal generation; see Hebrews 1:5", "pt": "Isto é aplicado a Cristo, o Salomão do antítipo, que era Filho de Deus num sentido mais alto, por geração natural e eterna (Hb 1:5)" },
+      { "id": "john-gill", "ref": "2Sa.7.14", "trecho": "if he commit iniquity; which cannot be supposed of Christ", "pt": "se ele cometer iniquidade — o que não se pode supor de Cristo" },
+      { "id": "geneva", "ref": "2Sa.7.14", "trecho": "(f) That is, gently, as fathers use to chastise their children.", "pt": "(f) Isto é, com brandura, como os pais costumam castigar os filhos." }
+    ],
+    "confissoes": [
+      { "doc": "ch", "k": "35", "ref": "2Sa.7.14", "trecho": "The eternal Son of God, who is and remains true and eternal God,[1] took upon Himself true human nature from the flesh and blood of the virgin Mary", "pt": "O eterno Filho de Deus, que é e continua sendo verdadeiro e eterno Deus, tomou sobre si a verdadeira natureza humana, da carne e do sangue da virgem Maria" }
+    ]
+  },
+  "devocional": {
+    "aplicacao": "Em dezembro, estudamos 2Sm 7 pelo trono eterno; hoje, pela relação. Deus diz do descendente de Davi: “eu lhe serei pai, e ele me será filho”. Logo depois vem uma cláusula sóbria: se ele fizer mal, será castigado com vara de homens, mas a misericórdia não se afastará dele. Gill aplica a promessa primeiro a Salomão e, num sentido mais alto, a Cristo, Filho por geração eterna — e observa que a parte do pecado não cabe a Cristo, mas aos que ele representa. Hebreus 1 abre com o Filho por quem Deus falou nestes últimos dias, resplendor da sua glória, que fez a purificação dos pecados e se assentou à direita da Majestade; e cita 2Sm 7:14 para dizer que a nenhum anjo Deus disse isso. Heidelberg confessa que esse Filho eterno tomou a nossa carne. Por isso a promessa de Davi chega até nós: em Cristo, Deus é nosso Pai, e a sua correção (Hb 12:5-11), diz a nota de Genebra, é a de um pai.",
+    "perguntas": [
+      "Como você tem recebido a disciplina de Deus — como castigo de juiz ou correção de Pai (Hb 12:5-11)?",
+      "O que muda na sua oração lembrar que o Pai de Jesus é seu Pai por causa dele?",
+      "Hebreus 1 diz que Deus falou “pelo Filho”. Quanto tempo você tem dado para ouvir o que ele falou?"
+    ],
+    "oracao": "Pai, tu prometeste a Davi um Filho, e o deste em Jesus, resplendor da tua glória. Obrigado porque, nele, também sou teu filho. Quando me corrigires, lembra-me de que a tua misericórdia não se afasta. Amém.",
+    "apoio": ["2Sm 7:12-14 e Hb 1:1-5 (parte 1)", "’av, “pai” (parte 2)", "episódio “A aliança davídica” e contexto (parte 3)", "Gill, Genebra e Heidelberg 35 (parte 4)", "Hb 1:5 e Hb 12:5-11 (OpenBible)"]
+  },
+  "musica": null
+}

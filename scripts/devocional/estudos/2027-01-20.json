@@ -1,0 +1,35 @@
+{
+  "date": "2027-01-20",
+  "serie": "Os livros e as suas ligações (janeiro de 2027)",
+  "titulo": "Não deixarás a minha alma no Seol",
+  "tema": "Davi confia que Deus não o entregará à morte nem deixará o seu Santo ver a corrupção; no Pentecostes, Pedro prega com esse salmo a ressurreição de Jesus.",
+  "leitura": { "ref": "Psa.16.8-11", "foco": 10, "segunda": "Act.2.24-32" },
+  "ligacao": { "titulo": "Salmo 16 ↔ Atos 2", "frase": "Pedro argumenta que Davi morreu, foi sepultado e o seu túmulo estava ali; logo, falava do Cristo, cuja carne não viu corrupção — e Deus o ressuscitou.", "xref": ["Act.2.25", "Psa.16.8-11"] },
+  "palavra": {
+    "idx": 4,
+    "sentido": "She’ol é o mundo dos mortos. Strong o define como “o Hades, ou o mundo dos mortos (como um lugar subterrâneo)”. Gill e JFB explicam que aqui não se trata do lugar dos condenados, mas do estado dos mortos — por isso Atos traduz por hadēs. Jacó fala de descer ao she’ol chorando por José (Gn 37:35), e o Salmo 49 confessa: “Deus remirá a minha alma do poder do she’ol”.",
+    "outras": ["Gen.37.35", "Psa.49.15", "Jon.2.2"]
+  },
+  "contexto": { "campos": ["proposito"], "lugares": false },
+  "referencias": ["Act.2.27-31", "Act.13.35-38", "Rev.1.18", "1Co.15.50-55"],
+  "tradicao": {
+    "comentarios": [
+      { "id": "john-calvin", "ref": "Psa.16.10", "trecho": "Whence it follows, that no one truly trusts in God but he who takes such hold of the salvation which God has promised him as to despise death.", "pt": "Daí se segue que ninguém confia verdadeiramente em Deus senão aquele que se apega de tal modo à salvação que Deus lhe prometeu, que despreza a morte." },
+      { "id": "matthew-henry", "ref": "Psa.16.8", "trecho": "All these verses are quoted by St. Peter in his first sermon, after the pouring out of the Spirit on the day of pentecost (Act 2:25-28); and he tells us expressly that David in them speaks concerning Christ and particularly of his resurrection.", "pt": "Todos estes versículos são citados por Pedro no seu primeiro sermão, depois do derramamento do Espírito no dia de Pentecostes (At 2:25-28), e ele nos diz expressamente que Davi neles fala de Cristo e, em especial, da sua ressurreição." },
+      { "id": "john-gill", "ref": "Psa.16.10", "trecho": "signifies the state of the dead, the separate state of souls after death, the invisible world of souls, where Christ's soul was", "pt": "significa o estado dos mortos, o estado separado das almas depois da morte, o mundo invisível das almas, onde esteve a alma de Cristo" },
+      { "id": "geneva", "ref": "Psa.16.10", "trecho": "(i) This is chiefly meant by Christ, by whose resurrection all his members have immortality.", "pt": "(i) Isto se refere principalmente a Cristo, por cuja ressurreição todos os seus membros têm imortalidade." }
+    ],
+    "confissoes": []
+  },
+  "devocional": {
+    "aplicacao": "O Salmo 16 é uma oração de confiança: “tenho posto o SENHOR continuamente diante de mim; porque ele está à minha direita, não serei abalado”. Daí vem a alegria até do corpo, que “repousará seguro”, porque Deus não abandonará a alma no she’ol nem deixará o seu Santo ver a corrupção. Calvino tira uma conclusão forte: ninguém confia de verdade em Deus sem se apegar à salvação prometida a ponto de desprezar a morte. Henry lembra que esses versículos foram o texto do primeiro sermão de Pedro. Em Atos 2, Pedro argumenta como quem visita um cemitério: Davi morreu e o seu túmulo está aqui até hoje; portanto, como profeta, falava da ressurreição do Cristo — “a quem Deus ressuscitou, do que todos nós somos testemunhas”. A nota de Genebra aplica: pela ressurreição de Cristo, todos os seus membros têm imortalidade. O último versículo do salmo fica como promessa para nós: delícias perpetuamente à tua direita.",
+    "perguntas": [
+      "O que significa, nesta semana, “pôr o SENHOR continuamente diante de mim” (v. 8)?",
+      "Como a ressurreição de Jesus muda a forma como você encara a morte — a sua e a de quem você ama?",
+      "Onde você tem buscado “delícias” que não estão à direita de Deus (v. 11)?"
+    ],
+    "oracao": "Senhor, tu não deixaste o teu Santo ver a corrupção; ressuscitaste Jesus dentre os mortos. Por isso o meu coração se alegra e a minha carne repousa segura. Põe-te sempre diante de mim e mostra-me a vereda da vida, até a plenitude de alegria na tua presença. Amém.",
+    "apoio": ["Sl 16:8-11 e At 2:24-32 (parte 1)", "she’ol, “mundo dos mortos” (parte 2)", "propósito dos Salmos (parte 3)", "Calvino, Henry, Gill e Genebra (parte 4); nenhuma confissão do app cita Sl 16:10", "At 2:27-31 e At 13:35-38 (OpenBible)"]
+  },
+  "musica": null
+}

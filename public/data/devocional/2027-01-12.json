@@ -1,0 +1,261 @@
+{
+ "date": "2027-01-12",
+ "serie": "Os livros e as suas ligações (janeiro de 2027)",
+ "titulo": "Olhou e viveu",
+ "tema": "Picados por serpentes depois de murmurar, os israelitas são curados olhando para a serpente de bronze; Jesus diz que assim importa que o Filho do Homem seja levantado.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Num.21.4-9",
+  "rotulo": "Números 21:4-9",
+  "href": "/estudo/numeros/21?v=4-9",
+  "capitulo": "/estudo/numeros/21",
+  "foco": 9,
+  "texto": [
+   [
+    4,
+    "E partiram do monte de Hor, caminho do mar Vermelho, para rodear a terra de Edom; e abateu-se o ânimo do povo pelo caminho."
+   ],
+   [
+    5,
+    "E falou o povo contra Deus e Moisés: Por que nos fizeste subir do Egito para que morrêssemos neste deserto? que nem há pão, nem água, e nossa alma tem ódio deste pão tão miserável."
+   ],
+   [
+    6,
+    "E o SENHOR enviou entre o povo serpentes ardentes, que mordiam ao povo: e morreu muito povo de Israel."
+   ],
+   [
+    7,
+    "Então o povo veio a Moisés, e disseram: Pecado temos por haver falado contra o SENHOR, e contra ti: roga ao SENHOR que tire de nós estas serpentes. E Moisés orou pelo povo."
+   ],
+   [
+    8,
+    "E o SENHOR disse a Moisés: Faze-te uma serpente ardente, e põe-a sobre a haste: e será que qualquer um que for mordido e olhar a ela, viverá."
+   ],
+   [
+    9,
+    "E Moisés fez uma serpente de bronze, e a pôs sobre a haste, e foi, que quando alguma serpente mordia a algum, olhava à serpente de bronze, e vivia."
+   ]
+  ],
+  "segunda": {
+   "ref": "Jhn.3.14-16",
+   "rotulo": "João 3:14-16",
+   "href": "/estudo/joao/3?v=14-16",
+   "texto": [
+    [
+     14,
+     "E como Moisés levantou a serpente no deserto, assim é necessário que Filho do homem seja levantado,"
+    ],
+    [
+     15,
+     "Para que todo aquele que nele crê não pereça, mas tenha a vida eterna."
+    ],
+    [
+     16,
+     "Porque Deus amou o mundo de tal maneira, que deu o seu Filho unigênito, para que todo aquele que nele crê não pereça, mas tenha a vida eterna."
+    ]
+   ]
+  },
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Num.21.9",
+  "rotulo": "Números 21:9",
+  "lingua": "hebraico",
+  "forma": "וְהִבִּ֛יט",
+  "transliteracaoForma": "ve./hi.Bit",
+  "glosaInterlinear": "and/ he looked",
+  "lema": "נָבַט",
+  "transliteracao": "na.vat",
+  "strong": "H5027",
+  "strongDef": "to scan, i.e. look intently at; by implication, to regard with pleasure, favor or care",
+  "strongKjv": "(cause to) behold, consider, look (down), regard, have respect, see.",
+  "derivacao": "a primitive root;",
+  "bdb": "[נָבַט] vb. Pi., Hiph. look Pi. look Hiph. look",
+  "abbottSmith": null,
+  "glosa": "to look",
+  "ocorrencias": 67,
+  "morfologia": {
+   "codigo": "Hc/Vhq3ms",
+   "resumo": "conjunção consecutiva (waw consecutivo) + verbo (Hifil, perfeito consecutivo (weqatal), 3ª, masculino, singular)",
+   "partes": [
+    "Tronco (binyan): Hifil",
+    "Forma: perfeito consecutivo (weqatal)",
+    "Pessoa: 3ª",
+    "Gênero: masculino",
+    "Número: singular"
+   ]
+  },
+  "sentido": "Navat é “olhar”. Strong o define como “examinar, isto é, olhar atentamente; por implicação, considerar com agrado, favor ou cuidado”. A cura não exigia remédio, esforço nem mérito: quem fora mordido “olhava” para a serpente de bronze e vivia. O mesmo verbo aparece no Salmo 34: “olharam para ele e foram iluminados” — e Jesus traduz esse olhar em fé: “todo aquele que nele crê” (Jo 3:15).",
+  "outras": [
+   {
+    "ref": "Psa.34.5",
+    "rotulo": "Sl 34:5",
+    "href": "/estudo/salmos/34?v=5",
+    "texto": "Os que olham para ele ficam radiantes, e seus rostos não serão envergonhados."
+   },
+   {
+    "ref": "Zec.12.10",
+    "rotulo": "Zc 12:10",
+    "href": "/estudo/zacarias/12?v=10",
+    "texto": "Porém sobre a casa de Davi e sobre os moradores de Jerusalém derramarei o Espírito de graça e de orações; e olharão a mim, a quem traspassaram; e farão pranto sobre ele, como pranto [da morte ] de filho único; e chorarão amargamente por causa dele, tal como se chora pelo primogênito."
+   }
+  ],
+  "href": "/lexico/H5027",
+  "fontes": [
+   "Texto hebraico e morfologia: TAHOT — Tyndale House/STEPBible (CC BY 4.0), do Códice de Leningrado (WLC/OSHB)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Brown-Driver-Briggs (1906)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Cenário",
+    "texto": "Do Sinai a Cades-Barneia, os anos de peregrinação no deserto de Parã e Zim e a chegada às planícies de Moabe, diante de Jericó.",
+    "fonte": "Contexto histórico do app — Números, “Cenário”"
+   },
+   {
+    "rotulo": "Propósito",
+    "texto": "Mostrar a fidelidade de Deus apesar da incredulidade do povo (Nm 14) e preparar a nova geração para herdar a promessa.",
+    "fonte": "Contexto histórico do app — Números, “Propósito”"
+   }
+  ],
+  "epoca": {
+   "nome": "Egito e Êxodo",
+   "resumo": "Escravidão, êxodo, Sinai e deserto (Êx–Dt).",
+   "ano": -1452
+  },
+  "lugares": [],
+  "href": "/estudo/numeros/21?v=9&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: E. J. Young, An Introduction to the Old Testament (Eerdmans, 1949; ed. rev. 1964); K. A. Kitchen, On the Reliability of the Old Testament (Eerdmans, 2003); R. B. Dillard & T. Longman III, An Introduction to the Old Testament (Zondervan, 1994; 2ª ed. 2006); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "John Gill",
+    "obra": "Exposition of the Old and New Testaments (1746–1763)",
+    "ref": "Num.21.9",
+    "rotulo": "Números 21:9",
+    "original": "the lifting up of this serpent on a pole for such a purpose was a figure of the lifting up of Christ, either upon the cross, or in the ministry of the word",
+    "pt": "o levantamento desta serpente numa haste com tal propósito era figura do levantamento de Cristo, seja na cruz, seja no ministério da palavra",
+    "href": "/estudo/numeros/21?v=9&aba=comentarios",
+    "fonte": "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Números 21:9 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Matthew Henry",
+    "obra": "Commentary on the Whole Bible (1706–1721)",
+    "ref": "Num.21.4",
+    "rotulo": "Números 21:4",
+    "original": "Those that are of a fretful discontented spirit will always find something or other to make them uneasy.",
+    "pt": "Os que têm espírito irritadiço e descontente sempre acharão alguma coisa que os inquiete.",
+    "href": "/estudo/numeros/21?v=4&aba=comentarios",
+    "fonte": "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Números 21:4 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Jamieson, Fausset & Brown",
+    "obra": "Commentary Critical and Explanatory (1871)",
+    "ref": "Num.21.7",
+    "rotulo": "Números 21:7",
+    "original": "The severity of the scourge and the appalling extent of mortality brought them to a sense of sin",
+    "pt": "A severidade do flagelo e a assustadora quantidade de mortes os levaram a reconhecer o seu pecado",
+    "href": "/estudo/numeros/21?v=7&aba=comentarios",
+    "fonte": "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Números 21:7 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Bíblia de Genebra",
+    "obra": "notas da Geneva Bible (1599)",
+    "ref": "Num.21.6",
+    "rotulo": "Números 21:6",
+    "original": "(d) For they that were bitten by them were so inflamed by the poison of them, that they died.",
+    "pt": "(d) Pois os que eram mordidos ficavam tão inflamados pelo veneno que morriam.",
+    "href": "/estudo/numeros/21?v=6&aba=comentarios",
+    "fonte": "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Números 21:6 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [],
+  "fontes": [
+   "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Números 21:9 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Números 21:4 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Números 21:7 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Números 21:6 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "Números mostra a fidelidade de Deus apesar da incredulidade do povo. Em Nm 21 Israel está cansado do desvio ao redor de Edom e despreza o maná como “pão vil”. Henry observa que um espírito descontente sempre acha motivo para se inquietar. Vêm as serpentes, a morte e, como diz JFB, a consciência do pecado: “pecamos”. Deus não remove as serpentes de imediato; manda fazer uma serpente de bronze e levantá-la. Quem olhasse vivia. A palavra do dia, navat, é só isso: olhar. Gill vê na haste a figura de Cristo levantado na cruz e na pregação. Jesus usa a mesma imagem com Nicodemos: o Filho do Homem precisa ser levantado, para que todo o que crê tenha a vida eterna — e logo vem o versículo mais conhecido da Bíblia, Jo 3:16. A cura veio pela figura do próprio mal levantada; Paulo dirá que Deus fez pecado por nós aquele que não conheceu pecado (2Co 5:21). O remédio é olhar para Cristo, não para a mordida.",
+  "perguntas": [
+   "Que “pão vil” você tem desprezado — uma bênção diária de Deus que virou motivo de queixa?",
+   "Onde você tem olhado para a mordida (culpa, medo) em vez de olhar para Cristo levantado?",
+   "Ezequias destruiu a serpente de bronze quando virou objeto de culto (2Rs 18:4). Que meio de graça você corre o risco de idolatrar?"
+  ],
+  "oracao": "Senhor, eu murmurei e fui mordido pelo meu pecado. Obrigado porque o teu Filho foi levantado na cruz para que eu, olhando para ele com fé, tenha vida eterna. Tira os meus olhos de mim e fixa-os em Jesus. Amém.",
+  "apoio": [
+   "Nm 21:4-9 e Jo 3:14-16 (parte 1)",
+   "navat, “olhar” (parte 2)",
+   "cenário e propósito de Números (parte 3)",
+   "Gill, Henry, JFB e Genebra (parte 4); nenhuma confissão do app cita Nm 21:9",
+   "Jo 3:14-15 e Jo 12:32 (OpenBible)"
+  ]
+ },
+ "ligacao": {
+  "titulo": "Números 21 ↔ João 3",
+  "frase": "Jesus explica a Nicodemos a cruz com a serpente do deserto: como Moisés levantou a serpente, o Filho do Homem precisa ser levantado, para que todo o que nele crê tenha a vida eterna.",
+  "de": {
+   "ref": "Jhn.3.14",
+   "rotulo": "Jo 3:14",
+   "href": "/estudo/joao/3?v=14"
+  },
+  "para": {
+   "ref": "Num.21.7-9",
+   "rotulo": "Nm 21:7-9",
+   "href": "/estudo/numeros/21?v=7-9"
+  },
+  "votos": 82,
+  "fonte": "Referência cruzada: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Jhn.3.14-15",
+    "rotulo": "Jo 3:14-15",
+    "href": "/estudo/joao/3?v=14-15",
+    "votos": 24,
+    "texto": "E como Moisés levantou a serpente no deserto, assim é necessário que Filho do homem seja levantado,"
+   },
+   {
+    "ref": "Jhn.12.32",
+    "rotulo": "Jo 12:32",
+    "href": "/estudo/joao/12?v=32",
+    "votos": 11,
+    "texto": "E eu, quando for levantado da terra, atrairei todos a mim”."
+   },
+   {
+    "ref": "Heb.12.2",
+    "rotulo": "Hb 12:2",
+    "href": "/estudo/hebreus/12?v=2",
+    "votos": 17,
+    "texto": "olhando para Jesus, Autor e aperfeiçoador da fé. Ele, pela alegria que lhe estava proposta, suportou a cruz, desprezando a humilhação, e assentou-se à direita do trono de Deus."
+   },
+   {
+    "ref": "2Ki.18.4",
+    "rotulo": "2Rs 18:4",
+    "href": "/estudo/2-reis/18?v=4",
+    "votos": 16,
+    "texto": "Ele tirou os altos, e quebrou as imagens, e arrancou os bosques, e fez pedaços a serpente de bronze que havia feito Moisés, porque até então lhe queimavam incenso os filhos de Israel; e chamou-lhe por nome Neustã."
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": null
+}

@@ -1,0 +1,265 @@
+{
+ "date": "2027-01-14",
+ "serie": "Os livros e as suas ligações (janeiro de 2027)",
+ "titulo": "Um profeta como eu",
+ "tema": "Moisés promete que Deus levantará um profeta como ele, a quem o povo deve ouvir; Pedro anuncia que esse profeta é Jesus.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Deu.18.15-19",
+  "rotulo": "Deuteronômio 18:15-19",
+  "href": "/estudo/deuteronomio/18?v=15-19",
+  "capitulo": "/estudo/deuteronomio/18",
+  "foco": 15,
+  "texto": [
+   [
+    15,
+    "O SENHOR teu Deus suscitará para ti um Profeta do meio de ti, de teus irmãos, como eu; a ele deverás ouvir."
+   ],
+   [
+    16,
+    "Conforme tudo o que pediste ao SENHOR teu Deus em Horebe no dia da assembleia, dizendo: Não volte eu a ouvir a voz do SENHOR meu Deus, nem veja eu mais este grande fogo, para que não morra;"
+   ],
+   [
+    17,
+    "e o SENHOR me disse: Bem disseram."
+   ],
+   [
+    18,
+    "Profeta lhes suscitarei do meio de seus irmãos, como tu; e porei minhas palavras em sua boca, e ele lhes falará tudo o que eu lhe mandar."
+   ],
+   [
+    19,
+    "Mas será, que qualquer um que não ouvir minhas palavras que ele falar em meu nome, eu lhe exigirei prestar contas."
+   ]
+  ],
+  "segunda": {
+   "ref": "Act.3.18-23",
+   "rotulo": "Atos 3:18-23",
+   "href": "/estudo/atos/3?v=18-23",
+   "texto": [
+    [
+     18,
+     "Mas Deus cumpriu assim o que já antes, pela boca de todos os seus profetas, ele tinha anunciado, que o Cristo havia de sofrer."
+    ],
+    [
+     19,
+     "Portanto, arrependei-vos e convertei-vos, para que vossos pecados sejam apagados, e que venham os tempos do refrigério pela presença do Senhor,"
+    ],
+    [
+     20,
+     "e que ele envie aquele que já de antes vos foi pregado , Jesus Cristo."
+    ],
+    [
+     21,
+     "É necessário que o céu o tenha até os tempos da restauração de todas as coisas, de que Deus falou pela boca de todos os seus santos profetas, desde a antiguidade."
+    ],
+    [
+     22,
+     "Porque Moisés disse aos pais : O Senhor vosso Deus levantará dentre vossos irmãos um profeta semelhante a mim; a ele ouvireis em tudo o que ele vos falar."
+    ],
+    [
+     23,
+     "E será que toda pessoa que não ouvir este profeta será exterminada do povo."
+    ]
+   ]
+  },
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Deu.18.15",
+  "rotulo": "Deuteronômio 18:15",
+  "lingua": "hebraico",
+  "forma": "נָבִ֨יא",
+  "transliteracaoForma": "na.Vi'",
+  "glosaInterlinear": "a prophet",
+  "lema": "נָבִיא",
+  "transliteracao": "na.vi",
+  "strong": "H5030",
+  "strongDef": "a prophet or (generally) inspired man",
+  "strongKjv": "prophecy, that prophesy, prophet.",
+  "derivacao": "from H5012 (נָבָא);",
+  "bdb": "נָבִיא 306 n.m. spokesman, speaker, prophet 1. genuine prophet of י׳ 2. false prophets 3. heathen prophets",
+  "abbottSmith": null,
+  "glosa": "prophet",
+  "ocorrencias": 287,
+  "morfologia": {
+   "codigo": "HNcmsa",
+   "resumo": "substantivo (comum, masculino, singular, absoluto)",
+   "partes": [
+    "Tipo: comum",
+    "Gênero: masculino",
+    "Número: singular",
+    "Estado: absoluto"
+   ]
+  },
+  "sentido": "Navi’ é “profeta”. Strong o define como “profeta ou, de modo geral, homem inspirado”. O v. 18 explica o ofício: “porei as minhas palavras na sua boca, e ele lhes falará tudo o que eu lhe ordenar”. O profeta é boca de Deus. O fim de Deuteronômio observa que nunca mais se levantou em Israel profeta como Moisés, a quem o SENHOR conhecesse face a face (Dt 34:10) — e Gill usa justamente esse versículo para dizer que a promessa aponta para uma só pessoa, o Messias.",
+  "outras": [
+   {
+    "ref": "Deu.34.10",
+    "rotulo": "Dt 34:10",
+    "href": "/estudo/deuteronomio/34?v=10",
+    "texto": "E nunca mais se levantou profeta em Israel como Moisés, a quem haja conhecido o SENHOR face a face;"
+   },
+   {
+    "ref": "Deu.18.18",
+    "rotulo": "Dt 18:18",
+    "href": "/estudo/deuteronomio/18?v=18",
+    "texto": "Profeta lhes suscitarei do meio de seus irmãos, como tu; e porei minhas palavras em sua boca, e ele lhes falará tudo o que eu lhe mandar."
+   }
+  ],
+  "href": "/lexico/H5030",
+  "fontes": [
+   "Texto hebraico e morfologia: TAHOT — Tyndale House/STEPBible (CC BY 4.0), do Códice de Leningrado (WLC/OSHB)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Brown-Driver-Briggs (1906)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Contexto político e cultural",
+    "texto": "O livro é uma renovação da aliança em forma de discursos, seguindo a estrutura dos tratados de vassalagem: preâmbulo, prólogo histórico (1–4), estipulações (5–26), bênçãos e maldições (27–28), testemunhas e sucessão (29–34). Canaã era uma região de cidades-estado sob influência egípcia, com culto a Baal e Aserá que Israel devia destruir (Dt 12).",
+    "fonte": "Contexto histórico do app — Deuteronômio, “Contexto político e cultural”"
+   }
+  ],
+  "epoca": {
+   "nome": "Conquista e Juízes",
+   "resumo": "Josué, juízes, Rute (Js–Rt).",
+   "ano": -1450
+  },
+  "lugares": [],
+  "href": "/estudo/deuteronomio/18?v=15&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: E. J. Young, An Introduction to the Old Testament (Eerdmans, 1949; ed. rev. 1964); K. A. Kitchen, On the Reliability of the Old Testament (Eerdmans, 2003); R. B. Dillard & T. Longman III, An Introduction to the Old Testament (Zondervan, 1994; 2ª ed. 2006); M. G. Kline, Treaty of the Great King (Eerdmans, 1963); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "Matthew Henry",
+    "obra": "Commentary on the Whole Bible (1706–1721)",
+    "ref": "Deu.18.15",
+    "rotulo": "Deuteronômio 18:15",
+    "original": "we are sure that it is primarily intended as a promise of Christ, and it is the clearest promise of him that is in all the law of Moses.",
+    "pt": "temos certeza de que é, antes de tudo, uma promessa de Cristo, e a mais clara promessa dele em toda a lei de Moisés.",
+    "href": "/estudo/deuteronomio/18?v=15&aba=comentarios",
+    "fonte": "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Deuteronômio 18:15 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "John Gill",
+    "obra": "Exposition of the Old and New Testaments (1746–1763)",
+    "ref": "Deu.18.15",
+    "rotulo": "Deuteronômio 18:15",
+    "original": "for a single person is only spoken of; and there is a dissimilitude between Moses and anyone of the prophets, and all of them in succession, Deuteronomy 34:10",
+    "pt": "pois fala-se de uma só pessoa; e há diferença entre Moisés e qualquer dos profetas, e todos eles em sucessão (Dt 34:10)",
+    "href": "/estudo/deuteronomio/18?v=15&aba=comentarios",
+    "fonte": "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Deuteronômio 18:15 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Bíblia de Genebra",
+    "obra": "notas da Geneva Bible (1599)",
+    "ref": "Deu.18.15",
+    "rotulo": "Deuteronômio 18:15",
+    "original": "(g) Meaning, a continual succession of prophets, till Christ, the end of all prophets, comes.",
+    "pt": "(g) Isto é, uma sucessão contínua de profetas, até que venha Cristo, o fim de todos os profetas.",
+    "href": "/estudo/deuteronomio/18?v=15&aba=comentarios",
+    "fonte": "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Deuteronômio 18:15 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [
+   {
+    "documento": "Catecismo de Heidelberg",
+    "sigla": "CH",
+    "ano": 1563,
+    "secao": "P. 31",
+    "pergunta": null,
+    "original": "anointed with the Holy Spirit,[1] to be our chief Prophet and Teacher",
+    "pt": "ungido com o Espírito Santo para ser o nosso supremo Profeta e Mestre",
+    "href": "/confissoes/ch#s-31",
+    "fonte": "Catecismo de Heidelberg (1563), P. 31 — cita Deuteronômio 18:15 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf"
+   }
+  ],
+  "fontes": [
+   "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Deuteronômio 18:15 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Deuteronômio 18:15 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Deuteronômio 18:15 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Catecismo de Heidelberg (1563), P. 31 — cita Deuteronômio 18:15 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "Deuteronômio 18 vem logo depois da proibição de adivinhos e feiticeiros. Israel não precisaria consultar os mortos para saber a vontade de Deus: Deus levantaria um profeta como Moisés, poria as suas palavras na boca dele, e o povo deveria ouvi-lo. A própria lembrança do Horebe explica o pedido: o povo não suportou ouvir a voz de Deus no fogo e pediu um mediador (v. 16). Os comentaristas leem a promessa em camadas: a nota de Genebra vê uma sucessão de profetas até Cristo, o fim de todos eles; Gill e Henry insistem que ela aponta antes de tudo para uma só pessoa, porque nenhum profeta foi como Moisés (Dt 34:10). Pedro resolve no templo: o profeta é Jesus, e quem não o ouvir será exterminado do povo (At 3:22-23). Heidelberg confessa Cristo como o nosso supremo Profeta e Mestre. No monte da transfiguração, a voz do Pai repete o mandamento de Dt 18: “a ele ouvi” (Mt 17:5).",
+  "perguntas": [
+   "Que vozes você tem consultado para orientar a sua vida — opiniões, medo, “adivinhos” modernos — em vez de ouvir a Cristo?",
+   "O que significa, na prática desta semana, “ouvir” Jesus como profeta (Dt 18:15; Mt 17:5)?",
+   "Como saber que Cristo é o mediador que o povo pediu no Horebe (v. 16) traz consolo à sua oração?"
+  ],
+  "oracao": "Senhor Jesus, tu és o profeta que Moisés anunciou, e nas tuas palavras está toda a vontade do Pai que preciso conhecer. Perdoa-me por buscar orientação em outros lugares. Dá-me ouvidos para ouvir-te e um coração para obedecer. Amém.",
+  "apoio": [
+   "Dt 18:15-19 e At 3:18-23 (parte 1)",
+   "navi’, “profeta” (parte 2)",
+   "contexto de Deuteronômio (parte 3)",
+   "Henry, Gill, Genebra e Heidelberg 31 (parte 4)",
+   "At 3:22-23 e Mt 17:5 (OpenBible)"
+  ]
+ },
+ "ligacao": {
+  "titulo": "Deuteronômio 18 ↔ Atos 3",
+  "frase": "No templo, depois da cura do coxo, Pedro cita Moisés — “o Senhor vosso Deus vos levantará um profeta dentre vossos irmãos, como eu” — e diz que esse profeta é Jesus, a quem é preciso ouvir.",
+  "de": {
+   "ref": "Act.3.22",
+   "rotulo": "At 3:22",
+   "href": "/estudo/atos/3?v=22"
+  },
+  "para": {
+   "ref": "Deu.18.15-19",
+   "rotulo": "Dt 18:15-19",
+   "href": "/estudo/deuteronomio/18?v=15-19"
+  },
+  "votos": 70,
+  "fonte": "Referência cruzada: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Act.3.22-23",
+    "rotulo": "At 3:22-23",
+    "href": "/estudo/atos/3?v=22-23",
+    "votos": 41,
+    "texto": "Porque Moisés disse aos pais : O Senhor vosso Deus levantará dentre vossos irmãos um profeta semelhante a mim; a ele ouvireis em tudo o que ele vos falar."
+   },
+   {
+    "ref": "Act.7.37",
+    "rotulo": "At 7:37",
+    "href": "/estudo/atos/7?v=37",
+    "votos": 37,
+    "texto": "Este é o Moisés que disse aos filhos de Israel: ‘O Senhor, vosso Deus, vos levantará dentre vossos irmãos um profeta como eu ; a ele vós ouvireis ’."
+   },
+   {
+    "ref": "Jhn.1.45",
+    "rotulo": "Jo 1:45",
+    "href": "/estudo/joao/1?v=45",
+    "votos": 28,
+    "texto": "Filipe achou Natanael, e disse-lhe: “Achamos [aquele ] de quem Moisés escreveu na Lei, e os profetas: Jesus, filho de José, de Nazaré”."
+   },
+   {
+    "ref": "Mat.17.5",
+    "rotulo": "Mt 17:5",
+    "href": "/estudo/mateus/17?v=5",
+    "votos": 14,
+    "texto": "Estando ele ainda estava falando, eis que uma nuvem brilhante os cobriu. E eis que uma voz da nuvem dizia: “Este é meu Filho amado, em quem me agrado; a ele escutai”."
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": null
+}

@@ -1,0 +1,277 @@
+{
+ "date": "2027-01-19",
+ "serie": "Os livros e as suas ligações (janeiro de 2027)",
+ "titulo": "Disse o SENHOR ao meu Senhor",
+ "tema": "No Salmo 110, Davi ouve Deus dizer ao seu Senhor: “assenta-te à minha direita”; Jesus pergunta como o Messias pode ser filho de Davi e também seu Senhor.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Psa.110.1-4",
+  "rotulo": "Salmos 110:1-4",
+  "href": "/estudo/salmos/110?v=1-4",
+  "capitulo": "/estudo/salmos/110",
+  "foco": 1,
+  "texto": [
+   [
+    1,
+    "Salmo de Davi: O SENHOR disse ao meu Senhor: “Assenta-te à minha direita, até que eu ponha teus inimigos por estrado de teus pés”."
+   ],
+   [
+    2,
+    "O SENHOR enviará o cetro de tua força desde Sião. Domina no meio de teus inimigos."
+   ],
+   [
+    3,
+    "Teu povo será voluntário no dia do teu poder; com vestes de santidade, desde o ventre do amanhecer, tu tens o orvalho da tua juventude."
+   ],
+   [
+    4,
+    "O SENHOR jurou, e não se arrependerá: tu és sacerdote para sempre, segundo a ordem de Melquisedeque."
+   ]
+  ],
+  "segunda": {
+   "ref": "Mat.22.41-46",
+   "rotulo": "Mateus 22:41-46",
+   "href": "/estudo/mateus/22?v=41-46",
+   "texto": [
+    [
+     41,
+     "E, estando os fariseus reunidos, Jesus lhes perguntou,"
+    ],
+    [
+     42,
+     "dizendo: “Que vós pensais acerca do Cristo? De quem é filho?” Eles lhe disseram: “De Davi”."
+    ],
+    [
+     43,
+     "[Jesus ] lhes disse: “Como, então, Davi, em espírito, o chama Senhor, dizendo:"
+    ],
+    [
+     44,
+     "‘Disse o Senhor a meu Senhor: Assenta-te à minha direita, até que eu ponha teus inimigos como estrado de teus pés’."
+    ],
+    [
+     45,
+     "Se Davi o chama Senhor, como é seu filho?”"
+    ],
+    [
+     46,
+     "E ninguém conseguia lhe responder palavra alguma; e desde aquele dia, ninguém mais ousou perguntar-lhe."
+    ]
+   ]
+  },
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Psa.110.1",
+  "rotulo": "Salmos 110:1",
+  "lingua": "hebraico",
+  "forma": "לַֽאדֹנִ֗י",
+  "transliteracaoForma": "la./do.N/i",
+  "glosaInterlinear": "to/ lord/ my",
+  "lema": "אָדוֹן",
+  "transliteracao": "a.don",
+  "strong": "H0113",
+  "strongDef": "sovereign, i.e. controller (human or divine)",
+  "strongKjv": "lord, master, owner. Compare also names beginning with 'Adoni-'.",
+  "derivacao": "or (shortened) אָדֹן; from an unused root (meaning to rule);",
+  "bdb": "אָדוֹן n.m. lord (אֲדֹנִי, אֲדֹנַי, אֲדֹנָי are variations of Mass. pointing to distinguish divine reference fr. human. Pl., with few exc. an intens. pl. of rank; word takes sf. as pl. in all other pers.; so doubtless here. Orig. reading prob. in all cases אֲדֹנַי; אֲדֹנִי now found in J 51 t.)",
+  "abbottSmith": null,
+  "glosa": "lord",
+  "ocorrencias": 285,
+  "morfologia": {
+   "codigo": "HR/Ncmsc/Sp1bs",
+   "resumo": "preposição + substantivo (comum, masculino, singular, construto) + sufixo (pronominal, 1ª, ambos os gêneros, singular)",
+   "partes": [
+    "Tipo: comum",
+    "Gênero: masculino",
+    "Número: singular",
+    "Estado: construto",
+    "Tipo: pronominal",
+    "Pessoa: 1ª",
+    "Gênero: ambos os gêneros",
+    "Número: singular"
+   ]
+  },
+  "sentido": "’Adon é “senhor”. Strong o define como “soberano, isto é, controlador (humano ou divino)”. No v. 1 há dois nomes diferentes: YHWH (o SENHOR) fala a ’adoni, “o meu senhor” de Davi. Henry diz que devemos notar isso porque o próprio Jesus notou (Mt 22:43). A mesma palavra aparece em Ml 3:1 — “o Senhor a quem buscais virá ao seu templo” — que estudamos em dezembro.",
+  "outras": [
+   {
+    "ref": "Mal.3.1",
+    "rotulo": "Ml 3:1",
+    "href": "/estudo/malaquias/3?v=1",
+    "texto": "Eis que eu enviarei o meu mensageiro, que preparará o caminho adiante de mim; e de repente virá a seu templo o Senhor a quem vós buscais, o mensageiro do pacto a quem vós desejais. Eis que ele vem, diz o SENHOR dos exércitos."
+   },
+   {
+    "ref": "Psa.8.1",
+    "rotulo": "Sl 8:1",
+    "href": "/estudo/salmos/8?v=1",
+    "texto": "Salmo de Davi para o regente, sobre “Gitite”: Ah DEUS, nosso Senhor, quão excelente é teu nome sobre toda a terra! Tu puseste tua majestade acima dos céus."
+   }
+  ],
+  "href": "/lexico/H0113",
+  "fontes": [
+   "Texto hebraico e morfologia: TAHOT — Tyndale House/STEPBible (CC BY 4.0), do Códice de Leningrado (WLC/OSHB)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Brown-Driver-Briggs (1906)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Contexto político e cultural",
+    "texto": "A poesia hebraica usa paralelismo, acrósticos (Sl 119) e títulos com indicações musicais. Os salmos reais e de entronização refletem a monarquia davídica; há paralelos de forma com a poesia ugarítica, mas o conteúdo exalta exclusivamente o SENHOR.",
+    "fonte": "Contexto histórico do app — Salmos, “Contexto político e cultural”"
+   }
+  ],
+  "epoca": {
+   "nome": "Reino unido",
+   "resumo": "Samuel, Saul, Davi, Salomão.",
+   "ano": -1041
+  },
+  "lugares": [],
+  "href": "/estudo/salmos/110?v=1&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: E. J. Young, An Introduction to the Old Testament (Eerdmans, 1949; ed. rev. 1964); R. B. Dillard & T. Longman III, An Introduction to the Old Testament (Zondervan, 1994; 2ª ed. 2006); J. Calvino, prefácio ao Comentário dos Salmos (1557); C. H. Spurgeon, The Treasury of David (1869–1885))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "Matthew Henry",
+    "obra": "Commentary on the Whole Bible (1706–1721)",
+    "ref": "Psa.110.1",
+    "rotulo": "Salmos 110:1",
+    "original": "Some have called this psalm David's creed, almost all the articles of the Christian faith being found in it",
+    "pt": "Alguns chamaram este salmo de credo de Davi, pois quase todos os artigos da fé cristã se encontram nele",
+    "href": "/estudo/salmos/110?v=1&aba=comentarios",
+    "fonte": "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Salmos 110:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Bíblia de Genebra",
+    "obra": "notas da Geneva Bible (1599)",
+    "ref": "Psa.110.1",
+    "rotulo": "Salmos 110:1",
+    "original": "(a) Jesus Christ in Mt 22:44 gives the interpretation of this, and shows that this cannot properly be applied to David but to himself.",
+    "pt": "(a) Jesus Cristo, em Mt 22:44, dá a interpretação disto e mostra que não pode ser aplicado propriamente a Davi, mas a ele mesmo.",
+    "href": "/estudo/salmos/110?v=1&aba=comentarios",
+    "fonte": "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Salmos 110:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "John Gill",
+    "obra": "Exposition of the Old and New Testaments (1746–1763)",
+    "ref": "Psa.110.1",
+    "rotulo": "Salmos 110:1",
+    "original": "These are the words of Jehovah the Father to his Son the Messiah",
+    "pt": "Estas são palavras de Jeová, o Pai, ao seu Filho, o Messias",
+    "href": "/estudo/salmos/110?v=1&aba=comentarios",
+    "fonte": "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Salmos 110:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [
+   {
+    "documento": "Confissão de Fé de Westminster",
+    "sigla": "CFW",
+    "ano": 1647,
+    "secao": "8.8 — Of Christ the Mediator",
+    "pergunta": null,
+    "original": "To all those for whom Christ hath purchased redemption he doth certainly and effectually apply and communicate the same;[1] making intercession for them",
+    "pt": "A todos aqueles por quem Cristo adquiriu a redenção, ele certa e eficazmente a aplica e comunica, intercedendo por eles",
+    "href": "/confissoes/cfw#s-8.8",
+    "fonte": "Confissão de Fé de Westminster (1647), 8.8 — cita Salmos 110:1 como texto-prova; https://archive.org/details/humbleadviceofas00west/mode/2up"
+   },
+   {
+    "documento": "Catecismo de Heidelberg",
+    "sigla": "CH",
+    "ano": 1563,
+    "secao": "P. 51",
+    "pergunta": null,
+    "original": "First, by His Holy Spirit He pours out heavenly gifts upon us, His members.",
+    "pt": "Primeiro, pelo seu Espírito Santo ele derrama dons celestiais sobre nós, seus membros.",
+    "href": "/confissoes/ch#s-51",
+    "fonte": "Catecismo de Heidelberg (1563), P. 51 — cita Salmos 110:1 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf"
+   }
+  ],
+  "fontes": [
+   "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Salmos 110:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Salmos 110:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Salmos 110:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Confissão de Fé de Westminster (1647), 8.8 — cita Salmos 110:1 como texto-prova; https://archive.org/details/humbleadviceofas00west/mode/2up",
+   "Catecismo de Heidelberg (1563), P. 51 — cita Salmos 110:1 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "O Salmo 110 é o salmo mais citado no Novo Testamento — a lista da OpenBible no app mostra Hebreus, 1 Coríntios, Atos, Efésios, Mateus e 1 Pedro voltando a ele. Henry diz que alguns o chamam de credo de Davi. No v. 1, Davi relata uma conversa: o SENHOR diz ao “meu senhor” que se assente à sua direita até que os inimigos sejam estrado dos seus pés; no v. 4 jura que ele é sacerdote para sempre, segundo a ordem de Melquisedeque (dia 5). Em Mateus 22, depois de ser testado pelos fariseus, saduceus e doutores, Jesus faz a sua pergunta: se o Cristo é filho de Davi, como Davi o chama de Senhor? Ninguém responde. A nota de Genebra diz que o texto não cabe propriamente a Davi, mas a Cristo. Westminster aplica a posição à direita do Pai: dali ele intercede e aplica a redenção aos seus; Heidelberg, que dali derrama dons pelo Espírito. O Rei já está assentado; os inimigos ainda estão sendo postos debaixo dos seus pés.",
+  "perguntas": [
+   "Você pensa em Jesus mais como o “filho de Davi” que ensinou bem ou como o Senhor assentado à direita de Deus?",
+   "Que “inimigos” — pecado, medo, morte — você precisa lembrar que serão postos debaixo dos pés de Cristo?",
+   "O que significa para sua vida de oração que Cristo intercede por você agora (CFW 8.8)?"
+  ],
+  "oracao": "Senhor Jesus, filho de Davi e Senhor de Davi, tu estás assentado à direita do Pai. Obrigado porque intercedes por mim e derramas os teus dons sobre a tua igreja. Reina em mim hoje e põe os meus inimigos debaixo dos teus pés. Amém.",
+  "apoio": [
+   "Sl 110:1-4 e Mt 22:41-46 (parte 1)",
+   "’adon, “senhor” (parte 2)",
+   "contexto dos Salmos (parte 3)",
+   "Henry, Genebra, Gill, CFW 8.8 e Heidelberg 51 (parte 4)",
+   "Hb 10:12-13 e At 2:34-35 (OpenBible)"
+  ]
+ },
+ "ligacao": {
+  "titulo": "Salmo 110 ↔ Mateus 22",
+  "frase": "Jesus cala os fariseus com o Salmo 110: se Davi chama o Cristo de “meu Senhor”, como pode ele ser apenas filho de Davi? O Messias é filho e Senhor de Davi.",
+  "de": {
+   "ref": "Mat.22.44",
+   "rotulo": "Mt 22:44",
+   "href": "/estudo/mateus/22?v=44"
+  },
+  "para": {
+   "ref": "Psa.110.1",
+   "rotulo": "Sl 110:1",
+   "href": "/estudo/salmos/110?v=1"
+  },
+  "votos": 37,
+  "fonte": "Referência cruzada: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Heb.10.12-13",
+    "rotulo": "Hb 10:12-13",
+    "href": "/estudo/hebreus/10?v=12-13",
+    "votos": 81,
+    "texto": "Mas [Jesus ] , depois que ofereceu um sacrifício pelos pecados, assentou-se para sempre à direita de Deus;"
+   },
+   {
+    "ref": "1Co.15.25",
+    "rotulo": "1Co 15:25",
+    "href": "/estudo/1-corintios/15?v=25",
+    "votos": 64,
+    "texto": "Porque convém que ele reine, até que tenha posto todos os inimigos debaixo de seus pés."
+   },
+   {
+    "ref": "Act.2.34-35",
+    "rotulo": "At 2:34-35",
+    "href": "/estudo/atos/2?v=34-35",
+    "votos": 40,
+    "texto": "Pois Davi não subiu aos céus; mas ele diz: ‘O Senhor disse ao meu Senhor: Assenta-te à minha direita,"
+   },
+   {
+    "ref": "Eph.1.20-22",
+    "rotulo": "Ef 1:20-22",
+    "href": "/estudo/efesios/1?v=20-22",
+    "votos": 50,
+    "texto": "a qual ele operou em Cristo, ressuscitando-o dos mortos; e o colocou à direita dele nos céus,"
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": null
+}

@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-17",
+  "serie": "Os livros e as suas ligações (janeiro de 2027)",
+  "titulo": "Contra o SENHOR e o seu Ungido",
+  "tema": "As nações se amotinam contra Deus e o seu Ungido, mas o Rei está posto em Sião; a igreja perseguida ora com o Salmo 2.",
+  "leitura": { "ref": "Psa.2.1-12", "foco": 2, "segunda": "Act.4.23-28" },
+  "ligacao": { "titulo": "Salmo 2 ↔ Atos 4", "frase": "Ameaçados pelo sinédrio, os apóstolos oram citando o Salmo 2 e veem nele Herodes, Pilatos, os gentios e Israel reunidos contra Jesus — tudo dentro do que a mão de Deus tinha determinado.", "xref": ["Act.4.25", "Psa.2.1-6"] },
+  "palavra": {
+    "idx": 9,
+    "sentido": "Mashiaḥ é “ungido”. Strong o define como “ungido; geralmente uma pessoa consagrada (como rei, sacerdote ou santo); especificamente, o Messias”. JFB lembra que a unção era dada a profetas, sacerdotes e reis, e que a palavra corresponde a “Cristo” em grego (Jo 1:41). Davi é chamado ungido do SENHOR (1Sm 16:6 fala de Eliabe, que Samuel achou que seria o ungido), e Daniel anuncia um “Ungido, o Príncipe”.",
+    "outras": ["1Sa.16.6", "Psa.18.50", "Dan.9.26"]
+  },
+  "contexto": { "campos": ["contexto", "proposito"], "lugares": false },
+  "referencias": ["Mat.27.1", "Luk.23.11-12", "Jhn.1.41", "Act.10.38"],
+  "tradicao": {
+    "comentarios": [
+      { "id": "matthew-henry", "ref": "Psa.2.1", "trecho": "We have here a very great struggle about the kingdom of Christ, hell and heaven contesting it", "pt": "Temos aqui uma grande luta em torno do reino de Cristo, com o inferno e o céu disputando-o" },
+      { "id": "john-gill", "ref": "Psa.2.2", "trecho": "as Herod the great, king of Judea, who very early bestirred himself, and sought to take away the life of Jesus in his infancy", "pt": "como Herodes, o Grande, rei da Judeia, que cedo se agitou e procurou tirar a vida de Jesus na infância" },
+      { "id": "jamieson-fausset-brown", "ref": "Psa.2.2", "trecho": "Anointing, as an emblem of the gifts of the Holy Spirit, was conferred on prophets (Isa 6:1); priests (Exo 30:30); and kings (Sa1 10:1; Sa1 16:13; Kg1 1:39). Hence this title well suited Him who holds all these offices", "pt": "A unção, como emblema dos dons do Espírito Santo, era conferida a profetas, sacerdotes (Êx 30:30) e reis (1Sm 10:1; 16:13; 1Rs 1:39). Por isso o título convinha bem àquele que exerce todos esses ofícios" },
+      { "id": "geneva", "ref": "Psa.2.1", "trecho": "(a) The conspiracy of the Gentiles, the murmuring of the Jews and power of kings cannot prevail against Christ.", "pt": "(a) A conspiração dos gentios, a murmuração dos judeus e o poder dos reis não podem prevalecer contra Cristo." }
+    ],
+    "confissoes": [
+      { "doc": "cfw", "k": "8.1", "ref": "Psa.2.6", "trecho": "to be the Mediator between God and man,[1] the Prophet,[2] Priest,[3] and King", "pt": "[escolher e ordenar o Senhor Jesus] para ser o Mediador entre Deus e o homem, o Profeta, Sacerdote e Rei" },
+      { "doc": "ch", "k": "51", "ref": "Psa.2.9", "trecho": "Second, by His power He defends and preserves us against all enemies.", "pt": "Segundo, pelo seu poder ele nos defende e nos preserva contra todos os inimigos." }
+    ]
+  },
+  "devocional": {
+    "aplicacao": "O Salmo 2 começa com barulho: nações em tumulto, reis e príncipes reunidos contra o SENHOR e o seu Ungido, querendo romper as suas cordas. Depois vem o riso de Deus no céu e uma frase tranquila: “Eu, porém, ungi o meu Rei sobre Sião”. Henry descreve o salmo como a luta entre o céu e o inferno pelo reino de Cristo; a nota de Genebra garante o resultado: nenhuma conspiração prevalece contra ele. Em Atos 4, Pedro e João, recém-soltos e ameaçados, não pedem que a perseguição acabe. A igreja ora com o Salmo 2, identifica os reis e príncipes com Herodes e Pôncio Pilatos, e vê que fizeram apenas o que a mão e o conselho de Deus haviam determinado. Depois pede ousadia. Westminster confessa Cristo como Profeta, Sacerdote e Rei; Heidelberg, que pelo seu poder ele nos defende contra todos os inimigos. O salmo termina com um convite: bem-aventurados todos os que nele se refugiam.",
+    "perguntas": [
+      "Que “tumulto” de hoje — nas notícias, no trabalho, na família — precisa ser lido à luz do “Eu, porém, ungi o meu Rei”?",
+      "Diante da oposição, você costuma pedir que ela acabe ou pedir ousadia, como em At 4:29?",
+      "O que significa, concretamente, “beijar o Filho” e refugiar-se nele (Sl 2:12)?"
+    ],
+    "oracao": "Soberano Senhor, as nações se agitam, mas o teu Rei está assentado em Sião. Obrigado porque nem Herodes nem Pilatos frustraram o teu plano. Dá-me ousadia para falar a tua palavra e paz para me refugiar em Cristo. Amém.",
+    "apoio": ["Sl 2 e At 4:23-28 (parte 1)", "mashiaḥ, “ungido” (parte 2)", "contexto e propósito dos Salmos (parte 3)", "Henry, Gill, JFB, Genebra, CFW 8.1 e Heidelberg 51 (parte 4)", "Mt 27:1 e Lc 23:11-12 (OpenBible)"]
+  },
+  "musica": null
+}

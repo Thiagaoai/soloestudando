@@ -1,0 +1,265 @@
+{
+ "date": "2027-01-15",
+ "serie": "Os livros e as suas ligações (janeiro de 2027)",
+ "titulo": "A palavra está perto de ti",
+ "tema": "Moisés diz que o mandamento não está no céu nem além do mar, mas perto, na boca e no coração; Paulo lê isso como a palavra da fé que pregamos.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Deu.30.11-14",
+  "rotulo": "Deuteronômio 30:11-14",
+  "href": "/estudo/deuteronomio/30?v=11-14",
+  "capitulo": "/estudo/deuteronomio/30",
+  "foco": 14,
+  "texto": [
+   [
+    11,
+    "Porque este mandamento que eu te intimo hoje, não te é encoberto, nem está longe:"
+   ],
+   [
+    12,
+    "Não está no céu, para que digas: Quem subirá por nós ao céu, e nos o trará e o apresentará para nós, para que o cumpramos?"
+   ],
+   [
+    13,
+    "Nem está da outra parte do mar, para que digas: Quem passará por nós o mar, para que o traga até nós e a nós o apresente, a fim de que o cumpramos?"
+   ],
+   [
+    14,
+    "Porque muito próxima de ti está a palavra, em tua boca e em teu coração, para que a cumpras."
+   ]
+  ],
+  "segunda": {
+   "ref": "Rom.10.5-10",
+   "rotulo": "Romanos 10:5-10",
+   "href": "/estudo/romanos/10?v=5-10",
+   "texto": [
+    [
+     5,
+     "Pois Moisés descreve a justiça que é pela Lei: “A pessoa que praticar estas coisas viverá por elas”."
+    ],
+    [
+     6,
+     "Mas a justiça que é pela fé assim diz: “Não digas em teu coração: ‘Quem subirá ao céu?’ (Isto é, trazer Cristo abaixo),"
+    ],
+    [
+     7,
+     "ou: ‘Quem descerá ao abismo?’” (Isto é, trazer Cristo dentre os mortos)."
+    ],
+    [
+     8,
+     "Porém, o que diz? “A palavra está perto de ti, na tua boca, e no teu coração”. Esta é a palavra da fé, que pregamos."
+    ],
+    [
+     9,
+     "Pois, se com a tua boca declarares que Jesus é Senhor, e em teu coração creres que Deus o ressuscitou dos mortos, serás salvo."
+    ],
+    [
+     10,
+     "Pois com o coração se crê para a justiça, e com a boca se confessa para a salvação."
+    ]
+   ]
+  },
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Deu.30.14",
+  "rotulo": "Deuteronômio 30:14",
+  "lingua": "hebraico",
+  "forma": "קָר֥וֹב",
+  "transliteracaoForma": "ka.Rov",
+  "glosaInterlinear": "[is] near",
+  "lema": "קָרֹב",
+  "transliteracao": "qa.rov",
+  "strong": "H7138",
+  "strongDef": "near (in place, kindred or time)",
+  "strongKjv": "allied, approach, at hand, [phrase] any of kin, kinsfold(-sman), (that is) near (of kin), neighbour, (that is) next, (them that come) nigh (at hand), more ready, short(-ly).",
+  "derivacao": "or קָרֹב; from H7126 (קָרַב);",
+  "bdb": "קָרֹב, קָרוֹב 78 adj. near;— 1. of city, the nearest 2. of pers.: a. the nearest to; his neighbour. b. abs. c. of near relationship d. near to י׳ e. near to י׳ in ceremon. function f. of God (י׳) g. of word 3. of time",
+  "abbottSmith": null,
+  "glosa": "near",
+  "ocorrencias": 75,
+  "morfologia": {
+   "codigo": "HAamsa",
+   "resumo": "adjetivo (adjetivo, masculino, singular, absoluto)",
+   "partes": [
+    "Tipo: adjetivo",
+    "Gênero: masculino",
+    "Número: singular",
+    "Estado: absoluto"
+   ]
+  },
+  "sentido": "Qarov é “perto”. Strong o define como “próximo (em lugar, parentesco ou tempo)”. Moisés põe a palavra no extremo oposto do céu e do além-mar: ela está “muito perto” — na boca e no coração. O mesmo adjetivo descreve Deus “perto dos que têm o coração quebrantado” (Sl 34:18) e “perto de todos os que o invocam” (Sl 145:18).",
+  "outras": [
+   {
+    "ref": "Psa.34.18",
+    "rotulo": "Sl 34:18",
+    "href": "/estudo/salmos/34?v=18",
+    "texto": "O SENHOR está perto dos quebrantados de coração, e salva os contritos de espírito."
+   },
+   {
+    "ref": "Psa.145.18",
+    "rotulo": "Sl 145:18",
+    "href": "/estudo/salmos/145?v=18",
+    "texto": "O SENHOR está perto de todos os que o invocam, de todos os que o invocam com sinceridade."
+   },
+   {
+    "ref": "Isa.55.6",
+    "rotulo": "Is 55:6",
+    "href": "/estudo/isaias/55?v=6",
+    "texto": "Buscai ao SENHOR enquanto se pode achar; invocai-o enquanto ele está perto."
+   }
+  ],
+  "href": "/lexico/H7138",
+  "fontes": [
+   "Texto hebraico e morfologia: TAHOT — Tyndale House/STEPBible (CC BY 4.0), do Códice de Leningrado (WLC/OSHB)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Brown-Driver-Briggs (1906)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Propósito",
+    "texto": "Chamar Israel a amar o SENHOR de todo o coração (o Shemá, Dt 6:4-5), obedecer à sua lei na terra e escolher a vida (Dt 30:19).",
+    "fonte": "Contexto histórico do app — Deuteronômio, “Propósito”"
+   }
+  ],
+  "epoca": {
+   "nome": "Conquista e Juízes",
+   "resumo": "Josué, juízes, Rute (Js–Rt).",
+   "ano": -1450
+  },
+  "lugares": [],
+  "href": "/estudo/deuteronomio/30?v=14&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: E. J. Young, An Introduction to the Old Testament (Eerdmans, 1949; ed. rev. 1964); K. A. Kitchen, On the Reliability of the Old Testament (Eerdmans, 2003); R. B. Dillard & T. Longman III, An Introduction to the Old Testament (Zondervan, 1994; 2ª ed. 2006); M. G. Kline, Treaty of the Great King (Eerdmans, 1963); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Deu.30.11",
+    "rotulo": "Deuteronômio 30:11",
+    "original": "because God does not propound to us obscure enigmas to keep our minds in suspense, and to torment us with difficulties, but teaches familiarly whatever is necessary",
+    "pt": "porque Deus não nos propõe enigmas obscuros para deixar as nossas mentes em suspense e nos atormentar com dificuldades, mas ensina com familiaridade tudo o que é necessário",
+    "href": "/estudo/deuteronomio/30?v=11&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Deuteronômio 30:11 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Keil & Delitzsch",
+    "obra": "Biblical Commentary on the Old Testament (1857–1878)",
+    "ref": "Deu.30.11",
+    "rotulo": "Deuteronômio 30:11",
+    "original": "God had done everything to render the observance of His commandments possible to Israel.",
+    "pt": "Deus tinha feito tudo para tornar possível a Israel a observância dos seus mandamentos.",
+    "href": "/estudo/deuteronomio/30?v=11&aba=comentarios",
+    "fonte": "Keil & Delitzsch, Biblical Commentary on the Old Testament (1857–1878), sobre Deuteronômio 30:11 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "John Gill",
+    "obra": "Exposition of the Old and New Testaments (1746–1763)",
+    "ref": "Deu.30.14",
+    "rotulo": "Deuteronômio 30:14",
+    "original": "in the mouth by confession, being not ashamed to own it, and profess it before men; and in the heart, where it is come with power",
+    "pt": "na boca pela confissão, sem se envergonhar de reconhecê-la e professá-la diante dos homens; e no coração, onde ela chegou com poder",
+    "href": "/estudo/deuteronomio/30?v=14&aba=comentarios",
+    "fonte": "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Deuteronômio 30:14 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Bíblia de Genebra",
+    "obra": "notas da Geneva Bible (1599)",
+    "ref": "Deu.30.14",
+    "rotulo": "Deuteronômio 30:14",
+    "original": "(k) Even the law and the gospel. (l) By faith in Christ.",
+    "pt": "(k) Isto é, a lei e o evangelho. (l) Pela fé em Cristo.",
+    "href": "/estudo/deuteronomio/30?v=14&aba=comentarios",
+    "fonte": "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Deuteronômio 30:14 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [],
+  "fontes": [
+   "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Deuteronômio 30:11 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Keil & Delitzsch, Biblical Commentary on the Old Testament (1857–1878), sobre Deuteronômio 30:11 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Deuteronômio 30:14 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Deuteronômio 30:14 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "Deuteronômio termina chamando Israel a escolher a vida (Dt 30:19). Antes disso, Moisés tira uma desculpa: o mandamento não é difícil de achar. Não está no céu, para que alguém precise subir e trazê-lo; nem além do mar. Está perto, na boca e no coração. Calvino diz que Deus não nos dá enigmas para nos atormentar, mas ensina com familiaridade o que é necessário. Paulo, em Romanos 10, faz uma leitura surpreendente: as mesmas perguntas valem para Cristo. Não é preciso subir ao céu para trazê-lo, nem descer ao abismo para tirá-lo dos mortos: Deus já fez as duas coisas. A palavra perto de nós é a palavra da fé — se confessares com a boca que Jesus é Senhor e creres no coração que Deus o ressuscitou, serás salvo (Rm 10:9). A nota de Genebra resume em três palavras: pela fé em Cristo. Gill aplica: na boca pela confissão sem vergonha, no coração com poder.",
+  "perguntas": [
+   "Que “subida ao céu” você tenta fazer para se sentir aceito por Deus, em vez de receber a palavra que já está perto?",
+   "Há algum lugar onde você tem vergonha de confessar com a boca que Jesus é Senhor?",
+   "O que significa ter a palavra “no coração” nesta semana, e não só na memória?"
+  ],
+  "oracao": "Senhor, tu não escondeste de mim o caminho da vida; trouxeste a tua palavra para perto. Creio no meu coração que ressuscitaste Jesus e confesso com a minha boca que ele é Senhor. Guarda essa palavra na minha boca e no meu coração todos os dias. Amém.",
+  "apoio": [
+   "Dt 30:11-14 e Rm 10:5-10 (parte 1)",
+   "qarov, “perto” (parte 2)",
+   "propósito de Deuteronômio (parte 3)",
+   "Calvino, Keil-Delitzsch, Gill e Genebra (parte 4); nenhuma confissão do app cita Dt 30:14",
+   "Rm 10:8-10 (OpenBible)"
+  ]
+ },
+ "ligacao": {
+  "titulo": "Deuteronômio 30 ↔ Romanos 10",
+  "frase": "Paulo retoma as perguntas de Moisés — quem subirá ao céu? quem descerá ao abismo? — para dizer que não é preciso trazer Cristo do céu nem dos mortos: a palavra da fé está perto, na boca e no coração.",
+  "de": {
+   "ref": "Rom.10.6",
+   "rotulo": "Rm 10:6",
+   "href": "/estudo/romanos/10?v=6"
+  },
+  "para": {
+   "ref": "Deu.30.11-14",
+   "rotulo": "Dt 30:11-14",
+   "href": "/estudo/deuteronomio/30?v=11-14"
+  },
+  "votos": 28,
+  "fonte": "Referência cruzada: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Rom.10.8-10",
+    "rotulo": "Rm 10:8-10",
+    "href": "/estudo/romanos/10?v=8-10",
+    "votos": 26,
+    "texto": "Porém, o que diz? “A palavra está perto de ti, na tua boca, e no teu coração”. Esta é a palavra da fé, que pregamos."
+   },
+   {
+    "ref": "Mat.7.21",
+    "rotulo": "Mt 7:21",
+    "href": "/estudo/mateus/7?v=21",
+    "votos": 5,
+    "texto": "Nem todo o que me diz: ‘Senhor, Senhor’ entrará no Reino dos céus; mas sim aquele que faz a vontade de meu Pai que está nos céus."
+   },
+   {
+    "ref": "Heb.2.1-3",
+    "rotulo": "Hb 2:1-3",
+    "href": "/estudo/hebreus/2?v=1-3",
+    "votos": 4,
+    "texto": "Portanto, devemos prestar atenção com muito mais empenho para as coisas que já ouvimos, para que nunca venhamos a cometer deslizes."
+   },
+   {
+    "ref": "Jhn.5.46",
+    "rotulo": "Jo 5:46",
+    "href": "/estudo/joao/5?v=46",
+    "votos": 5,
+    "texto": "Pois, se vós crêsseis em Moisés, creríeis em mim; porque ele escreveu a respeito de mim."
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": null
+}

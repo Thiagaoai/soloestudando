@@ -1,0 +1,272 @@
+{
+ "date": "2027-01-20",
+ "serie": "Os livros e as suas ligações (janeiro de 2027)",
+ "titulo": "Não deixarás a minha alma no Seol",
+ "tema": "Davi confia que Deus não o entregará à morte nem deixará o seu Santo ver a corrupção; no Pentecostes, Pedro prega com esse salmo a ressurreição de Jesus.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Psa.16.8-11",
+  "rotulo": "Salmos 16:8-11",
+  "href": "/estudo/salmos/16?v=8-11",
+  "capitulo": "/estudo/salmos/16",
+  "foco": 10,
+  "texto": [
+   [
+    8,
+    "Ponho o SENHOR continuamente diante de mim; porque ele está à minha direita, não serei abalado."
+   ],
+   [
+    9,
+    "Por isso meu coração está alegre, e minha alma jubila; também minha carne habitará segura."
+   ],
+   [
+    10,
+    "Porque não deixarás minha alma no Xeol, nem permitirás que teu Santo veja decomposição."
+   ],
+   [
+    11,
+    "Tu me farás ver o caminho da vida; em tua presença há fartura de alegrias; delícias estão à tua direita para sempre."
+   ]
+  ],
+  "segunda": {
+   "ref": "Act.2.24-32",
+   "rotulo": "Atos 2:24-32",
+   "href": "/estudo/atos/2?v=24-32",
+   "texto": [
+    [
+     24,
+     "Deus o ressuscitou, tendo o livrado das dores da morte; porque não era possível que ele fosse detido por ela."
+    ],
+    [
+     25,
+     "Pois Davi diz acerca dele: ‘Eu sempre via ao Senhor diante de mim, porque ele está à minha direita, para que eu não seja abalado."
+    ],
+    [
+     26,
+     "Por isso meu coração se alegra e minha língua jubila. E além disso, minha carne repousará na esperança;"
+    ],
+    [
+     27,
+     "pois tu não abandonarás minha alma no Xeol, nem permitirás que o teu Santo veja a decomposição."
+    ],
+    [
+     28,
+     "Fizeste-me conhecer os caminhos da vida; me encherás de júbilo com a tua presença’."
+    ],
+    [
+     29,
+     "Homens irmãos, eu posso vos dizer livremente acerca do patriarca Davi, que ele morreu, e foi sepultado, e a sua sepultura está entre nós até hoje."
+    ],
+    [
+     30,
+     "Então, por ele ser profeta e saber que Deus lhe havia prometido com juramento que , da sua descendência segundo a carne, levantaria o Cristo para assentar-se no seu trono."
+    ],
+    [
+     31,
+     "Davi, prevendo, falou da ressurreição do Cristo, que a alma dele não havia de ser abandonada no Xeol, nem a carne dele ver decomposição."
+    ],
+    [
+     32,
+     "Foi este Jesus que Deus ressuscitou; todos nós somos testemunhas disso."
+    ]
+   ]
+  },
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Psa.16.10",
+  "rotulo": "Salmos 16:10",
+  "lingua": "hebraico",
+  "forma": "לִשְׁא֑וֹל",
+  "transliteracaoForma": "li/sh.'ol",
+  "glosaInterlinear": "to/ Sheol",
+  "lema": "שְׁאוֹל",
+  "transliteracao": "she.ol",
+  "strong": "H7585",
+  "strongDef": "Hades or the world of the dead (as if a subterranean retreat), including its accessories and inmates",
+  "strongKjv": "grave, hell, pit.",
+  "derivacao": "or שְׁאֹל; from H7592 (שָׁאַל);",
+  "bdb": "שְׁאוֹל, שְׁאֹל n.f. Shᵉ’ōl, underworld (√ dub.; i.e. place of inquiry)",
+  "abbottSmith": null,
+  "glosa": "hell: Sheol",
+  "ocorrencias": 64,
+  "morfologia": {
+   "codigo": "HR/Ncbsa",
+   "resumo": "preposição + substantivo (comum, ambos os gêneros, singular, absoluto)",
+   "partes": [
+    "Tipo: comum",
+    "Gênero: ambos os gêneros",
+    "Número: singular",
+    "Estado: absoluto"
+   ]
+  },
+  "sentido": "She’ol é o mundo dos mortos. Strong o define como “o Hades, ou o mundo dos mortos (como um lugar subterrâneo)”. Gill e JFB explicam que aqui não se trata do lugar dos condenados, mas do estado dos mortos — por isso Atos traduz por hadēs. Jacó fala de descer ao she’ol chorando por José (Gn 37:35), e o Salmo 49 confessa: “Deus remirá a minha alma do poder do she’ol”.",
+  "outras": [
+   {
+    "ref": "Gen.37.35",
+    "rotulo": "Gn 37:35",
+    "href": "/estudo/genesis/37?v=35",
+    "texto": "E levantaram-se todos os seus filhos e todas as suas filhas para consolá-lo; mas ele não quis receber consolação, e disse: Porque eu tenho de descer ao meu filho com luto ao Xeol. E seu pai chorou por ele."
+   },
+   {
+    "ref": "Psa.49.15",
+    "rotulo": "Sl 49:15",
+    "href": "/estudo/salmos/49?v=15",
+    "texto": "Mas Deus resgatará minha alma do poder do Xeol, pois ele me receberá. (Selá)"
+   },
+   {
+    "ref": "Jon.2.2",
+    "rotulo": "Jn 2:2",
+    "href": "/estudo/jonas/2?v=2",
+    "texto": "E disse: Clamei da minha angústia ao SENHOR, e ele me respondeu; do ventre do Xeol gritei, [e ] tu ouviste minha voz."
+   }
+  ],
+  "href": "/lexico/H7585",
+  "fontes": [
+   "Texto hebraico e morfologia: TAHOT — Tyndale House/STEPBible (CC BY 4.0), do Códice de Leningrado (WLC/OSHB)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Brown-Driver-Briggs (1906)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Propósito",
+    "texto": "Ensinar o povo a louvar, lamentar, confessar, confiar e esperar — “anatomia de todas as partes da alma” (Calvino, prefácio ao comentário).",
+    "fonte": "Contexto histórico do app — Salmos, “Propósito”"
+   }
+  ],
+  "epoca": null,
+  "lugares": [],
+  "href": "/estudo/salmos/16?v=10&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: E. J. Young, An Introduction to the Old Testament (Eerdmans, 1949; ed. rev. 1964); R. B. Dillard & T. Longman III, An Introduction to the Old Testament (Zondervan, 1994; 2ª ed. 2006); J. Calvino, prefácio ao Comentário dos Salmos (1557); C. H. Spurgeon, The Treasury of David (1869–1885))"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Psa.16.10",
+    "rotulo": "Salmos 16:10",
+    "original": "Whence it follows, that no one truly trusts in God but he who takes such hold of the salvation which God has promised him as to despise death.",
+    "pt": "Daí se segue que ninguém confia verdadeiramente em Deus senão aquele que se apega de tal modo à salvação que Deus lhe prometeu, que despreza a morte.",
+    "href": "/estudo/salmos/16?v=10&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Salmos 16:10 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Matthew Henry",
+    "obra": "Commentary on the Whole Bible (1706–1721)",
+    "ref": "Psa.16.8",
+    "rotulo": "Salmos 16:8",
+    "original": "All these verses are quoted by St. Peter in his first sermon, after the pouring out of the Spirit on the day of pentecost (Act 2:25-28); and he tells us expressly that David in them speaks concerning Christ and particularly of his resurrection.",
+    "pt": "Todos estes versículos são citados por Pedro no seu primeiro sermão, depois do derramamento do Espírito no dia de Pentecostes (At 2:25-28), e ele nos diz expressamente que Davi neles fala de Cristo e, em especial, da sua ressurreição.",
+    "href": "/estudo/salmos/16?v=8&aba=comentarios",
+    "fonte": "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Salmos 16:8 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "John Gill",
+    "obra": "Exposition of the Old and New Testaments (1746–1763)",
+    "ref": "Psa.16.10",
+    "rotulo": "Salmos 16:10",
+    "original": "signifies the state of the dead, the separate state of souls after death, the invisible world of souls, where Christ's soul was",
+    "pt": "significa o estado dos mortos, o estado separado das almas depois da morte, o mundo invisível das almas, onde esteve a alma de Cristo",
+    "href": "/estudo/salmos/16?v=10&aba=comentarios",
+    "fonte": "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Salmos 16:10 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Bíblia de Genebra",
+    "obra": "notas da Geneva Bible (1599)",
+    "ref": "Psa.16.10",
+    "rotulo": "Salmos 16:10",
+    "original": "(i) This is chiefly meant by Christ, by whose resurrection all his members have immortality.",
+    "pt": "(i) Isto se refere principalmente a Cristo, por cuja ressurreição todos os seus membros têm imortalidade.",
+    "href": "/estudo/salmos/16?v=10&aba=comentarios",
+    "fonte": "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Salmos 16:10 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [],
+  "fontes": [
+   "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Salmos 16:10 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Salmos 16:8 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Salmos 16:10 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Salmos 16:10 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "O Salmo 16 é uma oração de confiança: “tenho posto o SENHOR continuamente diante de mim; porque ele está à minha direita, não serei abalado”. Daí vem a alegria até do corpo, que “repousará seguro”, porque Deus não abandonará a alma no she’ol nem deixará o seu Santo ver a corrupção. Calvino tira uma conclusão forte: ninguém confia de verdade em Deus sem se apegar à salvação prometida a ponto de desprezar a morte. Henry lembra que esses versículos foram o texto do primeiro sermão de Pedro. Em Atos 2, Pedro argumenta como quem visita um cemitério: Davi morreu e o seu túmulo está aqui até hoje; portanto, como profeta, falava da ressurreição do Cristo — “a quem Deus ressuscitou, do que todos nós somos testemunhas”. A nota de Genebra aplica: pela ressurreição de Cristo, todos os seus membros têm imortalidade. O último versículo do salmo fica como promessa para nós: delícias perpetuamente à tua direita.",
+  "perguntas": [
+   "O que significa, nesta semana, “pôr o SENHOR continuamente diante de mim” (v. 8)?",
+   "Como a ressurreição de Jesus muda a forma como você encara a morte — a sua e a de quem você ama?",
+   "Onde você tem buscado “delícias” que não estão à direita de Deus (v. 11)?"
+  ],
+  "oracao": "Senhor, tu não deixaste o teu Santo ver a corrupção; ressuscitaste Jesus dentre os mortos. Por isso o meu coração se alegra e a minha carne repousa segura. Põe-te sempre diante de mim e mostra-me a vereda da vida, até a plenitude de alegria na tua presença. Amém.",
+  "apoio": [
+   "Sl 16:8-11 e At 2:24-32 (parte 1)",
+   "she’ol, “mundo dos mortos” (parte 2)",
+   "propósito dos Salmos (parte 3)",
+   "Calvino, Henry, Gill e Genebra (parte 4); nenhuma confissão do app cita Sl 16:10",
+   "At 2:27-31 e At 13:35-38 (OpenBible)"
+  ]
+ },
+ "ligacao": {
+  "titulo": "Salmo 16 ↔ Atos 2",
+  "frase": "Pedro argumenta que Davi morreu, foi sepultado e o seu túmulo estava ali; logo, falava do Cristo, cuja carne não viu corrupção — e Deus o ressuscitou.",
+  "de": {
+   "ref": "Act.2.25",
+   "rotulo": "At 2:25",
+   "href": "/estudo/atos/2?v=25"
+  },
+  "para": {
+   "ref": "Psa.16.8-11",
+   "rotulo": "Sl 16:8-11",
+   "href": "/estudo/salmos/16?v=8-11"
+  },
+  "votos": 58,
+  "fonte": "Referência cruzada: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Act.2.27-31",
+    "rotulo": "At 2:27-31",
+    "href": "/estudo/atos/2?v=27-31",
+    "votos": 66,
+    "texto": "pois tu não abandonarás minha alma no Xeol, nem permitirás que o teu Santo veja a decomposição."
+   },
+   {
+    "ref": "Act.13.35-38",
+    "rotulo": "At 13:35-38",
+    "href": "/estudo/atos/13?v=35-38",
+    "votos": 39,
+    "texto": "Por isso que também em outro [salmo ] ele diz: Não permitirás que teu Santo veja degradação."
+   },
+   {
+    "ref": "Rev.1.18",
+    "rotulo": "Ap 1:18",
+    "href": "/estudo/apocalipse/1?v=18",
+    "votos": 24,
+    "texto": "eu [sou ] o que vivo, e fui morto; e eis que eu vivo para todo o sempre; Amém. E eu tenho as chaves do Xeol e da morte ."
+   },
+   {
+    "ref": "1Co.15.50-55",
+    "rotulo": "1Co 15:50-55",
+    "href": "/estudo/1-corintios/15?v=50-55",
+    "votos": 6,
+    "texto": "Porém isto digo, irmãos, que a carne e o sangue não podem herdar o Reino de Deus, nem o que é degradável herda a capacidade de não se degradar."
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": null
+}

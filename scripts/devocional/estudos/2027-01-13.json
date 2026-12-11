@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-13",
+  "serie": "Os livros e as suas ligações (janeiro de 2027)",
+  "titulo": "Nem só de pão",
+  "tema": "Deus humilhou Israel com fome no deserto para ensinar que o homem vive de toda palavra que sai da sua boca; Jesus, tentado no deserto, responde com o mesmo texto.",
+  "leitura": { "ref": "Deu.8.1-6", "foco": 3, "segunda": "Mat.4.1-4" },
+  "ligacao": { "titulo": "Deuteronômio 8 ↔ Mateus 4", "frase": "Depois de quarenta dias no deserto, Jesus vence a primeira tentação citando Deuteronômio 8:3: onde Israel murmurou em quarenta anos, o Filho confia na palavra do Pai.", "xref": ["Mat.4.4", "Deu.8.3"] },
+  "palavra": {
+    "idx": 0,
+    "sentido": "‘Anah é “humilhar, afligir”. Strong o define como “abaixar, literal ou figuradamente”. É o primeiro verbo do v. 3 e já aparece no v. 2: Deus guiou Israel quarenta anos no deserto “para te humilhar e te provar”. Keil e Delitzsch explicam que humilhar aqui é levar, por meio de privações, a sentir a necessidade de ajuda e a dependência de Deus. O mesmo verbo volta no v. 16 e no Salmo 119: “foi-me bom ter sido afligido, para que aprendesse os teus estatutos”.",
+    "outras": ["Deu.8.16", "Psa.119.71"]
+  },
+  "contexto": { "campos": ["cenario", "contexto"], "lugares": false },
+  "referencias": ["Mat.4.4", "Luk.4.4", "1Co.10.3", "Heb.13.5-6"],
+  "tradicao": {
+    "comentarios": [
+      { "id": "keil-delitzsch", "ref": "Deu.8.1", "trecho": "Humiliation was the way to prove their attitude towards God.", "pt": "A humilhação era o caminho para provar a atitude deles para com Deus." },
+      { "id": "matthew-henry", "ref": "Deu.8.1", "trecho": "The wilderness was the school in which they had been for forty years boarded and taught, under tutors and governors", "pt": "O deserto foi a escola em que estiveram por quarenta anos internados e ensinados, sob tutores e governadores" },
+      { "id": "john-gill", "ref": "Deu.8.3", "trecho": "Thus the Lord humbles his people by his Spirit and grace, and brings them to see themselves to be in want, and creates in them desires after spiritual food", "pt": "Assim o Senhor humilha o seu povo pelo seu Espírito e pela sua graça, leva-o a ver-se necessitado e cria nele o desejo do alimento espiritual" },
+      { "id": "geneva", "ref": "Deu.8.3", "trecho": "(c) Man does not live by meat only, but by the power of God, who gives it strength to nourish us.", "pt": "(c) O homem não vive só de comida, mas pelo poder de Deus, que lhe dá força para nos nutrir." }
+    ],
+    "confissoes": [
+      { "doc": "ch", "k": "125", "ref": "Deu.8.3", "trecho": "Provide us with all our bodily needs[1] so that we may acknowledge that Thou art the only fountain of all good", "pt": "Supre todas as nossas necessidades do corpo, para que reconheçamos que tu és a única fonte de todo bem" }
+    ]
+  },
+  "devocional": {
+    "aplicacao": "Deuteronômio é a renovação da aliança nas planícies de Moabe, antes de entrar na terra. Moisés manda lembrar o caminho: quarenta anos de deserto para humilhar e provar Israel. Henry chama o deserto de escola; Keil e Delitzsch dizem que a humilhação era o caminho para revelar o que havia no coração. Deus deixou o povo sentir fome e então o alimentou com um pão que ninguém conhecia, para ensinar que o homem não vive só de pão, mas de tudo o que sai da boca do SENHOR. Mateus mostra Jesus no deserto, com fome depois de quarenta dias, ouvindo do tentador: transforma estas pedras em pão. Ele responde com Dt 8:3. Onde Israel falhou, o Filho obedece, e vence por nós. A nota de Genebra lembra que até a comida só nutre pelo poder de Deus; Heidelberg ensina a pedir o pão de cada dia reconhecendo que ele é a única fonte de todo bem.",
+    "perguntas": [
+      "Que “deserto” deste ano pode ser uma escola de Deus para mostrar o que está no seu coração?",
+      "De que “pão” você tem tentado viver sem a palavra de Deus?",
+      "Que palavra da Escritura você vai guardar hoje para responder à tentação, como Jesus fez?"
+    ],
+    "oracao": "Pai, tu me sustentas a cada dia, e mesmo a fome pode ser lição do teu amor. Obrigado porque Jesus venceu a tentação onde eu falho. Ensina-me a viver de toda palavra que sai da tua boca e a reconhecer que és a única fonte de todo bem. Amém.",
+    "apoio": ["Dt 8:1-6 e Mt 4:1-4 (parte 1)", "‘anah, “humilhar” (parte 2)", "cenário e contexto de Deuteronômio (parte 3)", "Keil-Delitzsch, Henry, Gill, Genebra e Heidelberg 125 (parte 4)", "Mt 4:4 e Lc 4:4 (OpenBible)"]
+  },
+  "musica": null
+}

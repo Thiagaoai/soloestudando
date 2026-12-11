@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-18",
+  "serie": "Os livros e as suas ligações (janeiro de 2027)",
+  "titulo": "Por que me desamparaste?",
+  "tema": "O lamento do justo no Salmo 22 sobe aos lábios de Jesus na cruz: “Eli, Eli, lemá sabactâni?”",
+  "leitura": { "ref": "Psa.22.1-11", "foco": 1, "segunda": "Mat.27.45-50" },
+  "ligacao": { "titulo": "Salmo 22 ↔ Mateus 27", "frase": "Na hora nona, Jesus clama em alta voz o primeiro versículo do Salmo 22; o salmo inteiro — zombaria, mãos e pés traspassados, sortes sobre as vestes — ecoa na narrativa da crucificação.", "xref": ["Mat.27.46", "Psa.22.1"] },
+  "palavra": {
+    "idx": 3,
+    "sentido": "‘Azav é “deixar, abandonar”. Strong dá como sentido básico “soltar, isto é, largar, deixar”. É o verbo de quem deixa alguém para trás. Por isso pesa tanto na boca de quem ainda diz “meu Deus, meu Deus”. Calvino observa que no mesmo versículo há duas coisas aparentemente contrárias — sentir-se abandonado e continuar chamando Deus de “meu” —, e que as duas convivem na mente dos piedosos. O mesmo verbo aparece na promessa de Dt 31:6: “não te deixará nem te desamparará”.",
+    "outras": ["Deu.31.6", "Psa.27.10", "Psa.37.25"]
+  },
+  "contexto": { "campos": ["contexto"], "lugares": false },
+  "referencias": ["Mrk.15.34", "Heb.5.7", "Luk.24.44", "Heb.13.5"],
+  "tradicao": {
+    "comentarios": [
+      { "id": "john-calvin", "ref": "Psa.22.1", "trecho": "The first verse contains two remarkable sentences, which, although apparently contrary to each other, are yet ever entering into the minds of the godly together.", "pt": "O primeiro versículo contém duas frases notáveis que, embora aparentemente contrárias, entram sempre juntas na mente dos piedosos." },
+      { "id": "geneva", "ref": "Psa.22.1", "trecho": "(a) Here appears that horrible conflict, which he sustained between faith and desperation.", "pt": "(a) Aqui aparece aquele horrível conflito que ele sustentou entre a fé e o desespero." },
+      { "id": "keil-delitzsch", "ref": "Psa.22.1", "trecho": "is not an expression of impatience and despair, but of alienation and yearning.", "pt": "não é expressão de impaciência e desespero, mas de alienação e anseio." },
+      { "id": "matthew-henry", "ref": "Psa.22.1", "trecho": "Spiritual desertions are the saints' sorest afflictions", "pt": "Os abandonos espirituais são as aflições mais dolorosas dos santos" }
+    ],
+    "confissoes": [
+      { "doc": "cb", "k": "21", "ref": "Psa.22.2", "trecho": "to appease his Father's wrath with full satisfaction by offering himself on the tree of the cross", "pt": "para aplacar a ira do Pai com plena satisfação, oferecendo-se a si mesmo no madeiro da cruz" },
+      { "doc": "cfw", "k": "18.4", "ref": "Psa.22.1", "trecho": "True believers may have the assurance of their salvation divers ways shaken, diminished, and intermitted", "pt": "Os verdadeiros crentes podem ter a certeza da sua salvação abalada, diminuída e interrompida de diversas maneiras" }
+    ]
+  },
+  "devocional": {
+    "aplicacao": "O Salmo 22 é o grito de alguém que clama de dia e de noite e não recebe resposta. Ainda assim ele diz “meu Deus” duas vezes e lembra que os pais confiaram e não foram confundidos (v. 4-5). Calvino vê aí a convivência estranha de sentir-se abandonado e continuar se apegando a Deus; Keil e Delitzsch dizem que não é desespero, mas anseio. A nota de Genebra chama de horrível conflito entre fé e desespero. Na cruz, depois de três horas de trevas, Jesus clama exatamente esse versículo. Os que estavam perto ouviram mal e pensaram que chamava Elias (Mt 27:47). O desamparo do salmista se torna o desamparo do Filho, que, como confessa a Confissão Belga, oferece a si mesmo para aplacar a ira do Pai em nosso lugar. Por isso o crente que se sente abandonado — e Westminster admite que a certeza da salvação pode ser abalada — pode orar com o Salmo 22, sabendo que Cristo foi desamparado para que nós não fôssemos.",
+    "perguntas": [
+      "Você já orou sentindo que Deus estava longe? Como o Salmo 22 dá palavras para essa oração?",
+      "O que significa para você que Jesus tenha sido desamparado na cruz em seu lugar?",
+      "Que lembranças da fidelidade de Deus (como os v. 4-5 e 9-10) você pode trazer à memória quando ele parecer calado?"
+    ],
+    "oracao": "Meu Deus, meu Deus, às vezes eu me sinto desamparado. Obrigado porque Jesus foi desamparado na cruz para que eu nunca seja deixado por ti. Quando o céu parecer calado, firma a minha fé e ensina-me a continuar chamando-te de meu. Amém.",
+    "apoio": ["Sl 22:1-11 e Mt 27:45-50 (parte 1)", "‘azav, “abandonar” (parte 2)", "contexto dos Salmos (parte 3)", "Calvino, Genebra, Keil-Delitzsch, Henry, Confissão Belga 21 e CFW 18.4 (parte 4)", "Mc 15:34 e Hb 5:7 (OpenBible)"]
+  },
+  "musica": null
+}

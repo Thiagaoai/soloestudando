@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-19",
+  "serie": "Os livros e as suas ligações (janeiro de 2027)",
+  "titulo": "Disse o SENHOR ao meu Senhor",
+  "tema": "No Salmo 110, Davi ouve Deus dizer ao seu Senhor: “assenta-te à minha direita”; Jesus pergunta como o Messias pode ser filho de Davi e também seu Senhor.",
+  "leitura": { "ref": "Psa.110.1-4", "foco": 1, "segunda": "Mat.22.41-46" },
+  "ligacao": { "titulo": "Salmo 110 ↔ Mateus 22", "frase": "Jesus cala os fariseus com o Salmo 110: se Davi chama o Cristo de “meu Senhor”, como pode ele ser apenas filho de Davi? O Messias é filho e Senhor de Davi.", "xref": ["Mat.22.44", "Psa.110.1"] },
+  "palavra": {
+    "idx": 2,
+    "sentido": "’Adon é “senhor”. Strong o define como “soberano, isto é, controlador (humano ou divino)”. No v. 1 há dois nomes diferentes: YHWH (o SENHOR) fala a ’adoni, “o meu senhor” de Davi. Henry diz que devemos notar isso porque o próprio Jesus notou (Mt 22:43). A mesma palavra aparece em Ml 3:1 — “o Senhor a quem buscais virá ao seu templo” — que estudamos em dezembro.",
+    "outras": ["Mal.3.1", "Psa.8.1"]
+  },
+  "contexto": { "campos": ["contexto"], "lugares": false },
+  "referencias": ["Heb.10.12-13", "1Co.15.25", "Act.2.34-35", "Eph.1.20-22"],
+  "tradicao": {
+    "comentarios": [
+      { "id": "matthew-henry", "ref": "Psa.110.1", "trecho": "Some have called this psalm David's creed, almost all the articles of the Christian faith being found in it", "pt": "Alguns chamaram este salmo de credo de Davi, pois quase todos os artigos da fé cristã se encontram nele" },
+      { "id": "geneva", "ref": "Psa.110.1", "trecho": "(a) Jesus Christ in Mt 22:44 gives the interpretation of this, and shows that this cannot properly be applied to David but to himself.", "pt": "(a) Jesus Cristo, em Mt 22:44, dá a interpretação disto e mostra que não pode ser aplicado propriamente a Davi, mas a ele mesmo." },
+      { "id": "john-gill", "ref": "Psa.110.1", "trecho": "These are the words of Jehovah the Father to his Son the Messiah", "pt": "Estas são palavras de Jeová, o Pai, ao seu Filho, o Messias" }
+    ],
+    "confissoes": [
+      { "doc": "cfw", "k": "8.8", "ref": "Psa.110.1", "trecho": "To all those for whom Christ hath purchased redemption he doth certainly and effectually apply and communicate the same;[1] making intercession for them", "pt": "A todos aqueles por quem Cristo adquiriu a redenção, ele certa e eficazmente a aplica e comunica, intercedendo por eles" },
+      { "doc": "ch", "k": "51", "ref": "Psa.110.1", "trecho": "First, by His Holy Spirit He pours out heavenly gifts upon us, His members.", "pt": "Primeiro, pelo seu Espírito Santo ele derrama dons celestiais sobre nós, seus membros." }
+    ]
+  },
+  "devocional": {
+    "aplicacao": "Poucos textos do Antigo Testamento voltam tanto no Novo: a lista da OpenBible no app mostra Hebreus, 1 Coríntios, Atos, Efésios, Mateus e 1 Pedro voltando a ele. Henry diz que alguns o chamam de credo de Davi. No v. 1, Davi relata uma conversa: o SENHOR diz ao “meu senhor” que se assente à sua direita até que os inimigos sejam estrado dos seus pés; no v. 4 jura que ele é sacerdote para sempre, segundo a ordem de Melquisedeque (dia 5). Em Mateus 22, depois de ser testado pelos fariseus, saduceus e doutores, Jesus faz a sua pergunta: se o Cristo é filho de Davi, como Davi o chama de Senhor? Ninguém responde. A nota de Genebra diz que o texto não cabe propriamente a Davi, mas a Cristo. Westminster aplica a posição à direita do Pai: dali ele intercede e aplica a redenção aos seus; Heidelberg, que dali derrama dons pelo Espírito. O Rei já está assentado; os inimigos ainda estão sendo postos debaixo dos seus pés.",
+    "perguntas": [
+      "Você pensa em Jesus mais como o “filho de Davi” que ensinou bem ou como o Senhor assentado à direita de Deus?",
+      "Que “inimigos” — pecado, medo, morte — você precisa lembrar que serão postos debaixo dos pés de Cristo?",
+      "O que significa para sua vida de oração que Cristo intercede por você agora (CFW 8.8)?"
+    ],
+    "oracao": "Senhor Jesus, filho de Davi e Senhor de Davi, tu estás assentado à direita do Pai. Obrigado porque intercedes por mim e derramas os teus dons sobre a tua igreja. Reina em mim hoje e põe os meus inimigos debaixo dos teus pés. Amém.",
+    "apoio": ["Sl 110:1-4 e Mt 22:41-46 (parte 1)", "’adon, “senhor” (parte 2)", "contexto dos Salmos (parte 3)", "Henry, Genebra, Gill, CFW 8.8 e Heidelberg 51 (parte 4)", "Hb 10:12-13 e At 2:34-35 (OpenBible)"]
+  },
+  "musica": null
+}

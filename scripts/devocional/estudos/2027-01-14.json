@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-14",
+  "serie": "Os livros e as suas ligações (janeiro de 2027)",
+  "titulo": "Um profeta como eu",
+  "tema": "Moisés promete que Deus levantará um profeta como ele, a quem o povo deve ouvir; Pedro anuncia que esse profeta é Jesus.",
+  "leitura": { "ref": "Deu.18.15-19", "foco": 15, "segunda": "Act.3.18-23" },
+  "ligacao": { "titulo": "Deuteronômio 18 ↔ Atos 3", "frase": "No templo, depois da cura do coxo, Pedro cita Moisés — “o Senhor vosso Deus vos levantará um profeta dentre vossos irmãos, como eu” — e diz que esse profeta é Jesus, a quem é preciso ouvir.", "xref": ["Act.3.22", "Deu.18.15-19"] },
+  "palavra": {
+    "idx": 0,
+    "sentido": "Navi’ é “profeta”. Strong o define como “profeta ou, de modo geral, homem inspirado”. O v. 18 explica o ofício: “porei as minhas palavras na sua boca, e ele lhes falará tudo o que eu lhe ordenar”. O profeta é boca de Deus. O fim de Deuteronômio observa que nunca mais se levantou em Israel profeta como Moisés, a quem o SENHOR conhecesse face a face (Dt 34:10) — e Gill usa justamente esse versículo para dizer que a promessa aponta para uma só pessoa, o Messias.",
+    "outras": ["Deu.34.10", "Deu.18.18"]
+  },
+  "contexto": { "campos": ["contexto"], "lugares": false },
+  "referencias": ["Act.3.22-23", "Act.7.37", "Jhn.1.45", "Mat.17.5"],
+  "tradicao": {
+    "comentarios": [
+      { "id": "matthew-henry", "ref": "Deu.18.15", "trecho": "we are sure that it is primarily intended as a promise of Christ, and it is the clearest promise of him that is in all the law of Moses.", "pt": "temos certeza de que é, antes de tudo, uma promessa de Cristo, e a mais clara promessa dele em toda a lei de Moisés." },
+      { "id": "john-gill", "ref": "Deu.18.15", "trecho": "for a single person is only spoken of; and there is a dissimilitude between Moses and anyone of the prophets, and all of them in succession, Deuteronomy 34:10", "pt": "pois fala-se de uma só pessoa; e há diferença entre Moisés e qualquer dos profetas, e todos eles em sucessão (Dt 34:10)" },
+      { "id": "geneva", "ref": "Deu.18.15", "trecho": "(g) Meaning, a continual succession of prophets, till Christ, the end of all prophets, comes.", "pt": "(g) Isto é, uma sucessão contínua de profetas, até que venha Cristo, o fim de todos os profetas." }
+    ],
+    "confissoes": [
+      { "doc": "ch", "k": "31", "ref": "Deu.18.15", "trecho": "anointed with the Holy Spirit,[1] to be our chief Prophet and Teacher", "pt": "ungido com o Espírito Santo para ser o nosso supremo Profeta e Mestre" }
+    ]
+  },
+  "devocional": {
+    "aplicacao": "Deuteronômio 18 vem logo depois da proibição de adivinhos e feiticeiros. Israel não precisaria consultar os mortos para saber a vontade de Deus: Deus levantaria um profeta como Moisés, poria as suas palavras na boca dele, e o povo deveria ouvi-lo. A própria lembrança do Horebe explica o pedido: o povo não suportou ouvir a voz de Deus no fogo e pediu um mediador (v. 16). Os comentaristas leem a promessa em camadas: a nota de Genebra vê uma sucessão de profetas até Cristo, o fim de todos eles; Gill e Henry insistem que ela aponta antes de tudo para uma só pessoa, porque nenhum profeta foi como Moisés (Dt 34:10). Pedro resolve no templo: o profeta é Jesus, e quem não o ouvir será exterminado do povo (At 3:22-23). Heidelberg confessa Cristo como o nosso supremo Profeta e Mestre. No monte da transfiguração, a voz do Pai repete o mandamento de Dt 18: “a ele ouvi” (Mt 17:5).",
+    "perguntas": [
+      "Que vozes você tem consultado para orientar a sua vida — opiniões, medo, “adivinhos” modernos — em vez de ouvir a Cristo?",
+      "O que significa, na prática desta semana, “ouvir” Jesus como profeta (Dt 18:15; Mt 17:5)?",
+      "Como saber que Cristo é o mediador que o povo pediu no Horebe (v. 16) traz consolo à sua oração?"
+    ],
+    "oracao": "Senhor Jesus, tu és o profeta que Moisés anunciou, e nas tuas palavras está toda a vontade do Pai que preciso conhecer. Perdoa-me por buscar orientação em outros lugares. Dá-me ouvidos para ouvir-te e um coração para obedecer. Amém.",
+    "apoio": ["Dt 18:15-19 e At 3:18-23 (parte 1)", "navi’, “profeta” (parte 2)", "contexto de Deuteronômio (parte 3)", "Henry, Gill, Genebra e Heidelberg 31 (parte 4)", "At 3:22-23 e Mt 17:5 (OpenBible)"]
+  },
+  "musica": null
+}
