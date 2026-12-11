@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-26",
+  "serie": "Os livros e as suas ligações (janeiro de 2027)",
+  "titulo": "Um coração novo",
+  "tema": "Deus promete água pura, um coração novo e o seu Espírito; Jesus diz a Nicodemos que é preciso nascer da água e do Espírito.",
+  "leitura": { "ref": "Ezk.36.24-28", "foco": 26, "segunda": "Jhn.3.1-8" },
+  "ligacao": { "titulo": "Ezequiel 36 ↔ João 3", "frase": "“Tu és mestre de Israel e não sabes estas coisas?” Jesus espera que Nicodemos reconheça em “nascer da água e do Espírito” a promessa de Ezequiel: água que purifica, coração novo e o Espírito de Deus dentro.", "xref": ["Jhn.3.5", "Ezk.36.25-27"] },
+  "palavra": {
+    "idx": 3,
+    "sentido": "Ḥadash é “novo”. Strong dá simplesmente “novo”. No v. 26 aparece duas vezes: coração novo e espírito novo. Não é um coração consertado, mas trocado: o de pedra é tirado e em seu lugar vem um de carne. JFB explica: o de pedra não recebe impressão alguma das coisas sérias; o de carne é sensível e dócil. O adjetivo volta no “cântico novo” do Salmo 40 e nos “novos céus e nova terra” de Is 65:17.",
+    "outras": ["Ezk.11.19", "Psa.40.3", "Isa.65.17"]
+  },
+  "contexto": { "campos": ["contexto"], "lugares": false },
+  "referencias": ["Ezk.11.19-20", "Psa.51.10", "2Co.5.17", "Jhn.3.3-5"],
+  "tradicao": {
+    "comentarios": [
+      { "id": "jamieson-fausset-brown", "ref": "Ezk.36.26", "trecho": "Thus the responsibility of man, and the sovereign grace of God, are shown to be coexistent. Man cannot make himself a new heart unless God gives it (Phi 2:12-13).", "pt": "Assim a responsabilidade do homem e a graça soberana de Deus se mostram coexistentes. O homem não pode fazer para si um coração novo, a menos que Deus o dê (Fp 2:12-13)." },
+      { "id": "john-gill", "ref": "Ezk.36.26", "trecho": "which is purely the gift of God, and is the fruit of his rich grace, abundant mercy, and great love", "pt": "que é puro dom de Deus e fruto da sua rica graça, abundante misericórdia e grande amor" },
+      { "id": "geneva", "ref": "Ezk.36.25", "trecho": "(n) That is, his spirit by which he reforms the heart and regenerates his.", "pt": "(n) Isto é, o seu Espírito, pelo qual ele reforma o coração e regenera os seus." }
+    ],
+    "confissoes": [
+      { "doc": "bcw", "k": "31", "ref": "Ezk.36.26", "pt": "P. Que é a vocação eficaz? R. A vocação eficaz é a obra do Espírito de Deus pela qual, convencendo-nos do nosso pecado e miséria, iluminando a nossa mente no conhecimento de Cristo e renovando a nossa vontade, ele nos persuade e nos capacita a abraçar Jesus Cristo, gratuitamente oferecido a nós no evangelho." },
+      { "doc": "cfw", "k": "10.2", "ref": "Ezk.36.27", "trecho": "This effectual call is of God's free and special grace alone, not from anything at all foreseen in man", "pt": "Esta vocação eficaz procede somente da livre e especial graça de Deus, e não de qualquer coisa prevista no homem" }
+    ]
+  },
+  "devocional": {
+    "aplicacao": "Ezequiel falava a exilados que esperavam voltar logo para casa. Deus promete a volta, mas sabe que de nada adiantaria levar à terra um povo com o mesmo coração. Por isso a promessa vai mais fundo: água pura para purificar, um coração novo, um espírito novo e o próprio Espírito de Deus dentro deles, fazendo-os andar nos seus estatutos. JFB observa que em Ez 18:31 Deus manda “fazei para vós um coração novo” e aqui promete “eu vos darei”: a responsabilidade humana e a graça soberana coexistem, mas ninguém faz um coração novo para si. Gill diz que ele é puro dom. Nicodemos, mestre de Israel, vem de noite a Jesus e ouve que precisa nascer de novo, da água e do Espírito. Jesus estranha que ele não saiba: estava em Ezequiel. O Breve Catecismo descreve essa obra: o Espírito convence do pecado, ilumina a mente e renova a vontade para abraçar Cristo.",
+    "perguntas": [
+      "Em que área você tem tentado “reformar” o coração por esforço próprio, em vez de pedir um novo?",
+      "Que sinais de “coração de pedra” — insensibilidade a Deus ou às pessoas — você percebe em si hoje?",
+      "Como orar por alguém que você ama e que ainda não “nasceu de novo”?"
+    ],
+    "oracao": "Senhor, tira de mim o coração de pedra e dá-me um coração de carne. Purifica-me e põe o teu Espírito dentro de mim, para que eu ande nos teus caminhos. Obrigado porque o novo nascimento é dom da tua graça. Faz o mesmo nos que eu amo. Amém.",
+    "apoio": ["Ez 36:24-28 e Jo 3:1-8 (parte 1)", "ḥadash, “novo” (parte 2)", "contexto de Ezequiel (parte 3)", "JFB, Gill, Genebra, Breve Catecismo 31 e CFW 10.2 (parte 4)", "Ez 11:19-20 e 2Co 5:17 (OpenBible)"]
+  },
+  "musica": null
+}

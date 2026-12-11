@@ -1,0 +1,278 @@
+{
+ "date": "2027-01-22",
+ "serie": "Os livros e as suas ligações (janeiro de 2027)",
+ "titulo": "Voz do que clama no deserto",
+ "tema": "Uma voz manda preparar no deserto o caminho do SENHOR; Marcos abre o evangelho com essa voz e a identifica com João Batista.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Isa.40.3-5",
+  "rotulo": "Isaías 40:3-5",
+  "href": "/estudo/isaias/40?v=3-5",
+  "capitulo": "/estudo/isaias/40",
+  "foco": 3,
+  "texto": [
+   [
+    3,
+    "Voz do que clama no deserto: Preparai o caminho do SENHOR; endireitai na terra estéril vereda ao nosso Deus."
+   ],
+   [
+    4,
+    "Todo vale será levantado, e todo monte e morro serão abaixados; e o torto se endireitará, e o [terreno ] acidentado se tornará plano."
+   ],
+   [
+    5,
+    "E a glória do SENHOR se manifestará; e toda carne juntamente verá; pois [assim ] falou a boca do SENHOR."
+   ]
+  ],
+  "segunda": {
+   "ref": "Mrk.1.1-8",
+   "rotulo": "Marcos 1:1-8",
+   "href": "/estudo/marcos/1?v=1-8",
+   "texto": [
+    [
+     1,
+     "Princípio do Evangelho de Jesus Cristo , Filho de Deus ."
+    ],
+    [
+     2,
+     "Como está escrito nos profetas : “Eis que eu envio meu mensageiro diante de tua face, que preparará teu caminho diante de ti ”."
+    ],
+    [
+     3,
+     "“Voz do que clama no deserto: ‘Preparai o caminho do Senhor, endireitai as veredas dele’”."
+    ],
+    [
+     4,
+     "João estava batizando no deserto, e pregando o batismo de arrependimento, para remissão dos pecados."
+    ],
+    [
+     5,
+     "E toda a província da Judeia e os de Jerusalém saíam até ele; e todos eram batizados por ele no rio Jordão, confessando seus pecados."
+    ],
+    [
+     6,
+     "E João se vestia de pelos de camelo, e um cinto de couro em redor de sua cintura; e comia gafanhotos e mel silvestre."
+    ],
+    [
+     7,
+     "E pregava, dizendo: “Após mim vem aquele que é mais forte do que eu. A ele não sou digno de, encurvando-me, desamarrar a correia de suas sandálias."
+    ],
+    [
+     8,
+     "Em verdade, eu tenho vos batizado com água, mas ele vos batizará com o Espírito Santo”."
+    ]
+   ]
+  },
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Isa.40.3",
+  "rotulo": "Isaías 40:3",
+  "lingua": "hebraico",
+  "forma": "ק֣וֹל",
+  "transliteracaoForma": "Kol",
+  "glosaInterlinear": "a voice",
+  "lema": "קוֹל",
+  "transliteracao": "qol",
+  "strong": "H6963A",
+  "strongDef": "a voice or sound",
+  "strongKjv": "[phrase] aloud, bleating, crackling, cry ([phrase] out), fame, lightness, lowing, noise, [phrase] hold peace, (pro-) claim, proclamation, [phrase] sing, sound, [phrase] spark, thunder(-ing), voice, [phrase] yell.",
+  "derivacao": "or קֹל; from an unused root meaning to call aloud;",
+  "bdb": "קוֹל 506 n.m. sound, voice",
+  "abbottSmith": null,
+  "glosa": "voice",
+  "ocorrencias": 303,
+  "morfologia": {
+   "codigo": "HNcmsa",
+   "resumo": "substantivo (comum, masculino, singular, absoluto)",
+   "partes": [
+    "Tipo: comum",
+    "Gênero: masculino",
+    "Número: singular",
+    "Estado: absoluto"
+   ]
+  },
+  "sentido": "Qol é “voz, som”. Strong o define simplesmente como “uma voz ou um som”. O versículo começa com essa palavra solta, quase como um grito: “Uma voz! Alguém clama...”. Keil e Delitzsch traduzem “Escuta, um arauto!”. O mensageiro importa menos que a mensagem: João dirá de si mesmo que é apenas “a voz do que clama no deserto” (Jo 1:23). A mesma palavra descreve a “voz” do sangue de Abel que clama da terra (Gn 4:10) e a “voz” de Deus no Horebe, que Israel ouviu sem ver forma alguma (Dt 4:12).",
+  "outras": [
+   {
+    "ref": "Gen.4.10",
+    "rotulo": "Gn 4:10",
+    "href": "/estudo/genesis/4?v=10",
+    "texto": "E ele lhe disse: Que fizeste? A voz do sangue do teu irmão clama a mim desde a terra."
+   },
+   {
+    "ref": "Deu.4.12",
+    "rotulo": "Dt 4:12",
+    "href": "/estudo/deuteronomio/4?v=12",
+    "texto": "E falou o SENHOR convosco do meio do fogo: ouvistes a voz de suas palavras, mas a exceção de ouvir a voz, nenhuma forma vistes:"
+   },
+   {
+    "ref": "Gen.22.18",
+    "rotulo": "Gn 22:18",
+    "href": "/estudo/genesis/22?v=18",
+    "texto": "Em tua descendência serão abençoadas todas as nações da terra, porquanto obedeceste à minha voz."
+   }
+  ],
+  "href": "/lexico/H6963A",
+  "fontes": [
+   "Texto hebraico e morfologia: TAHOT — Tyndale House/STEPBible (CC BY 4.0), do Códice de Leningrado (WLC/OSHB)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Brown-Driver-Briggs (1906)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Contexto político e cultural",
+    "texto": "A Assíria domina o Oriente Próximo. Na guerra siro-efraimita (734 a.C.), Acaz busca ajuda assíria em vez de confiar em Deus (Is 7). Samaria cai (722 a.C.) e Senaqueribe cerca Jerusalém (701 a.C.), que é livrada (Is 36–37). Isaías anuncia também o exílio babilônico e a libertação por Ciro (Is 44:28; 45:1).",
+    "fonte": "Contexto histórico do app — Isaías, “Contexto político e cultural”"
+   }
+  ],
+  "epoca": {
+   "nome": "Reino dividido",
+   "resumo": "Israel e Judá; profetas pré-exílicos; queda de Samaria.",
+   "ano": -711
+  },
+  "lugares": [],
+  "href": "/estudo/isaias/40?v=3&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: E. J. Young, An Introduction to the Old Testament (Eerdmans, 1949; ed. rev. 1964); E. J. Young, The Book of Isaiah (3 vols., 1965–1972); J. Bright, História de Israel (Paulus; orig. A History of Israel, 4ª ed. 2000); J. B. Pritchard (org.), Ancient Near Eastern Texts Relating to the Old Testament (Princeton, 3ª ed. 1969); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Isa.40.3",
+    "rotulo": "Isaías 40:3",
+    "original": "He promises, therefore, that although every road were shut up, and not a chink were open, the Lord will easily cleave a path through the most impassable tracts for himself and his people.",
+    "pt": "Ele promete, portanto, que, ainda que todos os caminhos estivessem fechados e não houvesse uma fresta aberta, o Senhor abriria com facilidade um caminho pelos lugares mais intransitáveis, para si e para o seu povo.",
+    "href": "/estudo/isaias/40?v=3&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Isaías 40:3 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "John Gill",
+    "obra": "Exposition of the Old and New Testaments (1746–1763)",
+    "ref": "Isa.40.3",
+    "rotulo": "Isaías 40:3",
+    "original": "by whom is meant the Messiah to whose proper deity a noble testimony is here bore",
+    "pt": "por quem se entende o Messias, a cuja verdadeira divindade se dá aqui um nobre testemunho",
+    "href": "/estudo/isaias/40?v=3&aba=comentarios",
+    "fonte": "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Isaías 40:3 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Bíblia de Genebra",
+    "obra": "notas da Geneva Bible (1599)",
+    "ref": "Isa.40.3",
+    "rotulo": "Isaías 40:3",
+    "original": "(f) Meaning Cyrus and Darius who would deliver God's people out of captivity and make them a ready way to Jerusalem.",
+    "pt": "(f) Isto é, Ciro e Dario, que livrariam o povo de Deus do cativeiro e lhe abririam caminho até Jerusalém.",
+    "href": "/estudo/isaias/40?v=3&aba=comentarios",
+    "fonte": "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Isaías 40:3 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Matthew Henry",
+    "obra": "Commentary on the Whole Bible (1706–1721)",
+    "ref": "Isa.40.3",
+    "rotulo": "Isaías 40:3",
+    "original": "By repentance for sin; that was it which John Baptist preached to all Judah and Jerusalem (Mat 3:2, Mat 3:5), and thereby made ready a people prepared for the Lord, Luk 1:17.",
+    "pt": "Pelo arrependimento do pecado: foi isso que João Batista pregou a toda a Judeia e Jerusalém (Mt 3:2, 5), e assim preparou para o Senhor um povo disposto (Lc 1:17).",
+    "href": "/estudo/isaias/40?v=3&aba=comentarios",
+    "fonte": "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Isaías 40:3 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [],
+  "fontes": [
+   "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Isaías 40:3 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Isaías 40:3 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Isaías 40:3 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Isaías 40:3 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "Em dezembro lemos Is 40 pelo consolo; hoje, pela estrada. A voz manda preparar no deserto um caminho reto para Deus: vales levantados, montes abaixados, terreno acidentado aplainado. Calvino lê como promessa aos exilados: ainda que todos os caminhos estivessem fechados, o Senhor abriria passagem para si e para o seu povo. A nota de Genebra vê o cumprimento imediato em Ciro e Dario, que abririam o caminho de volta a Jerusalém. Os Evangelhos veem o cumprimento maior: Marcos começa o seu livro com essa voz, e ela é João Batista, no deserto, pregando batismo de arrependimento. Henry explica como se prepara essa estrada: pelo arrependimento do pecado. Gill nota que o caminho é preparado para “o SENHOR” e “nosso Deus” — e quem vem por ele é Jesus. A pergunta de hoje é pessoal: que montes de orgulho e que vales de desânimo precisam ser aplainados para receber o Senhor?",
+  "perguntas": [
+   "Que “monte” de orgulho ou “vale” de desânimo está atrapalhando o caminho do Senhor na sua vida?",
+   "João dizia ser só uma voz. Onde você tem buscado aparecer mais do que a mensagem?",
+   "Que deserto ou caminho “fechado” você precisa entregar ao Deus que abre estradas (Calvino)?"
+  ],
+  "oracao": "Senhor, prepara em mim o teu caminho. Aplaina o meu orgulho, levanta o meu desânimo e endireita o que está torto. Obrigado porque vieste em Jesus pela estrada que tu mesmo abriste. Faz de mim uma voz que aponte para ele. Amém.",
+  "apoio": [
+   "Is 40:3-5 e Mc 1:1-8 (parte 1)",
+   "qol, “voz” (parte 2)",
+   "contexto de Isaías (parte 3)",
+   "Calvino, Gill, Genebra e Henry (parte 4); nenhuma confissão do app cita Is 40:3",
+   "Mc 1:2-5 e Jo 1:23 (OpenBible)"
+  ]
+ },
+ "ligacao": {
+  "titulo": "Isaías 40 ↔ Marcos 1",
+  "frase": "“Princípio do evangelho de Jesus Cristo”: Marcos começa citando Isaías 40:3 e mostra João Batista no deserto, pregando arrependimento e anunciando alguém mais poderoso do que ele.",
+  "de": {
+   "ref": "Mrk.1.3",
+   "rotulo": "Mc 1:3",
+   "href": "/estudo/marcos/1?v=3"
+  },
+  "para": {
+   "ref": "Isa.40.3-5",
+   "rotulo": "Is 40:3-5",
+   "href": "/estudo/isaias/40?v=3-5"
+  },
+  "votos": 32,
+  "fonte": "Referência cruzada: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Mrk.1.2-5",
+    "rotulo": "Mc 1:2-5",
+    "href": "/estudo/marcos/1?v=2-5",
+    "votos": 94,
+    "texto": "Como está escrito nos profetas : “Eis que eu envio meu mensageiro diante de tua face, que preparará teu caminho diante de ti ”."
+   },
+   {
+    "ref": "Jhn.1.23",
+    "rotulo": "Jo 1:23",
+    "href": "/estudo/joao/1?v=23",
+    "votos": 78,
+    "texto": "[João ] disse: “Eu sou a voz do que clama no deserto: ‘Endireitai o caminho do Senhor’, como disse o profeta Isaías”."
+   },
+   {
+    "ref": "Mat.3.1-3",
+    "rotulo": "Mt 3:1-3",
+    "href": "/estudo/mateus/3?v=1-3",
+    "votos": 73,
+    "texto": "E naqueles dias, veio João Batista, pregando no deserto da Judeia,"
+   },
+   {
+    "ref": "Luk.3.2-6",
+    "rotulo": "Lc 3:2-6",
+    "href": "/estudo/lucas/3?v=2-6",
+    "votos": 31,
+    "texto": "sendo Anás e Caifás os sumos sacerdotes, a palavra de Deus veio a João, filho de Zacarias, no deserto."
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": {
+  "titulo": "Comfort, Oh Comfort",
+  "artista": "Caroline Cobb",
+  "ano": 2020,
+  "album": "A Seed, A Sunrise: Advent to Christmas Songs",
+  "lingua": "inglês",
+  "url": "https://open.spotify.com/track/2DnGb3gOoS16s3fT9pELXm",
+  "plataforma": "Spotify",
+  "tema": "Canção tirada de Isaías: consolo e uma estrada aberta no deserto para o Senhor."
+ }
+}

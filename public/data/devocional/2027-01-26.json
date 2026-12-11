@@ -1,0 +1,291 @@
+{
+ "date": "2027-01-26",
+ "serie": "Os livros e as suas ligações (janeiro de 2027)",
+ "titulo": "Um coração novo",
+ "tema": "Deus promete água pura, um coração novo e o seu Espírito; Jesus diz a Nicodemos que é preciso nascer da água e do Espírito.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Ezk.36.24-28",
+  "rotulo": "Ezequiel 36:24-28",
+  "href": "/estudo/ezequiel/36?v=24-28",
+  "capitulo": "/estudo/ezequiel/36",
+  "foco": 26,
+  "texto": [
+   [
+    24,
+    "Porque eu vos tomarei das nações, e vos ajuntarei de todas as terras, e vos trarei para vossa própria terra."
+   ],
+   [
+    25,
+    "Então aspergirei água pura sobre vós, e sereis purificados; eu vos purificarei de todas vossas imundícies, e de todos os vossos ídolos."
+   ],
+   [
+    26,
+    "E vos darei um novo coração, e porei um novo espírito dentro de vós; e tirarei de vossa carne o coração de pedra, e vos darei um coração de carne."
+   ],
+   [
+    27,
+    "E porei meu Espírito dentro de vós, e farei com que andeis em meus estatutos, guardeis meus juízos, e [os ] pratiqueis."
+   ],
+   [
+    28,
+    "E habitareis na terra que dei a vossos pais; e vós sereis meu povo, e eu serei vosso Deus."
+   ]
+  ],
+  "segunda": {
+   "ref": "Jhn.3.1-8",
+   "rotulo": "João 3:1-8",
+   "href": "/estudo/joao/3?v=1-8",
+   "texto": [
+    [
+     1,
+     "E havia entre os fariseus um homem de nome Nicodemos, um chefe dos judeus."
+    ],
+    [
+     2,
+     "Este veio a Jesus de noite, e disse-lhe: “Rabi, bem sabemos que és Mestre vindo da parte de Deus; porque ninguém pode fazer estes sinais que tu fazes, se Deus não for com ele”."
+    ],
+    [
+     3,
+     "Jesus respondeu, e disse-lhe: “Em verdade, em verdade te digo, que aquele que não nascer de novo, não pode ver o Reino de Deus”."
+    ],
+    [
+     4,
+     "Nicodemos lhe disse: “Como pode o homem nascer, sendo velho? Acaso pode voltar a entrar no ventre de sua mãe, e nascer?”"
+    ],
+    [
+     5,
+     "Respondeu Jesus: “Em verdade, em verdade te digo, que aquele que não nascer de água e do Espírito, não pode entrar no Reino de Deus."
+    ],
+    [
+     6,
+     "O que é nascido de carne, carne é; e o que é nascido do Espírito, espírito é."
+    ],
+    [
+     7,
+     "Não fique admirado do que eu te disse: é necessário que vós nasçais de novo."
+    ],
+    [
+     8,
+     "O vento sopra onde quer, e tu ouves o seu som; porém tu não sabes de onde ele vem, nem para onde vai; assim é todo aquele que é nascido do Espírito”."
+    ]
+   ]
+  },
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Ezk.36.26",
+  "rotulo": "Ezequiel 36:26",
+  "lingua": "hebraico",
+  "forma": "חָדָ֔שׁ",
+  "transliteracaoForma": "cha.Dash",
+  "glosaInterlinear": "new",
+  "lema": "חָדָשׁ",
+  "transliteracao": "cha.dash",
+  "strong": "H2319H",
+  "strongDef": "new",
+  "strongKjv": "fresh, new thing.",
+  "derivacao": "from H2318 (חָדַשׁ);",
+  "bdb": "חָדָשׁ adj. new",
+  "abbottSmith": null,
+  "glosa": "new",
+  "ocorrencias": 46,
+  "morfologia": {
+   "codigo": "HAamsa",
+   "resumo": "adjetivo (adjetivo, masculino, singular, absoluto)",
+   "partes": [
+    "Tipo: adjetivo",
+    "Gênero: masculino",
+    "Número: singular",
+    "Estado: absoluto"
+   ]
+  },
+  "sentido": "Ḥadash é “novo”. Strong dá simplesmente “novo”. No v. 26 aparece duas vezes: coração novo e espírito novo. Não é um coração consertado, mas trocado: o de pedra é tirado e em seu lugar vem um de carne. JFB explica: o de pedra não recebe impressão alguma das coisas sérias; o de carne é sensível e dócil. O adjetivo volta no “cântico novo” do Salmo 40 e nos “novos céus e nova terra” de Is 65:17.",
+  "outras": [
+   {
+    "ref": "Ezk.11.19",
+    "rotulo": "Ez 11:19",
+    "href": "/estudo/ezequiel/11?v=19",
+    "texto": "E lhes darei um mesmo coração, e um espírito novo darei em suas entranhas; e tirarei o coração de pedra de sua carne, e lhes darei coração de carne;"
+   },
+   {
+    "ref": "Psa.40.3",
+    "rotulo": "Sl 40:3",
+    "href": "/estudo/salmos/40?v=3",
+    "texto": "E pôs em minha boca uma canção nova, um louvor ao nosso Deus; muitos verão isso, e temerão, e confiarão no SENHOR."
+   },
+   {
+    "ref": "Isa.65.17",
+    "rotulo": "Is 65:17",
+    "href": "/estudo/isaias/65?v=17",
+    "texto": "Porque eis que eu crio novos céus e nova terra; e não haverá [mais ] lembrança das coisas passadas, nem mais virão à mente."
+   }
+  ],
+  "href": "/lexico/H2319H",
+  "fontes": [
+   "Texto hebraico e morfologia: TAHOT — Tyndale House/STEPBible (CC BY 4.0), do Códice de Leningrado (WLC/OSHB)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Brown-Driver-Briggs (1906)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Contexto político e cultural",
+    "texto": "Os exilados esperavam um retorno rápido; Ezequiel anuncia a queda de Jerusalém (586 a.C.) e depois a restauração. Símbolos babilônicos (seres alados, tronos) aparecem nas visões; o profeta usa atos simbólicos dramáticos.",
+    "fonte": "Contexto histórico do app — Ezequiel, “Contexto político e cultural”"
+   }
+  ],
+  "epoca": {
+   "nome": "Exílio",
+   "resumo": "Babilônia; Daniel e Ezequiel.",
+   "ano": -586
+  },
+  "lugares": [],
+  "href": "/estudo/ezequiel/36?v=26&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: E. J. Young, An Introduction to the Old Testament (Eerdmans, 1949; ed. rev. 1964); J. Bright, História de Israel (Paulus; orig. A History of Israel, 4ª ed. 2000); R. B. Dillard & T. Longman III, An Introduction to the Old Testament (Zondervan, 1994; 2ª ed. 2006); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "Jamieson, Fausset & Brown",
+    "obra": "Commentary Critical and Explanatory (1871)",
+    "ref": "Ezk.36.26",
+    "rotulo": "Ezequiel 36:26",
+    "original": "Thus the responsibility of man, and the sovereign grace of God, are shown to be coexistent. Man cannot make himself a new heart unless God gives it (Phi 2:12-13).",
+    "pt": "Assim a responsabilidade do homem e a graça soberana de Deus se mostram coexistentes. O homem não pode fazer para si um coração novo, a menos que Deus o dê (Fp 2:12-13).",
+    "href": "/estudo/ezequiel/36?v=26&aba=comentarios",
+    "fonte": "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Ezequiel 36:26 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "John Gill",
+    "obra": "Exposition of the Old and New Testaments (1746–1763)",
+    "ref": "Ezk.36.26",
+    "rotulo": "Ezequiel 36:26",
+    "original": "which is purely the gift of God, and is the fruit of his rich grace, abundant mercy, and great love",
+    "pt": "que é puro dom de Deus e fruto da sua rica graça, abundante misericórdia e grande amor",
+    "href": "/estudo/ezequiel/36?v=26&aba=comentarios",
+    "fonte": "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Ezequiel 36:26 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Bíblia de Genebra",
+    "obra": "notas da Geneva Bible (1599)",
+    "ref": "Ezk.36.25",
+    "rotulo": "Ezequiel 36:25",
+    "original": "(n) That is, his spirit by which he reforms the heart and regenerates his.",
+    "pt": "(n) Isto é, o seu Espírito, pelo qual ele reforma o coração e regenera os seus.",
+    "href": "/estudo/ezequiel/36?v=25&aba=comentarios",
+    "fonte": "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Ezequiel 36:25 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [
+   {
+    "documento": "Breve Catecismo de Westminster",
+    "sigla": "BCW",
+    "ano": 1647,
+    "secao": "P. 31",
+    "pergunta": "What is effectual calling?",
+    "original": "Effectual calling is the work of God’s Spirit, whereby convincing us of our sin and misery, enlightening our minds in the knowledge of Christ, and renewing our wills, he doth persuade and enable us to embrace Jesus Christ, freely offered to us in the gospel.",
+    "pt": "P. Que é a vocação eficaz? R. A vocação eficaz é a obra do Espírito de Deus pela qual, convencendo-nos do nosso pecado e miséria, iluminando a nossa mente no conhecimento de Cristo e renovando a nossa vontade, ele nos persuade e nos capacita a abraçar Jesus Cristo, gratuitamente oferecido a nós no evangelho.",
+    "href": "/confissoes/bcw#s-31",
+    "fonte": "Breve Catecismo de Westminster (1647), P. 31 — cita Ezequiel 36:26 como texto-prova; https://archive.org/details/bim_early-english-books-1641-1700_the-humble-advice-of-the_westminster-assembly-of-_1647_0"
+   },
+   {
+    "documento": "Confissão de Fé de Westminster",
+    "sigla": "CFW",
+    "ano": 1647,
+    "secao": "10.2 — Of Effectual Calling",
+    "pergunta": null,
+    "original": "This effectual call is of God's free and special grace alone, not from anything at all foreseen in man",
+    "pt": "Esta vocação eficaz procede somente da livre e especial graça de Deus, e não de qualquer coisa prevista no homem",
+    "href": "/confissoes/cfw#s-10.2",
+    "fonte": "Confissão de Fé de Westminster (1647), 10.2 — cita Ezequiel 36:27 como texto-prova; https://archive.org/details/humbleadviceofas00west/mode/2up"
+   }
+  ],
+  "fontes": [
+   "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Ezequiel 36:26 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Ezequiel 36:26 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Ezequiel 36:25 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Breve Catecismo de Westminster (1647), P. 31 — cita Ezequiel 36:26 como texto-prova; https://archive.org/details/bim_early-english-books-1641-1700_the-humble-advice-of-the_westminster-assembly-of-_1647_0",
+   "Confissão de Fé de Westminster (1647), 10.2 — cita Ezequiel 36:27 como texto-prova; https://archive.org/details/humbleadviceofas00west/mode/2up"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "Ezequiel falava a exilados que esperavam voltar logo para casa. Deus promete a volta, mas sabe que de nada adiantaria levar à terra um povo com o mesmo coração. Por isso a promessa vai mais fundo: água pura para purificar, um coração novo, um espírito novo e o próprio Espírito de Deus dentro deles, fazendo-os andar nos seus estatutos. JFB observa que em Ez 18:31 Deus manda “fazei para vós um coração novo” e aqui promete “eu vos darei”: a responsabilidade humana e a graça soberana coexistem, mas ninguém faz um coração novo para si. Gill diz que ele é puro dom. Nicodemos, mestre de Israel, vem de noite a Jesus e ouve que precisa nascer de novo, da água e do Espírito. Jesus estranha que ele não saiba: estava em Ezequiel. O Breve Catecismo descreve essa obra: o Espírito convence do pecado, ilumina a mente e renova a vontade para abraçar Cristo.",
+  "perguntas": [
+   "Em que área você tem tentado “reformar” o coração por esforço próprio, em vez de pedir um novo?",
+   "Que sinais de “coração de pedra” — insensibilidade a Deus ou às pessoas — você percebe em si hoje?",
+   "Como orar por alguém que você ama e que ainda não “nasceu de novo”?"
+  ],
+  "oracao": "Senhor, tira de mim o coração de pedra e dá-me um coração de carne. Purifica-me e põe o teu Espírito dentro de mim, para que eu ande nos teus caminhos. Obrigado porque o novo nascimento é dom da tua graça. Faz o mesmo nos que eu amo. Amém.",
+  "apoio": [
+   "Ez 36:24-28 e Jo 3:1-8 (parte 1)",
+   "ḥadash, “novo” (parte 2)",
+   "contexto de Ezequiel (parte 3)",
+   "JFB, Gill, Genebra, Breve Catecismo 31 e CFW 10.2 (parte 4)",
+   "Ez 11:19-20 e 2Co 5:17 (OpenBible)"
+  ]
+ },
+ "ligacao": {
+  "titulo": "Ezequiel 36 ↔ João 3",
+  "frase": "“Tu és mestre de Israel e não sabes estas coisas?” Jesus espera que Nicodemos reconheça em “nascer da água e do Espírito” a promessa de Ezequiel: água que purifica, coração novo e o Espírito de Deus dentro.",
+  "de": {
+   "ref": "Jhn.3.5",
+   "rotulo": "Jo 3:5",
+   "href": "/estudo/joao/3?v=5"
+  },
+  "para": {
+   "ref": "Ezk.36.25-27",
+   "rotulo": "Ez 36:25-27",
+   "href": "/estudo/ezequiel/36?v=25-27"
+  },
+  "votos": 116,
+  "fonte": "Referência cruzada: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Ezk.11.19-20",
+    "rotulo": "Ez 11:19-20",
+    "href": "/estudo/ezequiel/11?v=19-20",
+    "votos": 135,
+    "texto": "E lhes darei um mesmo coração, e um espírito novo darei em suas entranhas; e tirarei o coração de pedra de sua carne, e lhes darei coração de carne;"
+   },
+   {
+    "ref": "Psa.51.10",
+    "rotulo": "Sl 51:10",
+    "href": "/estudo/salmos/51?v=10",
+    "votos": 127,
+    "texto": "Cria em mim um coração puro, ó Deus; e renova dentro de mim um espírito firme."
+   },
+   {
+    "ref": "2Co.5.17",
+    "rotulo": "2Co 5:17",
+    "href": "/estudo/2-corintios/5?v=17",
+    "votos": 98,
+    "texto": "Portanto, se alguém está em Cristo, uma nova criatura [é ] ; as coisas velhas já passaram, eis que tudo se fez novo."
+   },
+   {
+    "ref": "Jhn.3.3-5",
+    "rotulo": "Jo 3:3-5",
+    "href": "/estudo/joao/3?v=3-5",
+    "votos": 77,
+    "texto": "Jesus respondeu, e disse-lhe: “Em verdade, em verdade te digo, que aquele que não nascer de novo, não pode ver o Reino de Deus”."
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": null
+}

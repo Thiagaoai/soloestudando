@@ -1,0 +1,95 @@
+{
+  "date": "2027-01-22",
+  "serie": "Os livros e as suas ligações (janeiro de 2027)",
+  "titulo": "Voz do que clama no deserto",
+  "tema": "Uma voz manda preparar no deserto o caminho do SENHOR; Marcos abre o evangelho com essa voz e a identifica com João Batista.",
+  "leitura": {
+    "ref": "Isa.40.3-5",
+    "foco": 3,
+    "segunda": "Mrk.1.1-8"
+  },
+  "ligacao": {
+    "titulo": "Isaías 40 ↔ Marcos 1",
+    "frase": "“Princípio do evangelho de Jesus Cristo”: Marcos começa citando Isaías 40:3 e mostra João Batista no deserto, pregando arrependimento e anunciando alguém mais poderoso do que ele.",
+    "xref": [
+      "Mrk.1.3",
+      "Isa.40.3-5"
+    ]
+  },
+  "palavra": {
+    "idx": 0,
+    "sentido": "Qol é “voz, som”. Strong o define simplesmente como “uma voz ou um som”. O versículo começa com essa palavra solta, quase como um grito: “Uma voz! Alguém clama...”. Keil e Delitzsch traduzem “Escuta, um arauto!”. O mensageiro importa menos que a mensagem: João dirá de si mesmo que é apenas “a voz do que clama no deserto” (Jo 1:23). A mesma palavra descreve a “voz” do sangue de Abel que clama da terra (Gn 4:10) e a “voz” de Deus no Horebe, que Israel ouviu sem ver forma alguma (Dt 4:12).",
+    "outras": [
+      "Gen.4.10",
+      "Deu.4.12",
+      "Gen.22.18"
+    ]
+  },
+  "contexto": {
+    "campos": [
+      "contexto"
+    ],
+    "lugares": false
+  },
+  "referencias": [
+    "Mrk.1.2-5",
+    "Jhn.1.23",
+    "Mat.3.1-3",
+    "Luk.3.2-6"
+  ],
+  "tradicao": {
+    "comentarios": [
+      {
+        "id": "john-calvin",
+        "ref": "Isa.40.3",
+        "trecho": "He promises, therefore, that although every road were shut up, and not a chink were open, the Lord will easily cleave a path through the most impassable tracts for himself and his people.",
+        "pt": "Ele promete, portanto, que, ainda que todos os caminhos estivessem fechados e não houvesse uma fresta aberta, o Senhor abriria com facilidade um caminho pelos lugares mais intransitáveis, para si e para o seu povo."
+      },
+      {
+        "id": "john-gill",
+        "ref": "Isa.40.3",
+        "trecho": "by whom is meant the Messiah to whose proper deity a noble testimony is here bore",
+        "pt": "por quem se entende o Messias, a cuja verdadeira divindade se dá aqui um nobre testemunho"
+      },
+      {
+        "id": "geneva",
+        "ref": "Isa.40.3",
+        "trecho": "(f) Meaning Cyrus and Darius who would deliver God's people out of captivity and make them a ready way to Jerusalem.",
+        "pt": "(f) Isto é, Ciro e Dario, que livrariam o povo de Deus do cativeiro e lhe abririam caminho até Jerusalém."
+      },
+      {
+        "id": "matthew-henry",
+        "ref": "Isa.40.3",
+        "trecho": "By repentance for sin; that was it which John Baptist preached to all Judah and Jerusalem (Mat 3:2, Mat 3:5), and thereby made ready a people prepared for the Lord, Luk 1:17.",
+        "pt": "Pelo arrependimento do pecado: foi isso que João Batista pregou a toda a Judeia e Jerusalém (Mt 3:2, 5), e assim preparou para o Senhor um povo disposto (Lc 1:17)."
+      }
+    ],
+    "confissoes": []
+  },
+  "devocional": {
+    "aplicacao": "Em dezembro lemos Is 40 pelo consolo; hoje, pela estrada. A voz manda preparar no deserto um caminho reto para Deus: vales levantados, montes abaixados, terreno acidentado aplainado. Calvino lê como promessa aos exilados: ainda que todos os caminhos estivessem fechados, o Senhor abriria passagem para si e para o seu povo. A nota de Genebra vê o cumprimento imediato em Ciro e Dario, que abririam o caminho de volta a Jerusalém. Os Evangelhos veem o cumprimento maior: Marcos começa o seu livro com essa voz, e ela é João Batista, no deserto, pregando batismo de arrependimento. Henry explica como se prepara essa estrada: pelo arrependimento do pecado. Gill nota que o caminho é preparado para “o SENHOR” e “nosso Deus” — e quem vem por ele é Jesus. A pergunta de hoje é pessoal: que montes de orgulho e que vales de desânimo precisam ser aplainados para receber o Senhor?",
+    "perguntas": [
+      "Que “monte” de orgulho ou “vale” de desânimo está atrapalhando o caminho do Senhor na sua vida?",
+      "João dizia ser só uma voz. Onde você tem buscado aparecer mais do que a mensagem?",
+      "Que deserto ou caminho “fechado” você precisa entregar ao Deus que abre estradas (Calvino)?"
+    ],
+    "oracao": "Senhor, prepara em mim o teu caminho. Aplaina o meu orgulho, levanta o meu desânimo e endireita o que está torto. Obrigado porque vieste em Jesus pela estrada que tu mesmo abriste. Faz de mim uma voz que aponte para ele. Amém.",
+    "apoio": [
+      "Is 40:3-5 e Mc 1:1-8 (parte 1)",
+      "qol, “voz” (parte 2)",
+      "contexto de Isaías (parte 3)",
+      "Calvino, Gill, Genebra e Henry (parte 4); nenhuma confissão do app cita Is 40:3",
+      "Mc 1:2-5 e Jo 1:23 (OpenBible)"
+    ]
+  },
+  "musica": {
+    "titulo": "Comfort, Oh Comfort",
+    "artista": "Caroline Cobb",
+    "ano": 2020,
+    "album": "A Seed, A Sunrise: Advent to Christmas Songs",
+    "lingua": "inglês",
+    "url": "https://open.spotify.com/track/2DnGb3gOoS16s3fT9pELXm",
+    "plataforma": "Spotify",
+    "tema": "Canção tirada de Isaías: consolo e uma estrada aberta no deserto para o Senhor."
+  }
+}

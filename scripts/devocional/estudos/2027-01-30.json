@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-30",
+  "serie": "Os livros e as suas ligações (janeiro de 2027)",
+  "titulo": "O justo viverá pela fé",
+  "tema": "Do alto da sua torre de vigia, Habacuque recebe a resposta de Deus: o soberbo não é reto, mas o justo viverá pela sua fé; Paulo faz desse versículo o tema de Romanos.",
+  "leitura": { "ref": "Hab.2.1-4", "foco": 4, "segunda": "Rom.1.16-17" },
+  "ligacao": { "titulo": "Habacuque 2 ↔ Romanos 1", "frase": "Ao anunciar o tema da carta — o evangelho como poder de Deus para salvação de todo o que crê —, Paulo cita Habacuque: “o justo viverá pela fé”.", "xref": ["Rom.1.17", "Hab.2.4"] },
+  "palavra": {
+    "idx": 7,
+    "sentido": "’Emunah vem da raiz ’aman, a mesma de “Abraão creu” (estudo do dia 3). Strong a define como “literalmente firmeza; figuradamente, segurança; moralmente, fidelidade”. Em boa parte do Antigo Testamento a palavra fala da fidelidade de Deus (“grande é a tua fidelidade”, Lm 3:23). Em Hc 2:4 o justo vive pela sua ’emunah: a firmeza de quem se apoia em Deus e espera a promessa que “tarda, mas certamente virá” (v. 3). A Septuaginta e Paulo leem “fé”; a nota de Genebra une as duas coisas: o único descanso é confiar em Deus pela fé.",
+    "outras": ["Lam.3.23", "Deu.32.4", "Psa.36.5"]
+  },
+  "contexto": { "campos": ["data", "cenario", "contexto"], "lugares": false },
+  "referencias": ["Rom.1.17", "Gal.3.11-12", "Heb.10.38", "Gal.2.16"],
+  "tradicao": {
+    "comentarios": [
+      { "id": "john-calvin", "ref": "Hab.2.4", "trecho": "that our salvation is rendered safe and certain through God's promise alone, and that therefore we ought not to seek any other haven", "pt": "que a nossa salvação se torna segura e certa somente pela promessa de Deus, e que por isso não devemos buscar outro porto" },
+      { "id": "geneva", "ref": "Hab.2.4", "trecho": "(d) To trust in himself, or in any worldly thing, is never to be at peace: for the only rest is to trust in God by faith; Ro 1:17, Ga 3:11, He 10:38.", "pt": "(d) Confiar em si mesmo ou em qualquer coisa do mundo é nunca ter paz: o único descanso é confiar em Deus pela fé (Rm 1:17; Gl 3:11; Hb 10:38)." },
+      { "id": "keil-delitzsch", "ref": "Hab.2.4", "trecho": "the presumptuous and proud will not continue, but the just alone will live.", "pt": "o presunçoso e soberbo não permanecerá, mas só o justo viverá." },
+      { "id": "matthew-henry", "ref": "Hab.2.1", "trecho": "as a sentinel on the walls of a besieged city, or on the borders of an invaded country", "pt": "como uma sentinela nos muros de uma cidade sitiada ou nas fronteiras de um país invadido" }
+    ],
+    "confissoes": [
+      { "doc": "ch", "k": "59", "ref": "Hab.2.4", "pt": "P. Mas de que lhe adianta agora crer em tudo isso? R. Em Cristo sou justo diante de Deus e herdeiro da vida eterna." },
+      { "doc": "cb", "k": "24", "ref": "Hab.2.4", "trecho": "We believe that this true faith, produced in us by the hearing of God's Word and by the work of the Holy Spirit, regenerates us and makes us new creatures", "pt": "Cremos que esta verdadeira fé, produzida em nós pelo ouvir da Palavra de Deus e pela obra do Espírito Santo, nos regenera e nos faz novas criaturas" }
+    ]
+  },
+  "devocional": {
+    "aplicacao": "Habacuque viveu quando Judá decaía sob Jeoaquim e a Babilônia acabava de vencer em Carquemis. A sua pergunta era dura: por que Deus usaria um povo mais ímpio para castigar Judá? No capítulo 2 ele sobe à torre, como sentinela num muro sitiado (Henry), para esperar a resposta. Deus manda escrever a visão de modo claro: ela tem tempo marcado, e, se tardar, deve ser esperada. Então vem o contraste: o soberbo, inchado, não é reto; “mas o justo viverá pela sua fé”. Keil e Delitzsch resumem: o orgulhoso não permanece, só o justo vive. Calvino vê aqui a mesma doutrina de sempre: a salvação é segura só pela promessa de Deus, e não há outro porto. Paulo põe esse versículo no centro de Romanos (1:17): no evangelho se revela uma justiça de Deus, de fé em fé. Heidelberg 59 pergunta de que adianta crer, e responde: em Cristo sou justo diante de Deus e herdeiro da vida eterna.",
+    "perguntas": [
+      "Que “visão” ou promessa de Deus parece tardar para você, e como esperar sem desistir (v. 3)?",
+      "Onde a soberba — confiar em si — tem tirado a sua paz (nota de Genebra)?",
+      "Como você explicaria a alguém, com Rm 1:16-17, por que não se envergonha do evangelho?"
+    ],
+    "oracao": "Senhor, como Habacuque, eu tenho perguntas e espero a tua resposta. Livra-me da soberba que confia em si mesma. Ensina-me a viver pela fé, firmado nas tuas promessas, e a não me envergonhar do evangelho que é teu poder para salvação. Amém.",
+    "apoio": ["Hc 2:1-4 e Rm 1:16-17 (parte 1)", "’emunah, “firmeza, fidelidade, fé” (parte 2)", "data, cenário e contexto de Habacuque (parte 3)", "Calvino, Genebra, Keil-Delitzsch, Henry, Heidelberg 59 e Confissão Belga 24 (parte 4)", "Gl 3:11 e Hb 10:38 (OpenBible)"]
+  },
+  "musica": null
+}

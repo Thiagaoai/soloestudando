@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-25",
+  "serie": "Os livros e as suas ligações (janeiro de 2027)",
+  "titulo": "A nova aliança",
+  "tema": "Deus promete uma nova aliança: a lei escrita no coração, conhecimento de Deus para todos e perdão completo; Hebreus diz que Cristo é o seu mediador.",
+  "leitura": { "ref": "Jer.31.31-34", "foco": 33, "segunda": "Heb.8.6-13" },
+  "ligacao": { "titulo": "Jeremias 31 ↔ Hebreus 8", "frase": "Hebreus cita Jeremias 31:31-34 por inteiro para mostrar que Cristo é mediador de uma aliança superior, firmada em melhores promessas.", "xref": ["Heb.8.8", "Jer.31.31-34"] },
+  "palavra": {
+    "idx": 2,
+    "sentido": "Berit é “aliança”. Strong a define como “um pacto (por ser feito passando entre pedaços de carne)” — lembrança do rito de Gn 15, que estudamos no dia 3 —, e o v. 33 usa o verbo karat, “cortar”: “cortar uma aliança”. A aliança de Deus atravessa a Bíblia: com Abraão (Gn 15:18), no Sinai com sangue (Êx 24:8), e aqui a promessa de uma nova, que Jeremias chama também de “aliança eterna” (Jr 32:40).",
+    "outras": ["Gen.15.18", "Exo.24.8", "Jer.32.40"]
+  },
+  "contexto": { "campos": ["contexto"], "lugares": false },
+  "referencias": ["Heb.8.10", "Heb.10.16", "2Co.3.3", "Ezk.36.25-27"],
+  "tradicao": {
+    "comentarios": [
+      { "id": "john-calvin", "ref": "Jer.31.33", "trecho": "He now shews a difference between the Law and the Gospel, for the Gospel brings with it the grace of regeneration", "pt": "Ele mostra agora uma diferença entre a Lei e o Evangelho, pois o Evangelho traz consigo a graça da regeneração" },
+      { "id": "john-calvin", "ref": "Jer.31.33", "trecho": "the Fathers, who were formerly regenerated, obtained this favor through Christ", "pt": "os pais que foram regenerados antigamente obtiveram esse favor por meio de Cristo" },
+      { "id": "john-gill", "ref": "Jer.31.33", "trecho": "not the ceremonial law, which was abolished when this covenant was made; but rather the moral law still in force", "pt": "não a lei cerimonial, que foi abolida quando esta aliança foi feita, mas antes a lei moral, ainda em vigor" },
+      { "id": "geneva", "ref": "Jer.31.33", "trecho": "(k) In the time of Christ, my law will instead of tables of stone be written in their hearts by my Holy Spirit, He 8:10.", "pt": "(k) No tempo de Cristo, a minha lei, em vez de tábuas de pedra, será escrita nos seus corações pelo meu Espírito Santo (Hb 8:10)." }
+    ],
+    "confissoes": [
+      { "doc": "cfw", "k": "19.7", "ref": "Jer.31.33", "trecho": "Neither are the forementioned uses of the law contrary to the grace of the gospel, but do sweetly comply with it", "pt": "Os usos da lei acima mencionados não são contrários à graça do evangelho, mas harmonizam-se suavemente com ela" },
+      { "doc": "cfw", "k": "7.6", "ref": "Jer.31.33", "trecho": "Under the gospel, when Christ the substance[1] was exhibited, the ordinances in which this covenant is dispensed are the preaching of the Word and the administration of the sacraments of Baptism", "pt": "Sob o evangelho, quando Cristo, a substância, foi manifestado, as ordenanças pelas quais esta aliança é administrada são a pregação da Palavra e a administração dos sacramentos do Batismo [e da Ceia]" }
+    ]
+  },
+  "devocional": {
+    "aplicacao": "Jeremias profetiza enquanto Judá desmorona entre Egito e Babilônia. A aliança do Sinai tinha sido quebrada, embora Deus tivesse sido como marido para o seu povo (v. 32). A resposta não é uma lei mais branda, mas um coração novo: “porei a minha lei no seu interior e a escreverei no seu coração”. Calvino vê aqui a diferença entre a letra e a graça da regeneração, e lembra que os crentes antigos também foram regenerados, mas por meio de Cristo. Gill esclarece que a lei escrita no coração é a lei moral, não as cerimônias; a nota de Genebra diz: em vez de tábuas de pedra, o coração, pelo Espírito Santo. A aliança termina com perdão: “nunca mais me lembrarei dos seus pecados”. Hebreus cita tudo isso para mostrar que Cristo é mediador de uma aliança melhor e que a antiga envelheceu. Westminster mostra como essa aliança chega a nós: pela pregação da Palavra e pelos sacramentos.",
+    "perguntas": [
+      "Você obedece a Deus mais como quem cumpre regras de fora ou como quem tem a lei escrita no coração?",
+      "O que significa para você que Deus “nunca mais se lembrará” dos seus pecados (v. 34)?",
+      "Como a pregação e a Ceia, no próximo domingo, podem ser para você sinais dessa nova aliança?"
+    ],
+    "oracao": "Senhor, eu quebrei a tua aliança muitas vezes. Obrigado por fazeres uma nova, em Cristo, com perdão completo. Escreve a tua lei no meu coração pelo teu Espírito, para que eu te conheça e te ame de dentro para fora. Amém.",
+    "apoio": ["Jr 31:31-34 e Hb 8:6-13 (parte 1)", "berit, “aliança” (parte 2)", "contexto de Jeremias (parte 3)", "Calvino, Gill, Genebra e CFW 19.7 e 7.6 (parte 4)", "Hb 8:10 e 2Co 3:3 (OpenBible)"]
+  },
+  "musica": null
+}

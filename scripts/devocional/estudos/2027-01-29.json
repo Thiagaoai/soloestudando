@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-29",
+  "serie": "Os livros e as suas ligações (janeiro de 2027)",
+  "titulo": "Derramarei o meu Espírito",
+  "tema": "Depois da praga de gafanhotos, Joel promete o Espírito derramado sobre toda carne; no Pentecostes, Pedro diz: “isto é o que foi dito pelo profeta Joel”.",
+  "leitura": { "ref": "Jol.2.28-32", "foco": 28, "segunda": "Act.2.14-21" },
+  "ligacao": { "titulo": "Joel 2 ↔ Atos 2", "frase": "Acusados de estar bêbados, os discípulos são defendidos por Pedro com Joel 2: o que a multidão via era o Espírito derramado sobre filhos e filhas, servos e servas — e todo o que invocar o nome do Senhor será salvo.", "xref": ["Act.2.17", "Jol.2.28-32"] },
+  "palavra": {
+    "idx": 3,
+    "sentido": "Shafakh é “derramar”. Strong o define como “verter (sangue, uma libação, metal líquido)” e, figuradamente, “derramar a alma, a ira”. É o verbo de algo que se derrama em abundância, não aos poucos. JFB comenta que, na nova aliança, o Espírito não cai em gotas, como no Antigo Testamento, mas é derramado. O mesmo verbo aparece em Ez 39:29 (“derramei o meu Espírito sobre a casa de Israel”) e no Salmo 62: “derramai perante ele o vosso coração”.",
+    "outras": ["Ezk.39.29", "Zec.12.10", "Psa.62.8"]
+  },
+  "contexto": { "campos": ["data", "contexto"], "lugares": false },
+  "referencias": ["Act.2.16-21", "Act.2.39", "Isa.44.3", "Jhn.7.39"],
+  "tradicao": {
+    "comentarios": [
+      { "id": "matthew-henry", "ref": "Jol.2.28", "trecho": "for the apostle Peter has given us an infallible explication and application of it", "pt": "pois o apóstolo Pedro nos deu uma explicação e aplicação infalível disso" },
+      { "id": "geneva", "ref": "Jol.2.28", "trecho": "(q) That is, in greater abundance, and more broadly than in times past. And this was fulfilled under Christ, when God's graces and his Spirit under the Gospel were abundantly given to the Church", "pt": "(q) Isto é, em maior abundância e mais amplamente do que no passado. E isto se cumpriu sob Cristo, quando as graças de Deus e o seu Espírito foram dados abundantemente à Igreja sob o Evangelho" },
+      { "id": "jamieson-fausset-brown", "ref": "Jol.2.28", "trecho": "Having heretofore stated the outward blessings, he now raises their minds to the expectation of extraordinary spiritual blessings, which constitute the true restoration of God's people (Isa 44:3).", "pt": "Depois de anunciar as bênçãos exteriores, ele agora eleva as suas mentes à expectativa de bênçãos espirituais extraordinárias, que constituem a verdadeira restauração do povo de Deus (Is 44:3)." },
+      { "id": "john-gill", "ref": "Jol.2.28", "trecho": "not on such whose hearts are made tender as flesh, according to Ezekiel 36:26; as Jarchi; for the Spirit must be given first to make the heart such", "pt": "não [apenas] sobre aqueles cujos corações já foram feitos sensíveis como carne, segundo Ez 36:26, como diz Rashi; pois o Espírito precisa ser dado primeiro para fazer o coração assim" }
+    ],
+    "confissoes": [
+      { "doc": "ch", "k": "32", "ref": "Jol.2.28", "trecho": "Because I am a member of Christ by faith[1] and thus share in His anointing,[2] so that I may as prophet confess His Name", "pt": "Porque pela fé sou membro de Cristo e assim participo da sua unção, para que, como profeta, confesse o seu Nome" }
+    ]
+  },
+  "devocional": {
+    "aplicacao": "Joel escreve depois de uma praga de gafanhotos — catástrofe real no Antigo Oriente, sinal de juízo segundo Dt 28:38, como lembra o contexto do app. Deus promete restaurar o que os gafanhotos comeram: trigo, vinho e azeite. Mas, diz JFB, depois das bênçãos exteriores o profeta levanta os olhos para outra coisa: “derramarei o meu Espírito sobre toda carne”. Filhos e filhas, velhos e jovens, servos e servas — o Espírito sem distinção de idade, sexo ou condição. Henry diz que não precisamos adivinhar o cumprimento: Pedro o explica no Pentecostes. Quando acusam os discípulos de embriaguez às nove da manhã, ele responde: “isto é o que foi dito pelo profeta Joel”. A nota de Genebra resume: maior abundância, sob Cristo. Gill liga ao dia 26: o Espírito vem primeiro para tornar o coração de carne. E o fim da citação é um convite aberto: todo aquele que invocar o nome do Senhor será salvo. Heidelberg tira daí o nome “cristão”: participamos da unção de Cristo.",
+    "perguntas": [
+      "Você vive como alguém sobre quem o Espírito foi derramado, ou como se dependesse só das suas forças?",
+      "Joel inclui servos, servas, velhos e jovens. Quem você costuma achar que “não conta” na igreja?",
+      "Como você pode, como “profeta” (Heidelberg 32), confessar o nome de Cristo nesta semana?"
+    ],
+    "oracao": "Senhor, tu derramaste o teu Espírito sobre a tua igreja, como prometeste por Joel. Enche-me do teu Espírito, faz de mim testemunha de Cristo e quebra em mim todo preconceito contra quem tu também chamaste. Eu invoco o teu nome e sei que sou salvo. Amém.",
+    "apoio": ["Jl 2:28-32 e At 2:14-21 (parte 1)", "shafakh, “derramar” (parte 2)", "data e contexto de Joel (parte 3)", "Henry, Genebra, JFB, Gill e Heidelberg 32 (parte 4)", "At 2:16-21 e Is 44:3 (OpenBible)"]
+  },
+  "musica": null
+}

@@ -1,0 +1,94 @@
+{
+  "date": "2027-01-27",
+  "serie": "Os livros e as suas ligações (janeiro de 2027)",
+  "titulo": "Um como o Filho do Homem",
+  "tema": "Daniel vê o Ancião de Dias no trono e um como filho de homem vindo com as nuvens para receber um reino eterno; diante do sinédrio, Jesus diz que é ele.",
+  "leitura": {
+    "ref": "Dan.7.9-14",
+    "foco": 13,
+    "segunda": "Mat.26.59-64"
+  },
+  "ligacao": {
+    "titulo": "Daniel 7 ↔ Mateus 26",
+    "frase": "Interrogado pelo sumo sacerdote, Jesus responde com Daniel 7: “vereis o Filho do Homem assentado à direita do Poder e vindo sobre as nuvens do céu” — e é acusado de blasfêmia.",
+    "xref": [
+      "Mat.26.64",
+      "Dan.7.13"
+    ]
+  },
+  "palavra": {
+    "idx": 9,
+    "sentido": "Daniel 7 está em aramaico, como lembra o contexto do app. A expressão é bar ’enash, “filho de homem”, isto é, “um ser humano”; ’enash, segundo Strong, é simplesmente “um homem”. O impacto está no contraste: os impérios aparecem como feras saindo do mar, e o reino eterno é dado a alguém “como um filho de homem” que vem com as nuvens do céu. JFB o chama de cabeça da humanidade restaurada, a semente da mulher de Gn 3:15.",
+    "outras": [
+      "Dan.2.38",
+      "Dan.4.17"
+    ]
+  },
+  "contexto": {
+    "campos": [
+      "contexto"
+    ],
+    "lugares": false
+  },
+  "referencias": [
+    "Rev.1.7",
+    "Mrk.14.61-62",
+    "Luk.21.27",
+    "Rev.1.13"
+  ],
+  "tradicao": {
+    "comentarios": [
+      {
+        "id": "john-calvin",
+        "ref": "Dan.7.13",
+        "trecho": "Without doubt this is to be understood of Christ",
+        "pt": "Sem dúvida isto deve ser entendido de Cristo"
+      },
+      {
+        "id": "john-gill",
+        "ref": "Dan.7.13",
+        "trecho": "not Judas Maccabaeus, as Porphyry; nor the Roman people, as Grotius; nor the people of Israel, as Aben Ezra; nor the people of the saints of the most High, as Cocceius; but the Messiah",
+        "pt": "não Judas Macabeu, como Porfírio; nem o povo romano, como Grócio; nem o povo de Israel, como Aben Ezra; nem o povo dos santos do Altíssimo, como Cocceius; mas o Messias"
+      },
+      {
+        "id": "keil-delitzsch",
+        "ref": "Dan.7.13",
+        "trecho": "That is only its first act, which is immediately followed by the second, the erection of the kingdom of God by the Son of man.",
+        "pt": "Esse é apenas o primeiro ato [do juízo], seguido imediatamente pelo segundo: o estabelecimento do reino de Deus pelo Filho do Homem."
+      },
+      {
+        "id": "geneva",
+        "ref": "Dan.7.13",
+        "trecho": "(b) That is, when he ascended into the heavens, and his divine majesty appeared, and all power was given to him, in respect that he was our mediator.",
+        "pt": "(b) Isto é, quando ele subiu aos céus, a sua majestade divina apareceu e todo o poder lhe foi dado, enquanto nosso mediador."
+      }
+    ],
+    "confissoes": []
+  },
+  "devocional": {
+    "aplicacao": "Daniel teve a visão em Babilônia. Primeiro viu quatro animais terríveis subirem do mar — os impérios que estudaremos amanhã. Depois tronos foram postos, o Ancião de Dias se assentou, livros foram abertos, e o poder das feras foi tirado. Então aparece “um como filho de homem”, vindo com as nuvens do céu, que recebe domínio, glória e um reino que não será destruído. Gill passa em revista as interpretações — Judas Macabeu, Roma, Israel, os santos — e conclui: o Messias. Calvino diz o mesmo: sem dúvida, Cristo. A nota de Genebra liga a cena à ascensão, quando todo o poder lhe foi dado. Diante do sinédrio, Jesus usa essa visão como resposta: “vereis o Filho do Homem assentado à direita do Poder e vindo sobre as nuvens do céu”. O sumo sacerdote rasga as vestes. Quem estava sendo julgado era o Juiz. Henry lembra a quem a visão consola: o povo de Deus perseguido por impérios que parecem invencíveis.",
+    "perguntas": [
+      "Que “fera” — poder, ameaça, ansiedade — parece maior do que Deus para você hoje?",
+      "Como saber que o reino de Cristo “não será destruído” (Dn 7:14) muda a sua leitura das notícias?",
+      "Jesus confessou quem era diante de quem o condenava. Onde você precisa de coragem para confessá-lo?"
+    ],
+    "oracao": "Ancião de Dias, tu estás no trono, e os impérios passam. Obrigado porque deste ao Filho do Homem um reino eterno. Senhor Jesus, julgado pelos homens e Juiz de todos, reina sobre os meus medos e dá-me coragem para te confessar. Amém.",
+    "apoio": [
+      "Dn 7:9-14 e Mt 26:59-64 (parte 1)",
+      "bar ’enash, “filho de homem” (parte 2)",
+      "contexto de Daniel (parte 3)",
+      "Calvino, Gill, Keil-Delitzsch, Genebra e Henry (parte 4); nenhuma confissão do app cita Dn 7:13",
+      "Ap 1:7 e Mc 14:61-62 (OpenBible)"
+    ]
+  },
+  "musica": {
+    "titulo": "King of Kings",
+    "artista": "Hillsong Worship",
+    "ano": 2019,
+    "album": "Awake",
+    "lingua": "inglês",
+    "url": "https://www.youtube.com/watch?v=dQl4izxPeNU",
+    "plataforma": "YouTube (canal oficial Hillsong Worship)",
+    "tema": "Do trono de glória ao berço, da cruz à ressurreição: louvor ao Rei dos reis, cujo reino não termina."
+  }
+}

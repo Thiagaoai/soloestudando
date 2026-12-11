@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-23",
+  "serie": "Os livros e as suas ligações (janeiro de 2027)",
+  "titulo": "Como cordeiro levado ao matadouro",
+  "tema": "O Servo de Isaías 53 sofre calado, como cordeiro; um eunuco etíope lê esse texto na estrada de Gaza, e Filipe lhe anuncia Jesus.",
+  "leitura": { "ref": "Isa.53.7-9", "foco": 7, "segunda": "Act.8.30-35" },
+  "ligacao": { "titulo": "Isaías 53 ↔ Atos 8", "frase": "O eunuco pergunta de quem o profeta fala, de si mesmo ou de outro; Filipe, “começando por esta Escritura”, lhe anuncia Jesus.", "xref": ["Act.8.32", "Isa.53.7-8"] },
+  "palavra": {
+    "idx": 6,
+    "sentido": "Seh é “cordeiro, ovelha”. Strong o define como “um membro do rebanho, isto é, ovelha ou cabra”. É a palavra da pergunta de Isaque em Gn 22:7-8 (“onde está o cordeiro?”, estudo do dia 4) e do cordeiro pascal de Êx 12:3 (dia 6). Calvino observa que na palavra “cordeiro” há provavelmente alusão aos sacrifícios da Lei. O Servo não só se cala como ovelha; ele é o cordeiro.",
+    "outras": ["Gen.22.8", "Exo.12.3"]
+  },
+  "contexto": { "campos": ["proposito"], "episodio": "O Servo sofredor", "lugares": false },
+  "referencias": ["Act.8.32-33", "1Pe.2.23", "Mat.26.63", "Mrk.15.5"],
+  "tradicao": {
+    "comentarios": [
+      { "id": "john-calvin", "ref": "Isa.53.7", "trecho": "Here the Prophet applauds the obedience of Christ in suffering death; for if his death had not been voluntary, he would not have been regarded as having satisfied for our disobedience.", "pt": "Aqui o profeta louva a obediência de Cristo ao sofrer a morte; pois, se a sua morte não tivesse sido voluntária, ele não seria considerado como tendo satisfeito pela nossa desobediência." },
+      { "id": "john-calvin", "ref": "Isa.53.7", "trecho": "In the word lamb there is probably an allusion to the sacrifices under the Law", "pt": "Na palavra “cordeiro” há provavelmente uma alusão aos sacrifícios da Lei" },
+      { "id": "geneva", "ref": "Isa.53.7", "trecho": "(k) But willingly and patiently obeyed his father's appointment, Mt 26:63, Ac 8:32.", "pt": "(k) Mas obedeceu de boa vontade e com paciência à determinação do seu Pai (Mt 26:63; At 8:32)." },
+      { "id": "jamieson-fausset-brown", "ref": "Isa.53.7", "trecho": "the exaction of the full penalty for our sins in His sufferings is probably alluded to.", "pt": "provavelmente se alude à cobrança da pena completa pelos nossos pecados nos seus sofrimentos." }
+    ],
+    "confissoes": [
+      { "doc": "cb", "k": "21", "ref": "Isa.53.7", "trecho": "We believe that Jesus Christ is a high priest forever according to the order of Melchizedek- made such by an oath- and that he presented himself in our name before his Father", "pt": "Cremos que Jesus Cristo é sumo sacerdote para sempre segundo a ordem de Melquisedeque — feito tal por juramento — e que se apresentou em nosso nome diante do seu Pai" },
+      { "doc": "ch", "k": "41", "ref": "Isa.53.9", "pt": "P. Por que ele foi sepultado? R. O seu sepultamento testificou que ele de fato morreu." }
+    ]
+  },
+  "devocional": {
+    "aplicacao": "O Servo é oprimido e humilhado, mas não abre a boca: como cordeiro levado ao matadouro, como ovelha muda diante dos tosquiadores. Calvino vê nesse silêncio a obediência voluntária de Cristo — se a sua morte não fosse voluntária, não satisfaria pela nossa desobediência. A nota de Genebra diz o mesmo: obedeceu de boa vontade à determinação do Pai. JFB lembra que o verbo “oprimido” é o de cobrar uma dívida: a pena dos nossos pecados foi cobrada dele. Os Evangelhos registram esse silêncio diante do sumo sacerdote, de Pilatos e de Herodes. Séculos depois, numa carruagem na estrada para Gaza, um oficial etíope lê exatamente esses versículos e pergunta: de quem fala o profeta? Filipe, começando por esse texto, lhe anuncia Jesus, e o etíope é batizado e segue o caminho alegre. Heidelberg acrescenta um detalhe do v. 9: o sepultamento confirma que ele morreu de verdade. Nada no sacrifício foi aparência.",
+    "perguntas": [
+      "Quando você é injustiçado, a sua primeira reação é se defender a qualquer custo? O que o silêncio de Cristo ensina (1Pe 2:23)?",
+      "Como o etíope, há algum texto da Bíblia que você lê sem entender? A quem você pode pedir ajuda?",
+      "Para quem você poderia, como Filipe, “começar por esta Escritura” e anunciar Jesus nesta semana?"
+    ],
+    "oracao": "Cordeiro de Deus, tu te calaste diante dos teus acusadores e entregaste a tua vida de boa vontade por mim. Obrigado pela tua obediência até a morte. Dá-me paciência quando eu for injustiçado e coragem para anunciar-te a quem busca entender. Amém.",
+    "apoio": ["Is 53:7-9 e At 8:30-35 (parte 1)", "seh, “cordeiro” (parte 2)", "episódio “O Servo sofredor” e propósito de Isaías (parte 3)", "Calvino, Genebra, JFB, Confissão Belga 21 e Heidelberg 41 (parte 4)", "At 8:32-33 e 1Pe 2:23 (OpenBible)"]
+  },
+  "musica": null
+}

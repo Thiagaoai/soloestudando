@@ -1,0 +1,275 @@
+{
+ "date": "2027-01-24",
+ "serie": "Os livros e as suas ligações (janeiro de 2027)",
+ "titulo": "O Espírito do Senhor está sobre mim",
+ "tema": "O ungido de Isaías 61 é enviado com boas-novas aos pobres e liberdade aos cativos; em Nazaré, Jesus lê o texto e diz: “hoje se cumpriu”.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Isa.61.1-3",
+  "rotulo": "Isaías 61:1-3",
+  "href": "/estudo/isaias/61?v=1-3",
+  "capitulo": "/estudo/isaias/61",
+  "foco": 1,
+  "texto": [
+   [
+    1,
+    "O Espírito do Senhor DEUS está sobre mim; pois o SENHOR me ungiu, para dar boas novas aos mansos; ele me enviou para sarar aos feridos de coração, para anunciar liberdade aos cativos, e libertação aos prisioneiros."
+   ],
+   [
+    2,
+    "Para anunciar o ano do favor do SENHOR, e o dia da vingança de nosso Deus; para consolar todos os tristes."
+   ],
+   [
+    3,
+    "Para ordenar aos tristes de Sião, que lhes seja dado ornamento no lugar de cinza, óleo de alegria no lugar de tristeza, vestes de louvor no lugar de espírito angustiado; para que sejam chamados de carvalhos da justiça, plantação do SENHOR; para que ele seja glorificado."
+   ]
+  ],
+  "segunda": {
+   "ref": "Luk.4.16-21",
+   "rotulo": "Lucas 4:16-21",
+   "href": "/estudo/lucas/4?v=16-21",
+   "texto": [
+    [
+     16,
+     "Ele foi a Nazaré, onde havia sido criado; e, conforme o seu costume, num dia de sábado, entrou na sinagoga; e levantou-se para ler."
+    ],
+    [
+     17,
+     "E foi-lhe dado o livro do profeta Isaías; e quando abriu o livro, achou o lugar onde estava escrito:"
+    ],
+    [
+     18,
+     "“O Espírito do Senhor [está ] sobre mim, porque ele me ungiu para evangelizar os pobres; enviou-me para curar os quebrantados de coração;"
+    ],
+    [
+     19,
+     "para proclamar liberdade aos cativos e dar vista aos cegos, para pôr em liberdade os oprimidos, para proclamar o ano agradável do Senhor”."
+    ],
+    [
+     20,
+     "E ele, fechando o livro, devolveu-o ao assistente, e se assentou. E os olhos de todos na sinagoga estavam fixos nele."
+    ],
+    [
+     21,
+     "Então ele começou a dizer-lhes: “Hoje esta escritura se cumpriu em vossos ouvidos”."
+    ]
+   ]
+  },
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Isa.61.1",
+  "rotulo": "Isaías 61:1",
+  "lingua": "hebraico",
+  "forma": "מָשַׁח֩",
+  "transliteracaoForma": "ma.Shach",
+  "glosaInterlinear": "he has anointed",
+  "lema": "מָשַׁח",
+  "transliteracao": "ma.shach",
+  "strong": "H4886",
+  "strongDef": "to rub with oil, i.e. to anoint; by implication, to consecrate; also to paint",
+  "strongKjv": "anoint, paint.",
+  "derivacao": "a primitive root;",
+  "bdb": "מָשַׁח vb. smear, anoint Qal 1. smear, house with colour (paint) 2. anoint, as consecration, solemn setting apart to an office, always by use of oil poured on the head 3. anoint, consecrate to religious service Niph. be anointed",
+  "abbottSmith": null,
+  "glosa": "to anoint",
+  "ocorrencias": 66,
+  "morfologia": {
+   "codigo": "HVqp3ms",
+   "resumo": "verbo (Qal, perfeito (qatal), 3ª, masculino, singular)",
+   "partes": [
+    "Tronco (binyan): Qal",
+    "Forma: perfeito (qatal)",
+    "Pessoa: 3ª",
+    "Gênero: masculino",
+    "Número: singular"
+   ]
+  },
+  "sentido": "Mashaḥ é “ungir”. Strong o define como “esfregar com óleo, isto é, ungir; por implicação, consagrar”. Dele vem mashiaḥ, “ungido” (estudo do dia 17). Reis, sacerdotes e às vezes profetas eram ungidos: Samuel unge Davi e o Espírito do SENHOR se apossa dele (1Sm 16:13); Moisés unge Arão e os seus filhos (Êx 28:41). Em Is 61 a unção vem junto com o Espírito e com uma missão: anunciar, curar, proclamar liberdade.",
+  "outras": [
+   {
+    "ref": "1Sa.16.13",
+    "rotulo": "1Sm 16:13",
+    "href": "/estudo/1-samuel/16?v=13",
+    "texto": "E Samuel tomou o chifre do azeite, e ungiu-o dentre seus irmãos: e desde aquele dia em diante o espírito do SENHOR tomou a Davi. Levantou-se logo Samuel, e voltou-se a Ramá."
+   },
+   {
+    "ref": "Exo.28.41",
+    "rotulo": "Êx 28:41",
+    "href": "/estudo/exodo/28?v=41",
+    "texto": "E com eles vestirás a Arão teu irmão, e a seus filhos com ele: e os ungirás, e os consagrarás, e santificarás, para que sejam meus sacerdotes."
+   },
+   {
+    "ref": "Psa.45.7",
+    "rotulo": "Sl 45:7",
+    "href": "/estudo/salmos/45?v=7",
+    "texto": "Tu amas a justiça e odeias a maldade; por isso Deus, teu Deus, te ungiu com óleo de alegria, mais que a teus companheiros."
+   }
+  ],
+  "href": "/lexico/H4886",
+  "fontes": [
+   "Texto hebraico e morfologia: TAHOT — Tyndale House/STEPBible (CC BY 4.0), do Códice de Leningrado (WLC/OSHB)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Brown-Driver-Briggs (1906)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Contexto político e cultural",
+    "texto": "A Assíria domina o Oriente Próximo. Na guerra siro-efraimita (734 a.C.), Acaz busca ajuda assíria em vez de confiar em Deus (Is 7). Samaria cai (722 a.C.) e Senaqueribe cerca Jerusalém (701 a.C.), que é livrada (Is 36–37). Isaías anuncia também o exílio babilônico e a libertação por Ciro (Is 44:28; 45:1).",
+    "fonte": "Contexto histórico do app — Isaías, “Contexto político e cultural”"
+   }
+  ],
+  "epoca": {
+   "nome": "Reino dividido",
+   "resumo": "Israel e Judá; profetas pré-exílicos; queda de Samaria.",
+   "ano": -697
+  },
+  "lugares": [],
+  "href": "/estudo/isaias/61?v=1&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: E. J. Young, An Introduction to the Old Testament (Eerdmans, 1949; ed. rev. 1964); E. J. Young, The Book of Isaiah (3 vols., 1965–1972); J. Bright, História de Israel (Paulus; orig. A History of Israel, 4ª ed. 2000); J. B. Pritchard (org.), Ancient Near Eastern Texts Relating to the Old Testament (Princeton, 3ª ed. 1969); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "Matthew Henry",
+    "obra": "Commentary on the Whole Bible (1706–1721)",
+    "ref": "Isa.61.1",
+    "rotulo": "Isaías 61:1",
+    "original": "He that is the best expositor of scripture has no doubt given us the best exposition of these verses, even our Lord Jesus himself",
+    "pt": "Aquele que é o melhor intérprete da Escritura sem dúvida nos deu a melhor exposição destes versículos: o próprio Senhor Jesus",
+    "href": "/estudo/isaias/61?v=1&aba=comentarios",
+    "fonte": "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Isaías 61:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Isa.61.1",
+    "rotulo": "Isaías 61:1",
+    "original": "were chiefly employed in pointing out the office of Christ, to whom belongs not only the publication of these things, but likewise the accomplishment of them.",
+    "pt": "ocupavam-se principalmente em apontar o ofício de Cristo, a quem pertence não só o anúncio destas coisas, mas também o seu cumprimento.",
+    "href": "/estudo/isaias/61?v=1&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Isaías 61:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Keil & Delitzsch",
+    "obra": "Biblical Commentary on the Old Testament (1857–1878)",
+    "ref": "Isa.61.1",
+    "rotulo": "Isaías 61:1",
+    "original": "The words of Jehovah Himself pass over here into the words of another, whom He has appointed as the Mediator of His gracious counsel.",
+    "pt": "As palavras do próprio Jeová passam aqui às palavras de outro, a quem ele designou como Mediador do seu conselho gracioso.",
+    "href": "/estudo/isaias/61?v=1&aba=comentarios",
+    "fonte": "Keil & Delitzsch, Biblical Commentary on the Old Testament (1857–1878), sobre Isaías 61:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Bíblia de Genebra",
+    "obra": "notas da Geneva Bible (1599)",
+    "ref": "Isa.61.1",
+    "rotulo": "Isaías 61:1",
+    "original": "(b) To them that are lively touched with the feeling of their sins. (c) Who are in the bondage of sin.",
+    "pt": "(b) Aos que são vivamente tocados pelo sentimento dos seus pecados. (c) Que estão na escravidão do pecado.",
+    "href": "/estudo/isaias/61?v=1&aba=comentarios",
+    "fonte": "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Isaías 61:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [
+   {
+    "documento": "Catecismo de Heidelberg",
+    "sigla": "CH",
+    "ano": 1563,
+    "secao": "P. 25",
+    "pergunta": "Since there is only one God, why do you speak of three persons, Father, Son, and Holy Spirit?",
+    "original": "Because God has so revealed Himself in His Word[2] that these three distinct persons are the one, true, eternal God.",
+    "pt": "P. Se há um só Deus, por que você fala de três pessoas: Pai, Filho e Espírito Santo? R. Porque Deus assim se revelou na sua Palavra: estas três pessoas distintas são o único, verdadeiro e eterno Deus.",
+    "href": "/confissoes/ch#s-25",
+    "fonte": "Catecismo de Heidelberg (1563), P. 25 — cita Isaías 61:1 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf"
+   }
+  ],
+  "fontes": [
+   "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Isaías 61:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Isaías 61:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Keil & Delitzsch, Biblical Commentary on the Old Testament (1857–1878), sobre Isaías 61:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Isaías 61:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Catecismo de Heidelberg (1563), P. 25 — cita Isaías 61:1 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "Isaías 61 fala de alguém sobre quem está o Espírito do Senhor DEUS, ungido para anunciar boas-novas aos humildes, curar os quebrantados, proclamar liberdade aos cativos e o ano aceitável do SENHOR. Keil e Delitzsch notam que a voz de Deus passa aqui à voz de um Mediador; Heidelberg 25 usa o versículo para mostrar o Pai, o Filho e o Espírito juntos. Calvino lembra que os profetas anunciavam essas coisas, mas o cumprimento pertence a Cristo. Henry diz que o melhor intérprete do texto foi o próprio Jesus: na sinagoga de Nazaré, ele lê esses versículos, para antes do “dia da vingança”, fecha o rolo e diz: “Hoje se cumpriu esta Escritura”. A nota de Genebra aplica: os quebrantados são os que sentem os seus pecados; os cativos, os que estão presos ao pecado. O ano aceitável do Senhor é agora, e o evangelho é anunciado aos pobres — inclusive aos pobres de espírito.",
+  "perguntas": [
+   "Em qual destas palavras você se reconhece hoje: pobre, quebrantado, cativo, preso, enlutado?",
+   "Jesus parou de ler antes do “dia da vingança” (Lc 4:19). O que isso diz sobre o tempo em que vivemos?",
+   "Como a sua igreja pode levar boas-novas concretas aos pobres e quebrantados da sua cidade?"
+  ],
+  "oracao": "Senhor Jesus, ungido pelo Espírito, tu vieste anunciar boas-novas aos pobres e liberdade aos cativos. Eu sou um desses pobres. Cura o meu coração quebrantado e solta-me de todo pecado que me prende. Usa-me para levar o teu ano aceitável a outros. Amém.",
+  "apoio": [
+   "Is 61:1-3 e Lc 4:16-21 (parte 1)",
+   "mashaḥ, “ungir” (parte 2)",
+   "contexto de Isaías (parte 3)",
+   "Henry, Calvino, Keil-Delitzsch, Genebra e Heidelberg 25 (parte 4)",
+   "Lc 4:18-19 e At 10:38 (OpenBible)"
+  ]
+ },
+ "ligacao": {
+  "titulo": "Isaías 61 ↔ Lucas 4",
+  "frase": "Na sinagoga de Nazaré, Jesus abre o rolo de Isaías, lê Is 61:1-2, fecha o livro e diz: “Hoje se cumpriu esta Escritura em vossos ouvidos”.",
+  "de": {
+   "ref": "Luk.4.18",
+   "rotulo": "Lc 4:18",
+   "href": "/estudo/lucas/4?v=18"
+  },
+  "para": {
+   "ref": "Isa.61.1",
+   "rotulo": "Is 61:1",
+   "href": "/estudo/isaias/61?v=1"
+  },
+  "votos": 251,
+  "fonte": "Referência cruzada: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Luk.4.18-19",
+    "rotulo": "Lc 4:18-19",
+    "href": "/estudo/lucas/4?v=18-19",
+    "votos": 301,
+    "texto": "“O Espírito do Senhor [está ] sobre mim, porque ele me ungiu para evangelizar os pobres; enviou-me para curar os quebrantados de coração;"
+   },
+   {
+    "ref": "Luk.7.22",
+    "rotulo": "Lc 7:22",
+    "href": "/estudo/lucas/7?v=22",
+    "votos": 163,
+    "texto": "E Jesus, respondendo, disse-lhes: “Ide, e anunciai a João as coisas que vós tendes visto e ouvido: que os cegos veem, os mancos andam, os leprosos são purificados, os surdos ouvem, os mortos ressuscitam, e aos pobres é anunciado o Evangelho."
+   },
+   {
+    "ref": "Act.10.38",
+    "rotulo": "At 10:38",
+    "href": "/estudo/atos/10?v=38",
+    "votos": 89,
+    "texto": "[acerca de ] Jesus de Nazaré, como Deus o ungiu com o Espírito Santo e com poder; ele andou fazendo o bem, e curando todos os oprimidos pelo diabo, porque Deus era com ele."
+   },
+   {
+    "ref": "Mat.11.5",
+    "rotulo": "Mt 11:5",
+    "href": "/estudo/mateus/11?v=5",
+    "votos": 136,
+    "texto": "os cegos veem, e os mancos andam; os leprosos são limpos, e os surdos ouvem; os mortos são ressuscitados, e aos pobres é anunciado o Evangelho;"
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": null
+}

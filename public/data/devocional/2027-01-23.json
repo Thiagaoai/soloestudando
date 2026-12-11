@@ -1,0 +1,284 @@
+{
+ "date": "2027-01-23",
+ "serie": "Os livros e as suas ligações (janeiro de 2027)",
+ "titulo": "Como cordeiro levado ao matadouro",
+ "tema": "O Servo de Isaías 53 sofre calado, como cordeiro; um eunuco etíope lê esse texto na estrada de Gaza, e Filipe lhe anuncia Jesus.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Isa.53.7-9",
+  "rotulo": "Isaías 53:7-9",
+  "href": "/estudo/isaias/53?v=7-9",
+  "capitulo": "/estudo/isaias/53",
+  "foco": 7,
+  "texto": [
+   [
+    7,
+    "Ele foi oprimido e afligido, porém não abriu sua boca; tal como cordeiro ele foi levado ao matadouro, e como ovelha muda perante seus tosquiadores, assim ele não abriu sua boca."
+   ],
+   [
+    8,
+    "Com opressão e julgamento ele foi removido; e quem falará de sua geração? Porque ele foi cortado da terra dos viventes; por causa da transgressão do meu povo ele foi ferido."
+   ],
+   [
+    9,
+    "E puseram sua sepultura com os perversos, e com um rico em sua morte; pois ele nunca fez injustiça, nem houve engano em sua boca."
+   ]
+  ],
+  "segunda": {
+   "ref": "Act.8.30-35",
+   "rotulo": "Atos 8:30-35",
+   "href": "/estudo/atos/8?v=30-35",
+   "texto": [
+    [
+     30,
+     "E Filipe, correndo, ouviu que ele lia o profeta Isaías, e disse: “Entendes o que estás lendo?”"
+    ],
+    [
+     31,
+     "E ele disse: “Como eu poderia, se alguém não me ensinar?” E pediu a Filipe que subisse e se assentasse junto a ele."
+    ],
+    [
+     32,
+     "E o lugar da Escritura que lia era este: “Como ovelha foi levado ao matadouro, e como um cordeiro fica mudo diante do que o tosquia, assim ele não abriu a sua boca."
+    ],
+    [
+     33,
+     "Em sua humilhação o justo julgamento lhe foi negado; e quem anunciará sua geração? Pois sua vida é tirada da terra”."
+    ],
+    [
+     34,
+     "E o eunuco, respondendo a Filipe, disse: “Eu te peço, de quem o profeta diz isto? De si mesmo, ou de algum outro?”"
+    ],
+    [
+     35,
+     "Então Filipe, abrindo sua boca, e começando nessa escritura, anunciou-lhe o Evangelho de Jesus."
+    ]
+   ]
+  },
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Isa.53.7",
+  "rotulo": "Isaías 53:7",
+  "lingua": "hebraico",
+  "forma": "כַּשֶּׂה֙",
+  "transliteracaoForma": "ka./Seh",
+  "glosaInterlinear": "like <the>/ sheep",
+  "lema": "שֶׂה",
+  "transliteracao": "seh",
+  "strong": "H7716",
+  "strongDef": "a member of a flock, i.e. a sheep or goat",
+  "strongKjv": "(lesser, small) cattle, ewe, goat, lamb, sheep. Compare H2089 (זֶה).",
+  "derivacao": "or שֵׂי; probably from H7582 (שָׁאָה) through the idea of pushing out to graze;",
+  "bdb": "שֶׂה n.m. and (less oft.) f. one of a flock, sheep (or goat)",
+  "abbottSmith": null,
+  "glosa": "sheep",
+  "ocorrencias": 39,
+  "morfologia": {
+   "codigo": "HRd/Ncbsa",
+   "resumo": "preposição + artigo + substantivo (comum, ambos os gêneros, singular, absoluto)",
+   "partes": [
+    "Tipo: comum",
+    "Gênero: ambos os gêneros",
+    "Número: singular",
+    "Estado: absoluto"
+   ]
+  },
+  "sentido": "Seh é “cordeiro, ovelha”. Strong o define como “um membro do rebanho, isto é, ovelha ou cabra”. É a palavra da pergunta de Isaque em Gn 22:7-8 (“onde está o cordeiro?”, estudo do dia 4) e do cordeiro pascal de Êx 12:3 (dia 6). Calvino observa que na palavra “cordeiro” há provavelmente alusão aos sacrifícios da Lei. O Servo não só se cala como ovelha; ele é o cordeiro.",
+  "outras": [
+   {
+    "ref": "Gen.22.8",
+    "rotulo": "Gn 22:8",
+    "href": "/estudo/genesis/22?v=8",
+    "texto": "E respondeu Abraão: Deus se proverá de cordeiro para o holocausto, filho meu. E iam juntos."
+   },
+   {
+    "ref": "Exo.12.3",
+    "rotulo": "Êx 12:3",
+    "href": "/estudo/exodo/12?v=3",
+    "texto": "Falai a toda a congregação de Israel, dizendo: No [dia ] dez deste mês tome para si cada um um cordeiro pelas famílias dos pais, um cordeiro por família:"
+   }
+  ],
+  "href": "/lexico/H7716",
+  "fontes": [
+   "Texto hebraico e morfologia: TAHOT — Tyndale House/STEPBible (CC BY 4.0), do Códice de Leningrado (WLC/OSHB)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Brown-Driver-Briggs (1906)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Propósito",
+    "texto": "Proclamar o Santo de Israel que julga e salva, chamar ao arrependimento e anunciar a redenção por meio do Messias Rei e do Servo sofredor.",
+    "fonte": "Contexto histórico do app — Isaías, “Propósito”"
+   },
+   {
+    "rotulo": "Episódio: O Servo sofredor",
+    "texto": "O quarto cântico do Servo descreve um inocente que sofre substitutivamente pelos pecados de muitos e é exaltado. O grande rolo de Isaías de Qumran (1QIsa, c. 125 a.C.) atesta o texto antes de Cristo. O NT o aplica a Jesus (At 8:32-35; 1Pe 2:22-25). (Data: Profecia do séc. VIII a.C..)",
+    "fonte": "Contexto histórico do app — episódios notáveis de Isaías"
+   }
+  ],
+  "epoca": {
+   "nome": "Reino dividido",
+   "resumo": "Israel e Judá; profetas pré-exílicos; queda de Samaria.",
+   "ano": -711
+  },
+  "lugares": [],
+  "href": "/estudo/isaias/53?v=7&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: E. J. Young, An Introduction to the Old Testament (Eerdmans, 1949; ed. rev. 1964); E. J. Young, The Book of Isaiah (3 vols., 1965–1972); J. Bright, História de Israel (Paulus; orig. A History of Israel, 4ª ed. 2000); J. B. Pritchard (org.), Ancient Near Eastern Texts Relating to the Old Testament (Princeton, 3ª ed. 1969); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Isa.53.7",
+    "rotulo": "Isaías 53:7",
+    "original": "Here the Prophet applauds the obedience of Christ in suffering death; for if his death had not been voluntary, he would not have been regarded as having satisfied for our disobedience.",
+    "pt": "Aqui o profeta louva a obediência de Cristo ao sofrer a morte; pois, se a sua morte não tivesse sido voluntária, ele não seria considerado como tendo satisfeito pela nossa desobediência.",
+    "href": "/estudo/isaias/53?v=7&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Isaías 53:7 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Isa.53.7",
+    "rotulo": "Isaías 53:7",
+    "original": "In the word lamb there is probably an allusion to the sacrifices under the Law",
+    "pt": "Na palavra “cordeiro” há provavelmente uma alusão aos sacrifícios da Lei",
+    "href": "/estudo/isaias/53?v=7&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Isaías 53:7 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Bíblia de Genebra",
+    "obra": "notas da Geneva Bible (1599)",
+    "ref": "Isa.53.7",
+    "rotulo": "Isaías 53:7",
+    "original": "(k) But willingly and patiently obeyed his father's appointment, Mt 26:63, Ac 8:32.",
+    "pt": "(k) Mas obedeceu de boa vontade e com paciência à determinação do seu Pai (Mt 26:63; At 8:32).",
+    "href": "/estudo/isaias/53?v=7&aba=comentarios",
+    "fonte": "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Isaías 53:7 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Jamieson, Fausset & Brown",
+    "obra": "Commentary Critical and Explanatory (1871)",
+    "ref": "Isa.53.7",
+    "rotulo": "Isaías 53:7",
+    "original": "the exaction of the full penalty for our sins in His sufferings is probably alluded to.",
+    "pt": "provavelmente se alude à cobrança da pena completa pelos nossos pecados nos seus sofrimentos.",
+    "href": "/estudo/isaias/53?v=7&aba=comentarios",
+    "fonte": "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Isaías 53:7 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [
+   {
+    "documento": "Confissão Belga",
+    "sigla": "CB",
+    "ano": 1561,
+    "secao": "Art. 21 — The Atonement",
+    "pergunta": null,
+    "original": "We believe that Jesus Christ is a high priest forever according to the order of Melchizedek- made such by an oath- and that he presented himself in our name before his Father",
+    "pt": "Cremos que Jesus Cristo é sumo sacerdote para sempre segundo a ordem de Melquisedeque — feito tal por juramento — e que se apresentou em nosso nome diante do seu Pai",
+    "href": "/confissoes/cb#s-21",
+    "fonte": "Confissão Belga (1561), Art. 21 — cita Isaías 53:7 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/belgic_confession.pdf"
+   },
+   {
+    "documento": "Catecismo de Heidelberg",
+    "sigla": "CH",
+    "ano": 1563,
+    "secao": "P. 41",
+    "pergunta": "Why was he buried?",
+    "original": "His burial testified that He had really died.[1]",
+    "pt": "P. Por que ele foi sepultado? R. O seu sepultamento testificou que ele de fato morreu.",
+    "href": "/confissoes/ch#s-41",
+    "fonte": "Catecismo de Heidelberg (1563), P. 41 — cita Isaías 53:9 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf"
+   }
+  ],
+  "fontes": [
+   "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Isaías 53:7 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Isaías 53:7 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Isaías 53:7 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Confissão Belga (1561), Art. 21 — cita Isaías 53:7 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/belgic_confession.pdf",
+   "Catecismo de Heidelberg (1563), P. 41 — cita Isaías 53:9 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "O Servo é oprimido e humilhado, mas não abre a boca: como cordeiro levado ao matadouro, como ovelha muda diante dos tosquiadores. Calvino vê nesse silêncio a obediência voluntária de Cristo — se a sua morte não fosse voluntária, não satisfaria pela nossa desobediência. A nota de Genebra diz o mesmo: obedeceu de boa vontade à determinação do Pai. JFB lembra que o verbo “oprimido” é o de cobrar uma dívida: a pena dos nossos pecados foi cobrada dele. Os Evangelhos registram esse silêncio diante do sumo sacerdote, de Pilatos e de Herodes. Séculos depois, numa carruagem na estrada para Gaza, um oficial etíope lê exatamente esses versículos e pergunta: de quem fala o profeta? Filipe, começando por esse texto, lhe anuncia Jesus, e o etíope é batizado e segue o caminho alegre. Heidelberg acrescenta um detalhe do v. 9: o sepultamento confirma que ele morreu de verdade. Nada no sacrifício foi aparência.",
+  "perguntas": [
+   "Quando você é injustiçado, a sua primeira reação é se defender a qualquer custo? O que o silêncio de Cristo ensina (1Pe 2:23)?",
+   "Como o etíope, há algum texto da Bíblia que você lê sem entender? A quem você pode pedir ajuda?",
+   "Para quem você poderia, como Filipe, “começar por esta Escritura” e anunciar Jesus nesta semana?"
+  ],
+  "oracao": "Cordeiro de Deus, tu te calaste diante dos teus acusadores e entregaste a tua vida de boa vontade por mim. Obrigado pela tua obediência até a morte. Dá-me paciência quando eu for injustiçado e coragem para anunciar-te a quem busca entender. Amém.",
+  "apoio": [
+   "Is 53:7-9 e At 8:30-35 (parte 1)",
+   "seh, “cordeiro” (parte 2)",
+   "episódio “O Servo sofredor” e propósito de Isaías (parte 3)",
+   "Calvino, Genebra, JFB, Confissão Belga 21 e Heidelberg 41 (parte 4)",
+   "At 8:32-33 e 1Pe 2:23 (OpenBible)"
+  ]
+ },
+ "ligacao": {
+  "titulo": "Isaías 53 ↔ Atos 8",
+  "frase": "O eunuco pergunta de quem o profeta fala, de si mesmo ou de outro; Filipe, “começando por esta Escritura”, lhe anuncia Jesus.",
+  "de": {
+   "ref": "Act.8.32",
+   "rotulo": "At 8:32",
+   "href": "/estudo/atos/8?v=32"
+  },
+  "para": {
+   "ref": "Isa.53.7-8",
+   "rotulo": "Is 53:7-8",
+   "href": "/estudo/isaias/53?v=7-8"
+  },
+  "votos": 68,
+  "fonte": "Referência cruzada: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Act.8.32-33",
+    "rotulo": "At 8:32-33",
+    "href": "/estudo/atos/8?v=32-33",
+    "votos": 37,
+    "texto": "E o lugar da Escritura que lia era este: “Como ovelha foi levado ao matadouro, e como um cordeiro fica mudo diante do que o tosquia, assim ele não abriu a sua boca."
+   },
+   {
+    "ref": "1Pe.2.23",
+    "rotulo": "1Pe 2:23",
+    "href": "/estudo/1-pedro/2?v=23",
+    "votos": 25,
+    "texto": "Quando o insultavam, ele não insultava de volta. Quando sofria, ele não ameaçava; em vez disso, entregava-se ao que julga de maneira justa."
+   },
+   {
+    "ref": "Mat.26.63",
+    "rotulo": "Mt 26:63",
+    "href": "/estudo/mateus/26?v=63",
+    "votos": 30,
+    "texto": "Jesus, porém, ficava calado. E o sumo sacerdote , insistindo, disse-lhe: “Demando-te em juramento ao Deus vivo que nos digas se tu és o Cristo, o Filho de Deus”."
+   },
+   {
+    "ref": "Mrk.15.5",
+    "rotulo": "Mc 15:5",
+    "href": "/estudo/marcos/15?v=5",
+    "votos": 14,
+    "texto": "Mas Jesus nada mais respondeu, de maneira que Pilatos ficou admirado."
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": null
+}

@@ -1,0 +1,276 @@
+{
+ "date": "2027-01-31",
+ "serie": "Os livros e as suas ligações (janeiro de 2027)",
+ "titulo": "A árvore da vida",
+ "tema": "A árvore da vida plantada no meio do Éden reaparece na nova Jerusalém, junto ao rio da água da vida: a Bíblia termina onde começou.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Gen.2.8-9",
+  "rotulo": "Gênesis 2:8-9",
+  "href": "/estudo/genesis/2?v=8-9",
+  "capitulo": "/estudo/genesis/2",
+  "foco": 9,
+  "texto": [
+   [
+    8,
+    "E havia o SENHOR Deus plantado um jardim em Éden ao oriente, e pôs ali ao homem que havia formado."
+   ],
+   [
+    9,
+    "E havia o SENHOR Deus feito nascer da terra toda árvore agradável à vista, e boa para comer: também a árvore da vida em meio do jardim, e a árvore do conhecimento do bem e do mal."
+   ]
+  ],
+  "segunda": {
+   "ref": "Rev.22.1-5",
+   "rotulo": "Apocalipse 22:1-5",
+   "href": "/estudo/apocalipse/22?v=1-5",
+   "texto": [
+    [
+     1,
+     "E ele me mostrou o rio puro da água da vida, claro como cristal, que vinha do trono de Deus e do Cordeiro."
+    ],
+    [
+     2,
+     "No meio de sua praça, e de um lado e do outro do rio, [estava ] a árvore da vida, que produz doze frutos, dando seu fruto a cada mês; e as folhas das árvores são para a saúde das nações."
+    ],
+    [
+     3,
+     "E não haverá mais maldição alguma; e nela estará o trono de Deus e do Cordeiro, e seus servos o servirão."
+    ],
+    [
+     4,
+     "E eles verão o rosto dele, e o nome dele [estará ] em suas testas."
+    ],
+    [
+     5,
+     "E ali não haverá mais noite, e não terão necessidade de lâmpada, nem de luz do sol; porque o Senhor Deus os ilumina; e reinarão para todo o sempre."
+    ]
+   ]
+  },
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Gen.2.9",
+  "rotulo": "Gênesis 2:9",
+  "lingua": "hebraico",
+  "forma": "הַֽחַיִּים֙",
+  "transliteracaoForma": "ha./chai.Yim",
+  "glosaInterlinear": "<the>/ life",
+  "lema": "חַיִּים",
+  "transliteracao": "chay.yim",
+  "strong": "H2416E",
+  "strongDef": "alive; hence, raw (flesh); fresh (plant, water, year), strong; also (as noun, especially in the feminine singular and masculine plural) life (or living thing), whether literally or figuratively",
+  "strongKjv": "[phrase] age, alive, appetite, (wild) beast, company, congregation, life(-time), live(-ly), living (creature, thing), maintenance, [phrase] merry, multitude, [phrase] (be) old, quick, raw, running, springing, troop.",
+  "derivacao": "from H2421 (חָיָה);",
+  "bdb": "חַיִּים n.m. pl. abstr. emph. life 1. life: physical 2. life: as welfare and happiness in king's presence 3. sustenance, maintenance",
+  "abbottSmith": null,
+  "glosa": "life",
+  "ocorrencias": 137,
+  "morfologia": {
+   "codigo": "HTd/Ncmpa",
+   "resumo": "partícula: artigo definido + substantivo (comum, masculino, plural, absoluto)",
+   "partes": [
+    "Tipo: comum",
+    "Gênero: masculino",
+    "Número: plural",
+    "Estado: absoluto"
+   ]
+  },
+  "sentido": "Ḥayyim é “vida” (a forma hebraica é plural). Strong o define como “vivo; daí cru (carne), fresco (planta, água), forte; também, como substantivo, vida”. ‘Ets ha-ḥayyim, “a árvore da vida”, está no centro do jardim. JFB explica o nome pelo caráter simbólico: sinal e selo de vida imortal; a nota de Genebra, sinal da vida recebida de Deus. A expressão volta em Gn 3:22-24, quando o caminho para ela é fechado, e em Provérbios, onde a sabedoria é “árvore de vida para os que a abraçam” (Pv 3:18). Moisés também a usa no apelo final: “escolhe, pois, a vida” (Dt 30:19).",
+  "outras": [
+   {
+    "ref": "Gen.3.22",
+    "rotulo": "Gn 3:22",
+    "href": "/estudo/genesis/3?v=22",
+    "texto": "E disse o SENHOR Deus: Eis que o homem é como um de Nos sabendo o bem e o mal; agora, pois, para que não estenda sua mão, e tome também da árvore da vida, e coma, e viva para sempre:"
+   },
+   {
+    "ref": "Pro.3.18",
+    "rotulo": "Pv 3:18",
+    "href": "/estudo/proverbios/3?v=18",
+    "texto": "Ela é uma árvore de vida para os que dela pegam; e bem-aventurados são todos os que a retêm."
+   },
+   {
+    "ref": "Deu.30.19",
+    "rotulo": "Dt 30:19",
+    "href": "/estudo/deuteronomio/30?v=19",
+    "texto": "Aos céus e a terra chamo por testemunhas hoje contra vós, que pus diante de vós a vida e a morte, a bênção e a maldição: escolhe, pois, a vida, para que vivas tu e tua descendência:"
+   }
+  ],
+  "href": "/lexico/H2416E",
+  "fontes": [
+   "Texto hebraico e morfologia: TAHOT — Tyndale House/STEPBible (CC BY 4.0), do Códice de Leningrado (WLC/OSHB)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Brown-Driver-Briggs (1906)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Propósito",
+    "texto": "Mostrar a origem de todas as coisas em Deus, a queda e a propagação do pecado, e a eleição graciosa de Abraão e de sua descendência como meio de bênção para todas as famílias da terra (Gn 12:3).",
+    "fonte": "Contexto histórico do app — Gênesis, “Propósito”"
+   },
+   {
+    "rotulo": "Episódio: Criação",
+    "texto": "O relato é uma polêmica contra as cosmogonias do Antigo Oriente: não há teogonia nem combate entre deuses; o sol e a lua, adorados como divindades, são apenas “luminares” criados. O homem é imagem de Deus e vice-regente, não escravo dos deuses como em Atrahasis. O sábado encerra a semana da criação. (Data: “No princípio”.)",
+    "fonte": "Contexto histórico do app — episódios notáveis de Gênesis"
+   }
+  ],
+  "epoca": {
+   "nome": "Origens",
+   "resumo": "Criação, queda, dilúvio, Babel (Gn 1–11).",
+   "ano": -4003
+  },
+  "lugares": [
+   "Assíria",
+   "Éden",
+   "Etiópia",
+   "Eufrates",
+   "Gihon",
+   "Havilah (of Eden)",
+   "Pison",
+   "Tigre"
+  ],
+  "href": "/estudo/genesis/2?v=9&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: E. J. Young, An Introduction to the Old Testament (Eerdmans, 1949; ed. rev. 1964); K. A. Kitchen, On the Reliability of the Old Testament (Eerdmans, 2003); J. B. Pritchard (org.), Ancient Near Eastern Texts Relating to the Old Testament (Princeton, 3ª ed. 1969); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856); O. P. Robertson, O Cristo dos Pactos (orig. The Christ of the Covenants, 1980))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "Bíblia de Genebra",
+    "obra": "notas da Geneva Bible (1599)",
+    "ref": "Gen.2.9",
+    "rotulo": "Gênesis 2:9",
+    "original": "(g) Who was a sign of the life received from God. (h) That is, of miserable experience, which came by disobeying God.",
+    "pt": "(g) Que era um sinal da vida recebida de Deus. (h) Isto é, [conhecimento] da experiência miserável que veio pela desobediência a Deus.",
+    "href": "/estudo/genesis/2?v=9&aba=comentarios",
+    "fonte": "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Gênesis 2:9 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Jamieson, Fausset & Brown",
+    "obra": "Commentary Critical and Explanatory (1871)",
+    "ref": "Gen.2.9",
+    "rotulo": "Gênesis 2:9",
+    "original": "Its prominent position where it must have been an object of daily observation and interest, was admirably fitted to keep man habitually in mind of God and futurity.",
+    "pt": "A sua posição de destaque, onde certamente era objeto de observação e interesse diários, servia admiravelmente para manter o homem habitualmente lembrado de Deus e do futuro.",
+    "href": "/estudo/genesis/2?v=9&aba=comentarios",
+    "fonte": "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Gênesis 2:9 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Matthew Henry",
+    "obra": "Commentary on the Whole Bible (1706–1721)",
+    "ref": "Gen.2.8",
+    "rotulo": "Gênesis 2:8",
+    "original": "he that made him took care to make him happy, if he could but have kept himself so and known when he was well off.",
+    "pt": "aquele que o fez cuidou de torná-lo feliz, se ele apenas tivesse sabido conservar-se assim e reconhecer quando estava bem.",
+    "href": "/estudo/genesis/2?v=8&aba=comentarios",
+    "fonte": "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Gênesis 2:8 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Gen.2.9",
+    "rotulo": "Gênesis 2:9",
+    "original": "that the cupidity of man might have the less excuse",
+    "pt": "para que a cobiça do homem tivesse menos desculpa",
+    "href": "/estudo/genesis/2?v=9&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Gênesis 2:9 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [],
+  "fontes": [
+   "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Gênesis 2:9 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Gênesis 2:9 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Gênesis 2:8 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Gênesis 2:9 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "Começamos janeiro em Gn 1 e terminamos em Gn 2, para fechar o círculo. Deus planta um jardim no Éden, cheio de árvores boas para a vista e para comer, e no meio põe duas: a árvore da vida e a árvore do conhecimento do bem e do mal. Calvino nota que a abundância deixava a cobiça humana sem desculpa; Henry diz que Deus fez o homem feliz, se ele soubesse reconhecer quando estava bem. JFB lembra que a árvore da vida, no centro, mantinha o homem lembrado de Deus e do futuro. Depois da queda, o caminho até ela foi fechado (Gn 3:22-24). A Bíblia inteira caminha até reabri-lo. Em Apocalipse 22, João vê o rio da água da vida saindo do trono de Deus e do Cordeiro e, dos dois lados do rio, a árvore da vida, que dá fruto todo mês e cujas folhas servem para a cura das nações. “Nunca mais haverá maldição.” O que Adão perdeu num jardim, o Cordeiro devolve numa cidade. Este mês vimos esse fio: Gênesis e Romanos, Êxodo e Hebreus, Isaías e os Evangelhos, Daniel e Apocalipse — um só livro, uma só história, um só Senhor.",
+  "perguntas": [
+   "Qual das ligações deste mês entre o Antigo e o Novo Testamento mais mudou o seu modo de ler a Bíblia?",
+   "O que significa para você hoje que “nunca mais haverá maldição” (Ap 22:3)?",
+   "Que hábito de leitura bíblica você quer levar de janeiro para o resto do ano?"
+  ],
+  "oracao": "Senhor, tu nos criaste para a vida e nos deste um jardim; nós escolhemos o caminho da morte. Obrigado porque o Cordeiro reabriu o caminho da árvore da vida. Faz-me andar neste ano à luz da tua palavra, do princípio ao fim, até ver a tua face. Amém.",
+  "apoio": [
+   "Gn 2:8-9 e Ap 22:1-5 (parte 1)",
+   "ḥayyim, “vida” (parte 2)",
+   "episódio da Criação e propósito de Gênesis (parte 3)",
+   "Genebra, JFB, Henry e Calvino (parte 4); nenhuma confissão do app cita Gn 2:9",
+   "Ap 22:14 e Ap 2:7 (OpenBible)"
+  ]
+ },
+ "ligacao": {
+  "titulo": "Gênesis 2 ↔ Apocalipse 22",
+  "frase": "A árvore da vida, que ficou guardada por querubins depois da queda (Gn 3:24), aparece de novo no fim, nos dois lados do rio, com folhas para a cura das nações — e “nunca mais haverá maldição”.",
+  "de": {
+   "ref": "Rev.22.2",
+   "rotulo": "Ap 22:2",
+   "href": "/estudo/apocalipse/22?v=2"
+  },
+  "para": {
+   "ref": "Gen.2.9",
+   "rotulo": "Gn 2:9",
+   "href": "/estudo/genesis/2?v=9"
+  },
+  "votos": 21,
+  "fonte": "Referência cruzada: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Rev.22.14",
+    "rotulo": "Ap 22:14",
+    "href": "/estudo/apocalipse/22?v=14",
+    "votos": 20,
+    "texto": "Benditos são os que guardam os mandamentos dele , para que tenham direito à árvore da vida, e possam entrar na cidade pelas portas."
+   },
+   {
+    "ref": "Rev.2.7",
+    "rotulo": "Ap 2:7",
+    "href": "/estudo/apocalipse/2?v=7",
+    "votos": 20,
+    "texto": "Quem tem ouvidos, ouça o que o Espírito diz às igrejas: Ao que vencer, eu lhe darei de comer da árvore da vida, que está no meio do paraíso de Deus."
+   },
+   {
+    "ref": "Gen.3.22",
+    "rotulo": "Gn 3:22",
+    "href": "/estudo/genesis/3?v=22",
+    "votos": 23,
+    "texto": "E disse o SENHOR Deus: Eis que o homem é como um de Nos sabendo o bem e o mal; agora, pois, para que não estenda sua mão, e tome também da árvore da vida, e coma, e viva para sempre:"
+   },
+   {
+    "ref": "Ezk.47.12",
+    "rotulo": "Ez 47:12",
+    "href": "/estudo/ezequiel/47?v=12",
+    "votos": 13,
+    "texto": "E junto do rio, em suas margens de um lado e do outro, crescerá toda árvore de comer; sua folha nunca cairá, nem seu fruto faltará; em [todos os ] seus meses produzirá frutos, porque suas águas saem do santuário; e seu fruto servirá de alimento, e sua folha de remédio.”"
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": {
+  "titulo": "We Wait for You",
+  "artista": "Caroline Cobb",
+  "ano": 2020,
+  "album": "A Seed, A Sunrise: Advent to Christmas Songs",
+  "lingua": "inglês",
+  "url": "https://open.spotify.com/track/40v73or918vZsLRcbshb8q",
+  "plataforma": "Spotify",
+  "tema": "Canção que parte de Gênesis 3 — o paraíso fechado — e termina com o paraíso aberto de novo na volta do Rei."
+ }
+}

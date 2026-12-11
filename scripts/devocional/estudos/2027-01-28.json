@@ -1,0 +1,35 @@
+{
+  "date": "2027-01-28",
+  "serie": "Os livros e as suas ligações (janeiro de 2027)",
+  "titulo": "As feras que sobem do mar",
+  "tema": "Daniel vê quatro feras saindo do mar agitado: os impérios do mundo; João, no Apocalipse, vê uma besta que junta os traços de todas elas.",
+  "leitura": { "ref": "Dan.7.1-8", "foco": 3, "segunda": "Rev.13.1-4" },
+  "ligacao": { "titulo": "Daniel 7 ↔ Apocalipse 13", "frase": "A besta que João vê subir do mar tem traços das feras de Daniel — leopardo, urso, leão, dez chifres —: o poder do mundo que se levanta contra Deus continua o mesmo, até que o Filho do Homem receba o reino.", "xref": ["Rev.13.1", "Dan.7.2-3"] },
+  "palavra": {
+    "idx": 1,
+    "sentido": "Ḥeva’ é a palavra aramaica para “animal, fera”; Strong a define simplesmente como “um animal”. JFB observa que não é a mesma palavra dos “seres viventes” que cercam o trono (Ap 4): os querubins representam a criação redimida; as feras representam os poderes do mundo em seu caráter animal, rastejante. O anjo explica a Daniel que as quatro feras são quatro reis que se levantariam da terra (Dn 7:17).",
+    "outras": ["Dan.7.17", "Dan.7.7"]
+  },
+  "contexto": { "campos": ["contexto"], "lugares": false },
+  "referencias": ["Rev.13.1", "Dan.7.17", "Dan.2.37-40", "Dan.7.4-8"],
+  "tradicao": {
+    "comentarios": [
+      { "id": "john-gill", "ref": "Dan.7.3", "trecho": "and these are the four monarchies, Babylonian, Persian, Grecian, and Roman", "pt": "e estas são as quatro monarquias: babilônica, persa, grega e romana" },
+      { "id": "jamieson-fausset-brown", "ref": "Dan.7.3", "trecho": "But the \"beasts\" here represent the world powers, in their beast-like, grovelling character.", "pt": "Mas as “feras” aqui representam os poderes do mundo em seu caráter bestial e rastejante." },
+      { "id": "geneva", "ref": "Dan.7.2", "trecho": "(b) Which signified that there wold be horrible troubles and afflictions in the world in all corners of the world, and at various times.", "pt": "(b) O que significava que haveria terríveis perturbações e aflições no mundo, em todos os seus cantos e em diversos tempos." },
+      { "id": "matthew-henry", "ref": "Dan.7.1", "trecho": "for when we are most retired from the world, and taken off from the things of sense, we are most fit for communion with God.", "pt": "pois, quando estamos mais retirados do mundo e afastados das coisas dos sentidos, estamos mais aptos para a comunhão com Deus." }
+    ],
+    "confissoes": []
+  },
+  "devocional": {
+    "aplicacao": "A visão é do primeiro ano de Belsazar — o rei que, segundo o contexto do app, os textos cuneiformes mostram como corregente de Nabonido. Os quatro ventos agitam o grande mar, e dele sobem quatro feras: um leão com asas de águia, um urso, um leopardo com quatro cabeças e uma quarta fera terrível, com dentes de ferro e dez chifres. Gill segue a leitura tradicional: Babilônia, Pérsia, Grécia e Roma. A nota de Genebra lê o mar agitado como as aflições que haveria em todos os cantos do mundo e em todos os tempos. JFB contrasta essas feras com os seres viventes do Apocalipse: os impérios, por mais gloriosos que pareçam, aos olhos de Deus têm caráter bestial. Em Apocalipse 13, João vê uma besta que junta tudo isso, e o mundo a admira: “quem é semelhante à besta?” Mas Daniel 7 continua (como vimos ontem) com tronos, livros abertos e o reino dado ao Filho do Homem. O mar não tem a última palavra.",
+    "perguntas": [
+      "Que poderes do mundo — políticos, econômicos, culturais — você tende a admirar como a multidão de Ap 13:4?",
+      "Como a visão de Daniel 7 inteira (feras e depois o trono) ajuda a enfrentar tempos de crise?",
+      "Henry diz que estamos mais aptos à comunhão com Deus quando nos afastamos do barulho. Onde está o seu silêncio diário?"
+    ],
+    "oracao": "Senhor, os impérios sobem e caem como ondas, mas o teu trono permanece. Livra-me de admirar o poder deste mundo e de temê-lo mais do que a ti. Firma o meu coração no reino do Filho do Homem, que não será destruído. Amém.",
+    "apoio": ["Dn 7:1-8 e Ap 13:1-4 (parte 1)", "ḥeva’, “fera” (parte 2)", "contexto de Daniel (parte 3)", "Gill, JFB, Genebra e Henry (parte 4); nenhuma confissão do app cita Dn 7:3", "Ap 13:1 e Dn 7:17 (OpenBible)"]
+  },
+  "musica": null
+}
