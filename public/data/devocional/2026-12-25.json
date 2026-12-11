@@ -1,0 +1,305 @@
+{
+ "date": "2026-12-25",
+ "serie": "Advento e Natal 2026",
+ "titulo": "Boas-novas de grande alegria",
+ "tema": "Natal: em Belém, cidade de Davi, nasce o Salvador, Cristo, o Senhor; e o anjo anuncia aos pastores uma alegria para todo o povo.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Luk.2.1-14",
+  "rotulo": "Lucas 2:1-14",
+  "href": "/estudo/lucas/2?v=1-14",
+  "capitulo": "/estudo/lucas/2",
+  "foco": 10,
+  "texto": [
+   [
+    1,
+    "E aconteceu naqueles dias que saiu um decreto da parte de César Augusto, para que todo o mundo fosse registrado."
+   ],
+   [
+    2,
+    "(Esse primeiro censo foi feito quando Quirino era governador da Síria.)"
+   ],
+   [
+    3,
+    "E todos foram se registrar, cada um à sua própria cidade."
+   ],
+   [
+    4,
+    "E José também subiu da Galileia, da cidade de Nazaré, à Judeia, à cidade de Davi, chamada Belém; (porque ele era da casa e família de Davi.)"
+   ],
+   [
+    5,
+    "a fim de se registrar com Maria, para com ele prometida em casamento, que estava grávida."
+   ],
+   [
+    6,
+    "E aconteceu que, estando eles ali, completaram-se os dias em que ela havia de dar à luz."
+   ],
+   [
+    7,
+    "E deu à luz seu filho primogênito, e o envolveu em panos, e o deitou numa manjedoura; porque não havia lugar para eles na hospedaria."
+   ],
+   [
+    8,
+    "E naquele mesmo distrito havia pastores que estavam no campo, e vigiavam o seu rebanho durante as vigílias da noite."
+   ],
+   [
+    9,
+    "E eis que um anjo do Senhor lhes apareceu, e a glória do Senhor os cercou de resplendor. E tiveram grande temor."
+   ],
+   [
+    10,
+    "E o anjo lhes disse: “Não temais; pois eis que vos dou notícias de grande alegria, que será para todo o povo:"
+   ],
+   [
+    11,
+    "que hoje, na cidade de Davi, vos nasceu o Salvador, que é Cristo, o Senhor."
+   ],
+   [
+    12,
+    "E isto vos [será ] por sinal: achareis o menino envolto em panos, deitado numa manjedoura”."
+   ],
+   [
+    13,
+    "E, no mesmo instante, apareceu com o anjo uma multidão de exércitos celestiais, louvando a Deus, e dizendo:"
+   ],
+   [
+    14,
+    "“Glória nas alturas a Deus, paz na terra, [e ] aos seres humanos, boa vontade ”."
+   ]
+  ],
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Luk.2.10",
+  "rotulo": "Lucas 2:10",
+  "lingua": "grego",
+  "forma": "εὐαγγελίζομαι",
+  "transliteracaoForma": "euangelizomai",
+  "glosaInterlinear": "I bring good news",
+  "lema": "εὐαγγελίζομαι",
+  "transliteracao": "euangelizomai",
+  "strong": "G2097",
+  "strongDef": " to announce good news (\"evangelize\") especially the gospel",
+  "strongKjv": "declare, bring (declare, show) glad (good) tidings, preach (the gospel)",
+  "derivacao": "from G2095 (εὖ) and G32 (ἄγγελος);",
+  "bdb": null,
+  "abbottSmith": "εὐαγγελίζω [in LXX for בָּשַׂר pi., hith.; for good news in general: 1Ki.31:9, al.; of God's loving kindness, Psa.40:10 96:2, and esp. of Messianic blessings, Isa.40:9 60:6, al. ;] to bring or announce glad tidings; __1. act. (only in late writers): with accusative of person(s), Rev.10:7; before ἐπί, with accusative of person(s), Rev.14:6; pass., of things, to be proclaimed as glad tidings: Luk.16",
+  "glosa": "to speak good news",
+  "ocorrencias": 52,
+  "morfologia": {
+   "codigo": "V-PMI-1S",
+   "resumo": "presente, média, indicativo, 1ª, singular",
+   "partes": [
+    "Classe: verbo",
+    "Tempo: presente",
+    "Voz: média",
+    "Modo: indicativo",
+    "Pessoa: 1ª",
+    "Número: singular"
+   ]
+  },
+  "sentido": "Euangelizomai é “anunciar boas-novas” — de eu, “bem”, e angelos, “mensageiro”, como registra Strong. Abbott-Smith mostra que, na Septuaginta, o verbo traduz o hebraico basar, usado para boas notícias em geral, para a bondade de Deus (Sl 40:9; 96:2) e sobretudo para as bênçãos messiânicas (Is 40:9; 60:6) — o “Sião, que anuncias boas novas” de Is 40, que lemos no dia 18. Henry traduz o v. 10 ao pé da letra: “eu vos evangelizo grande alegria”. É a primeira pregação do evangelho depois do nascimento, e quem a faz é um anjo, para pastores.",
+  "outras": [
+   {
+    "ref": "Luk.4.18",
+    "rotulo": "Lc 4:18",
+    "href": "/estudo/lucas/4?v=18",
+    "texto": "“O Espírito do Senhor [está ] sobre mim, porque ele me ungiu para evangelizar os pobres; enviou-me para curar os quebrantados de coração;"
+   },
+   {
+    "ref": "Rom.10.15",
+    "rotulo": "Rm 10:15",
+    "href": "/estudo/romanos/10?v=15",
+    "texto": "E como pregarão, se não forem enviados? Como está escrito: “Como são agradáveis os pés dos que anunciam o evangelho da paz, dos que anunciam as boas novas!”"
+   },
+   {
+    "ref": "Act.13.32",
+    "rotulo": "At 13:32",
+    "href": "/estudo/atos/13?v=32",
+    "texto": "E nós vos anunciamos o Evangelho da promessa que foi feita aos pais; ao qual Deus já nos cumpriu a nós, filhos deles, ressuscitando a Jesus."
+   }
+  ],
+  "href": "/lexico/G2097",
+  "fontes": [
+   "Texto grego e morfologia: TAGNT — Tyndale House/STEPBible (CC BY 4.0)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Abbott-Smith (1922)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Contexto político e cultural",
+    "texto": "Lucas situa os fatos na história imperial: César Augusto e o recenseamento sob Quirino (2:1-2), o 15º ano de Tibério (c. 28/29 d.C., 3:1), Pilatos, Herodes Antipas, Anás e Caifás. Escreve como historiador que investigou testemunhas oculares (1:1-4).",
+    "fonte": "Contexto histórico do app — Lucas, “Contexto político e cultural”"
+   },
+   {
+    "rotulo": "Episódio: O nascimento em Belém",
+    "texto": "Lucas liga o nascimento ao recenseamento ordenado por César Augusto. A menção a Quirino (Lc 2:2) é discutida; propostas incluem um primeiro registro antes de seu governo conhecido (6 d.C.) ou a tradução “antes de Quirino”. (Data: c. 6–4 a.C..)",
+    "fonte": "Contexto histórico do app — episódios notáveis de Lucas"
+   }
+  ],
+  "epoca": {
+   "nome": "Vida de Cristo",
+   "resumo": "Nascimento, ministério, morte e ressurreição (Evangelhos).",
+   "ano": 4
+  },
+  "lugares": [
+   "Belém",
+   "Galileia",
+   "Jerusalém",
+   "Judeia",
+   "Nazaré",
+   "Síria"
+  ],
+  "href": "/estudo/lucas/2?v=10&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: D. A. Carson & D. J. Moo, Introdução ao Novo Testamento (Vida Nova; orig. 2ª ed. 2005); D. Guthrie, New Testament Introduction (IVP, 4ª ed. 1990); Irineu de Lyon, Contra as Heresias III.1.1 (c. 180); Cânon Muratoriano (c. 180); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Luk.2.8",
+    "rotulo": "Lucas 2:8",
+    "original": "until men have peace with God, and are reconciled to him through the grace of Christ, all the joy that they experience is deceitful, and of short duration.",
+    "pt": "enquanto os homens não têm paz com Deus e não são reconciliados com ele pela graça de Cristo, toda a alegria que experimentam é enganosa e de curta duração.",
+    "href": "/estudo/lucas/2?v=8&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Lucas 2:8 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Luk.2.8",
+    "rotulo": "Lucas 2:8",
+    "original": "The commencement of solid joy is, to perceive the fatherly love of God toward us, which alone gives tranquillity to our minds.",
+    "pt": "O começo da alegria sólida é perceber o amor paternal de Deus para conosco, o único que dá tranquilidade às nossas mentes.",
+    "href": "/estudo/lucas/2?v=8&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Lucas 2:8 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Matthew Henry",
+    "obra": "Commentary on the Whole Bible (1706–1721)",
+    "ref": "Luk.2.8",
+    "rotulo": "Lucas 2:8",
+    "original": "Other works of God are for his glory, but the redemption of the world is for his glory in the highest.",
+    "pt": "As outras obras de Deus são para a sua glória, mas a redenção do mundo é para a sua glória nas alturas.",
+    "href": "/estudo/lucas/2?v=8&aba=comentarios",
+    "fonte": "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Lucas 2:8 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "John Gill",
+    "obra": "Exposition of the Old and New Testaments (1746–1763)",
+    "ref": "Luk.2.10",
+    "rotulo": "Lucas 2:10",
+    "original": "in which the good will and amazing love of Cod to man are displayed, and the promises, and prophecies relating to him fulfilled",
+    "pt": "no qual [nascimento] se mostram a boa vontade e o assombroso amor de Deus para com o homem, e se cumprem as promessas e profecias a respeito dele",
+    "href": "/estudo/lucas/2?v=10&aba=comentarios",
+    "fonte": "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Lucas 2:10 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [
+   {
+    "documento": "Catecismo de Heidelberg",
+    "sigla": "CH",
+    "ano": 1563,
+    "secao": "P. 18",
+    "pergunta": "But who is that Mediator who at the same time is true God and a true and righteous man?",
+    "original": "Our Lord Jesus Christ,[1] whom God made our wisdom, our righteousness and sanctification and redemption (I Corinthians 1:30).",
+    "pt": "P. Mas quem é esse Mediador que é ao mesmo tempo verdadeiro Deus e verdadeiro e justo homem? R. Nosso Senhor Jesus Cristo, a quem Deus fez para nós sabedoria, justiça, santificação e redenção (1Co 1:30).",
+    "href": "/confissoes/ch#s-18",
+    "fonte": "Catecismo de Heidelberg (1563), P. 18 — cita Lucas 2:11 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf"
+   },
+   {
+    "documento": "Breve Catecismo de Westminster",
+    "sigla": "BCW",
+    "ano": 1647,
+    "secao": "P. 27",
+    "pergunta": null,
+    "original": "Christ’s humiliation consisted in his being born, and that in a low condition",
+    "pt": "A humilhação de Cristo consistiu em ele nascer, e isso em condição humilde",
+    "href": "/confissoes/bcw#s-27",
+    "fonte": "Breve Catecismo de Westminster (1647), P. 27 — cita Lucas 2:7 como texto-prova; https://archive.org/details/bim_early-english-books-1641-1700_the-humble-advice-of-the_westminster-assembly-of-_1647_0"
+   }
+  ],
+  "fontes": [
+   "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Lucas 2:8 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Lucas 2:8 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Lucas 2:10 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Catecismo de Heidelberg (1563), P. 18 — cita Lucas 2:11 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf",
+   "Breve Catecismo de Westminster (1647), P. 27 — cita Lucas 2:7 como texto-prova; https://archive.org/details/bim_early-english-books-1641-1700_the-humble-advice-of-the_westminster-assembly-of-_1647_0"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "Lucas começa com o imperador: César Augusto manda recensear o mundo, e por isso José sobe da Galileia a Belém, a cidade de Davi (v. 1-4). O decreto de Roma serve à promessa de Miqueias que lemos no dia 17. O Filho de Deus nasce “em condição humilde”, como diz o Breve Catecismo — numa manjedoura, porque não havia lugar na hospedaria (v. 7). O primeiro anúncio vai para pastores no campo, à noite. O anjo diz literalmente “eu vos evangelizo grande alegria” (Henry). Calvino explica por que essa alegria é diferente: sem paz com Deus, toda alegria é enganosa e curta; a alegria sólida começa quando percebemos o amor paternal de Deus por nós. O conteúdo é uma pessoa: “hoje vos nasceu o Salvador, que é Cristo, o Senhor” (v. 11) — o Mediador, verdadeiro Deus e verdadeiro homem, confessa Heidelberg. E o coro responde: glória a Deus nas alturas, paz na terra. Henry: as outras obras são para a glória de Deus; a redenção é para a sua glória “nas alturas”. Feliz Natal.",
+  "perguntas": [
+   "De onde vem a sua alegria neste Natal: das circunstâncias ou da paz com Deus que Calvino chama de “alegria sólida”?",
+   "Os primeiros a ouvir foram pastores, gente simples. Quem, à sua volta, precisa ouvir hoje essa boa-nova?",
+   "Como você pode, como os pastores (v. 15-20), voltar do Natal “glorificando e louvando a Deus” nos dias comuns?"
+  ],
+  "oracao": "Glória a ti, Deus, nas alturas! Obrigado porque hoje nasceu o Salvador, Cristo, o Senhor, em Belém, como prometeste. Obrigado pela alegria que não depende das circunstâncias, mas da tua paz conosco. Que eu receba este presente com o coração humilde dos pastores e o anuncie com alegria. Em nome de Jesus. Amém.",
+  "apoio": [
+   "Lc 2:1-14 (parte 1)",
+   "euangelizomai e o basar da Septuaginta (parte 2)",
+   "episódio “O nascimento em Belém” e contexto romano (parte 3)",
+   "Calvino, Henry, Gill, Heidelberg 18 e Breve Catecismo 27 (parte 4)",
+   "Is 40:9 e Is 52:7 (OpenBible)"
+  ]
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Isa.40.9",
+    "rotulo": "Is 40:9",
+    "href": "/estudo/isaias/40?v=9",
+    "votos": 33,
+    "texto": "Ó Sião, que anuncias boas novas, sobe até um monte alto! Ó Jerusalém, que anuncias boas novas, levanta tua voz com força; levanta-a, não temas; dize as cidades de Judá: Eis [aqui ] o vosso Deus!"
+   },
+   {
+    "ref": "Isa.52.7",
+    "rotulo": "Is 52:7",
+    "href": "/estudo/isaias/52?v=7",
+    "votos": 21,
+    "texto": "Como são agradáveis sobre os montes os pés daquele que dá boas notícias, que anuncia a paz; que fala notícias do bem; que anuncia a salvação; do que diz a Sião: Teu Deus reina!"
+   },
+   {
+    "ref": "Gen.12.3",
+    "rotulo": "Gn 12:3",
+    "href": "/estudo/genesis/12?v=3",
+    "votos": 16,
+    "texto": "E abençoarei os que te abençoarem, e amaldiçoarei os que te amaldiçoarem; e em ti todas as famílias da terra serão benditas.”"
+   },
+   {
+    "ref": "Luk.2.31-32",
+    "rotulo": "Lc 2:31-32",
+    "href": "/estudo/lucas/2?v=31-32",
+    "votos": 10,
+    "texto": "que preparaste perante a face de todos os povos;"
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": {
+  "titulo": "Hallelujah, Christ Is Born",
+  "artista": "Caroline Cobb",
+  "ano": 2020,
+  "album": "A Seed, A Sunrise: Advent to Christmas Songs",
+  "lingua": "inglês",
+  "url": "https://open.spotify.com/track/092R2uDjTldFa8LywRwYrv",
+  "plataforma": "Spotify",
+  "tema": "Canção de Natal que narra Lucas 2 e Mateus 2: a manjedoura, os pastores e o anúncio do Salvador."
+ }
+}

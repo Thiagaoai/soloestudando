@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-31",
+ "serie": "Advento e Natal 2026",
+ "titulo": "A graça se manifestou",
+ "tema": "No último dia do ano: a graça de Deus já apareceu em Cristo, ensina-nos a viver neste tempo presente e nos faz aguardar o aparecimento da sua glória.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Tit.2.11-14",
+  "rotulo": "Tito 2:11-14",
+  "href": "/estudo/tito/2?v=11-14",
+  "capitulo": "/estudo/tito/2",
+  "foco": 11,
+  "texto": [
+   [
+    11,
+    "Porque a graça salvadora de Deus se manifestou a todos os homens."
+   ],
+   [
+    12,
+    "Ensinando-nos que, ao renunciarmos à irreverência e aos maus desejos mundanos, vivamos neste tempo presente de maneira sóbria, justa e devota."
+   ],
+   [
+    13,
+    "Aguardando a bem-aventurada esperança e o aparecimento da glória do grande Deus e nosso Salvador Jesus Cristo;"
+   ],
+   [
+    14,
+    "O qual deu a si mesmo por nós, para nos libertar de toda injustiça, e para purificar para si mesmo um povo particular, zeloso de boas obras."
+   ]
+  ],
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Tit.2.11",
+  "rotulo": "Tito 2:11",
+  "lingua": "grego",
+  "forma": "Ἐπεφάνη",
+  "transliteracaoForma": "Epephanē",
+  "glosaInterlinear": "Has appeared",
+  "lema": "ἐπιφαίνω",
+  "transliteracao": "epiphainō",
+  "strong": "G2014",
+  "strongDef": " to shine upon, i.e. become (literally) visible or (figuratively) known",
+  "strongKjv": "appear, give light",
+  "derivacao": "from G1909 (ἐπί) and G5316 (φαίνω);",
+  "bdb": null,
+  "abbottSmith": "ἐπι-φαίνω [in LXX for עוּר hi., etc. ;] __1. to show forth. __2. (= pass. in cl.) to appear: Act.27:20; with dative of person(s), Luk.1:79; metaphorically, Tit.3:4; with dative, Tit.2:11 (Cremer, 567).† (AS)",
+  "glosa": "to appear",
+  "ocorrencias": 4,
+  "morfologia": {
+   "codigo": "V-2API-3S",
+   "resumo": "segundo aoristo, passiva, indicativo, 3ª, singular",
+   "partes": [
+    "Classe: verbo",
+    "Tempo: segundo aoristo",
+    "Voz: passiva",
+    "Modo: indicativo",
+    "Pessoa: 3ª",
+    "Número: singular"
+   ]
+  },
+  "sentido": "Epiphainō junta epi, “sobre”, e phainō, “brilhar”. Strong o define como “brilhar sobre, isto é, tornar-se visível ou conhecido”, e Abbott-Smith dá “aparecer”, listando as quatro ocorrências: as estrelas que não “apareciam” na tempestade (At 27:20), a aurora que “ilumina” os que estão em trevas (Lc 1:79 — o cântico de Zacarias do dia 24), a bondade de Deus que “se manifestou” (Tt 3:4) e a graça que “se manifestou” em Tt 2:11. JFB traduz “brilhou”, ligando o versículo a Is 9:2. Dois versículos depois, Paulo usa o substantivo da mesma família, epiphaneia, para o “aparecimento” da glória que ainda aguardamos (v. 13): uma manifestação já aconteceu; a outra ainda vem.",
+  "outras": [
+   {
+    "ref": "Luk.1.79",
+    "rotulo": "Lc 1:79",
+    "href": "/estudo/lucas/1?v=79",
+    "texto": "para iluminar os que estão assentados em trevas e sombra de morte; a fim de guiar nossos pés pelo caminho da paz”."
+   },
+   {
+    "ref": "Tit.3.4",
+    "rotulo": "Tt 3:4",
+    "href": "/estudo/tito/3?v=4",
+    "texto": "Mas quando a bondade e amor de Deus nosso Salvador para a humanidade apareceu,"
+   },
+   {
+    "ref": "Act.27.20",
+    "rotulo": "At 27:20",
+    "href": "/estudo/atos/27?v=20",
+    "texto": "E não aparecendo ainda o sol, nem estrelas havia muitos dias, e sendo afligidos por não pouca tempestade, desde então tínhamos perdido toda a esperança de sermos salvos."
+   }
+  ],
+  "href": "/lexico/G2014",
+  "fontes": [
+   "Texto grego e morfologia: TAGNT — Tyndale House/STEPBible (CC BY 4.0)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Abbott-Smith (1922)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Destinatários",
+    "texto": "Tito, deixado em Creta para organizar as igrejas.",
+    "fonte": "Contexto histórico do app — Tito, “Destinatários”"
+   },
+   {
+    "rotulo": "Cenário",
+    "texto": "Ilha de Creta, cujos habitantes tinham má fama (Tt 1:12 cita o poeta cretense Epimênides).",
+    "fonte": "Contexto histórico do app — Tito, “Cenário”"
+   },
+   {
+    "rotulo": "Contexto político e cultural",
+    "texto": "Igrejas recém-formadas precisavam de presbíteros e enfrentavam mestres judaizantes enganadores.",
+    "fonte": "Contexto histórico do app — Tito, “Contexto político e cultural”"
+   }
+  ],
+  "epoca": {
+   "nome": "Igreja apostólica",
+   "resumo": "Atos, epístolas, Apocalipse.",
+   "ano": 65
+  },
+  "lugares": [],
+  "href": "/estudo/tito/2?v=11&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: D. A. Carson & D. J. Moo, Introdução ao Novo Testamento (Vida Nova; orig. 2ª ed. 2005); D. Guthrie, New Testament Introduction (IVP, 4ª ed. 1990); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Tit.2.11",
+    "rotulo": "Tito 2:11",
+    "original": "But the manifestation of the grace of God unavoidably carries along with it exhortations to a holy life.",
+    "pt": "Mas a manifestação da graça de Deus traz inevitavelmente consigo exortações a uma vida santa.",
+    "href": "/estudo/tito/2?v=11&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Tito 2:11 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Jamieson, Fausset & Brown",
+    "obra": "Commentary Critical and Explanatory (1871)",
+    "ref": "Tit.2.11",
+    "rotulo": "Tito 2:11",
+    "original": "hath appeared--Greek, \"hath been made to appear,\" or \"shine forth\" (Isa 9:2; Luk 1:79). \"hath been manifested\" (Tit 3:4), after having been long hidden in the loving counsels of God (Col 1:26; Ti2 1:9-10).",
+    "pt": "se manifestou — no grego, “foi feita aparecer” ou “brilhou” (Is 9:2; Lc 1:79); “foi manifestada” (Tt 3:4), depois de ter estado por muito tempo escondida nos amorosos conselhos de Deus (Cl 1:26; 2Tm 1:9-10).",
+    "href": "/estudo/tito/2?v=11&aba=comentarios",
+    "fonte": "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Tito 2:11 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Matthew Henry",
+    "obra": "Commentary on the Whole Bible (1706–1721)",
+    "ref": "Tit.2.11",
+    "rotulo": "Tito 2:11",
+    "original": "It hath appeared, or shone out more clearly and illustriously than ever before. The old dispensation was comparatively dark and shadowy; this is a clear and shining light",
+    "pt": "Ela se manifestou, ou brilhou mais clara e ilustremente do que nunca. A antiga dispensação era, em comparação, escura e cheia de sombras; esta é uma luz clara e brilhante",
+    "href": "/estudo/tito/2?v=11&aba=comentarios",
+    "fonte": "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Tito 2:11 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Tit.2.11",
+    "rotulo": "Tito 2:11",
+    "original": "\"He hath redeemed us,\" says Zacharias in his song, --\n\"that we may serve him in holiness and righteousness all the days of our life.\" (Luke 1:74, 75.)",
+    "pt": "“Ele nos redimiu”, diz Zacarias no seu cântico, “para que o sirvamos em santidade e justiça todos os dias da nossa vida” (Lc 1:74-75).",
+    "href": "/estudo/tito/2?v=11&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Tito 2:11 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [
+   {
+    "documento": "Catecismo de Heidelberg",
+    "sigla": "CH",
+    "ano": 1563,
+    "secao": "P. 1",
+    "pergunta": "What is your only comfort in life and death?",
+    "original": "That I am not my own,[1] but belong with body and soul, both in life and in death,[2] to my faithful Saviour Jesus Christ.[3] He has fully paid for all my sins with His precious blood,[4] and has set me free from all the power of the devil.[5] He also preserves me in such a way[6] that without the will of my heavenly Father not a hair can fall from my head;[7] indeed, all things must work together for my salvation.[8] Therefore, by His Holy Spirit He also assures me of eternal life[9] and makes me heartily willing and ready from now on to live for Him.[10]",
+    "pt": "P. Qual é o seu único consolo na vida e na morte? R. Que eu não pertenço a mim mesmo, mas pertenço de corpo e alma, tanto na vida como na morte, ao meu fiel Salvador Jesus Cristo. Ele pagou plenamente todos os meus pecados com o seu precioso sangue e me libertou de todo o poder do diabo. Ele também me preserva de tal maneira que sem a vontade do meu Pai celestial nem um fio de cabelo pode cair da minha cabeça; de fato, todas as coisas devem cooperar para a minha salvação. Por isso, pelo seu Espírito Santo, ele também me assegura a vida eterna e me torna disposto e pronto, de todo o coração, a viver para ele daqui em diante.",
+    "href": "/confissoes/ch#s-1",
+    "fonte": "Catecismo de Heidelberg (1563), P. 1 — cita Tito 2:14 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf"
+   },
+   {
+    "documento": "Catecismo de Heidelberg",
+    "sigla": "CH",
+    "ano": 1563,
+    "secao": "P. 52",
+    "pergunta": null,
+    "original": "In all my sorrow and persecution I lift up my head and eagerly await as judge from heaven the very same person who before has submitted Himself to the judgment of God for my sake, and has removed all the curse from me.",
+    "pt": "Em toda tristeza e perseguição, levanto a cabeça e aguardo ansiosamente como juiz, vindo do céu, a mesma pessoa que antes se submeteu por mim ao juízo de Deus e removeu de mim toda a maldição.",
+    "href": "/confissoes/ch#s-52",
+    "fonte": "Catecismo de Heidelberg (1563), P. 52 — cita Tito 2:13 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf"
+   }
+  ],
+  "fontes": [
+   "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Tito 2:11 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Tito 2:11 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Tito 2:11 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Catecismo de Heidelberg (1563), P. 1 — cita Tito 2:14 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf",
+   "Catecismo de Heidelberg (1563), P. 52 — cita Tito 2:13 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "Terminamos o Advento entre duas manifestações. A primeira já aconteceu: “a graça salvadora de Deus se manifestou” (v. 11). É a aurora de Lc 1:79 e a luz de Is 9:2, diz JFB — a graça que esteve escondida nos conselhos de Deus e brilhou em Belém. A segunda ainda vem: “aguardando a bem-aventurada esperança e o aparecimento da glória do grande Deus e nosso Salvador Jesus Cristo” (v. 13). Entre as duas está o “tempo presente”, e a graça não nos deixa parados nele: ela nos ensina a renunciar à impiedade e a viver de maneira sóbria, justa e piedosa (v. 12). Calvino insiste que a manifestação da graça traz inevitavelmente a exortação a uma vida santa, e lembra Zacarias: fomos redimidos para servir em santidade todos os dias. Tito estava em Creta, entre igrejas novas e uma cultura de má fama; nós estamos no último dia de 2026. Heidelberg resume para os dois: o meu único consolo é que não pertenço a mim mesmo, mas ao meu fiel Salvador — e é ele mesmo que eu aguardo.",
+  "perguntas": [
+   "Olhando para 2026, onde você viu a graça de Deus “se manifestar” na sua vida?",
+   "Que “impiedade” ou desejo mundano a graça está ensinando você a renunciar ao entrar em 2027 (v. 12)?",
+   "Como a pergunta 1 de Heidelberg — “a quem eu pertenço?” — pode orientar as suas decisões do novo ano?"
+  ],
+  "oracao": "Deus gracioso, a tua graça se manifestou em Jesus, e eu fui alcançado por ela. Obrigado por cada sinal da tua fidelidade neste ano. Ensina-me a viver no tempo presente de maneira sóbria, justa e piedosa, enquanto aguardo o aparecimento da glória do meu grande Deus e Salvador. Eu não pertenço a mim mesmo, mas a ti. Em nome de Jesus. Amém.",
+  "apoio": [
+   "Tt 2:11-14 (parte 1)",
+   "epiphainō e epiphaneia (parte 2)",
+   "destinatário, cenário e contexto de Tito (parte 3)",
+   "Calvino, JFB, Henry e Heidelberg 1 e 52 (parte 4)",
+   "Ef 2:8 e Jo 1:16-17 (OpenBible)"
+  ]
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Eph.2.8",
+    "rotulo": "Ef 2:8",
+    "href": "/estudo/efesios/2?v=8",
+    "votos": 61,
+    "texto": "Porque pela graça sois salvos, por meio da fé; e isto não [vem ] de vós; [é ] dom de Deus;"
+   },
+   {
+    "ref": "Jhn.1.16-17",
+    "rotulo": "Jo 1:16-17",
+    "href": "/estudo/joao/1?v=16-17",
+    "votos": 24,
+    "texto": "E todos nós recebemos também de sua plenitude, e graça sobre graça."
+   },
+   {
+    "ref": "Isa.60.1-3",
+    "rotulo": "Is 60:1-3",
+    "href": "/estudo/isaias/60?v=1-3",
+    "votos": 14,
+    "texto": "Levanta-te! Brilha! Porque é chegada a tua luz; e a glória do SENHOR já está raiando sobre ti."
+   },
+   {
+    "ref": "Isa.52.10",
+    "rotulo": "Is 52:10",
+    "href": "/estudo/isaias/52?v=10",
+    "votos": 18,
+    "texto": "O SENHOR expôs o seu santo braço perante os olhos de todas as nações; e todos os confins da terra verão a salvação de nosso Deus."
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": {
+  "titulo": "Christ Our Hope in Life and Death",
+  "artista": "Keith & Kristyn Getty, Matt Papa",
+  "ano": 2020,
+  "album": "single",
+  "lingua": "inglês",
+  "url": "https://www.youtube.com/watch?v=OibIi1rz7mw",
+  "plataforma": "YouTube (canal oficial Getty)",
+  "tema": "Hino inspirado na pergunta 1 do Catecismo de Heidelberg: qual é o nosso único consolo na vida e na morte."
+ }
+}

@@ -1,0 +1,277 @@
+{
+ "date": "2026-12-27",
+ "serie": "Advento e Natal 2026",
+ "titulo": "Os magos adoram o Rei",
+ "tema": "Sábios do Oriente seguem a estrela até Belém, prostram-se diante do menino e lhe oferecem ouro, incenso e mirra, enquanto Herodes trama em Jerusalém.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Mat.2.1-12",
+  "rotulo": "Mateus 2:1-12",
+  "href": "/estudo/mateus/2?v=1-12",
+  "capitulo": "/estudo/mateus/2",
+  "foco": 11,
+  "texto": [
+   [
+    1,
+    "E sendo Jesus já nascido em Belém da Judeia, nos dias do rei Herodes, eis que vieram uns magos do oriente a Jerusalém,"
+   ],
+   [
+    2,
+    "dizendo: “Onde está o Rei nascido dos judeus? Porque vimos sua estrela no oriente, e viemos adorá-lo”."
+   ],
+   [
+    3,
+    "E o rei Herodes, ouvindo [isso ] , ficou perturbado, e com ele toda Jerusalém."
+   ],
+   [
+    4,
+    "E tendo reunido todos os chefes dos sacerdotes e escribas do povo, perguntou-lhes onde o Cristo havia de nascer."
+   ],
+   [
+    5,
+    "E eles lhe disseram: “Em Belém da Judeia, porque assim está escrito pelo profeta:"
+   ],
+   [
+    6,
+    "‘E tu, Belém, terra de Judá, de maneira nenhuma és a menor entre as principais de Judá, porque de ti sairá o Guia que apascentará meu povo Israel’”."
+   ],
+   [
+    7,
+    "Então Herodes, chamando secretamente os magos, perguntou-lhes com precisão sobre o tempo em que a estrela havia aparecido."
+   ],
+   [
+    8,
+    "E, enviando-os a Belém, disse: “Ide, e investigai com precisão acerca do menino; e quando o achardes, avisai-me, para que também eu venha e o adore”."
+   ],
+   [
+    9,
+    "E havendo eles ouvido o rei, partiram. E eis que a estrela que tinham visto no oriente ia adiante deles, até que, chegando, ficou sobre onde o menino estava."
+   ],
+   [
+    10,
+    "E eles, vendo a estrela, alegraram-se muito com grande júbilo."
+   ],
+   [
+    11,
+    "E entrando na casa, acharam o menino com sua mãe Maria, e, prostrando-se, o adoraram. E abrindo seus tesouros, ofereceram-lhe presentes: ouro, incenso, e mirra."
+   ],
+   [
+    12,
+    "E sendo por divina revelação avisados em sonho que não voltassem a Herodes, partiram para sua terra por outro caminho."
+   ]
+  ],
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Mat.2.11",
+  "rotulo": "Mateus 2:11",
+  "lingua": "grego",
+  "forma": "προσεκύνησαν",
+  "transliteracaoForma": "prosekunēsan",
+  "glosaInterlinear": "they worshiped",
+  "lema": "προσκυνέω",
+  "transliteracao": "proskuneō",
+  "strong": "G4352",
+  "strongDef": " to fawn or crouch to, i.e. (literally or figuratively) prostrate oneself in homage (do reverence to, adore)",
+  "strongKjv": "worship",
+  "derivacao": "from G4314 (πρός) and a probable derivative of G2965 (κύων) (meaning to kiss, like a dog licking his master's hand);",
+  "bdb": null,
+  "abbottSmith": "προσ-κυνέω, -ῶ (κυνέω, to kiss), [in LXX chiefly for שָׁחָה hith. ;] to make obeisance, do reverence to, worship; __(a) prop. (as in cl., of the gods: Hdt., Æsch., Plat., al.), of God, Christ and supra-mundane beings: absol., Jhn.4:20 12:20, Act.8:27 24:11, Heb.11:21 (Westc., in l), Rev.11:1; πίπτειν καὶ π., Rev.5:14; with dative (of the significance of this constr. as com­pared with the usual cl.",
+  "glosa": "to worship",
+  "ocorrencias": 54,
+  "morfologia": {
+   "codigo": "V-AAI-3P",
+   "resumo": "aoristo, ativa, indicativo, 3ª, plural",
+   "partes": [
+    "Classe: verbo",
+    "Tempo: aoristo",
+    "Voz: ativa",
+    "Modo: indicativo",
+    "Pessoa: 3ª",
+    "Número: plural"
+   ]
+  },
+  "sentido": "Proskyneō é “prostrar-se, adorar”. Strong o descreve como “inclinar-se diante, isto é, prostrar-se em homenagem (reverenciar, adorar)”, e Abbott-Smith dá “fazer reverência, adorar”, observando que na Septuaginta traduz sobretudo o hebraico hishtaḥawah, “prostrar-se”. O verbo serve tanto para a homenagem a um rei quanto para a adoração a Deus; o contexto decide. Mateus o usa três vezes neste capítulo: os magos vêm “adorá-lo” (v. 2), Herodes finge que quer “adorá-lo” (v. 8), e no v. 11 os magos, “prostrando-se, o adoraram”. Em Hb 1:6 e Ap 5:14 é a adoração que os anjos e os anciãos dão a Deus e ao Cordeiro.",
+  "outras": [
+   {
+    "ref": "Mat.2.2",
+    "rotulo": "Mt 2:2",
+    "href": "/estudo/mateus/2?v=2",
+    "texto": "dizendo: “Onde está o Rei nascido dos judeus? Porque vimos sua estrela no oriente, e viemos adorá-lo”."
+   },
+   {
+    "ref": "Mat.14.33",
+    "rotulo": "Mt 14:33",
+    "href": "/estudo/mateus/14?v=33",
+    "texto": "Então aproximaram-se os que estavam no barco e o adoraram, dizendo: “Verdadeiramente tu és o Filho de Deus”."
+   },
+   {
+    "ref": "Heb.1.6",
+    "rotulo": "Hb 1:6",
+    "href": "/estudo/hebreus/1?v=6",
+    "texto": "E outra vez, quando introduz o primogênito ao mundo, diz: E todos os anjos de Deus o adorem."
+   }
+  ],
+  "href": "/lexico/G4352",
+  "fontes": [
+   "Texto grego e morfologia: TAGNT — Tyndale House/STEPBible (CC BY 4.0)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Abbott-Smith (1922)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Cenário",
+    "texto": "Galileia e Judeia, sob Herodes, o Grande (até 4 a.C.), seus filhos Arquelau e Herodes Antipas, e o prefeito romano Pôncio Pilatos (26–36 d.C.).",
+    "fonte": "Contexto histórico do app — Mateus, “Cenário”"
+   },
+   {
+    "rotulo": "Contexto político e cultural",
+    "texto": "A Palestina estava sob domínio romano. Fariseus (zelosos da lei oral), saduceus (aristocracia sacerdotal), herodianos e zelotes disputavam a vida religiosa e política; a expectativa messiânica era intensa. O Evangelho cita o AT dezenas de vezes com a fórmula “para que se cumprisse”.",
+    "fonte": "Contexto histórico do app — Mateus, “Contexto político e cultural”"
+   },
+   {
+    "rotulo": "Episódio: O nascimento de Jesus",
+    "texto": "Herodes, o Grande, idumeu feito rei pelos romanos, era conhecido por sua crueldade (mandou matar esposa e filhos, segundo Josefo). Os magos eram provavelmente sábios persas/babilônicos versados em astronomia. (Data: c. 6–4 a.C. (antes da morte de Herodes, 4 a.C.).)",
+    "fonte": "Contexto histórico do app — episódios notáveis de Mateus"
+   }
+  ],
+  "epoca": {
+   "nome": "Vida de Cristo",
+   "resumo": "Nascimento, ministério, morte e ressurreição (Evangelhos).",
+   "ano": -3
+  },
+  "lugares": [
+   "Belém",
+   "Egito",
+   "Galileia",
+   "Jerusalém",
+   "Judeia",
+   "Nazaré"
+  ],
+  "href": "/estudo/mateus/2?v=11&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: D. A. Carson & D. J. Moo, Introdução ao Novo Testamento (Vida Nova; orig. 2ª ed. 2005); D. Guthrie, New Testament Introduction (IVP, 4ª ed. 1990); Eusébio de Cesareia, História Eclesiástica (c. 325); Irineu de Lyon, Contra as Heresias III.1.1 (c. 180); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "Matthew Henry",
+    "obra": "Commentary on the Whole Bible (1706–1721)",
+    "ref": "Mat.2.9",
+    "rotulo": "Mateus 2:9",
+    "original": "We do not read that they gave such honour to Herod, though he was in the height of his royal grandeur; but to this babe they gave this honour, not only as to a king (then they would have done the same to Herod), but as to a God.",
+    "pt": "Não lemos que tenham dado tal honra a Herodes, embora ele estivesse no auge da sua grandeza real; mas a este bebê deram essa honra, não só como a um rei (então teriam feito o mesmo a Herodes), mas como a Deus.",
+    "href": "/estudo/mateus/2?v=9&aba=comentarios",
+    "fonte": "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Mateus 2:9 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Matthew Henry",
+    "obra": "Commentary on the Whole Bible (1706–1721)",
+    "ref": "Mat.2.9",
+    "rotulo": "Mateus 2:9",
+    "original": "for they came from a far country, to worship Christ; while the Jews, his kinsmen, would not stir a step, would not go to the next town to bid him welcome.",
+    "pt": "pois eles vieram de uma terra distante para adorar a Cristo, enquanto os judeus, seus parentes, não davam um passo, não iam à cidade vizinha para lhe dar as boas-vindas.",
+    "href": "/estudo/mateus/2?v=9&aba=comentarios",
+    "fonte": "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Mateus 2:9 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Mat.2.7",
+    "rotulo": "Mateus 2:7",
+    "original": "Our duty is, to adore him in a spiritual manner: for the lawful and reasonable worship which he demands is, that we consecrate first ourselves, and then all that we have, to his service.",
+    "pt": "O nosso dever é adorá-lo de modo espiritual: pois o culto legítimo e racional que ele requer é que consagremos primeiro a nós mesmos e depois tudo o que temos ao seu serviço.",
+    "href": "/estudo/mateus/2?v=7&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Mateus 2:7 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Jamieson, Fausset & Brown",
+    "obra": "Commentary Critical and Explanatory (1871)",
+    "ref": "Mat.2.11",
+    "rotulo": "Mateus 2:11",
+    "original": "and fell down and worshipped him--Clearly this was no civil homage to a petty Jewish king, whom these star-guided strangers came so far, and inquired so eagerly, and rejoiced with such exceeding joy, to pay, but a lofty spiritual homage.",
+    "pt": "e, prostrando-se, o adoraram — claramente não era uma homenagem civil a um pequeno rei judeu, que esses estrangeiros guiados pela estrela teriam vindo de tão longe, perguntado com tanto empenho e se alegrado com tão grande alegria para prestar, mas uma elevada homenagem espiritual.",
+    "href": "/estudo/mateus/2?v=11&aba=comentarios",
+    "fonte": "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Mateus 2:11 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [],
+  "fontes": [
+   "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Mateus 2:9 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Mateus 2:7 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Mateus 2:11 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "Mateus coloca dois reis frente a frente. Herodes, o idumeu feito rei por Roma, conhecido pela crueldade, está em Jerusalém com os escribas e as Escrituras abertas (eles sabem citar Miqueias, v. 5-6), mas não dá um passo até Belém. Os magos, estrangeiros do Oriente, atravessam distâncias, alegram-se “com grande alegria” ao rever a estrela (v. 10) e se prostram diante de um menino numa casa comum. Henry nota que não lemos que tenham se prostrado diante de Herodes no seu palácio; diante do menino, sim — não só como a um rei, mas como a Deus. JFB concorda: não era homenagem civil, mas espiritual. O verbo do dia, proskyneō, é o mesmo que Herodes usa para fingir devoção (v. 8): dá para falar de adoração e conspirar contra Cristo ao mesmo tempo. Calvino aplica: o culto que Cristo quer é que consagremos primeiro a nós mesmos e depois tudo o que temos. Os presentes vêm depois da prostração.",
+  "perguntas": [
+   "Você se parece mais com os escribas — sabem onde Cristo está, mas não vão — ou com os magos, que se movem para adorar?",
+   "Há em você algo da adoração fingida de Herodes, que fala em adorar mas protege o próprio trono?",
+   "Calvino diz que Cristo quer primeiro a nós mesmos, depois o que temos. Que “presente” você precisa oferecer depois de se prostrar?"
+  ],
+  "oracao": "Senhor Jesus, Rei dos judeus e Senhor das nações, tu atraíste os magos de longe para se prostrarem diante de ti. Livra-me da adoração fingida e do conhecimento que não se move. Eu me entrego a ti primeiro, e depois tudo o que tenho. Recebe o meu louvor como ouro, incenso e mirra. Amém.",
+  "apoio": [
+   "Mt 2:1-12 (parte 1)",
+   "proskyneō, “prostrar-se, adorar” (parte 2)",
+   "episódio “O nascimento de Jesus”, cenário de Herodes (parte 3)",
+   "Henry, Calvino e JFB (parte 4); as confissões do app que citam Mt 2 tratam do magistrado civil, fora do tema",
+   "Is 60:6 e Sl 72:10 (OpenBible)"
+  ]
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Isa.60.6",
+    "rotulo": "Is 60:6",
+    "href": "/estudo/isaias/60?v=6",
+    "votos": 37,
+    "texto": "Multidão de camelos te cobrirá; dromedários de Midiã e Efá, todos virão de Sabá; trarão ouro e incenso, e declararão louvores ao SENHOR."
+   },
+   {
+    "ref": "Psa.72.10",
+    "rotulo": "Sl 72:10",
+    "href": "/estudo/salmos/72?v=10",
+    "votos": 27,
+    "texto": "Os reis de Társis e das ilhas trarão tributos; os reis de Sabá e Sebá oferecerão presentes."
+   },
+   {
+    "ref": "Psa.95.6",
+    "rotulo": "Sl 95:6",
+    "href": "/estudo/salmos/95?v=6",
+    "votos": 16,
+    "texto": "Vinde, adoremos, e estejamos prostrados; ajoelhemos diante do SENHOR, nosso Criador."
+   },
+   {
+    "ref": "Mat.14.33",
+    "rotulo": "Mt 14:33",
+    "href": "/estudo/mateus/14?v=33",
+    "votos": 8,
+    "texto": "Então aproximaram-se os que estavam no barco e o adoraram, dizendo: “Verdadeiramente tu és o Filho de Deus”."
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": {
+  "titulo": "Joy (As Far as the Curse Is Found)",
+  "artista": "Caroline Cobb",
+  "ano": 2020,
+  "album": "A Seed, A Sunrise: Advent to Christmas Songs",
+  "lingua": "inglês",
+  "url": "https://open.spotify.com/track/59nYuFAK6QfbjbLqB3wK1b",
+  "plataforma": "Spotify",
+  "tema": "Canção sobre a encarnação que convida a ir com os magos, depor os tesouros e adorar o Rei."
+ }
+}

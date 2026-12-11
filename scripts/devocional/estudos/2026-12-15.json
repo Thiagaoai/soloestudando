@@ -3,14 +3,32 @@
   "serie": "Advento e Natal 2026",
   "titulo": "Um menino nos nasceu",
   "tema": "Sobre um povo em trevas brilha uma grande luz: um menino, um filho dado, cujo nome é Maravilhoso, Conselheiro, Deus Forte, Pai da Eternidade, Príncipe da Paz.",
-  "leitura": { "ref": "Isa.9.2-7", "foco": 6 },
+  "leitura": {
+    "ref": "Isa.9.2-7",
+    "foco": 6
+  },
   "palavra": {
     "idx": 13,
     "sentido": "Pele’ é “maravilha”. Strong o define como “milagre” (KJV: “coisa maravilhosa, maravilha”) e o BDB como “maravilha, como algo incomum, extraordinário”. No Antigo Testamento a palavra quase sempre descreve atos que só Deus faz, como no cântico do mar: “fazes maravilhas” (Êx 15:11). Em Is 9:6 é o primeiro título do menino. JFB liga esse nome a Jz 13:18, onde o anjo do SENHOR diz que o seu nome é “maravilhoso”.",
-    "outras": ["Exo.15.11", "Psa.77.14", "Isa.25.1"]
+    "outras": [
+      "Exo.15.11",
+      "Psa.77.14",
+      "Isa.25.1"
+    ]
   },
-  "contexto": { "campos": ["contexto", "proposito"], "episodio": "O sinal do Emanuel" },
-  "referencias": ["Luk.2.11", "Mat.28.18", "Jhn.14.27", "Eph.2.14-18"],
+  "contexto": {
+    "campos": [
+      "contexto",
+      "proposito"
+    ],
+    "episodio": "O sinal do Emanuel"
+  },
+  "referencias": [
+    "Luk.2.11",
+    "Mat.28.18",
+    "Jhn.14.27",
+    "Eph.2.14-18"
+  ],
   "tradicao": {
     "comentarios": [
       {
@@ -61,7 +79,22 @@
       "Como o fato de o menino ser “dado” — dádiva, não conquista — muda a sua maneira de esperar o Natal?"
     ],
     "oracao": "Deus Forte, tu fizeste brilhar uma grande luz sobre os que andavam em trevas. Obrigado pelo menino que nasceu e pelo Filho que nos foi dado. Coloco diante de ti o que pesa sobre os meus ombros; governa a minha vida com o teu juízo e a tua justiça, e dá-me a tua paz. Em nome de Jesus, o Príncipe da Paz. Amém.",
-    "apoio": ["Is 9:2-7 (parte 1)", "pele’, “maravilha” (parte 2)", "contexto assírio e propósito de Isaías (parte 3)", "Calvino, Keil-Delitzsch, JFB, Genebra, Catecismo Maior 11 e Breve Catecismo 23 (parte 4)", "Lc 2:11 (OpenBible)"]
+    "apoio": [
+      "Is 9:2-7 (parte 1)",
+      "pele’, “maravilha” (parte 2)",
+      "contexto assírio e propósito de Isaías (parte 3)",
+      "Calvino, Keil-Delitzsch, JFB, Genebra, Catecismo Maior 11 e Breve Catecismo 23 (parte 4)",
+      "Lc 2:11 (OpenBible)"
+    ]
   },
-  "musica": null
+  "musica": {
+    "titulo": "isaías 9",
+    "artista": "Purples",
+    "ano": 2023,
+    "album": "natal da PALAVRA",
+    "lingua": "português",
+    "url": "https://www.youtube.com/watch?v=2HYVZ8bo624",
+    "plataforma": "YouTube (canal oficial Purples)",
+    "tema": "Canção tirada de Isaías 9: o povo que andava em trevas vê a luz do menino que nos nasceu."
+  }
 }

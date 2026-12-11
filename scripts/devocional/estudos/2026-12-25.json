@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-25",
+  "serie": "Advento e Natal 2026",
+  "titulo": "Boas-novas de grande alegria",
+  "tema": "Natal: em Belém, cidade de Davi, nasce o Salvador, Cristo, o Senhor; e o anjo anuncia aos pastores uma alegria para todo o povo.",
+  "leitura": {
+    "ref": "Luk.2.1-14",
+    "foco": 10
+  },
+  "palavra": {
+    "idx": 9,
+    "sentido": "Euangelizomai é “anunciar boas-novas” — de eu, “bem”, e angelos, “mensageiro”, como registra Strong. Abbott-Smith mostra que, na Septuaginta, o verbo traduz o hebraico basar, usado para boas notícias em geral, para a bondade de Deus (Sl 40:9; 96:2) e sobretudo para as bênçãos messiânicas (Is 40:9; 60:6) — o “Sião, que anuncias boas novas” de Is 40, que lemos no dia 18. Henry traduz o v. 10 ao pé da letra: “eu vos evangelizo grande alegria”. É a primeira pregação do evangelho depois do nascimento, e quem a faz é um anjo, para pastores.",
+    "outras": [
+      "Luk.4.18",
+      "Rom.10.15",
+      "Act.13.32"
+    ]
+  },
+  "contexto": {
+    "campos": [
+      "contexto"
+    ],
+    "episodio": "O nascimento em Belém"
+  },
+  "referencias": [
+    "Isa.40.9",
+    "Isa.52.7",
+    "Gen.12.3",
+    "Luk.2.31-32"
+  ],
+  "tradicao": {
+    "comentarios": [
+      {
+        "id": "john-calvin",
+        "ref": "Luk.2.8",
+        "trecho": "until men have peace with God, and are reconciled to him through the grace of Christ, all the joy that they experience is deceitful, and of short duration.",
+        "pt": "enquanto os homens não têm paz com Deus e não são reconciliados com ele pela graça de Cristo, toda a alegria que experimentam é enganosa e de curta duração."
+      },
+      {
+        "id": "john-calvin",
+        "ref": "Luk.2.8",
+        "trecho": "The commencement of solid joy is, to perceive the fatherly love of God toward us, which alone gives tranquillity to our minds.",
+        "pt": "O começo da alegria sólida é perceber o amor paternal de Deus para conosco, o único que dá tranquilidade às nossas mentes."
+      },
+      {
+        "id": "matthew-henry",
+        "ref": "Luk.2.8",
+        "trecho": "Other works of God are for his glory, but the redemption of the world is for his glory in the highest.",
+        "pt": "As outras obras de Deus são para a sua glória, mas a redenção do mundo é para a sua glória nas alturas."
+      },
+      {
+        "id": "john-gill",
+        "ref": "Luk.2.10",
+        "trecho": "in which the good will and amazing love of Cod to man are displayed, and the promises, and prophecies relating to him fulfilled",
+        "pt": "no qual [nascimento] se mostram a boa vontade e o assombroso amor de Deus para com o homem, e se cumprem as promessas e profecias a respeito dele"
+      }
+    ],
+    "confissoes": [
+      {
+        "doc": "ch",
+        "k": "18",
+        "ref": "Luk.2.11",
+        "pt": "P. Mas quem é esse Mediador que é ao mesmo tempo verdadeiro Deus e verdadeiro e justo homem? R. Nosso Senhor Jesus Cristo, a quem Deus fez para nós sabedoria, justiça, santificação e redenção (1Co 1:30)."
+      },
+      {
+        "doc": "bcw",
+        "k": "27",
+        "ref": "Luk.2.7",
+        "trecho": "Christ’s humiliation consisted in his being born, and that in a low condition",
+        "pt": "A humilhação de Cristo consistiu em ele nascer, e isso em condição humilde"
+      }
+    ]
+  },
+  "devocional": {
+    "aplicacao": "Lucas começa com o imperador: César Augusto manda recensear o mundo, e por isso José sobe da Galileia a Belém, a cidade de Davi (v. 1-4). O decreto de Roma serve à promessa de Miqueias que lemos no dia 17. O Filho de Deus nasce “em condição humilde”, como diz o Breve Catecismo — numa manjedoura, porque não havia lugar na hospedaria (v. 7). O primeiro anúncio vai para pastores no campo, à noite. O anjo diz literalmente “eu vos evangelizo grande alegria” (Henry). Calvino explica por que essa alegria é diferente: sem paz com Deus, toda alegria é enganosa e curta; a alegria sólida começa quando percebemos o amor paternal de Deus por nós. O conteúdo é uma pessoa: “hoje vos nasceu o Salvador, que é Cristo, o Senhor” (v. 11) — o Mediador, verdadeiro Deus e verdadeiro homem, confessa Heidelberg. E o coro responde: glória a Deus nas alturas, paz na terra. Henry: as outras obras são para a glória de Deus; a redenção é para a sua glória “nas alturas”. Feliz Natal.",
+    "perguntas": [
+      "De onde vem a sua alegria neste Natal: das circunstâncias ou da paz com Deus que Calvino chama de “alegria sólida”?",
+      "Os primeiros a ouvir foram pastores, gente simples. Quem, à sua volta, precisa ouvir hoje essa boa-nova?",
+      "Como você pode, como os pastores (v. 15-20), voltar do Natal “glorificando e louvando a Deus” nos dias comuns?"
+    ],
+    "oracao": "Glória a ti, Deus, nas alturas! Obrigado porque hoje nasceu o Salvador, Cristo, o Senhor, em Belém, como prometeste. Obrigado pela alegria que não depende das circunstâncias, mas da tua paz conosco. Que eu receba este presente com o coração humilde dos pastores e o anuncie com alegria. Em nome de Jesus. Amém.",
+    "apoio": [
+      "Lc 2:1-14 (parte 1)",
+      "euangelizomai e o basar da Septuaginta (parte 2)",
+      "episódio “O nascimento em Belém” e contexto romano (parte 3)",
+      "Calvino, Henry, Gill, Heidelberg 18 e Breve Catecismo 27 (parte 4)",
+      "Is 40:9 e Is 52:7 (OpenBible)"
+    ]
+  },
+  "musica": {
+    "titulo": "Hallelujah, Christ Is Born",
+    "artista": "Caroline Cobb",
+    "ano": 2020,
+    "album": "A Seed, A Sunrise: Advent to Christmas Songs",
+    "lingua": "inglês",
+    "url": "https://open.spotify.com/track/092R2uDjTldFa8LywRwYrv",
+    "plataforma": "Spotify",
+    "tema": "Canção de Natal que narra Lucas 2 e Mateus 2: a manjedoura, os pastores e o anúncio do Salvador."
+  }
+}

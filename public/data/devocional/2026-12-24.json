@@ -1,0 +1,283 @@
+{
+ "date": "2026-12-24",
+ "serie": "Advento e Natal 2026",
+ "titulo": "O sol nascente nos visitou",
+ "tema": "Na véspera do Natal, Zacarias bendiz o Deus que, pela sua terna misericórdia, fez a aurora do alto visitar os que estão em trevas.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Luk.1.67-79",
+  "rotulo": "Lucas 1:67-79",
+  "href": "/estudo/lucas/1?v=67-79",
+  "capitulo": "/estudo/lucas/1",
+  "foco": 78,
+  "texto": [
+   [
+    67,
+    "E Zacarias, seu pai, foi cheio do Espírito Santo, e profetizou, dizendo:"
+   ],
+   [
+    68,
+    "“Bendito [seja ] o Senhor, Deus de Israel, porque visitou e operou redenção ao seu povo."
+   ],
+   [
+    69,
+    "E nos levantou uma poderosa salvação na casa do seu servo Davi,"
+   ],
+   [
+    70,
+    "como falou pela boca dos seus santos profetas, desde os tempos antigos;"
+   ],
+   [
+    71,
+    "que [nos ] livraria dos nossos inimigos, e da mão de todos os que nos odeiam,"
+   ],
+   [
+    72,
+    "para mostrar misericórdia aos nossos ancestrais, e se lembrar do seu santo pacto,"
+   ],
+   [
+    73,
+    "do juramento que fez a Abraão, nosso ancestral;"
+   ],
+   [
+    74,
+    "de nos conceder que, libertos da mão dos nossos inimigos, nós o serviríamos sem temor,"
+   ],
+   [
+    75,
+    "em santidade e justiça diante dele, todos os dias da nossa vida ."
+   ],
+   [
+    76,
+    "E tu, menino, serás chamado profeta do Altíssimo; porque tu irás adiante da face do Senhor, para preparar os seus caminhos,"
+   ],
+   [
+    77,
+    "para dar ao seu povo conhecimento da salvação, no perdão de seus pecados,"
+   ],
+   [
+    78,
+    "por causa da profunda misericórdia do nosso Deus. Por ela, o raiar da manhã nos visitou ,"
+   ],
+   [
+    79,
+    "para iluminar os que estão assentados em trevas e sombra de morte; a fim de guiar nossos pés pelo caminho da paz”."
+   ]
+  ],
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Luk.1.78",
+  "rotulo": "Lucas 1:78",
+  "lingua": "grego",
+  "forma": "ἀνατολὴ",
+  "transliteracaoForma": "anatolē",
+  "glosaInterlinear": "[the] Sunrise",
+  "lema": "ἀνατολή",
+  "transliteracao": "anatolē",
+  "strong": "G0395",
+  "strongDef": " a rising of light, i.e. dawn (figuratively); by implication, the east (also in plural)",
+  "strongKjv": "dayspring, east, rising",
+  "derivacao": "from G393 (ἀνατέλλω);",
+  "bdb": null,
+  "abbottSmith": "ἀνατολή, -ῆς, ἡ (ἀνατέλλω), [in LXX chiefly for מִזְרָח קָדִים ;] __1. a rising: of light, Luk.1:78. __2. the sun-rising, the east (MM, VGT, see word): Mat.2:2, 9, Rev.21:13; ἀ. ἡλίου, Rev.7:2 16:12 (WΗ, p1.); pl., Mat.2:1 8:11 24:27, Luk.13:29.† (AS)",
+  "glosa": "east",
+  "ocorrencias": 11,
+  "morfologia": {
+   "codigo": "N-NSF",
+   "resumo": "substantivo, nominativo, singular, feminino",
+   "partes": [
+    "Classe: substantivo",
+    "Caso: nominativo",
+    "Número: singular",
+    "Gênero: feminino"
+   ]
+  },
+  "sentido": "Anatolē vem do verbo anatellō, “nascer, despontar” (do sol). Strong a define como “o nascer da luz, isto é, a aurora (figuradamente); por implicação, o oriente”, e Abbott-Smith separa “um nascer, da luz” — exatamente Lc 1:78 — de “o nascente, o oriente”, como em Mt 2:1-2, de onde vieram os magos. Gill e a nota de Genebra lembram que a Septuaginta usa a mesma palavra para o “Renovo” de Jr 23:5 e Zc 3:8; 6:12. Assim, numa só palavra se juntam a luz que nasce e o broto prometido a Davi. Henry: “Cristo é a anatolē — a luz da manhã, o sol nascente” (Ml 4:2).",
+  "outras": [
+   {
+    "ref": "Mat.2.2",
+    "rotulo": "Mt 2:2",
+    "href": "/estudo/mateus/2?v=2",
+    "texto": "dizendo: “Onde está o Rei nascido dos judeus? Porque vimos sua estrela no oriente, e viemos adorá-lo”."
+   },
+   {
+    "ref": "Mat.2.1",
+    "rotulo": "Mt 2:1",
+    "href": "/estudo/mateus/2?v=1",
+    "texto": "E sendo Jesus já nascido em Belém da Judeia, nos dias do rei Herodes, eis que vieram uns magos do oriente a Jerusalém,"
+   },
+   {
+    "ref": "Rev.7.2",
+    "rotulo": "Ap 7:2",
+    "href": "/estudo/apocalipse/7?v=2",
+    "texto": "E eu vi outro anjo subir do lado onde o sol nasce, que tinha o selo do Deus vivente, e clamou com grande voz aos quatro anjos, aos quais tinha sido dado [poder ] para danificar a terra e o mar,"
+   }
+  ],
+  "href": "/lexico/G0395",
+  "fontes": [
+   "Texto grego e morfologia: TAGNT — Tyndale House/STEPBible (CC BY 4.0)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Abbott-Smith (1922)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Contexto político e cultural",
+    "texto": "Lucas situa os fatos na história imperial: César Augusto e o recenseamento sob Quirino (2:1-2), o 15º ano de Tibério (c. 28/29 d.C., 3:1), Pilatos, Herodes Antipas, Anás e Caifás. Escreve como historiador que investigou testemunhas oculares (1:1-4).",
+    "fonte": "Contexto histórico do app — Lucas, “Contexto político e cultural”"
+   }
+  ],
+  "epoca": {
+   "nome": "Vida de Cristo",
+   "resumo": "Nascimento, ministério, morte e ressurreição (Evangelhos).",
+   "ano": -4
+  },
+  "lugares": [
+   "Galileia",
+   "Judeia",
+   "Nazaré"
+  ],
+  "href": "/estudo/lucas/1?v=78&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: D. A. Carson & D. J. Moo, Introdução ao Novo Testamento (Vida Nova; orig. 2ª ed. 2005); D. Guthrie, New Testament Introduction (IVP, 4ª ed. 1990); Irineu de Lyon, Contra as Heresias III.1.1 (c. 180); Cânon Muratoriano (c. 180); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "Matthew Henry",
+    "obra": "Commentary on the Whole Bible (1706–1721)",
+    "ref": "Luk.1.67",
+    "rotulo": "Lucas 1:67",
+    "original": "Christ is anatolē - the morning Light, the rising Sun, Mal 4:2. The gospel brings light with it (Joh 3:19), leaves us not to wander in the darkness of Pagan ignorance, or in the moonlight of the Old Testament types or figures",
+    "pt": "Cristo é a anatolē — a luz da manhã, o sol nascente (Ml 4:2). O evangelho traz luz consigo (Jo 3:19) e não nos deixa vagar na escuridão da ignorância pagã, nem no luar dos tipos e figuras do Antigo Testamento",
+    "href": "/estudo/lucas/1?v=67&aba=comentarios",
+    "fonte": "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Lucas 1:67 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Bíblia de Genebra",
+    "obra": "notas da Geneva Bible (1599)",
+    "ref": "Luk.1.78",
+    "rotulo": "Lucas 1:78",
+    "original": "(p) Or \"bud\", or \"branch\"; he alludes to Jer 23:5 Zec 3:8; 6:12; and he is called a bud from on high, that is, sent from God unto us, and not as other buds which bud out of the earth.",
+    "pt": "(p) Ou “broto”, ou “renovo”; alude a Jr 23:5; Zc 3:8; 6:12; e é chamado broto do alto, isto é, enviado de Deus a nós, e não como os outros brotos que brotam da terra.",
+    "href": "/estudo/lucas/1?v=78&aba=comentarios",
+    "fonte": "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Lucas 1:78 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Jamieson, Fausset & Brown",
+    "obra": "Commentary Critical and Explanatory (1871)",
+    "ref": "Luk.1.78",
+    "rotulo": "Lucas 1:78",
+    "original": "Through the tender mercy of our God--the sole spring, necessarily, of all salvation for sinners.",
+    "pt": "Pela terna misericórdia do nosso Deus — necessariamente a única fonte de toda a salvação para os pecadores.",
+    "href": "/estudo/lucas/1?v=78&aba=comentarios",
+    "fonte": "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Lucas 1:78 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "John Gill",
+    "obra": "Exposition of the Old and New Testaments (1746–1763)",
+    "ref": "Luk.1.78",
+    "rotulo": "Lucas 1:78",
+    "original": "Through the tender mercy of our God,.... or \"bowels of mercy\", to which the forgiveness of sin is owing; the source and spring of pardon, is the free grace and abundant mercy of God",
+    "pt": "Pela terna misericórdia do nosso Deus... ou “entranhas de misericórdia”, a que se deve o perdão do pecado; a fonte e a nascente do perdão é a livre graça e a abundante misericórdia de Deus",
+    "href": "/estudo/lucas/1?v=78&aba=comentarios",
+    "fonte": "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Lucas 1:78 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [
+   {
+    "documento": "Confissão Belga",
+    "sigla": "CB",
+    "ano": 1561,
+    "secao": "Art. 23 — The Justification of Sinners",
+    "pergunta": null,
+    "original": "We believe that our blessedness lies in the forgiveness of our sins because of Jesus Christ, and that in it our righteousness before God is contained",
+    "pt": "Cremos que a nossa bem-aventurança está no perdão dos nossos pecados por causa de Jesus Cristo, e que nele está contida a nossa justiça diante de Deus",
+    "href": "/confissoes/cb#s-23",
+    "fonte": "Confissão Belga (1561), Art. 23 — cita Lucas 1:77 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/belgic_confession.pdf"
+   },
+   {
+    "documento": "Confissão de Fé de Westminster",
+    "sigla": "CFW",
+    "ano": 1647,
+    "secao": "20.3 — Of Christian Liberty, and Liberty of Conscience",
+    "pergunta": null,
+    "original": "which is, that, being delivered out of the hands of our enemies, we might serve the Lord without fear, in holiness and righteousness before him, all the days of our life.",
+    "pt": "a qual [finalidade da liberdade cristã] é que, livres das mãos dos nossos inimigos, sirvamos ao Senhor sem medo, em santidade e justiça diante dele, todos os dias da nossa vida.",
+    "href": "/confissoes/cfw#s-20.3",
+    "fonte": "Confissão de Fé de Westminster (1647), 20.3 — cita Lucas 1:74 como texto-prova; https://archive.org/details/humbleadviceofas00west/mode/2up"
+   }
+  ],
+  "fontes": [
+   "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Lucas 1:67 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Lucas 1:78 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Lucas 1:78 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Lucas 1:78 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Confissão Belga (1561), Art. 23 — cita Lucas 1:77 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/belgic_confession.pdf",
+   "Confissão de Fé de Westminster (1647), 20.3 — cita Lucas 1:74 como texto-prova; https://archive.org/details/humbleadviceofas00west/mode/2up"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "Zacarias ficou mudo até o nascimento de João por não ter crido (Lc 1:20). Quando a língua se solta, ele não fala de si: bendiz o Deus que “visitou e operou redenção ao seu povo” (v. 68). O cântico junta o que vimos nestas semanas: a casa de Davi (v. 69), o juramento a Abraão (v. 73), o profeta que prepararia o caminho (v. 76). O fim é a aurora: “o sol nascente do alto nos visitou” (v. 78). A palavra anatolē é a mesma do “oriente” dos magos e, na Septuaginta, a do “Renovo” de Jeremias — a nota de Genebra diz que ele é um broto “do alto”, enviado de Deus, não brotado da terra. JFB e Gill apontam a fonte: a terna misericórdia, as “entranhas de misericórdia” do nosso Deus. E o alvo é prático: livres dos inimigos, servirmos a Deus sem medo, em santidade e justiça, todos os dias (v. 74-75), como cita a Confissão de Westminster. Nesta véspera de Natal, a noite ainda existe, mas o dia já nasceu.",
+  "perguntas": [
+   "Em que “trevas e sombra de morte” (v. 79) você ou alguém próximo está sentado nesta véspera de Natal?",
+   "O que significa, para você, servir a Deus “sem medo” (v. 74) depois de ter sido visitado pela sua misericórdia?",
+   "Zacarias aprendeu a crer no silêncio. O que Deus pode ter ensinado a você em algum silêncio deste ano?"
+  ],
+  "oracao": "Bendito sejas, Senhor, Deus de Israel, porque visitaste e redimiste o teu povo. Pela tua terna misericórdia, fizeste nascer sobre nós a luz do alto. Ilumina os que estão em trevas, guia os nossos pés pelo caminho da paz e dá-nos servir-te sem medo, em santidade e justiça, todos os dias. Em nome de Jesus. Amém.",
+  "apoio": [
+   "Lc 1:67-79 (parte 1)",
+   "anatolē, “aurora / oriente” (parte 2)",
+   "contexto histórico de Lucas (parte 3)",
+   "Henry, Genebra, JFB, Gill, Confissão Belga 23 e CFW 20.3 (parte 4)",
+   "Ml 4:2 e 2Pe 1:19 (OpenBible)"
+  ]
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Mal.4.2",
+    "rotulo": "Ml 4:2",
+    "href": "/estudo/malaquias/4?v=2",
+    "votos": 16,
+    "texto": "Mas para vós, que temeis o meu nome, o Sol da justiça nascerá, trazendo cura em suas asas; e saireis, e saltareis de alegria como bezerros do curral."
+   },
+   {
+    "ref": "2Pe.1.19",
+    "rotulo": "2Pe 1:19",
+    "href": "/estudo/2-pedro/1?v=19",
+    "votos": 12,
+    "texto": "E temos a muito confiável palavra dos profetas; a qual vós fazeis bem ao prestardes atenção, como a uma luz que ilumina em lugar escuro, até que o dia clareie e a estrela da manhã se levante em vossos corações."
+   },
+   {
+    "ref": "Rev.22.16",
+    "rotulo": "Ap 22:16",
+    "href": "/estudo/apocalipse/22?v=16",
+    "votos": 10,
+    "texto": "“Eu, Jesus, enviei o meu anjo, para vos dar testemunho destas coisas nas igrejas. Eu sou a raiz e descendência de Davi; [sou ] a brilhante estrela da manhã.”"
+   },
+   {
+    "ref": "Isa.11.1",
+    "rotulo": "Is 11:1",
+    "href": "/estudo/isaias/11?v=1",
+    "votos": 6,
+    "texto": "E uma vara brotará do tronco cortado de Jessé; e um ramo crescerá de suas raízes."
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": null
+}

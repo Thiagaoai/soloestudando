@@ -3,15 +3,35 @@
   "serie": "Advento e Natal 2026",
   "titulo": "O sinal do Emanuel",
   "tema": "Acaz recusa o sinal; Deus mesmo dá um sinal à casa de Davi: a virgem conceberá um filho chamado Emanuel, “Deus conosco”.",
-  "leitura": { "ref": "Isa.7.10-14", "foco": 14 },
+  "leitura": {
+    "ref": "Isa.7.10-14",
+    "foco": 14
+  },
   "palavra": {
     "idx": 7,
     "sentido": "‘Almah é substantivo feminino raro (7 ocorrências no índice do app). Strong a define como “moça (como velada ou recatada)” e registra as traduções da KJV “donzela, moça, virgem”; o BDB dá “mulher jovem (em idade de casar; donzela ou recém-casada)”. No v. 14 vem com o artigo: “a ‘almah”. A Septuaginta, no próprio app, traduz por hē parthenos, “a virgem”, e é essa leitura que Mateus cita ao anunciar o nascimento de Jesus (Mt 1:23). JFB comenta que o artigo aponta para “uma determinada” jovem, e Henry vê no nascimento de uma virgem o sinal do poder e da pureza divinos.",
-    "outras": ["Gen.24.43", "Exo.2.8", "Psa.68.25"],
-    "fontesExtra": ["Septuaginta (Brenton, domínio público), Is 7:14: “ἡ παρθένος”"]
+    "outras": [
+      "Gen.24.43",
+      "Exo.2.8",
+      "Psa.68.25"
+    ],
+    "fontesExtra": [
+      "Septuaginta (Brenton, domínio público), Is 7:14: “ἡ παρθένος”"
+    ]
   },
-  "contexto": { "campos": ["contexto", "cenario"], "episodio": "O sinal do Emanuel" },
-  "referencias": ["Mat.1.23", "Luk.1.31", "Isa.9.6", "Jhn.1.14"],
+  "contexto": {
+    "campos": [
+      "contexto",
+      "cenario"
+    ],
+    "episodio": "O sinal do Emanuel"
+  },
+  "referencias": [
+    "Mat.1.23",
+    "Luk.1.31",
+    "Isa.9.6",
+    "Jhn.1.14"
+  ],
   "tradicao": {
     "comentarios": [
       {
@@ -63,7 +83,22 @@
       "Por que importa, para a sua salvação, que Jesus seja verdadeiro homem e verdadeiro Deus (Heidelberg 15)?"
     ],
     "oracao": "Senhor, tu deste um sinal quando o rei não quis pedir. Obrigado porque o Emanuel veio, nascido da virgem, verdadeiro Deus e verdadeiro homem. Perdoa as vezes em que busco a minha Assíria em vez de ti. Lembra-me hoje de que tu estás conosco, e firma o meu coração na tua promessa. Em nome de Jesus. Amém.",
-    "apoio": ["Is 7:10-14 (parte 1)", "‘almah e a Septuaginta parthenos (parte 2)", "episódio “O sinal do Emanuel”, guerra siro-efraimita (parte 3)", "Calvino, Henry, Genebra, JFB, Heidelberg 15 e Confissão Belga 18 (parte 4)", "Mt 1:23 (OpenBible)"]
+    "apoio": [
+      "Is 7:10-14 (parte 1)",
+      "‘almah e a Septuaginta parthenos (parte 2)",
+      "episódio “O sinal do Emanuel”, guerra siro-efraimita (parte 3)",
+      "Calvino, Henry, Genebra, JFB, Heidelberg 15 e Confissão Belga 18 (parte 4)",
+      "Mt 1:23 (OpenBible)"
+    ]
   },
-  "musica": null
+  "musica": {
+    "titulo": "Emanuel",
+    "artista": "Purples",
+    "ano": 2022,
+    "album": "Emanuel (single)",
+    "lingua": "português",
+    "url": "https://www.youtube.com/watch?v=JIxRIEP_eW4",
+    "plataforma": "YouTube (canal oficial Purples)",
+    "tema": "Canção de Natal de uma banda da IPB sobre a profecia cumprida: o filho da virgem chamado Emanuel, Deus conosco."
+  }
 }

@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-23",
+  "serie": "Advento e Natal 2026",
+  "titulo": "Minha alma engrandece ao Senhor",
+  "tema": "Maria canta o Deus que olhou para a sua humildade, derruba os poderosos, exalta os humildes e se lembra da promessa a Abraão.",
+  "leitura": { "ref": "Luk.1.46-55", "foco": 46 },
+  "palavra": {
+    "idx": 3,
+    "sentido": "Megalynō vem de megas, “grande”. Strong o define como “tornar (ou declarar) grande, isto é, aumentar ou (figuradamente) exaltar”, e Abbott-Smith separa os dois sentidos: “tornar grande” (Mt 23:5, os filactérios alargados) e “declarar grande, exaltar, engrandecer”, que é o de Lc 1:46. Gill observa que engrandecer o Senhor não é torná-lo maior, “pois ele não pode ser maior do que é”, mas atribuir-lhe grandeza e falar bem das suas obras. O verbo está no presente: a alma de Maria continua engrandecendo.",
+    "outras": ["Act.10.46", "Act.19.17", "Php.1.20"]
+  },
+  "contexto": { "campos": ["destinatarios", "contexto"] },
+  "referencias": ["1Sa.2.1-10", "Psa.34.2-3", "Psa.103.1-2", "Isa.61.10"],
+  "tradicao": {
+    "comentarios": [
+      {
+        "id": "john-calvin",
+        "ref": "Luk.1.46",
+        "trecho": "But as hypocrites, for the most part, sing the praises of God with open mouth, unaccompanied by any affection of the heart, Mary says that she praises God from an inward feeling of the mind.",
+        "pt": "Mas, como os hipócritas na maior parte das vezes cantam os louvores de Deus de boca aberta, sem nenhuma afeição do coração, Maria diz que louva a Deus a partir de um sentimento interior da mente."
+      },
+      {
+        "id": "matthew-henry",
+        "ref": "Luk.1.39",
+        "trecho": "I never saw him so great as now I find him so good.",
+        "pt": "Nunca o vi tão grande como agora, que o acho tão bom."
+      },
+      {
+        "id": "jamieson-fausset-brown",
+        "ref": "Luk.1.46",
+        "trecho": "A magnificent canticle, in which the strain of Hannah's ancient song, in like circumstances, is caught up, and just slightly modified and sublimed.",
+        "pt": "Um cântico magnífico, em que a melodia do antigo cântico de Ana, em circunstâncias semelhantes, é retomada, apenas levemente modificada e elevada."
+      },
+      {
+        "id": "geneva",
+        "ref": "Luk.1.48",
+        "trecho": "(r) Literally, \"My baseness\", that is, my base estate: so that the virgin did not boast of her deserts, but the grace of God.",
+        "pt": "(r) Literalmente, “a minha baixeza”, isto é, a minha condição humilde: de modo que a virgem não se gloriava dos seus méritos, mas da graça de Deus."
+      }
+    ],
+    "confissoes": [
+      {
+        "doc": "ch",
+        "k": "122",
+        "ref": "Luk.1.46",
+        "trecho": "Grant us first of all that we may rightly know Thee,[1] and sanctify, glorify, and praise Thee in all Thy works, in which shine forth Thy almighty power, wisdom, goodness, righteousness, mercy, and truth.",
+        "pt": "Concede-nos, antes de tudo, que te conheçamos corretamente e te santifiquemos, glorifiquemos e louvemos em todas as tuas obras, nas quais resplandecem o teu poder onipotente, a tua sabedoria, bondade, justiça, misericórdia e verdade."
+      },
+      {
+        "doc": "cb",
+        "k": "18",
+        "ref": "Luk.1.55",
+        "trecho": "So then we confess that God fulfilled the promise made to the early fathers and mothers by the mouth of the holy prophets when he sent the only and eternal Son of God into the world at the time appointed.",
+        "pt": "Assim, confessamos que Deus cumpriu a promessa feita aos antigos pais e mães pela boca dos santos profetas quando enviou ao mundo, no tempo determinado, o único e eterno Filho de Deus."
+      }
+    ]
+  },
+  "devocional": {
+    "aplicacao": "O Magnificat ecoa o cântico de Ana (1Sm 2:1-10), como observa JFB: duas mulheres que veem os orgulhosos e poderosos passarem e os humildes serem escolhidos. Calvino nota que Maria louva “com a alma e o espírito”, não só com a boca, ao contrário dos hipócritas. Henry põe na boca dela uma frase que vale para nós: “Nunca o vi tão grande como agora, que o acho tão bom”. A nota de Genebra sobre o v. 48 é importante: “humilde condição” é literalmente “a minha baixeza” — Maria não se gloria dos seus méritos, mas da graça de Deus. O cântico vai do pessoal ao público: o Deus que olhou para ela é o que dispersa os soberbos, derruba tronos e enche os famintos, e tudo isso porque se lembrou do que falou a Abraão (v. 55) — a promessa que estudamos no dia 12. O Catecismo de Heidelberg ora para que saibamos louvar a Deus em todas as suas obras; o Natal é a obra em que mais resplandecem a sua misericórdia e a sua verdade.",
+    "perguntas": [
+      "O seu louvor nestes dias tem saído “da alma e do espírito” ou só da boca?",
+      "Onde você precisa ser “derrubado do trono” ou “despedido vazio” para receber o que Deus dá aos humildes e famintos?",
+      "Que “grandes coisas” o Poderoso fez por você neste ano que merecem ser engrandecidas hoje?"
+    ],
+    "oracao": "Senhor, minha alma te engrandece e meu espírito se alegra em ti, meu Salvador. Tu olhaste para a minha baixeza e me deste a tua graça. Derruba em mim todo orgulho, enche-me dos teus bens e lembra-me de que tu cumpres o que prometeste. Que o meu louvor neste Natal venha do coração. Em nome de Jesus. Amém.",
+    "apoio": ["Lc 1:46-55 (parte 1)", "megalynō, “declarar grande” (parte 2)", "destinatários e contexto de Lucas (parte 3)", "Calvino, Henry, JFB, Genebra, Heidelberg 122 e Confissão Belga 18 (parte 4)", "1Sm 2:1-10 (OpenBible)"]
+  },
+  "musica": null
+}

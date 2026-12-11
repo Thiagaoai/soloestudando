@@ -1,0 +1,283 @@
+{
+ "date": "2026-12-26",
+ "serie": "Advento e Natal 2026",
+ "titulo": "O Verbo se fez carne",
+ "tema": "O Verbo que estava com Deus e era Deus fez-se carne e armou a sua tenda entre nós, cheio de graça e de verdade.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Jhn.1.1-14",
+  "rotulo": "João 1:1-14",
+  "href": "/estudo/joao/1?v=1-14",
+  "capitulo": "/estudo/joao/1",
+  "foco": 14,
+  "texto": [
+   [
+    1,
+    "No princípio era a Palavra, e a Palavra estava com Deus, e a Palavra era Deus."
+   ],
+   [
+    2,
+    "Esta estava no princípio com Deus."
+   ],
+   [
+    3,
+    "Por esta foram feitas todas as coisas, e sem ela não se fez coisa nenhuma do que foi feito."
+   ],
+   [
+    4,
+    "Nela estava a vida, e a vida era a luz dos seres humanos."
+   ],
+   [
+    5,
+    "E a luz brilha nas trevas; e as trevas não a compreenderam."
+   ],
+   [
+    6,
+    "Houve um homem enviado por Deus; seu nome era João."
+   ],
+   [
+    7,
+    "Este veio como testemunho, para dar testemunho da Luz, para que todos cressem por meio dele."
+   ],
+   [
+    8,
+    "Ele não era a Luz; mas [veio ] para dar testemunho da Luz."
+   ],
+   [
+    9,
+    "[Esta ] era a luz verdadeira, que ilumina todo ser humano que vem ao mundo."
+   ],
+   [
+    10,
+    "Aquele que é a Palavra estava no mundo e por meio dele o mundo foi feito; e o mundo não o reconheceu."
+   ],
+   [
+    11,
+    "Ele veio para o que era seu, e os seus não o receberam."
+   ],
+   [
+    12,
+    "Mas a todos quantos o receberam, deu-lhes poder de serem feitos filhos de Deus: aos que creem no seu nome;"
+   ],
+   [
+    13,
+    "os quais não foram gerados do sangue, nem da vontade da carne, nem da vontade de homem, mas sim, de Deus."
+   ],
+   [
+    14,
+    "E aquele que é a Palavra se fez carne, e habitou entre nós (e vimos sua glória, como glória do unigênito do Pai), cheio de graça e de verdade."
+   ]
+  ],
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Jhn.1.14",
+  "rotulo": "João 1:14",
+  "lingua": "grego",
+  "forma": "ἐσκήνωσεν",
+  "transliteracaoForma": "eskēnōsen",
+  "glosaInterlinear": "He dwelt",
+  "lema": "σκηνόω",
+  "transliteracao": "skēnoō",
+  "strong": "G4637",
+  "strongDef": " to tent or encamp, i.e. (figuratively) to occupy (as a mansion) or (specially), to reside (as God did in the Tabernacle of old, a symbol of protection and communion)",
+  "strongKjv": " dwell",
+  "derivacao": "from G4636 (σκῆνος);",
+  "bdb": null,
+  "abbottSmith": "σκηνόω, -ῶ (σκηνή), [in LXX chiefly for שָׁכַן ;] to have one's tabernacle, to dwell (in π. of temporary dwelling, see MM, Exp., xxii): before ἐπί, with accusative of person(s), Rev.7:15; before ἐν, with dative of person(s), Jhn.1:14; id. with dative loc., Rev.12:12 13:6; before μετά, with genitive of person(s), Rev.21:3 (cf. ἐπι-, κατα-σκηνόω).† (AS)",
+  "glosa": "to dwell",
+  "ocorrencias": 5,
+  "morfologia": {
+   "codigo": "V-AAI-3S",
+   "resumo": "aoristo, ativa, indicativo, 3ª, singular",
+   "partes": [
+    "Classe: verbo",
+    "Tempo: aoristo",
+    "Voz: ativa",
+    "Modo: indicativo",
+    "Pessoa: 3ª",
+    "Número: singular"
+   ]
+  },
+  "sentido": "Skēnoō vem de skēnē, “tenda”. Strong o define como “armar tenda, acampar; figuradamente, residir — especialmente como Deus residiu no Tabernáculo de outrora, símbolo de proteção e comunhão”, e Abbott-Smith acrescenta que na Septuaginta o verbo traduz sobretudo o hebraico shakan, “habitar”. Fora de Jo 1:14 aparece só no Apocalipse, inclusive em Ap 21:3: “eis o tabernáculo de Deus com os homens, e ele habitará com eles”. Gill traduz “tabernaculou entre nós”, em alusão ao tabernáculo, e JFB lembra a glória (Shekiná) que habitava ali — por isso João continua: “e vimos a sua glória”.",
+  "outras": [
+   {
+    "ref": "Rev.21.3",
+    "rotulo": "Ap 21:3",
+    "href": "/estudo/apocalipse/21?v=3",
+    "texto": "E eu ouvi uma grande voz do céu, dizendo: “Eis que o tabernáculo de Deus está com os seres humanos; e com eles habitará, e eles serão seu povo, e o próprio Deus estará com eles, [e será ] seu Deus."
+   },
+   {
+    "ref": "Rev.7.15",
+    "rotulo": "Ap 7:15",
+    "href": "/estudo/apocalipse/7?v=15",
+    "texto": "Por isso eles estão diante do trono de Deus, e servem a ele dia e noite no seu templo; e aquele que está sentado sobre o trono armará sua tenda e habitará com eles."
+   }
+  ],
+  "href": "/lexico/G4637",
+  "fontes": [
+   "Texto grego e morfologia: TAGNT — Tyndale House/STEPBible (CC BY 4.0)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Abbott-Smith (1922)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Data",
+    "texto": "c. 85–95 d.C., segundo a maioria; alguns defendem antes de 70 d.C. O papiro P52 (c. 125–150 d.C.), achado no Egito, mostra a circulação antiga do Evangelho.",
+    "fonte": "Contexto histórico do app — João, “Data”"
+   },
+   {
+    "rotulo": "Contexto político e cultural",
+    "texto": "Escrito após a destruição do templo, num ambiente de tensão com a sinagoga e de primeiras tendências gnósticas/docéticas. João usa conceitos conhecidos tanto do judaísmo quanto do mundo grego (Logos, luz e trevas), mas os enraíza no AT (Gn 1; Êx 34).",
+    "fonte": "Contexto histórico do app — João, “Contexto político e cultural”"
+   }
+  ],
+  "epoca": {
+   "nome": "Origens",
+   "resumo": "Criação, queda, dilúvio, Babel (Gn 1–11).",
+   "ano": -4003
+  },
+  "lugares": [],
+  "href": "/estudo/joao/1?v=14&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: D. A. Carson & D. J. Moo, Introdução ao Novo Testamento (Vida Nova; orig. 2ª ed. 2005); Irineu de Lyon, Contra as Heresias III.1.1 (c. 180); Eusébio de Cesareia, História Eclesiástica (c. 325); D. A. Carson, The Gospel According to John (Pillar, 1991); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Jhn.1.14",
+    "rotulo": "João 1:14",
+    "original": "He intended to show to what a mean and despicable condition the Son of God, on our account, descended from the height of his heavenly glory.",
+    "pt": "Ele quis mostrar a que condição baixa e desprezível o Filho de Deus, por nossa causa, desceu da altura da sua glória celestial.",
+    "href": "/estudo/joao/1?v=14&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre João 1:14 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Jhn.1.14",
+    "rotulo": "João 1:14",
+    "original": "In short, the Son of God began to be man in such a manner that he still continues to be that eternal Speech who had no beginning of time.",
+    "pt": "Em suma, o Filho de Deus começou a ser homem de tal maneira que continua sendo aquela Palavra eterna que não teve começo no tempo.",
+    "href": "/estudo/joao/1?v=14&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre João 1:14 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Jamieson, Fausset & Brown",
+    "obra": "Commentary Critical and Explanatory (1871)",
+    "ref": "Jhn.1.14",
+    "rotulo": "João 1:14",
+    "original": "The allusion is to that tabernacle where dwelt the Shekinah (see on Mat 23:38-39), or manifested \"GLORY OF THE LORD,\"",
+    "pt": "A alusão é àquele tabernáculo onde habitava a Shekiná (ver Mt 23:38-39), isto é, a “GLÓRIA DO SENHOR” manifestada,",
+    "href": "/estudo/joao/1?v=14&aba=comentarios",
+    "fonte": "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre João 1:14 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Matthew Henry",
+    "obra": "Commentary on the Whole Bible (1706–1721)",
+    "ref": "Jhn.1.6",
+    "rotulo": "João 1:6",
+    "original": "The Word might have been made flesh, and dwelt among the angels; but, having taken a body of the same mould with ours, in it he came",
+    "pt": "O Verbo poderia ter-se feito carne e habitado entre os anjos; mas, tendo tomado um corpo do mesmo molde que o nosso, nele veio",
+    "href": "/estudo/joao/1?v=6&aba=comentarios",
+    "fonte": "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre João 1:6 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [
+   {
+    "documento": "Breve Catecismo de Westminster",
+    "sigla": "BCW",
+    "ano": 1647,
+    "secao": "P. 21",
+    "pergunta": "Who is the Redeemer of God’s elect?",
+    "original": "The only Redeemer of God’s elect is the Lord Jesus Christ, who, being the eternal Son of God, became man, and so was, and continueth to be, God and man in two distinct natures, and one person, for ever.",
+    "pt": "P. Quem é o Redentor dos eleitos de Deus? R. O único Redentor dos eleitos de Deus é o Senhor Jesus Cristo, que, sendo o eterno Filho de Deus, se fez homem, e assim era e continua a ser Deus e homem, em duas naturezas distintas e uma só pessoa, para sempre.",
+    "href": "/confissoes/bcw#s-21",
+    "fonte": "Breve Catecismo de Westminster (1647), P. 21 — cita João 1:14 como texto-prova; https://archive.org/details/bim_early-english-books-1641-1700_the-humble-advice-of-the_westminster-assembly-of-_1647_0"
+   },
+   {
+    "documento": "Primeira Confissão de Basileia",
+    "sigla": "CBs",
+    "ano": 1534,
+    "secao": "Art. IV — CONCERNING CHRIST, TRUE GOD AND TRUE MAN",
+    "pergunta": null,
+    "original": "the eternal, divine Word became flesh, that is, the Son of God, united with human nature in one person, became our brother in order that we might become heirs of God through Him.",
+    "pt": "o Verbo eterno e divino se fez carne, isto é, o Filho de Deus, unido à natureza humana numa só pessoa, tornou-se nosso irmão para que nos tornássemos herdeiros de Deus por meio dele.",
+    "href": "/confissoes/basel#s-IV",
+    "fonte": "Primeira Confissão de Basileia (1534), Art. IV — cita João 1:14 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/09/The-First-Confession-of-Basel-1534.pdf"
+   }
+  ],
+  "fontes": [
+   "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre João 1:14 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre João 1:14 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre João 1:6 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Breve Catecismo de Westminster (1647), P. 21 — cita João 1:14 como texto-prova; https://archive.org/details/bim_early-english-books-1641-1700_the-humble-advice-of-the_westminster-assembly-of-_1647_0",
+   "Primeira Confissão de Basileia (1534), Art. IV — cita João 1:14 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/09/The-First-Confession-of-Basel-1534.pdf"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "Lucas contou o Natal a partir de Belém; João o conta a partir da eternidade: “No princípio era o Verbo” (v. 1). Os treze primeiros versículos, diz JFB, foram escritos para levar o leitor até o v. 14: “o Verbo se fez carne”. Calvino nota que João escolhe a palavra mais baixa, “carne”, para mostrar a que condição o Filho desceu por nossa causa — e insiste que ele começou a ser homem sem deixar de ser o Verbo eterno. O Breve Catecismo resume: Deus e homem, em duas naturezas distintas e uma só pessoa, para sempre. Depois vem o verbo do dia: ele “armou a sua tenda” entre nós. O tabernáculo do deserto, onde a glória do SENHOR habitava, agora é um corpo humano; e “vimos a sua glória”, cheia de graça e de verdade. Henry observa que ele poderia ter habitado entre os anjos, mas veio morar no nosso mundo. A Confissão de Basileia diz por quê: tornou-se nosso irmão para que fôssemos herdeiros de Deus.",
+  "perguntas": [
+   "O dia seguinte ao Natal costuma ser de cansaço ou vazio. O que significa que o Verbo continua “morando entre nós” hoje?",
+   "Onde você precisa ver a “glória cheia de graça e de verdade” — graça para o seu pecado e verdade para a sua confusão?",
+   "Se o Filho se tornou nosso irmão (Basileia IV), como isso muda a maneira como você trata os seus irmãos na fé?"
+  ],
+  "oracao": "Senhor Jesus, Verbo eterno, tu te fizeste carne e armaste a tua tenda entre nós. Obrigado porque desceste à nossa condição sem deixar de ser Deus. Mostra-me hoje a tua glória, cheia de graça e de verdade, e faz-me viver como herdeiro do Pai e irmão dos que são teus. Amém.",
+  "apoio": [
+   "Jo 1:1-14 (parte 1)",
+   "skēnoō, “armar tenda”, e o tabernáculo (parte 2)",
+   "data e contexto de João (parte 3)",
+   "Calvino, JFB, Henry, Breve Catecismo 21 e Confissão de Basileia IV (parte 4)",
+   "Gl 4:4 e Fp 2:6-8 (OpenBible)"
+  ]
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "1Jn.4.9",
+    "rotulo": "1Jo 4:9",
+    "href": "/estudo/1-joao/4?v=9",
+    "votos": 137,
+    "texto": "Nisto se manifestou o amor de Deus por nós: que Deus enviou o seu Filho unigênito ao mundo, para que por meio dele vivamos."
+   },
+   {
+    "ref": "1Ti.3.16",
+    "rotulo": "1Tm 3:16",
+    "href": "/estudo/1-timoteo/3?v=16",
+    "votos": 105,
+    "texto": "E, sem dúvida nenhuma, grande é o mistério da devoção divina: Deus foi revelado em carne, justificado em Espírito, visto pelos anjos, pregado aos gentios, crido no mundo, e recebido acima em glória."
+   },
+   {
+    "ref": "Gal.4.4",
+    "rotulo": "Gl 4:4",
+    "href": "/estudo/galatas/4?v=4",
+    "votos": 84,
+    "texto": "Mas quando o tempo se completou, Deus enviou o seu Filho, nascido de mulher, nascido sob a Lei,"
+   },
+   {
+    "ref": "Php.2.6-8",
+    "rotulo": "Fp 2:6-8",
+    "href": "/estudo/filipenses/2?v=6-8",
+    "votos": 53,
+    "texto": "o qual, sendo em forma de Deus, não considerou a igualdade a Deus algo a ser mantido forçosamente."
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": null
+}

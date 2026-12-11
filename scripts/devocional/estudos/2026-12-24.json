@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-24",
+  "serie": "Advento e Natal 2026",
+  "titulo": "O sol nascente nos visitou",
+  "tema": "Na véspera do Natal, Zacarias bendiz o Deus que, pela sua terna misericórdia, fez a aurora do alto visitar os que estão em trevas.",
+  "leitura": { "ref": "Luk.1.67-79", "foco": 78 },
+  "palavra": {
+    "idx": 9,
+    "sentido": "Anatolē vem do verbo anatellō, “nascer, despontar” (do sol). Strong a define como “o nascer da luz, isto é, a aurora (figuradamente); por implicação, o oriente”, e Abbott-Smith separa “um nascer, da luz” — exatamente Lc 1:78 — de “o nascente, o oriente”, como em Mt 2:1-2, de onde vieram os magos. Gill e a nota de Genebra lembram que a Septuaginta usa a mesma palavra para o “Renovo” de Jr 23:5 e Zc 3:8; 6:12. Assim, numa só palavra se juntam a luz que nasce e o broto prometido a Davi. Henry: “Cristo é a anatolē — a luz da manhã, o sol nascente” (Ml 4:2).",
+    "outras": ["Mat.2.2", "Mat.2.1", "Rev.7.2"]
+  },
+  "contexto": { "campos": ["contexto"] },
+  "referencias": ["Mal.4.2", "2Pe.1.19", "Rev.22.16", "Isa.11.1"],
+  "tradicao": {
+    "comentarios": [
+      {
+        "id": "matthew-henry",
+        "ref": "Luk.1.67",
+        "trecho": "Christ is anatolē - the morning Light, the rising Sun, Mal 4:2. The gospel brings light with it (Joh 3:19), leaves us not to wander in the darkness of Pagan ignorance, or in the moonlight of the Old Testament types or figures",
+        "pt": "Cristo é a anatolē — a luz da manhã, o sol nascente (Ml 4:2). O evangelho traz luz consigo (Jo 3:19) e não nos deixa vagar na escuridão da ignorância pagã, nem no luar dos tipos e figuras do Antigo Testamento"
+      },
+      {
+        "id": "geneva",
+        "ref": "Luk.1.78",
+        "trecho": "(p) Or \"bud\", or \"branch\"; he alludes to Jer 23:5 Zec 3:8; 6:12; and he is called a bud from on high, that is, sent from God unto us, and not as other buds which bud out of the earth.",
+        "pt": "(p) Ou “broto”, ou “renovo”; alude a Jr 23:5; Zc 3:8; 6:12; e é chamado broto do alto, isto é, enviado de Deus a nós, e não como os outros brotos que brotam da terra."
+      },
+      {
+        "id": "jamieson-fausset-brown",
+        "ref": "Luk.1.78",
+        "trecho": "Through the tender mercy of our God--the sole spring, necessarily, of all salvation for sinners.",
+        "pt": "Pela terna misericórdia do nosso Deus — necessariamente a única fonte de toda a salvação para os pecadores."
+      },
+      {
+        "id": "john-gill",
+        "ref": "Luk.1.78",
+        "trecho": "Through the tender mercy of our God,.... or \"bowels of mercy\", to which the forgiveness of sin is owing; the source and spring of pardon, is the free grace and abundant mercy of God",
+        "pt": "Pela terna misericórdia do nosso Deus... ou “entranhas de misericórdia”, a que se deve o perdão do pecado; a fonte e a nascente do perdão é a livre graça e a abundante misericórdia de Deus"
+      }
+    ],
+    "confissoes": [
+      {
+        "doc": "cb",
+        "k": "23",
+        "ref": "Luk.1.77",
+        "trecho": "We believe that our blessedness lies in the forgiveness of our sins because of Jesus Christ, and that in it our righteousness before God is contained",
+        "pt": "Cremos que a nossa bem-aventurança está no perdão dos nossos pecados por causa de Jesus Cristo, e que nele está contida a nossa justiça diante de Deus"
+      },
+      {
+        "doc": "cfw",
+        "k": "20.3",
+        "ref": "Luk.1.74",
+        "trecho": "which is, that, being delivered out of the hands of our enemies, we might serve the Lord without fear, in holiness and righteousness before him, all the days of our life.",
+        "pt": "a qual [finalidade da liberdade cristã] é que, livres das mãos dos nossos inimigos, sirvamos ao Senhor sem medo, em santidade e justiça diante dele, todos os dias da nossa vida."
+      }
+    ]
+  },
+  "devocional": {
+    "aplicacao": "Zacarias ficou mudo até o nascimento de João por não ter crido (Lc 1:20). Quando a língua se solta, ele não fala de si: bendiz o Deus que “visitou e operou redenção ao seu povo” (v. 68). O cântico junta o que vimos nestas semanas: a casa de Davi (v. 69), o juramento a Abraão (v. 73), o profeta que prepararia o caminho (v. 76). O fim é a aurora: “o sol nascente do alto nos visitou” (v. 78). A palavra anatolē é a mesma do “oriente” dos magos e, na Septuaginta, a do “Renovo” de Jeremias — a nota de Genebra diz que ele é um broto “do alto”, enviado de Deus, não brotado da terra. JFB e Gill apontam a fonte: a terna misericórdia, as “entranhas de misericórdia” do nosso Deus. E o alvo é prático: livres dos inimigos, servirmos a Deus sem medo, em santidade e justiça, todos os dias (v. 74-75), como cita a Confissão de Westminster. Nesta véspera de Natal, a noite ainda existe, mas o dia já nasceu.",
+    "perguntas": [
+      "Em que “trevas e sombra de morte” (v. 79) você ou alguém próximo está sentado nesta véspera de Natal?",
+      "O que significa, para você, servir a Deus “sem medo” (v. 74) depois de ter sido visitado pela sua misericórdia?",
+      "Zacarias aprendeu a crer no silêncio. O que Deus pode ter ensinado a você em algum silêncio deste ano?"
+    ],
+    "oracao": "Bendito sejas, Senhor, Deus de Israel, porque visitaste e redimiste o teu povo. Pela tua terna misericórdia, fizeste nascer sobre nós a luz do alto. Ilumina os que estão em trevas, guia os nossos pés pelo caminho da paz e dá-nos servir-te sem medo, em santidade e justiça, todos os dias. Em nome de Jesus. Amém.",
+    "apoio": ["Lc 1:67-79 (parte 1)", "anatolē, “aurora / oriente” (parte 2)", "contexto histórico de Lucas (parte 3)", "Henry, Genebra, JFB, Gill, Confissão Belga 23 e CFW 20.3 (parte 4)", "Ml 4:2 e 2Pe 1:19 (OpenBible)"]
+  },
+  "musica": null
+}

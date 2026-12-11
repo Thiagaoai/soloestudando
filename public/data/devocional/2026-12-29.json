@@ -1,0 +1,261 @@
+{
+ "date": "2026-12-29",
+ "serie": "Advento e Natal 2026",
+ "titulo": "A plenitude do tempo",
+ "tema": "Quando o tempo se completou, Deus enviou o seu Filho, nascido de mulher e sob a Lei, para que recebêssemos a adoção de filhos.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Gal.4.4-7",
+  "rotulo": "Gálatas 4:4-7",
+  "href": "/estudo/galatas/4?v=4-7",
+  "capitulo": "/estudo/galatas/4",
+  "foco": 4,
+  "texto": [
+   [
+    4,
+    "Mas quando o tempo se completou, Deus enviou o seu Filho, nascido de mulher, nascido sob a Lei,"
+   ],
+   [
+    5,
+    "para redimir os que estavam sob a Lei, a fim de que nós recebêssemos a adoção como filhos."
+   ],
+   [
+    6,
+    "E, como sois filhos, Deus enviou aos vossos corações o Espírito do seu Filho, que clama: “Aba, Pai!”"
+   ],
+   [
+    7,
+    "Portanto, tu já não és mais servo, mas sim filho; e se és filho, também és herdeiro de Deus por meio de Cristo ."
+   ]
+  ],
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Gal.4.4",
+  "rotulo": "Gálatas 4:4",
+  "lingua": "grego",
+  "forma": "πλήρωμα",
+  "transliteracaoForma": "plērōma",
+  "glosaInterlinear": "fullness",
+  "lema": "πλήρωμα",
+  "transliteracao": "plērōma",
+  "strong": "G4138",
+  "strongDef": " repletion or completion, i.e. (subjectively) what fills (as contents, supplement, copiousness, multitude), or (objectively) what is filled (as container, performance, period)",
+  "strongKjv": "which is put in to fill up, piece that filled up, fulfilling, full, fulness",
+  "derivacao": "from G4137 (πληρόω);",
+  "bdb": null,
+  "abbottSmith": "πλήρωμα, -τος, τό (πληρόω), [in LXX for מְלֹא ;] the result of the action involved in πληρόω (Lft., Col., 255 if.; AR, Eph., 255 ff.), hence, __1. in passive sense, that which has been completed, complement, plenitude, fullness (in Xen., Luc., Polyb., al., of a ship's crew or cargo, and by meton. of the ship itself) : Jhn.1:16, Rom.11:12, 25 15:29, 1Co.10:26\" (LXX) Eph.1:23 (AR, 42 ff.) Eph.3:19 (",
+  "glosa": "fulfillment",
+  "ocorrencias": 18,
+  "morfologia": {
+   "codigo": "N-NSN",
+   "resumo": "substantivo, nominativo, singular, neutro",
+   "partes": [
+    "Classe: substantivo",
+    "Caso: nominativo",
+    "Número: singular",
+    "Gênero: neutro"
+   ]
+  },
+  "sentido": "Plērōma vem de plēroō, “encher, completar”. Strong o define como “enchimento ou completude: o que enche (conteúdo, multidão) ou o que é enchido (recipiente, período)”, e Abbott-Smith explica que é o resultado da ação de encher: “aquilo que foi completado, plenitude”. Em Gl 4:4, “a plenitude do tempo” é o tempo que chegou ao ponto marcado — JFB e Calvino o ligam ao “tempo determinado pelo Pai” do v. 2. A nota de Genebra diz que o tempo se chama “cheio” quando todas as suas partes já passaram. Paulo usa a mesma palavra para a “plenitude dos tempos” em Ef 1:10 e para a plenitude da divindade que habita em Cristo (Cl 2:9).",
+  "outras": [
+   {
+    "ref": "Eph.1.10",
+    "rotulo": "Ef 1:10",
+    "href": "/estudo/efesios/1?v=10",
+    "texto": "para a administração do cumprimento dos tempos: reunir em Cristo todas as coisas, tanto as que [estão ] nos céus, quanto as que [estão ] na terra."
+   },
+   {
+    "ref": "Col.2.9",
+    "rotulo": "Cl 2:9",
+    "href": "/estudo/colossenses/2?v=9",
+    "texto": "Pois nele habita corporalmente toda a plenitude da divindade."
+   },
+   {
+    "ref": "Jhn.1.16",
+    "rotulo": "Jo 1:16",
+    "href": "/estudo/joao/1?v=16",
+    "texto": "E todos nós recebemos também de sua plenitude, e graça sobre graça."
+   }
+  ],
+  "href": "/lexico/G4138",
+  "fontes": [
+   "Texto grego e morfologia: TAGNT — Tyndale House/STEPBible (CC BY 4.0)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Abbott-Smith (1922)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Destinatários",
+    "texto": "As igrejas da Galácia (provavelmente Antioquia da Pisídia, Icônio, Listra e Derbe — At 13–14).",
+    "fonte": "Contexto histórico do app — Gálatas, “Destinatários”"
+   },
+   {
+    "rotulo": "Contexto político e cultural",
+    "texto": "A questão de como os gentios entram no povo de Deus dividia a igreja; o incidente de Antioquia (Gl 2:11-14) e o Concílio de Jerusalém (At 15) tratam do mesmo problema.",
+    "fonte": "Contexto histórico do app — Gálatas, “Contexto político e cultural”"
+   }
+  ],
+  "epoca": {
+   "nome": "Igreja apostólica",
+   "resumo": "Atos, epístolas, Apocalipse.",
+   "ano": 58
+  },
+  "lugares": [
+   "Arábia",
+   "Jerusalém",
+   "Mount Sinai"
+  ],
+  "href": "/estudo/galatas/4?v=4&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: D. A. Carson & D. J. Moo, Introdução ao Novo Testamento (Vida Nova; orig. 2ª ed. 2005); F. F. Bruce, Paulo, o apóstolo da graça (orig. Paul: Apostle of the Heart Set Free, 1977); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856); M. Lutero, Comentário de Gálatas (1535))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "Jamieson, Fausset & Brown",
+    "obra": "Commentary Critical and Explanatory (1871)",
+    "ref": "Gal.4.4",
+    "rotulo": "Gálatas 4:4",
+    "original": "God does nothing prematurely, but, foreseeing the end from the beginning, waits till all is ripe for the execution of His purpose.",
+    "pt": "Deus não faz nada antes da hora; prevendo o fim desde o princípio, espera até que tudo esteja maduro para a execução do seu propósito.",
+    "href": "/estudo/galatas/4?v=4&aba=comentarios",
+    "fonte": "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Gálatas 4:4 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "John Gill",
+    "obra": "Exposition of the Old and New Testaments (1746–1763)",
+    "ref": "Gal.4.4",
+    "rotulo": "Gálatas 4:4",
+    "original": "The time agreed and fixed upon between God and his Son from all eternity, in the council and covenant of peace, when the Son of God should assume human nature",
+    "pt": "O tempo combinado e fixado entre Deus e seu Filho desde toda a eternidade, no conselho e pacto da paz, em que o Filho de Deus assumiria a natureza humana",
+    "href": "/estudo/galatas/4?v=4&aba=comentarios",
+    "fonte": "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Gálatas 4:4 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Bíblia de Genebra",
+    "obra": "notas da Geneva Bible (1599)",
+    "ref": "Gal.4.4",
+    "rotulo": "Gálatas 4:4",
+    "original": "And moreover, that we are not sons by nature, but by adoption, and that in the Son of God, who therefore took upon him our flesh, that we might be made his brethren.",
+    "pt": "E, além disso, que não somos filhos por natureza, mas por adoção, e isso no Filho de Deus, que por isso tomou a nossa carne, para que fôssemos feitos seus irmãos.",
+    "href": "/estudo/galatas/4?v=4&aba=comentarios",
+    "fonte": "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Gálatas 4:4 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Matthew Henry",
+    "obra": "Commentary on the Whole Bible (1706–1721)",
+    "ref": "Gal.4.1",
+    "rotulo": "Gálatas 4:1",
+    "original": "When the fulness of time had come, the time appointed of the Father, when he would put an end to the legal dispensation, and set up another and a better in the room of it, he sent forth his Son",
+    "pt": "Quando chegou a plenitude do tempo, o tempo determinado pelo Pai, em que ele poria fim à dispensação legal e estabeleceria outra, melhor, no seu lugar, enviou o seu Filho",
+    "href": "/estudo/galatas/4?v=1&aba=comentarios",
+    "fonte": "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Gálatas 4:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [
+   {
+    "documento": "Catecismo Maior de Westminster",
+    "sigla": "CMW",
+    "ano": 1647,
+    "secao": "P. 47",
+    "pergunta": "How did Christ humble himself in his conception and birth?",
+    "original": "Christ humbled himself in his conception and birth, in that, being from all eternity the Son of God, in the bosom of the Father, he was pleased in the fulness of time to become the son of man, made of a woman of low estate, and to be born of her; with divers circumstances of more than ordinary abasement.[1]",
+    "pt": "P. Como Cristo se humilhou na sua concepção e nascimento? R. Cristo se humilhou na sua concepção e nascimento porque, sendo desde toda a eternidade o Filho de Deus, no seio do Pai, aprouve-lhe, na plenitude do tempo, tornar-se filho do homem, feito de uma mulher de condição humilde, e dela nascer, com várias circunstâncias de rebaixamento mais do que comum.",
+    "href": "/confissoes/cmw#s-47",
+    "fonte": "Catecismo Maior de Westminster (1647), P. 47 — cita Gálatas 4:4 como texto-prova; https://archive.org/details/humbleadviceofas200west/page/108/mode/2up"
+   },
+   {
+    "documento": "Catecismo de Heidelberg",
+    "sigla": "CH",
+    "ano": 1563,
+    "secao": "P. 33",
+    "pergunta": "Why is He called God's only begotten Son, since we also are children of God?",
+    "original": "Because Christ alone is the eternal, natural Son of God.[1] We, however, are children of God by adoption, through grace, for Christ's sake.[2]",
+    "pt": "P. Por que ele é chamado o Filho unigênito de Deus, se nós também somos filhos de Deus? R. Porque só Cristo é o eterno e natural Filho de Deus. Nós, porém, somos filhos de Deus por adoção, pela graça, por causa de Cristo.",
+    "href": "/confissoes/ch#s-33",
+    "fonte": "Catecismo de Heidelberg (1563), P. 33 — cita Gálatas 4:6 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf"
+   }
+  ],
+  "fontes": [
+   "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Gálatas 4:4 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Gálatas 4:4 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Gálatas 4:4 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Gálatas 4:1 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Catecismo Maior de Westminster (1647), P. 47 — cita Gálatas 4:4 como texto-prova; https://archive.org/details/humbleadviceofas200west/page/108/mode/2up",
+   "Catecismo de Heidelberg (1563), P. 33 — cita Gálatas 4:6 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "Os gálatas estavam sendo pressionados a voltar à Lei como caminho para entrar no povo de Deus. Paulo responde com a história: houve um tempo de tutela, como o de um herdeiro menor sob tutores (v. 1-3), até a data marcada pelo Pai. Então “o tempo se completou”. JFB diz que Deus não faz nada antes da hora; Gill diz que essa hora foi combinada entre o Pai e o Filho desde a eternidade. O Filho foi enviado “nascido de mulher” — verdadeiramente humano, como no Natal — e “nascido sob a Lei”, para resgatar os que estavam debaixo dela. O Catecismo Maior chama isso de humilhação: o Filho eterno, no seio do Pai, tornou-se filho do homem, nascido de uma mulher de condição humilde. O alvo é a adoção: não somos filhos por natureza, diz a nota de Genebra, mas no Filho, que tomou a nossa carne para que fôssemos seus irmãos. O Espírito do Filho nos faz clamar “Aba, Pai”, e Heidelberg distingue: Cristo é o Filho eterno; nós, filhos por graça.",
+  "perguntas": [
+   "Você tem vivido diante de Deus como herdeiro e filho, ou ainda como servo que tenta merecer o lugar na casa?",
+   "O que significa para a sua oração hoje poder dizer “Aba, Pai” pelo Espírito do Filho?",
+   "Ao fim do ano, o que “a plenitude do tempo” ensina sobre esperar no tempo de Deus para o que ainda não aconteceu?"
+  ],
+  "oracao": "Aba, Pai, quando chegou a plenitude do tempo, tu enviaste o teu Filho, nascido de mulher e sob a Lei, para me resgatar. Obrigado porque, nele, não sou mais servo, mas filho e herdeiro. Ensina-me a confiar no teu tempo e a viver como teu filho, pelo Espírito que clama em mim. Em nome de Jesus. Amém.",
+  "apoio": [
+   "Gl 4:4-7 (parte 1)",
+   "plērōma, “plenitude” (parte 2)",
+   "destinatários e contexto de Gálatas (parte 3)",
+   "JFB, Gill, Genebra, Henry, Catecismo Maior 47 e Heidelberg 33 (parte 4)",
+   "Mc 1:15 e Ef 1:10 (OpenBible)"
+  ]
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Mrk.1.15",
+    "rotulo": "Mc 1:15",
+    "href": "/estudo/marcos/1?v=15",
+    "votos": 19,
+    "texto": "e dizendo: “O tempo está cumprido, e o reino de Deus está próximo; arrependei-vos, e crede no Evangelho”."
+   },
+   {
+    "ref": "Eph.1.10",
+    "rotulo": "Ef 1:10",
+    "href": "/estudo/efesios/1?v=10",
+    "votos": 17,
+    "texto": "para a administração do cumprimento dos tempos: reunir em Cristo todas as coisas, tanto as que [estão ] nos céus, quanto as que [estão ] na terra."
+   },
+   {
+    "ref": "Rom.8.3",
+    "rotulo": "Rm 8:3",
+    "href": "/estudo/romanos/8?v=3",
+    "votos": 10,
+    "texto": "Pois o que era impossível para a lei, porque estava enferma pela carne, Deus, ao enviar o seu próprio Filho em semelhança da carne pecadora, e por causa do pecado, condenou o pecado na carne,"
+   },
+   {
+    "ref": "Jhn.1.14",
+    "rotulo": "Jo 1:14",
+    "href": "/estudo/joao/1?v=14",
+    "votos": 18,
+    "texto": "E aquele que é a Palavra se fez carne, e habitou entre nós (e vimos sua glória, como glória do unigênito do Pai), cheio de graça e de verdade."
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": {
+  "titulo": "Who Would Have Dreamed (Live)",
+  "artista": "Sovereign Grace Music",
+  "ano": 2014,
+  "album": "Prepare Him Room (gravação ao vivo de 2026)",
+  "lingua": "inglês",
+  "url": "https://www.youtube.com/watch?v=_aBHnlccPZI",
+  "plataforma": "YouTube (canal oficial Sovereign Grace Music)",
+  "tema": "Hino de Natal sobre o Pai que envia o Filho, planejado desde a eternidade, para que sejamos filhos e filhas. Canção de 2014, um pouco além dos 10 anos, escolhida pelo encaixe com Gl 4:4-7."
+ }
+}

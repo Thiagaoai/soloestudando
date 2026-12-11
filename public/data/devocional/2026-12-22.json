@@ -1,0 +1,279 @@
+{
+ "date": "2026-12-22",
+ "serie": "Advento e Natal 2026",
+ "titulo": "Agraciada: a anunciação",
+ "tema": "Em Nazaré, o anjo anuncia a Maria o filho que receberá o trono de Davi; e ela responde: “Eis aqui a serva do Senhor”.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Luk.1.26-38",
+  "rotulo": "Lucas 1:26-38",
+  "href": "/estudo/lucas/1?v=26-38",
+  "capitulo": "/estudo/lucas/1",
+  "foco": 28,
+  "texto": [
+   [
+    26,
+    "E, no sexto mês, o anjo Gabriel foi enviado por Deus a uma cidade da Galileia, chamada Nazaré,"
+   ],
+   [
+    27,
+    "a uma virgem prometida em casamento com um homem chamado José, da descendência de Davi; e o nome da virgem era Maria."
+   ],
+   [
+    28,
+    "E o anjo, entrando onde ela estava, disse-lhe: “Alegra-te, agraciada; o Senhor [é ] contigo ; bendita [és ] tu entre as mulheres ."
+   ],
+   [
+    29,
+    "E ela , vendo- [o ] , perturbou-se muito por suas palavras, e se perguntava que saudação seria esta."
+   ],
+   [
+    30,
+    "Então o anjo lhe disse: “Maria, não temas, porque encontraste graça diante de Deus."
+   ],
+   [
+    31,
+    "E eis que em teu ventre conceberás, e darás à luz um filho; e tu chamarás o nome dele de Jesus."
+   ],
+   [
+    32,
+    "Ele será grande, e será chamado Filho do Altíssimo; e o Senhor Deus lhe dará o trono de Davi, seu ancestral."
+   ],
+   [
+    33,
+    "E reinará eternamente na casa de Jacó, e o seu reino não terá fim”."
+   ],
+   [
+    34,
+    "Então Maria disse ao anjo: “Como será isso? Pois não conheço intimamente homem algum”."
+   ],
+   [
+    35,
+    "E o anjo, respondendo, disse-lhe: “O Espírito Santo virá sobre ti, e o poder do Altíssimo te cobrirá com a sombra dele. Por isso, o Santo que nascerá de ti será chamado Filho de Deus."
+   ],
+   [
+    36,
+    "E eis que Isabel, tua parenta, também está grávida de um filho na sua velhice; e este é o sexto mês para aquela que era chamada de estéril."
+   ],
+   [
+    37,
+    "Pois, para Deus, nenhuma palavra será impossível”."
+   ],
+   [
+    38,
+    "Então Maria disse: “Eis aqui a serva do Senhor; cumpra-se em mim conforme a tua palavra”. E o anjo ausentou-se dela."
+   ]
+  ],
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Luk.1.28",
+  "rotulo": "Lucas 1:28",
+  "lingua": "grego",
+  "forma": "κεχαριτωμένη·",
+  "transliteracaoForma": "kecharitōmenē",
+  "glosaInterlinear": "you graciously favored;",
+  "lema": "χαριτόω",
+  "transliteracao": "charitoō",
+  "strong": "G5487",
+  "strongDef": " to grace, i.e. indue with special honor",
+  "strongKjv": "make accepted, be highly favoured",
+  "derivacao": "from G5485 (χάρις);",
+  "bdb": null,
+  "abbottSmith": "χαριτόω, -ῶ (χάρις), [in LXX: Sir.18:17 (ἀνδρί κεχαριτωμένῳ; Vg., justificato; Syr., saintly) * ;] to endow with χάρις (which see), i.e. __1. (a) to make graceful; __(b) to make gracious (Sir, l.with). __2. In Hellenistic writings (for exx., see AR, Eph., 227; Lft., Notes, 315), __(a) to cause to find favour; __(b) to endue with grace (i.e. divine favour): Luk.1:28, Eph.1:6.† (AS)",
+  "glosa": "to favor",
+  "ocorrencias": 2,
+  "morfologia": {
+   "codigo": "V-RPP-VSF",
+   "resumo": "perfeito, média ou passiva, particípio, vocativo, singular, feminino",
+   "partes": [
+    "Classe: verbo",
+    "Tempo: perfeito",
+    "Voz: média ou passiva",
+    "Modo: particípio",
+    "Caso: vocativo",
+    "Número: singular",
+    "Gênero: feminino"
+   ]
+  },
+  "sentido": "Kecharitōmenē é o particípio perfeito passivo de charitoō, verbo formado de charis, “graça”. Strong o define como “agraciar, dotar de honra especial”, e Abbott-Smith dá, para o grego helenístico, “fazer achar favor” e “dotar de graça, isto é, de favor divino”, citando exatamente Lc 1:28 e Ef 1:6. É passivo: Maria é objeto do favor de Deus, não fonte dele — o v. 30 explica, “encontraste graça diante de Deus”. JFB observa que a palavra só aparece de novo em Ef 1:6, onde Deus nos “fez aceitos” no Amado; e a nota de Genebra mostra que o próprio anjo explica o favor ao dizer: “o Senhor é contigo”.",
+  "outras": [
+   {
+    "ref": "Eph.1.6",
+    "rotulo": "Ef 1:6",
+    "href": "/estudo/efesios/1?v=6",
+    "texto": "para louvor da glória de sua graça, pela qual nos tornou aceitos no Amado."
+   }
+  ],
+  "href": "/lexico/G5487",
+  "fontes": [
+   "Texto grego e morfologia: TAGNT — Tyndale House/STEPBible (CC BY 4.0)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Abbott-Smith (1922)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Data",
+    "texto": "c. 60–62 d.C. (antes de Atos, que termina com Paulo preso em Roma).",
+    "fonte": "Contexto histórico do app — Lucas, “Data”"
+   },
+   {
+    "rotulo": "Contexto político e cultural",
+    "texto": "Lucas situa os fatos na história imperial: César Augusto e o recenseamento sob Quirino (2:1-2), o 15º ano de Tibério (c. 28/29 d.C., 3:1), Pilatos, Herodes Antipas, Anás e Caifás. Escreve como historiador que investigou testemunhas oculares (1:1-4).",
+    "fonte": "Contexto histórico do app — Lucas, “Contexto político e cultural”"
+   }
+  ],
+  "epoca": {
+   "nome": "Vida de Cristo",
+   "resumo": "Nascimento, ministério, morte e ressurreição (Evangelhos).",
+   "ano": -4
+  },
+  "lugares": [
+   "Galileia",
+   "Judeia",
+   "Nazaré"
+  ],
+  "href": "/estudo/lucas/1?v=28&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: D. A. Carson & D. J. Moo, Introdução ao Novo Testamento (Vida Nova; orig. 2ª ed. 2005); D. Guthrie, New Testament Introduction (IVP, 4ª ed. 1990); Irineu de Lyon, Contra as Heresias III.1.1 (c. 180); Cânon Muratoriano (c. 180); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Luk.1.26",
+    "rotulo": "Lucas 1:26",
+    "original": "The angel's commission being of an astonishing and almost incredible description, he opens it with a commendation of the grace of God.",
+    "pt": "Sendo a mensagem do anjo de natureza espantosa e quase inacreditável, ele a abre com um elogio à graça de Deus.",
+    "href": "/estudo/lucas/1?v=26&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Lucas 1:26 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Luk.1.34",
+    "rotulo": "Lucas 1:34",
+    "original": "In a word, as faith alone makes us obedient servants to God, and gives us up to his power, so unbelief makes us rebels and deserters.",
+    "pt": "Em suma, assim como só a fé nos torna servos obedientes de Deus e nos entrega ao seu poder, a incredulidade nos torna rebeldes e desertores.",
+    "href": "/estudo/lucas/1?v=34&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Lucas 1:34 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Matthew Henry",
+    "obra": "Commentary on the Whole Bible (1706–1721)",
+    "ref": "Luk.1.26",
+    "rotulo": "Lucas 1:26",
+    "original": "No word of God must be incredible to us, as long as no work of God is impossible to him.",
+    "pt": "Nenhuma palavra de Deus deve ser inacreditável para nós, enquanto nenhuma obra de Deus for impossível para ele.",
+    "href": "/estudo/lucas/1?v=26&aba=comentarios",
+    "fonte": "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Lucas 1:26 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Jamieson, Fausset & Brown",
+    "obra": "Commentary Critical and Explanatory (1871)",
+    "ref": "Luk.1.28",
+    "rotulo": "Lucas 1:28",
+    "original": "highly favoured--a word only once used elsewhere (Eph 1:6, \"made accepted\"): compare Luk 1:30, \"Thou hast found favour with God.\"",
+    "pt": "agraciada — palavra usada só mais uma vez (Ef 1:6, “nos fez aceitos”); compare Lc 1:30: “encontraste graça diante de Deus”.",
+    "href": "/estudo/lucas/1?v=28&aba=comentarios",
+    "fonte": "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Lucas 1:28 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [
+   {
+    "documento": "Breve Catecismo de Westminster",
+    "sigla": "BCW",
+    "ano": 1647,
+    "secao": "P. 22",
+    "pergunta": "How did Christ, being the Son of God, become man?",
+    "original": "Christ, the Son of God, became man, by taking to himself a true body and a reasonable soul, being conceived by the power of the Holy Ghost, in the womb of the Virgin Mary, and born of her, yet without sin.",
+    "pt": "P. Como Cristo, sendo o Filho de Deus, se fez homem? R. Cristo, o Filho de Deus, fez-se homem tomando para si um verdadeiro corpo e uma alma racional, sendo concebido pelo poder do Espírito Santo no ventre da Virgem Maria e nascido dela, porém sem pecado.",
+    "href": "/confissoes/bcw#s-22",
+    "fonte": "Breve Catecismo de Westminster (1647), P. 22 — cita Lucas 1:27 como texto-prova; https://archive.org/details/bim_early-english-books-1641-1700_the-humble-advice-of-the_westminster-assembly-of-_1647_0"
+   },
+   {
+    "documento": "Confissão de Fé de Westminster",
+    "sigla": "CFW",
+    "ano": 1647,
+    "secao": "8.2 — Of Christ the Mediator",
+    "pergunta": null,
+    "original": "being conceived by the power of the Holy Ghost in the womb of the Virgin Mary, of her substance.",
+    "pt": "sendo concebido pelo poder do Espírito Santo no ventre da Virgem Maria, da substância dela.",
+    "href": "/confissoes/cfw#s-8.2",
+    "fonte": "Confissão de Fé de Westminster (1647), 8.2 — cita Lucas 1:27 como texto-prova; https://archive.org/details/humbleadviceofas00west/mode/2up"
+   }
+  ],
+  "fontes": [
+   "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Lucas 1:26 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Lucas 1:34 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Lucas 1:26 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Lucas 1:28 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Breve Catecismo de Westminster (1647), P. 22 — cita Lucas 1:27 como texto-prova; https://archive.org/details/bim_early-english-books-1641-1700_the-humble-advice-of-the_westminster-assembly-of-_1647_0",
+   "Confissão de Fé de Westminster (1647), 8.2 — cita Lucas 1:27 como texto-prova; https://archive.org/details/humbleadviceofas00west/mode/2up"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "Lucas escreve como historiador e situa tudo: o sexto mês, a Galileia, Nazaré, uma virgem chamada Maria, noiva de José, da casa de Davi. Henry nota que Nazaré era um canto remoto e sem reputação — nenhuma distância impede o favor de Deus. A saudação do anjo é kecharitōmenē, “agraciada”: um passivo, favor recebido, que o próprio anjo explica no v. 30 — “encontraste graça diante de Deus”. Calvino diz que o anjo começa elogiando a graça de Deus porque a mensagem é quase inacreditável: um filho que reinará para sempre no trono de Davi (v. 32-33), concebido pelo Espírito Santo (v. 35), como confessa o Breve Catecismo. Maria pergunta “como será isso?”, mas termina em obediência: “Eis aqui a serva do Senhor”. Para Calvino, é a fé que faz de nós servos obedientes; e Henry resume: nenhuma palavra de Deus é inacreditável enquanto nenhuma obra lhe for impossível (v. 37).",
+  "perguntas": [
+   "Que palavra de Deus parece “impossível” para você hoje — e o que significaria responder como Maria, mesmo com perguntas?",
+   "Ef 1:6 usa a mesma palavra para todos os que estão em Cristo. Como é viver hoje como alguém “agraciado”?",
+   "Que medo (reputação, planos, segurança) pode estar impedindo você de dizer “cumpra-se em mim conforme a tua palavra”?"
+  ],
+  "oracao": "Senhor Deus, tu escolheste uma jovem de Nazaré e a cobriste com o teu favor. Obrigado porque, em Cristo, também fui aceito por pura graça. Quando a tua palavra parecer impossível, dá-me fé para crer e obedecer. Eis aqui o teu servo: cumpra-se em mim conforme a tua palavra. Em nome de Jesus. Amém.",
+  "apoio": [
+   "Lc 1:26-38 (parte 1)",
+   "kecharitōmenē, passivo de charitoō (parte 2)",
+   "data e contexto histórico de Lucas (parte 3)",
+   "Calvino, Henry, JFB, Breve Catecismo 22 e CFW 8.2 (parte 4)",
+   "Lc 1:30 e Ef 1:6 (OpenBible)"
+  ]
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Luk.1.30",
+    "rotulo": "Lc 1:30",
+    "href": "/estudo/lucas/1?v=30",
+    "votos": 25,
+    "texto": "Então o anjo lhe disse: “Maria, não temas, porque encontraste graça diante de Deus."
+   },
+   {
+    "ref": "Eph.1.6",
+    "rotulo": "Ef 1:6",
+    "href": "/estudo/efesios/1?v=6",
+    "votos": 20,
+    "texto": "para louvor da glória de sua graça, pela qual nos tornou aceitos no Amado."
+   },
+   {
+    "ref": "Jdg.6.12",
+    "rotulo": "Jz 6:12",
+    "href": "/estudo/juizes/6?v=12",
+    "votos": 26,
+    "texto": "E o anjo do SENHOR se lhe apareceu, e disse-lhe: O SENHOR é contigo, homem esforçado."
+   },
+   {
+    "ref": "Luk.11.27-28",
+    "rotulo": "Lc 11:27-28",
+    "href": "/estudo/lucas/11?v=27-28",
+    "votos": 16,
+    "texto": "E aconteceu que, enquanto ele dizia estas coisas, uma mulher da multidão, levantando a voz, lhe disse: “Bem-aventurado é o ventre que te trouxe, e os peitos que mamaste!”"
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": null
+}

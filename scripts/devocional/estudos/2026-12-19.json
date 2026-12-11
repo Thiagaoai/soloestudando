@@ -88,5 +88,14 @@
       "1Pe 2:24 e Gl 3:13 (OpenBible)"
     ]
   },
-  "musica": null
+  "musica": {
+    "titulo": "Living Hope",
+    "artista": "Phil Wickham",
+    "ano": 2018,
+    "album": "Living Hope",
+    "lingua": "inglês",
+    "url": "https://www.youtube.com/watch?v=u-1fwZtKJSM",
+    "plataforma": "YouTube (canal oficial Phil Wickham)",
+    "tema": "Louvor à cruz e à ressurreição: o Filho que levou a nossa vergonha e se tornou a nossa esperança viva."
+  }
 }

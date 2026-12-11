@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-22",
+  "serie": "Advento e Natal 2026",
+  "titulo": "Agraciada: a anunciação",
+  "tema": "Em Nazaré, o anjo anuncia a Maria o filho que receberá o trono de Davi; e ela responde: “Eis aqui a serva do Senhor”.",
+  "leitura": { "ref": "Luk.1.26-38", "foco": 28 },
+  "palavra": {
+    "idx": 8,
+    "sentido": "Kecharitōmenē é o particípio perfeito passivo de charitoō, verbo formado de charis, “graça”. Strong o define como “agraciar, dotar de honra especial”, e Abbott-Smith dá, para o grego helenístico, “fazer achar favor” e “dotar de graça, isto é, de favor divino”, citando exatamente Lc 1:28 e Ef 1:6. É passivo: Maria é objeto do favor de Deus, não fonte dele — o v. 30 explica, “encontraste graça diante de Deus”. JFB observa que a palavra só aparece de novo em Ef 1:6, onde Deus nos “fez aceitos” no Amado; e a nota de Genebra mostra que o próprio anjo explica o favor ao dizer: “o Senhor é contigo”.",
+    "outras": ["Eph.1.6"]
+  },
+  "contexto": { "campos": ["data", "contexto"] },
+  "referencias": ["Luk.1.30", "Eph.1.6", "Jdg.6.12", "Luk.11.27-28"],
+  "tradicao": {
+    "comentarios": [
+      {
+        "id": "john-calvin",
+        "ref": "Luk.1.26",
+        "trecho": "The angel's commission being of an astonishing and almost incredible description, he opens it with a commendation of the grace of God.",
+        "pt": "Sendo a mensagem do anjo de natureza espantosa e quase inacreditável, ele a abre com um elogio à graça de Deus."
+      },
+      {
+        "id": "john-calvin",
+        "ref": "Luk.1.34",
+        "trecho": "In a word, as faith alone makes us obedient servants to God, and gives us up to his power, so unbelief makes us rebels and deserters.",
+        "pt": "Em suma, assim como só a fé nos torna servos obedientes de Deus e nos entrega ao seu poder, a incredulidade nos torna rebeldes e desertores."
+      },
+      {
+        "id": "matthew-henry",
+        "ref": "Luk.1.26",
+        "trecho": "No word of God must be incredible to us, as long as no work of God is impossible to him.",
+        "pt": "Nenhuma palavra de Deus deve ser inacreditável para nós, enquanto nenhuma obra de Deus for impossível para ele."
+      },
+      {
+        "id": "jamieson-fausset-brown",
+        "ref": "Luk.1.28",
+        "trecho": "highly favoured--a word only once used elsewhere (Eph 1:6, \"made accepted\"): compare Luk 1:30, \"Thou hast found favour with God.\"",
+        "pt": "agraciada — palavra usada só mais uma vez (Ef 1:6, “nos fez aceitos”); compare Lc 1:30: “encontraste graça diante de Deus”."
+      }
+    ],
+    "confissoes": [
+      {
+        "doc": "bcw",
+        "k": "22",
+        "ref": "Luk.1.27",
+        "pt": "P. Como Cristo, sendo o Filho de Deus, se fez homem? R. Cristo, o Filho de Deus, fez-se homem tomando para si um verdadeiro corpo e uma alma racional, sendo concebido pelo poder do Espírito Santo no ventre da Virgem Maria e nascido dela, porém sem pecado."
+      },
+      {
+        "doc": "cfw",
+        "k": "8.2",
+        "ref": "Luk.1.27",
+        "trecho": "being conceived by the power of the Holy Ghost in the womb of the Virgin Mary, of her substance.",
+        "pt": "sendo concebido pelo poder do Espírito Santo no ventre da Virgem Maria, da substância dela."
+      }
+    ]
+  },
+  "devocional": {
+    "aplicacao": "Lucas escreve como historiador e situa tudo: o sexto mês, a Galileia, Nazaré, uma virgem chamada Maria, noiva de José, da casa de Davi. Henry nota que Nazaré era um canto remoto e sem reputação — nenhuma distância impede o favor de Deus. A saudação do anjo é kecharitōmenē, “agraciada”: um passivo, favor recebido, que o próprio anjo explica no v. 30 — “encontraste graça diante de Deus”. Calvino diz que o anjo começa elogiando a graça de Deus porque a mensagem é quase inacreditável: um filho que reinará para sempre no trono de Davi (v. 32-33), concebido pelo Espírito Santo (v. 35), como confessa o Breve Catecismo. Maria pergunta “como será isso?”, mas termina em obediência: “Eis aqui a serva do Senhor”. Para Calvino, é a fé que faz de nós servos obedientes; e Henry resume: nenhuma palavra de Deus é inacreditável enquanto nenhuma obra lhe for impossível (v. 37).",
+    "perguntas": [
+      "Que palavra de Deus parece “impossível” para você hoje — e o que significaria responder como Maria, mesmo com perguntas?",
+      "Ef 1:6 usa a mesma palavra para todos os que estão em Cristo. Como é viver hoje como alguém “agraciado”?",
+      "Que medo (reputação, planos, segurança) pode estar impedindo você de dizer “cumpra-se em mim conforme a tua palavra”?"
+    ],
+    "oracao": "Senhor Deus, tu escolheste uma jovem de Nazaré e a cobriste com o teu favor. Obrigado porque, em Cristo, também fui aceito por pura graça. Quando a tua palavra parecer impossível, dá-me fé para crer e obedecer. Eis aqui o teu servo: cumpra-se em mim conforme a tua palavra. Em nome de Jesus. Amém.",
+    "apoio": ["Lc 1:26-38 (parte 1)", "kecharitōmenē, passivo de charitoō (parte 2)", "data e contexto histórico de Lucas (parte 3)", "Calvino, Henry, JFB, Breve Catecismo 22 e CFW 8.2 (parte 4)", "Lc 1:30 e Ef 1:6 (OpenBible)"]
+  },
+  "musica": null
+}

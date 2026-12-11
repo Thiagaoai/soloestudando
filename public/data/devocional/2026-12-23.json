@@ -1,0 +1,278 @@
+{
+ "date": "2026-12-23",
+ "serie": "Advento e Natal 2026",
+ "titulo": "Minha alma engrandece ao Senhor",
+ "tema": "Maria canta o Deus que olhou para a sua humildade, derruba os poderosos, exalta os humildes e se lembra da promessa a Abraão.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Luk.1.46-55",
+  "rotulo": "Lucas 1:46-55",
+  "href": "/estudo/lucas/1?v=46-55",
+  "capitulo": "/estudo/lucas/1",
+  "foco": 46,
+  "texto": [
+   [
+    46,
+    "Então Maria disse: “Minha alma engrandece ao Senhor,"
+   ],
+   [
+    47,
+    "e meu espírito jubila em Deus, meu Salvador."
+   ],
+   [
+    48,
+    "Pois ele olhou a humilde condição de sua serva; pois eis que desde agora todas as gerações me chamarão bem-aventurada."
+   ],
+   [
+    49,
+    "Pois o Poderoso me fez grandes coisas; e santo [é ] o seu nome."
+   ],
+   [
+    50,
+    "E a sua misericórdia [é ] de geração em geração sobre os que o temem."
+   ],
+   [
+    51,
+    "Com o seu braço manifestou poder; dispersou os soberbos no pensamento de seus corações."
+   ],
+   [
+    52,
+    "Derrubou os poderosos dos tronos, e elevou os humildes."
+   ],
+   [
+    53,
+    "Encheu de bens os famintos, e aos ricos despediu vazios."
+   ],
+   [
+    54,
+    "Auxiliou o seu servo Israel, lembrando-se da [sua ] misericórdia,"
+   ],
+   [
+    55,
+    "como falou aos nossos ancestrais, a Abraão, e à sua descendência, para sempre”."
+   ]
+  ],
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Luk.1.46",
+  "rotulo": "Lucas 1:46",
+  "lingua": "grego",
+  "forma": "μεγαλύνει",
+  "transliteracaoForma": "megalunei",
+  "glosaInterlinear": "Magnifies",
+  "lema": "μεγαλύνω",
+  "transliteracao": "megalunō",
+  "strong": "G3170",
+  "strongDef": " to make (or declare) great, i.e. increase or (figuratively) extol",
+  "strongKjv": "enlarge, magnify, shew great",
+  "derivacao": "from G3173 (μέγας);",
+  "bdb": null,
+  "abbottSmith": "μεγαλύνω (μέγας) [in LXX chiefly for גָּדַל pi., hi. ;] __1. to make great: Mat.23:5, Luk.1:58. __2. to declare great, extol, magnify: Luk.1:46, Act.5:13 10:46 19:17, 2Co.10:15; pass., before ἐν, Php.1:20.† (AS)",
+  "glosa": "to magnify",
+  "ocorrencias": 8,
+  "morfologia": {
+   "codigo": "V-PAI-3S",
+   "resumo": "presente, ativa, indicativo, 3ª, singular",
+   "partes": [
+    "Classe: verbo",
+    "Tempo: presente",
+    "Voz: ativa",
+    "Modo: indicativo",
+    "Pessoa: 3ª",
+    "Número: singular"
+   ]
+  },
+  "sentido": "Megalynō vem de megas, “grande”. Strong o define como “tornar (ou declarar) grande, isto é, aumentar ou (figuradamente) exaltar”, e Abbott-Smith separa os dois sentidos: “tornar grande” (Mt 23:5, os filactérios alargados) e “declarar grande, exaltar, engrandecer”, que é o de Lc 1:46. Gill observa que engrandecer o Senhor não é torná-lo maior, “pois ele não pode ser maior do que é”, mas atribuir-lhe grandeza e falar bem das suas obras. O verbo está no presente: a alma de Maria continua engrandecendo.",
+  "outras": [
+   {
+    "ref": "Act.10.46",
+    "rotulo": "At 10:46",
+    "href": "/estudo/atos/10?v=46",
+    "texto": "Pois eles os ouviam falar em línguas e a engrandecer a Deus. Então Pedro respondeu:"
+   },
+   {
+    "ref": "Act.19.17",
+    "rotulo": "At 19:17",
+    "href": "/estudo/atos/19?v=17",
+    "texto": "E isto se fez conhecido a todos que habitavam em Éfeso, tanto a judeus como a gregos; e caiu temor sobre todos eles; e [assim ] foi engrandecido o nome do Senhor Jesus."
+   },
+   {
+    "ref": "Php.1.20",
+    "rotulo": "Fp 1:20",
+    "href": "/estudo/filipenses/1?v=20",
+    "texto": "conforme a minha intensa expectativa e esperança, de que em nada me envergonharei. Ao contrário, com toda a confiança, como sempre, assim também agora Cristo será engrandecido no meu corpo, seja pela vida, seja pela morte."
+   }
+  ],
+  "href": "/lexico/G3170",
+  "fontes": [
+   "Texto grego e morfologia: TAGNT — Tyndale House/STEPBible (CC BY 4.0)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Abbott-Smith (1922)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Destinatários",
+    "texto": "Teófilo (Lc 1:3) e leitores gentios.",
+    "fonte": "Contexto histórico do app — Lucas, “Destinatários”"
+   },
+   {
+    "rotulo": "Contexto político e cultural",
+    "texto": "Lucas situa os fatos na história imperial: César Augusto e o recenseamento sob Quirino (2:1-2), o 15º ano de Tibério (c. 28/29 d.C., 3:1), Pilatos, Herodes Antipas, Anás e Caifás. Escreve como historiador que investigou testemunhas oculares (1:1-4).",
+    "fonte": "Contexto histórico do app — Lucas, “Contexto político e cultural”"
+   }
+  ],
+  "epoca": {
+   "nome": "Vida de Cristo",
+   "resumo": "Nascimento, ministério, morte e ressurreição (Evangelhos).",
+   "ano": -4
+  },
+  "lugares": [
+   "Galileia",
+   "Judeia",
+   "Nazaré"
+  ],
+  "href": "/estudo/lucas/1?v=46&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: D. A. Carson & D. J. Moo, Introdução ao Novo Testamento (Vida Nova; orig. 2ª ed. 2005); D. Guthrie, New Testament Introduction (IVP, 4ª ed. 1990); Irineu de Lyon, Contra as Heresias III.1.1 (c. 180); Cânon Muratoriano (c. 180); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Luk.1.46",
+    "rotulo": "Lucas 1:46",
+    "original": "But as hypocrites, for the most part, sing the praises of God with open mouth, unaccompanied by any affection of the heart, Mary says that she praises God from an inward feeling of the mind.",
+    "pt": "Mas, como os hipócritas na maior parte das vezes cantam os louvores de Deus de boca aberta, sem nenhuma afeição do coração, Maria diz que louva a Deus a partir de um sentimento interior da mente.",
+    "href": "/estudo/lucas/1?v=46&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Lucas 1:46 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Matthew Henry",
+    "obra": "Commentary on the Whole Bible (1706–1721)",
+    "ref": "Luk.1.39",
+    "rotulo": "Lucas 1:39",
+    "original": "I never saw him so great as now I find him so good.",
+    "pt": "Nunca o vi tão grande como agora, que o acho tão bom.",
+    "href": "/estudo/lucas/1?v=39&aba=comentarios",
+    "fonte": "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Lucas 1:39 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Jamieson, Fausset & Brown",
+    "obra": "Commentary Critical and Explanatory (1871)",
+    "ref": "Luk.1.46",
+    "rotulo": "Lucas 1:46",
+    "original": "A magnificent canticle, in which the strain of Hannah's ancient song, in like circumstances, is caught up, and just slightly modified and sublimed.",
+    "pt": "Um cântico magnífico, em que a melodia do antigo cântico de Ana, em circunstâncias semelhantes, é retomada, apenas levemente modificada e elevada.",
+    "href": "/estudo/lucas/1?v=46&aba=comentarios",
+    "fonte": "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Lucas 1:46 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Bíblia de Genebra",
+    "obra": "notas da Geneva Bible (1599)",
+    "ref": "Luk.1.48",
+    "rotulo": "Lucas 1:48",
+    "original": "(r) Literally, \"My baseness\", that is, my base estate: so that the virgin did not boast of her deserts, but the grace of God.",
+    "pt": "(r) Literalmente, “a minha baixeza”, isto é, a minha condição humilde: de modo que a virgem não se gloriava dos seus méritos, mas da graça de Deus.",
+    "href": "/estudo/lucas/1?v=48&aba=comentarios",
+    "fonte": "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Lucas 1:48 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [
+   {
+    "documento": "Catecismo de Heidelberg",
+    "sigla": "CH",
+    "ano": 1563,
+    "secao": "P. 122",
+    "pergunta": null,
+    "original": "Grant us first of all that we may rightly know Thee,[1] and sanctify, glorify, and praise Thee in all Thy works, in which shine forth Thy almighty power, wisdom, goodness, righteousness, mercy, and truth.",
+    "pt": "Concede-nos, antes de tudo, que te conheçamos corretamente e te santifiquemos, glorifiquemos e louvemos em todas as tuas obras, nas quais resplandecem o teu poder onipotente, a tua sabedoria, bondade, justiça, misericórdia e verdade.",
+    "href": "/confissoes/ch#s-122",
+    "fonte": "Catecismo de Heidelberg (1563), P. 122 — cita Lucas 1:46 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf"
+   },
+   {
+    "documento": "Confissão Belga",
+    "sigla": "CB",
+    "ano": 1561,
+    "secao": "Art. 18 — The Incarnation",
+    "pergunta": null,
+    "original": "So then we confess that God fulfilled the promise made to the early fathers and mothers by the mouth of the holy prophets when he sent the only and eternal Son of God into the world at the time appointed.",
+    "pt": "Assim, confessamos que Deus cumpriu a promessa feita aos antigos pais e mães pela boca dos santos profetas quando enviou ao mundo, no tempo determinado, o único e eterno Filho de Deus.",
+    "href": "/confissoes/cb#s-18",
+    "fonte": "Confissão Belga (1561), Art. 18 — cita Lucas 1:55 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/belgic_confession.pdf"
+   }
+  ],
+  "fontes": [
+   "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Lucas 1:46 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Lucas 1:39 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Lucas 1:46 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Bíblia de Genebra, notas da Geneva Bible (1599), sobre Lucas 1:48 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Catecismo de Heidelberg (1563), P. 122 — cita Lucas 1:46 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf",
+   "Confissão Belga (1561), Art. 18 — cita Lucas 1:55 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/belgic_confession.pdf"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "O Magnificat ecoa o cântico de Ana (1Sm 2:1-10), como observa JFB: duas mulheres que veem os orgulhosos e poderosos passarem e os humildes serem escolhidos. Calvino nota que Maria louva “com a alma e o espírito”, não só com a boca, ao contrário dos hipócritas. Henry põe na boca dela uma frase que vale para nós: “Nunca o vi tão grande como agora, que o acho tão bom”. A nota de Genebra sobre o v. 48 é importante: “humilde condição” é literalmente “a minha baixeza” — Maria não se gloria dos seus méritos, mas da graça de Deus. O cântico vai do pessoal ao público: o Deus que olhou para ela é o que dispersa os soberbos, derruba tronos e enche os famintos, e tudo isso porque se lembrou do que falou a Abraão (v. 55) — a promessa que estudamos no dia 12. O Catecismo de Heidelberg ora para que saibamos louvar a Deus em todas as suas obras; o Natal é a obra em que mais resplandecem a sua misericórdia e a sua verdade.",
+  "perguntas": [
+   "O seu louvor nestes dias tem saído “da alma e do espírito” ou só da boca?",
+   "Onde você precisa ser “derrubado do trono” ou “despedido vazio” para receber o que Deus dá aos humildes e famintos?",
+   "Que “grandes coisas” o Poderoso fez por você neste ano que merecem ser engrandecidas hoje?"
+  ],
+  "oracao": "Senhor, minha alma te engrandece e meu espírito se alegra em ti, meu Salvador. Tu olhaste para a minha baixeza e me deste a tua graça. Derruba em mim todo orgulho, enche-me dos teus bens e lembra-me de que tu cumpres o que prometeste. Que o meu louvor neste Natal venha do coração. Em nome de Jesus. Amém.",
+  "apoio": [
+   "Lc 1:46-55 (parte 1)",
+   "megalynō, “declarar grande” (parte 2)",
+   "destinatários e contexto de Lucas (parte 3)",
+   "Calvino, Henry, JFB, Genebra, Heidelberg 122 e Confissão Belga 18 (parte 4)",
+   "1Sm 2:1-10 (OpenBible)"
+  ]
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "1Sa.2.1-10",
+    "rotulo": "1Sm 2:1-10",
+    "href": "/estudo/1-samuel/2?v=1-10",
+    "votos": 31,
+    "texto": "Então Ana orou e disse: “Meu coração jubila no SENHOR, meu poder é exaltado pelo SENHOR; minha boca se abre contra os meus inimigos, porque me alegro na tua salvação."
+   },
+   {
+    "ref": "Psa.34.2-3",
+    "rotulo": "Sl 34:2-3",
+    "href": "/estudo/salmos/34?v=2-3",
+    "votos": 21,
+    "texto": "Minha alma se gloriará no SENHOR; os humildes ouvirão e se alegrarão."
+   },
+   {
+    "ref": "Psa.103.1-2",
+    "rotulo": "Sl 103:1-2",
+    "href": "/estudo/salmos/103?v=1-2",
+    "votos": 12,
+    "texto": "Salmo de Davi: Bendize ao SENHOR, ó minha alma; e tudo o que há em mim [bendiga ] seu santo nome."
+   },
+   {
+    "ref": "Isa.61.10",
+    "rotulo": "Is 61:10",
+    "href": "/estudo/isaias/61?v=10",
+    "votos": 14,
+    "texto": "Eu estou muito jubilante no SENHOR, minha alma se alegra em meu Deus; porque ele me vestiu de roupas de salvação; ele me cobriu com a capa da justiça, tal como o noivo [quando ] se veste da roupa sacerdotal, e como a noiva se enfeita com suas joias."
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": null
+}

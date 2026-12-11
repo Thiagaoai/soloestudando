@@ -1,0 +1,247 @@
+{
+ "date": "2026-12-28",
+ "serie": "Advento e Natal 2026",
+ "titulo": "Os meus olhos viram a tua salvação",
+ "tema": "No templo, o velho Simeão toma o menino nos braços e pode partir em paz: viu a salvação preparada para todos os povos, luz para os gentios.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Luk.2.25-35",
+  "rotulo": "Lucas 2:25-35",
+  "href": "/estudo/lucas/2?v=25-35",
+  "capitulo": "/estudo/lucas/2",
+  "foco": 30,
+  "texto": [
+   [
+    25,
+    "E eis que havia em Jerusalém um homem de nome Simeão; e esse homem [era ] justo e devoto, e esperava a consolação de Israel; e o Espírito Santo estava sobre ele."
+   ],
+   [
+    26,
+    "E lhe havia sido revelado pelo Espírito Santo que ele não veria a morte antes de ter visto o Cristo do Senhor."
+   ],
+   [
+    27,
+    "E, pelo Espírito, ele veio ao Templo; e quando os pais trouxeram o menino Jesus, para fazerem com ele conforme o costume da Lei,"
+   ],
+   [
+    28,
+    "então ele o tomou em seus braços, louvou a Deus, e disse:"
+   ],
+   [
+    29,
+    "“Agora, Senhor, despedes em paz o teu servo, conforme tua palavra,"
+   ],
+   [
+    30,
+    "pois os meus olhos viram tua salvação,"
+   ],
+   [
+    31,
+    "que preparaste perante a face de todos os povos;"
+   ],
+   [
+    32,
+    "Luz para iluminar os gentios, e para a glória do teu povo Israel”."
+   ],
+   [
+    33,
+    "E José e sua mãe se admiraram das coisas que se diziam sobre ele."
+   ],
+   [
+    34,
+    "Simeão os abençoou, e disse a Maria, sua mãe: “Eis que este é posto para queda e elevação de muitos em Israel; e para sinal que causará oposição,"
+   ],
+   [
+    35,
+    "para que os pensamentos de muitos corações sejam revelados; e uma espada atravessará tua própria alma."
+   ]
+  ],
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Luk.2.30",
+  "rotulo": "Lucas 2:30",
+  "lingua": "grego",
+  "forma": "σωτήριόν",
+  "transliteracaoForma": "sōtērion",
+  "glosaInterlinear": "salvation",
+  "lema": "σωτήριον",
+  "transliteracao": "sōtērion",
+  "strong": "G4992",
+  "strongDef": " defender or (by implication) defence",
+  "strongKjv": "salvation",
+  "derivacao": "neuter of the same as G4991 (σωτηρία) as (properly, concretely) noun;",
+  "bdb": null,
+  "abbottSmith": "σωτήριος, -ον (σωτήρ), [in LXX for יְשׁוּעָה, שֶׁלֶם, etc. ;] saving, bringing salvation, in NT always in spiritual sense (see: σώζω, σωτηρία): ἡ χάρις ἡ σ., Tit.2:1. Neut., -τὸ σ., as subst. (cl.), salvation: Luk.2:30; τ. σ. τ. θεοῦ, Luk.3:6, Act.28:28; περικεφαλαίαν τοῦ σ., Eph.6:17.† (AS)",
+  "glosa": "saving",
+  "ocorrencias": 1,
+  "morfologia": {
+   "codigo": "N-ASN",
+   "resumo": "substantivo, acusativo, singular, neutro",
+   "partes": [
+    "Classe: substantivo",
+    "Caso: acusativo",
+    "Número: singular",
+    "Gênero: neutro"
+   ]
+  },
+  "sentido": "Sōtērion é o neutro do adjetivo sōtērios, “que salva”, usado como substantivo: “salvação”. Abbott-Smith explica que no Novo Testamento o termo tem sempre sentido espiritual e que na Septuaginta traduz sobretudo o hebraico yeshu‘ah. Ele lista Lc 2:30, Lc 3:6 (“toda carne verá a salvação de Deus”, citando Is 40) e At 28:28. Strong o define como “defensor ou, por implicação, defesa”. Simeão não diz “vi o Salvador”, mas “vi a tua salvação”: Gill e a nota de Genebra entendem que a salvação de Deus está contida naquele menino.",
+  "outras": [],
+  "href": "/lexico/G4992",
+  "fontes": [
+   "Texto grego e morfologia: TAGNT — Tyndale House/STEPBible (CC BY 4.0)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Abbott-Smith (1922)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Contexto político e cultural",
+    "texto": "Lucas situa os fatos na história imperial: César Augusto e o recenseamento sob Quirino (2:1-2), o 15º ano de Tibério (c. 28/29 d.C., 3:1), Pilatos, Herodes Antipas, Anás e Caifás. Escreve como historiador que investigou testemunhas oculares (1:1-4).",
+    "fonte": "Contexto histórico do app — Lucas, “Contexto político e cultural”"
+   },
+   {
+    "rotulo": "Episódio: O nascimento em Belém",
+    "texto": "Lucas liga o nascimento ao recenseamento ordenado por César Augusto. A menção a Quirino (Lc 2:2) é discutida; propostas incluem um primeiro registro antes de seu governo conhecido (6 d.C.) ou a tradução “antes de Quirino”. (Data: c. 6–4 a.C..)",
+    "fonte": "Contexto histórico do app — episódios notáveis de Lucas"
+   }
+  ],
+  "epoca": {
+   "nome": "Vida de Cristo",
+   "resumo": "Nascimento, ministério, morte e ressurreição (Evangelhos).",
+   "ano": 4
+  },
+  "lugares": [
+   "Belém",
+   "Galileia",
+   "Jerusalém",
+   "Judeia",
+   "Nazaré",
+   "Síria"
+  ],
+  "href": "/estudo/lucas/2?v=30&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: D. A. Carson & D. J. Moo, Introdução ao Novo Testamento (Vida Nova; orig. 2ª ed. 2005); D. Guthrie, New Testament Introduction (IVP, 4ª ed. 1990); Irineu de Lyon, Contra as Heresias III.1.1 (c. 180); Cânon Muratoriano (c. 180); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Luk.2.22",
+    "rotulo": "Lucas 2:22",
+    "original": "It was a proof of his being a devout man, that he waited for the consolation of Israel: for no true worship of God can exist without the hope of salvation, which depends on the faith of his promises, and particularly on the restoration promised through Christ.",
+    "pt": "Era prova de que ele era um homem piedoso o fato de esperar a consolação de Israel: pois não pode haver verdadeiro culto a Deus sem a esperança da salvação, que depende da fé nas suas promessas e, particularmente, na restauração prometida por meio de Cristo.",
+    "href": "/estudo/lucas/2?v=22&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Lucas 2:22 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Jamieson, Fausset & Brown",
+    "obra": "Commentary Critical and Explanatory (1871)",
+    "ref": "Luk.2.30",
+    "rotulo": "Lucas 2:30",
+    "original": "This estimate of an object of sight, an unconscious, helpless babe, was pure faith.",
+    "pt": "Essa avaliação de algo que se via — um bebê inconsciente e indefeso — era fé pura.",
+    "href": "/estudo/lucas/2?v=30&aba=comentarios",
+    "fonte": "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Lucas 2:30 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Matthew Henry",
+    "obra": "Commentary on the Whole Bible (1706–1721)",
+    "ref": "Luk.2.25",
+    "rotulo": "Lucas 2:25",
+    "original": "It was promised him that he should have a sight of Christ; but more is performed than was promised: he has him in his arms.",
+    "pt": "Fora-lhe prometido que veria a Cristo; mas cumpriu-se mais do que o prometido: ele o tem nos braços.",
+    "href": "/estudo/lucas/2?v=25&aba=comentarios",
+    "fonte": "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Lucas 2:25 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Matthew Henry",
+    "obra": "Commentary on the Whole Bible (1706–1721)",
+    "ref": "Luk.2.25",
+    "rotulo": "Lucas 2:25",
+    "original": "Note, Never any that hoped in God's word were made ashamed of their hope.",
+    "pt": "Note: ninguém que esperou na palavra de Deus jamais foi envergonhado na sua esperança.",
+    "href": "/estudo/lucas/2?v=25&aba=comentarios",
+    "fonte": "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Lucas 2:25 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [],
+  "fontes": [
+   "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Lucas 2:22 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre Lucas 2:30 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Lucas 2:25 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "Quarenta dias depois do nascimento, José e Maria levam o menino ao templo, como mandava a lei (Lc 2:22). Ali está Simeão, justo e piedoso, que “esperava a consolação de Israel” — a mesma consolação de Is 40 que estudamos no dia 18. Calvino diz que não existe verdadeiro culto a Deus sem essa esperança, e que Lucas a elogia como coisa rara. O Espírito lhe prometera ver o Cristo antes de morrer; Henry observa que Deus deu mais do que prometeu: Simeão o tem nos braços. JFB chama isso de fé pura: um bebê indefeso, e o velho diz “os meus olhos viram a tua salvação”. A salvação é para “todos os povos”, luz para os gentios (Is 49:6), mas também sinal de contradição: muitos cairão, muitos se levantarão, e uma espada atravessará a alma de Maria (v. 34-35). No fim do ano, Simeão nos ensina a esperar com paciência e a poder dizer “agora, Senhor, despedes em paz o teu servo”. Henry resume: ninguém que esperou na palavra de Deus foi envergonhado.",
+  "perguntas": [
+   "Pelo que você tem esperado há muito tempo, e como Simeão ensina a esperar sem desistir?",
+   "Você poderia dizer hoje “agora, Senhor, despedes em paz o teu servo”? O que falta para essa paz?",
+   "Jesus é “sinal que causará oposição”. Onde ele confronta os pensamentos do seu coração neste fim de ano (v. 35)?"
+  ],
+  "oracao": "Soberano Senhor, como Simeão, eu quero ver a tua salvação. Obrigado porque ela está toda em Jesus, luz para os gentios e glória do teu povo. Dá-me paciência para esperar as tuas promessas e paz para viver e morrer confiando na tua palavra. Revela os pensamentos do meu coração e guarda-me perto de Cristo. Amém.",
+  "apoio": [
+   "Lc 2:25-35 (parte 1)",
+   "sōtērion e o hebraico yeshu‘ah (parte 2)",
+   "contexto de Lucas (parte 3)",
+   "Calvino, JFB e Henry (parte 4); nenhuma confissão do app cita Lc 2:30",
+   "Is 49:6 e Lc 3:6 (OpenBible)"
+  ]
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Isa.49.6",
+    "rotulo": "Is 49:6",
+    "href": "/estudo/isaias/49?v=6",
+    "votos": 11,
+    "texto": "Disse também: É pouco demais que sejas meu servo [apenas ] para restaurares as tribos de Jacó e restabeleceres os sobreviventes de Israel; eu também te dei como luz das nações, para seres minha salvação até o limite da terra."
+   },
+   {
+    "ref": "Isa.52.10",
+    "rotulo": "Is 52:10",
+    "href": "/estudo/isaias/52?v=10",
+    "votos": 10,
+    "texto": "O SENHOR expôs o seu santo braço perante os olhos de todas as nações; e todos os confins da terra verão a salvação de nosso Deus."
+   },
+   {
+    "ref": "Luk.3.6",
+    "rotulo": "Lc 3:6",
+    "href": "/estudo/lucas/3?v=6",
+    "votos": 10,
+    "texto": "e toda a humanidade verá a salvação de Deus’”."
+   },
+   {
+    "ref": "Gen.49.18",
+    "rotulo": "Gn 49:18",
+    "href": "/estudo/genesis/49?v=18",
+    "votos": 10,
+    "texto": "Tua salvação espero, ó SENHOR."
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": {
+  "titulo": "Song of Simeon (Luke 2:29-32)",
+  "artista": "Jason Silver (feat. Sophie Beckwith)",
+  "ano": 2025,
+  "album": "single",
+  "lingua": "inglês",
+  "url": "https://open.spotify.com/track/3aIUaPrVXkc34dgzdzJP8I",
+  "plataforma": "Spotify",
+  "tema": "O cântico de Simeão (Lc 2:29-32) posto em música, quase palavra por palavra."
+ }
+}

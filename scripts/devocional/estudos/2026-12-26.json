@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-26",
+  "serie": "Advento e Natal 2026",
+  "titulo": "O Verbo se fez carne",
+  "tema": "O Verbo que estava com Deus e era Deus fez-se carne e armou a sua tenda entre nós, cheio de graça e de verdade.",
+  "leitura": { "ref": "Jhn.1.1-14", "foco": 14 },
+  "palavra": {
+    "idx": 6,
+    "sentido": "Skēnoō vem de skēnē, “tenda”. Strong o define como “armar tenda, acampar; figuradamente, residir — especialmente como Deus residiu no Tabernáculo de outrora, símbolo de proteção e comunhão”, e Abbott-Smith acrescenta que na Septuaginta o verbo traduz sobretudo o hebraico shakan, “habitar”. Fora de Jo 1:14 aparece só no Apocalipse, inclusive em Ap 21:3: “eis o tabernáculo de Deus com os homens, e ele habitará com eles”. Gill traduz “tabernaculou entre nós”, em alusão ao tabernáculo, e JFB lembra a glória (Shekiná) que habitava ali — por isso João continua: “e vimos a sua glória”.",
+    "outras": ["Rev.21.3", "Rev.7.15"]
+  },
+  "contexto": { "campos": ["data", "contexto"], "lugares": false },
+  "referencias": ["1Jn.4.9", "1Ti.3.16", "Gal.4.4", "Php.2.6-8"],
+  "tradicao": {
+    "comentarios": [
+      {
+        "id": "john-calvin",
+        "ref": "Jhn.1.14",
+        "trecho": "He intended to show to what a mean and despicable condition the Son of God, on our account, descended from the height of his heavenly glory.",
+        "pt": "Ele quis mostrar a que condição baixa e desprezível o Filho de Deus, por nossa causa, desceu da altura da sua glória celestial."
+      },
+      {
+        "id": "john-calvin",
+        "ref": "Jhn.1.14",
+        "trecho": "In short, the Son of God began to be man in such a manner that he still continues to be that eternal Speech who had no beginning of time.",
+        "pt": "Em suma, o Filho de Deus começou a ser homem de tal maneira que continua sendo aquela Palavra eterna que não teve começo no tempo."
+      },
+      {
+        "id": "jamieson-fausset-brown",
+        "ref": "Jhn.1.14",
+        "trecho": "The allusion is to that tabernacle where dwelt the Shekinah (see on Mat 23:38-39), or manifested \"GLORY OF THE LORD,\"",
+        "pt": "A alusão é àquele tabernáculo onde habitava a Shekiná (ver Mt 23:38-39), isto é, a “GLÓRIA DO SENHOR” manifestada,"
+      },
+      {
+        "id": "matthew-henry",
+        "ref": "Jhn.1.6",
+        "trecho": "The Word might have been made flesh, and dwelt among the angels; but, having taken a body of the same mould with ours, in it he came",
+        "pt": "O Verbo poderia ter-se feito carne e habitado entre os anjos; mas, tendo tomado um corpo do mesmo molde que o nosso, nele veio"
+      }
+    ],
+    "confissoes": [
+      {
+        "doc": "bcw",
+        "k": "21",
+        "ref": "Jhn.1.14",
+        "pt": "P. Quem é o Redentor dos eleitos de Deus? R. O único Redentor dos eleitos de Deus é o Senhor Jesus Cristo, que, sendo o eterno Filho de Deus, se fez homem, e assim era e continua a ser Deus e homem, em duas naturezas distintas e uma só pessoa, para sempre."
+      },
+      {
+        "doc": "basel",
+        "k": "IV",
+        "ref": "Jhn.1.14",
+        "trecho": "the eternal, divine Word became flesh, that is, the Son of God, united with human nature in one person, became our brother in order that we might become heirs of God through Him.",
+        "pt": "o Verbo eterno e divino se fez carne, isto é, o Filho de Deus, unido à natureza humana numa só pessoa, tornou-se nosso irmão para que nos tornássemos herdeiros de Deus por meio dele."
+      }
+    ]
+  },
+  "devocional": {
+    "aplicacao": "Lucas contou o Natal a partir de Belém; João o conta a partir da eternidade: “No princípio era o Verbo” (v. 1). Os treze primeiros versículos, diz JFB, foram escritos para levar o leitor até o v. 14: “o Verbo se fez carne”. Calvino nota que João escolhe a palavra mais baixa, “carne”, para mostrar a que condição o Filho desceu por nossa causa — e insiste que ele começou a ser homem sem deixar de ser o Verbo eterno. O Breve Catecismo resume: Deus e homem, em duas naturezas distintas e uma só pessoa, para sempre. Depois vem o verbo do dia: ele “armou a sua tenda” entre nós. O tabernáculo do deserto, onde a glória do SENHOR habitava, agora é um corpo humano; e “vimos a sua glória”, cheia de graça e de verdade. Henry observa que ele poderia ter habitado entre os anjos, mas veio morar no nosso mundo. A Confissão de Basileia diz por quê: tornou-se nosso irmão para que fôssemos herdeiros de Deus.",
+    "perguntas": [
+      "O dia seguinte ao Natal costuma ser de cansaço ou vazio. O que significa que o Verbo continua “morando entre nós” hoje?",
+      "Onde você precisa ver a “glória cheia de graça e de verdade” — graça para o seu pecado e verdade para a sua confusão?",
+      "Se o Filho se tornou nosso irmão (Basileia IV), como isso muda a maneira como você trata os seus irmãos na fé?"
+    ],
+    "oracao": "Senhor Jesus, Verbo eterno, tu te fizeste carne e armaste a tua tenda entre nós. Obrigado porque desceste à nossa condição sem deixar de ser Deus. Mostra-me hoje a tua glória, cheia de graça e de verdade, e faz-me viver como herdeiro do Pai e irmão dos que são teus. Amém.",
+    "apoio": ["Jo 1:1-14 (parte 1)", "skēnoō, “armar tenda”, e o tabernáculo (parte 2)", "data e contexto de João (parte 3)", "Calvino, JFB, Henry, Breve Catecismo 21 e Confissão de Basileia IV (parte 4)", "Gl 4:4 e Fp 2:6-8 (OpenBible)"]
+  },
+  "musica": null
+}
