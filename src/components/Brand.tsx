@@ -5,18 +5,10 @@ import knoxLendo from "../../public/images/knox-lendo.webp";
 import knoxPensando from "../../public/images/knox-pensando.webp";
 import knoxRespondendo from "../../public/images/knox-respondendo.webp";
 
-/** opção de logo escolhida (public/brand/logo-{a,b,c}.svg) */
-export const LOGO = "a";
-
-export function Logo({ size = 32, word = true, className = "" }: { size?: number; word?: boolean; className?: string }) {
+export function Wordmark() {
   return (
-    <span className={`flex items-center gap-2 ${className}`}>
-      <img src={`/brand/logo-${LOGO}.svg`} alt="" width={size} height={size} className="shrink-0 rounded-[22%]" />
-      {word && (
-        <span className="font-serif text-[1.15rem] leading-none tracking-tight text-ink">
-          <b className="font-semibold">Solo</b> <span className="font-normal">Estudando</span>
-        </span>
-      )}
+    <span className="whitespace-nowrap font-sans font-normal leading-none tracking-tight text-ink">
+      <strong className="font-semibold">Solo</strong> Estudando
     </span>
   );
 }

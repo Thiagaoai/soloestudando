@@ -21,7 +21,6 @@ export const metadata: Metadata = {
     "Estude qualquer passagem na raiz: texto hebraico e grego, léxico, morfologia, contexto histórico, comentários de Calvino, Matthew Henry e John Gill, e as confissões reformadas.",
   appleWebApp: { capable: true, title: "Solo Estudando", statusBarStyle: "default" },
   formatDetection: { telephone: false },
-  icons: { apple: "/icons/apple-touch-icon.png" },
 };
 
 export const viewport: Viewport = {

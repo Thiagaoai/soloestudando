@@ -66,7 +66,9 @@ self.addEventListener("fetch", (e) => {
   const u = new URL(req.url);
   if (u.origin !== location.origin) return;
   if (u.pathname.startsWith("/api/")) return;
-  if (u.pathname.startsWith("/_next/static/") || u.pathname.startsWith("/icons/") || /\.(woff2?|png|svg|ico)$/.test(u.pathname)) {
+  if (u.pathname.startsWith("/icons/") || u.pathname.startsWith("/brand/") || ["/favicon.ico", "/icon.svg", "/apple-icon.png", "/opengraph-image.png"].includes(u.pathname)) {
+    e.respondWith(networkFirst(req, STATIC));
+  } else if (u.pathname.startsWith("/_next/static/") || /\.(woff2?|png|svg|ico)$/.test(u.pathname)) {
     e.respondWith(cacheFirst(req, STATIC));
   } else if (u.pathname.startsWith("/data/")) {
     // os arquivos combinados da busca/biblioteca são grandes: não guardar automaticamente

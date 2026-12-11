@@ -78,7 +78,7 @@ export function InstallBanner() {
   };
   return (
     <div className="no-print fixed inset-x-3 bottom-[calc(4.25rem+env(safe-area-inset-bottom))] z-30 mx-auto flex max-w-lg items-center gap-3 rounded-lg border border-line bg-panel p-3 xl:bottom-4">
-      <img src="/icons/icon-192.png" alt="" className="h-11 w-11 rounded-xl" />
+      <img src="/icons/icon-192.png?v=se" alt="" className="h-11 w-11 rounded-xl" />
       <div className="min-w-0 flex-1 text-sm">
         <p className="font-semibold">Instalar o Solo Estudando</p>
         <p className="text-xs text-muted">Abre em tela cheia, direto da tela inicial, e funciona offline.</p>
@@ -174,7 +174,7 @@ export function InstallGuide() {
             title="Toque em Adicionar"
             pic={
               <div className="w-full rounded-md border border-line bg-panel p-1.5 text-center text-[10px]">
-                <img src="/icons/icon-192.png" alt="" className="mx-auto h-8 w-8 rounded-lg" />
+                <img src="/icons/icon-192.png?v=se" alt="" className="mx-auto h-8 w-8 rounded-lg" />
                 <div className="mt-1">Bíblia</div>
                 <div className="mt-1 rounded bg-accent px-1 py-0.5 text-bg">Adicionar</div>
               </div>

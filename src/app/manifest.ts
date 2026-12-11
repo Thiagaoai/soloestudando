@@ -17,13 +17,13 @@ export default function manifest(): MetadataRoute.Manifest {
     dir: "ltr",
     categories: ["books", "education", "lifestyle"],
     icons: [
-      { src: "/icons/icon-192.png", sizes: "192x192", type: "image/png", purpose: "any" },
-      { src: "/icons/icon-512.png", sizes: "512x512", type: "image/png", purpose: "any" },
-      { src: "/icons/maskable-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
+      { src: "/icons/icon-192.png?v=se", sizes: "192x192", type: "image/png", purpose: "any" },
+      { src: "/icons/icon-512.png?v=se", sizes: "512x512", type: "image/png", purpose: "any" },
+      { src: "/icons/maskable-512.png?v=se", sizes: "512x512", type: "image/png", purpose: "maskable" },
     ],
     shortcuts: [
-      { name: "Meu estudo", short_name: "Meu estudo", url: "/meu-estudo", icons: [{ src: "/icons/icon-192.png", sizes: "192x192" }] },
-      { name: "Buscar", short_name: "Buscar", url: "/busca", icons: [{ src: "/icons/icon-192.png", sizes: "192x192" }] },
+      { name: "Meu estudo", short_name: "Meu estudo", url: "/meu-estudo", icons: [{ src: "/icons/icon-192.png?v=se", sizes: "192x192" }] },
+      { name: "Buscar", short_name: "Buscar", url: "/busca", icons: [{ src: "/icons/icon-192.png?v=se", sizes: "192x192" }] },
     ],
   };
 }
