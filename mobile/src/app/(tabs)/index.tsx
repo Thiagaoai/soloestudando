@@ -47,9 +47,11 @@ export default function Hoje() {
   );
 
   return (
-    <ScrollView contentContainerStyle={{ paddingHorizontal: 24, paddingTop: insets.top + 48, paddingBottom: 48 }}>
+    <ScrollView contentContainerStyle={{ paddingHorizontal: 24, paddingTop: insets.top + 28, paddingBottom: 48 }}>
       <Page>
-        {err && <T kind="muted">{err}</T>}
+        {/* marca: só o nome escrito, sem desenho */}
+        <T accessibilityRole="header" style={{ fontFamily: F.display, fontSize: 19, lineHeight: 26, letterSpacing: 0.2 }}>Solo Estudando</T>
+        {err && <T kind="muted" style={{ marginTop: 24 }}>{err}</T>}
         {!d && !err && <Loading />}
         {d && (
           <>
