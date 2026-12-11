@@ -1,0 +1,109 @@
+name: iOS · Simulador
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  simulador:
+    runs-on: macos-26
+    timeout-minutes: 95
+    defaults:
+      run:
+        working-directory: mobile
+        shell: bash
+    env:
+      CI: '1'
+      EXPO_NO_DOTENV: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.x'
+          cache: npm
+          cache-dependency-path: mobile/package-lock.json
+
+      - name: Conferir Xcode e instalar dependências
+        run: |
+          test "$(uname -m)" = arm64
+          xcodebuild -version
+          xcodebuild -version | awk '/^Xcode / { split($2, v, "."); exit !(v[1]+0 > 26 || (v[1]+0 == 26 && v[2]+0 >= 4)) }'
+          npm ci --no-audit --no-fund
+          npx --no-install tsc --noEmit
+
+      - name: Gerar o projeto iOS e instalar os pods
+        run: |
+          npx --no-install expo prebuild --platform ios --no-install
+          cd ios
+          pod install
+
+      - name: Compilar e empacotar o app Release
+        run: |
+          workspaces=(ios/*.xcworkspace)
+          workspace="${workspaces[0]}"
+          scheme=$(basename "$workspace" .xcworkspace)
+          build="$RUNNER_TEMP/solo-build"
+          xcodebuild -quiet -workspace "$workspace" -scheme "$scheme" \
+            -configuration Release -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath "$build" \
+            ARCHS=arm64 ONLY_ACTIVE_ARCH=NO CODE_SIGNING_ALLOWED=NO build
+          apps=("$build"/Build/Products/Release-iphonesimulator/*.app)
+          app="${apps[0]}"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$app/Info.plist")" = com.soloestudando.app
+          test -s "$app/main.jsbundle"
+          echo "SIM_APP=$app" >> "$GITHUB_ENV"
+          mkdir -p "$RUNNER_TEMP/entrega/capturas"
+          ditto -c -k --keepParent "$app" "$RUNNER_TEMP/entrega/SoloEstudando-simulador-arm64.zip"
+
+      - name: Abrir Hoje e Knox no iPhone e no iPad
+        run: |
+          xcrun swiftc -O "$GITHUB_WORKSPACE/.github/scripts/screenshot-matches.swift" -o "$RUNNER_TEMP/screenshot-matches"
+          xcrun simctl list runtimes available -j > "$RUNNER_TEMP/runtimes.json"
+          runtime=$(jq -er '[.runtimes[] | select(.isAvailable and (.identifier | contains(".iOS-")))]
+            | max_by(.version | split(".") | map(tonumber)).identifier // empty' "$RUNNER_TEMP/runtimes.json")
+          device_types=$(xcrun simctl list devicetypes -j)
+          iphone=$(jq -er '.devicetypes[] | select(.name == "iPhone 17 Pro Max").identifier' <<< "$device_types")
+          ipad=$(jq -er '[.devicetypes[] | select(.name | startswith("iPad Pro 13-inch"))] | last.identifier // empty' <<< "$device_types")
+
+          capture() {
+            local output="$RUNNER_TEMP/entrega/capturas/$1.png"
+            for attempt in {1..20}; do
+              xcrun simctl io "$udid" screenshot "$RUNNER_TEMP/tela.png"
+              if "$RUNNER_TEMP/screenshot-matches" "$RUNNER_TEMP/tela.png" "$2"; then
+                mv "$RUNNER_TEMP/tela.png" "$output"
+                sips -g pixelWidth -g pixelHeight "$output"
+                return 0
+              fi
+              sleep 2
+            done
+            echo "::error::O simulador não exibiu a tela esperada ($1)."
+            return 1
+          }
+          for model in iphone ipad; do
+            udid=$(xcrun simctl create "Solo-$model" "${!model}" "$runtime")
+            xcrun simctl boot "$udid"
+            xcrun simctl bootstatus "$udid" -b
+            xcrun simctl ui "$udid" appearance light
+            xcrun simctl status_bar "$udid" override --time '9:41' --batteryState discharging --batteryLevel 100
+            xcrun simctl install "$udid" "$SIM_APP"
+            xcrun simctl launch "$udid" com.soloestudando.app
+            capture "$model-hoje" 'Estudar|Bíblia Livre'
+            xcrun simctl openurl "$udid" 'soloestudando://knox'
+            capture "$model-knox" 'Sua pergunta|Enviar'
+            xcrun simctl shutdown "$udid"
+            xcrun simctl delete "$udid"
+          done
+
+      - name: Disponibilizar app e capturas
+        if: ${{ !cancelled() && env.SIM_APP != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: solo-estudando-ios-simulador-arm64
+          path: ${{ runner.temp }}/entrega/
+          if-no-files-found: error
+          compression-level: 0
