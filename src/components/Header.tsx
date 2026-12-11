@@ -8,16 +8,49 @@ import { signOut, useAuth } from "@/lib/auth";
 import { IconAsk, IconUser } from "./Icons";
 
 // navegação do computador (no celular, a barra de baixo e o "Mais" cuidam disso)
+// no computador: as seções principais à vista; as demais no menu "Mais"
 const NAV = [
   { href: "/livros", label: "navBooks" },
-  { href: "/temas", label: "navTopics" },
   { href: "/confissoes", label: "navConfessions" },
   { href: "/biblioteca", label: "navLibrary" },
-  { href: "/pessoas", label: "navPeople" },
-  { href: "/linha-do-tempo", label: "navTimeline" },
-  { href: "/planos", label: "navPlans" },
-  { href: "/busca", label: "navSearch" },
 ];
+const NAV_MORE = [
+  { href: "/temas", label: "Temas" },
+  { href: "/planos", label: "Planos de leitura" },
+  { href: "/pessoas", label: "Pessoas" },
+  { href: "/lugares", label: "Lugares e mapa" },
+  { href: "/linha-do-tempo", label: "Cronologia" },
+  { href: "/busca", label: "Busca" },
+  { href: "/estudo-do-dia/lista", label: "Estudos do dia" },
+  { href: "/instalar", label: "Instalar app" },
+  { href: "/fontes", label: "Fontes e licenças" },
+];
+
+function MoreMenu() {
+  const [open, setOpen] = useState(false);
+  const ref = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const h = (e: MouseEvent) => ref.current && !ref.current.contains(e.target as Node) && setOpen(false);
+    document.addEventListener("click", h);
+    return () => document.removeEventListener("click", h);
+  }, []);
+  return (
+    <div ref={ref} className="relative">
+      <button onClick={() => setOpen(!open)} aria-expanded={open} className="rounded px-2.5 py-1.5 text-sm text-muted hover:bg-accent-soft hover:text-ink">
+        Mais ▾
+      </button>
+      {open && (
+        <div className="absolute right-0 top-10 z-50 w-56 rounded-xl border border-line bg-panel p-1.5 text-sm shadow-lg">
+          {NAV_MORE.map((n) => (
+            <Link key={n.href} href={n.href} onClick={() => setOpen(false)} className="block rounded-lg px-3 py-2 hover:bg-accent-soft">
+              {n.label}
+            </Link>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
 
 export function useTheme(): [boolean, () => void] {
   const [dark, setDark] = useState(false);
@@ -123,21 +156,22 @@ export function Header() {
           </span>
           <span className="hidden sm:inline">Bíblia Reformada</span>
         </Link>
-        <div className="min-w-0 flex-1">
+        <div className="min-w-0 flex-1 xl:min-w-[13rem]">
           <PassageSearch compact />
         </div>
         <nav className="hidden items-center gap-0.5 xl:flex">
           {NAV.map((n) => (
-            <Link key={n.href} href={n.href} className="rounded px-2.5 py-1.5 text-sm text-muted hover:bg-accent-soft hover:text-ink">
+            <Link key={n.href} href={n.href} className="whitespace-nowrap rounded px-2.5 py-1.5 text-sm text-muted hover:bg-accent-soft hover:text-ink">
               {t(n.label)}
             </Link>
           ))}
-          <Link href="/estudo-do-dia" className="rounded px-2.5 py-1.5 text-sm font-medium text-accent hover:bg-accent-soft">
+          <Link href="/estudo-do-dia" className="whitespace-nowrap rounded px-2.5 py-1.5 text-sm font-medium text-accent hover:bg-accent-soft">
             Estudo do dia
           </Link>
-          <Link href="/meu-estudo" className="rounded px-2.5 py-1.5 text-sm font-medium text-accent hover:bg-accent-soft">
+          <Link href="/meu-estudo" className="whitespace-nowrap rounded px-2.5 py-1.5 text-sm font-medium text-accent hover:bg-accent-soft">
             Meu estudo
           </Link>
+          <MoreMenu />
         </nav>
         {/* Knox, o assistente, sempre à vista no computador (no celular está na barra de baixo) */}
         <Link href="/assistente" className="hidden shrink-0 items-center gap-1.5 rounded-full border border-accent/50 px-3 py-1.5 text-sm font-medium text-accent hover:bg-accent-soft lg:flex">
