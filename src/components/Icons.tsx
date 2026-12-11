@@ -18,3 +18,6 @@ export const IconDownload = (p: P) => (<S {...p}><path d="M12 3v13" /><path d="m
 export const IconPlusSquare = (p: P) => (<S {...p}><rect x="3" y="3" width="18" height="18" rx="3" /><path d="M12 8v8M8 12h8" /></S>);
 export const IconClose = (p: P) => (<S {...p}><path d="M6 6l12 12M18 6 6 18" /></S>);
 export const IconAsk = (p: P) => (<S {...p}><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z" /><path d="M9.8 9.5a2.3 2.3 0 0 1 4.4.9c0 1.5-2.2 2-2.2 3.1" /><path d="M12 16.2h.01" /></S>);
+export const IconSunrise = (p: P) => (<S {...p}><path d="M12 3v4" /><path d="m5.6 8.6 1.8 1.8M18.4 8.6l-1.8 1.8M2 17h20" /><path d="M7 17a5 5 0 0 1 10 0" /><path d="M5 21h14" /></S>);
+export const IconCheck = (p: P) => (<S {...p}><path d="m5 12.5 4.5 4.5L19 7.5" /></S>);
+export const IconMusic = (p: P) => (<S {...p}><path d="M9 18V5l11-2v13" /><circle cx="6.5" cy="18" r="2.5" /><circle cx="17.5" cy="16" r="2.5" /></S>);

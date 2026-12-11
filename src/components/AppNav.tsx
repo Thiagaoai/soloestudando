@@ -6,10 +6,11 @@ import { useEffect, useState } from "react";
 import { BOOK_BY_ID } from "@/lib/books";
 import { useHistory } from "@/lib/history";
 import { useT } from "@/lib/i18n";
-import { IconAsk, IconBook, IconBookmark, IconClose, IconMore, IconSearch, IconDownload } from "./Icons";
+import { IconAsk, IconBook, IconBookmark, IconClose, IconMore, IconSearch, IconDownload, IconSunrise } from "./Icons";
 import { LangSelect, useTheme } from "./Header";
 
 const MORE = [
+  { href: "/estudo-do-dia/lista", label: "Estudos do dia", sub: "Todos os dias e sua sequência" },
   { href: "/livros", label: "Livros da Bíblia", sub: "Introdução e capítulos" },
   { href: "/temas", label: "Temas", sub: "Doutrinas reformadas" },
   { href: "/confissoes", label: "Confissões e catecismos", sub: "Westminster, Heidelberg, 1689…" },
@@ -29,7 +30,8 @@ export function BottomNav() {
   const last = hist[0];
   const readHref = last && BOOK_BY_ID[last.book] ? `/estudo/${BOOK_BY_ID[last.book].slug}/${last.chapter}${last.v ? `?v=${last.v}` : ""}` : "/estudo/joao/1";
   const items = [
-    { key: "ler", href: readHref, label: "Ler", Icon: IconBook, active: path.startsWith("/estudo") || path.startsWith("/livros") },
+    { key: "ler", href: readHref, label: "Ler", Icon: IconBook, active: (path.startsWith("/estudo/") || path === "/estudo") || path.startsWith("/livros") },
+    { key: "dia", href: "/estudo-do-dia", label: "Estudo do dia", Icon: IconSunrise, active: path.startsWith("/estudo-do-dia") },
     { key: "buscar", href: "/busca", label: "Buscar", Icon: IconSearch, active: path.startsWith("/busca") || path.startsWith("/lexico") },
     {
       key: "perguntar",
@@ -47,14 +49,14 @@ export function BottomNav() {
         aria-label="Navegação principal"
         className="no-print fixed inset-x-0 bottom-0 z-30 border-t border-line bg-bg/95 pb-[env(safe-area-inset-bottom)] backdrop-blur xl:hidden"
       >
-        <div className="mx-auto grid max-w-lg grid-cols-5">
+        <div className="mx-auto grid max-w-lg grid-cols-6">
           {items.map(({ key, href, label, Icon, active }) => (
-            <Link key={key} href={href} className={`flex flex-col items-center gap-0.5 py-2 text-[11px] ${active ? "font-semibold text-accent" : "text-muted"}`} aria-current={active ? "page" : undefined}>
+            <Link key={key} href={href} className={`flex flex-col items-center gap-0.5 whitespace-nowrap py-2 text-[10.5px] tracking-tight ${active ? "font-semibold text-accent" : "text-muted"}`} aria-current={active ? "page" : undefined}>
               <Icon className="h-6 w-6" />
               {label}
             </Link>
           ))}
-          <button onClick={() => setMore(true)} className={`flex flex-col items-center gap-0.5 py-2 text-[11px] ${more ? "font-semibold text-accent" : "text-muted"}`} aria-expanded={more}>
+          <button onClick={() => setMore(true)} className={`flex flex-col items-center gap-0.5 py-2 text-[10.5px] ${more ? "font-semibold text-accent" : "text-muted"}`} aria-expanded={more}>
             <IconMore className="h-6 w-6" />
             Mais
           </button>

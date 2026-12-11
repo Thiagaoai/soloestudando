@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { PassageSearch } from "@/components/PassageSearch";
+import { IconSunrise } from "@/components/Icons";
 import confDocs from "../../public/data/conf/docs.json";
 
 const EXAMPLES = [
@@ -39,7 +40,20 @@ export default function Home() {
           tradição reformada o lê.
         </p>
       </div>
-      <div className="mx-auto mt-8 max-w-2xl">
+      <Link
+        href="/estudo-do-dia"
+        className="mx-auto mt-7 flex max-w-2xl items-center gap-4 rounded-2xl bg-gradient-to-br from-accent to-[#4f1d13] p-4 text-[#fbf8f1] shadow-md transition hover:opacity-95 dark:from-[#3a2a22] dark:to-[#1d1a15] sm:p-5"
+      >
+        <IconSunrise className="h-10 w-10 shrink-0 text-[#e9c98a]" />
+        <span className="flex-1 text-left">
+          <span className="block font-serif text-xl font-semibold">Estudo do dia</span>
+          <span className="block text-sm opacity-90">Cerca de 20 minutos: passagem, original, contexto, tradição reformada e devocional.</span>
+        </span>
+        <span className="text-2xl" aria-hidden>
+          →
+        </span>
+      </Link>
+      <div className="mx-auto mt-6 max-w-2xl">
         <PassageSearch autoFocus />
         <div className="mt-3 flex flex-wrap justify-center gap-2">
           {EXAMPLES.map((e) => (

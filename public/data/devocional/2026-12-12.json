@@ -1,0 +1,265 @@
+{
+ "date": "2026-12-12",
+ "serie": "Advento e Natal 2026",
+ "titulo": "Bênção para todas as nações",
+ "tema": "No monte Moriá, Deus confirma com juramento: na descendência de Abraão serão abençoadas todas as nações.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "Gen.22.15-18",
+  "rotulo": "Gênesis 22:15-18",
+  "href": "/estudo/genesis/22?v=15-18",
+  "capitulo": "/estudo/genesis/22",
+  "foco": 18,
+  "texto": [
+   [
+    15,
+    "E chamou o anjo do SENHOR a Abraão segunda vez desde o céu,"
+   ],
+   [
+    16,
+    "E disse: Por mim mesmo jurei, diz o SENHOR, que porquanto fizeste isto, e não me recusaste teu filho, teu único;"
+   ],
+   [
+    17,
+    "certamente te abençoarei, e multiplicarei tua descendência como as estrelas do céu, e como a areia que está na beira do mar; e tua descendência possuirá as portas de seus inimigos:"
+   ],
+   [
+    18,
+    "Em tua descendência serão abençoadas todas as nações da terra, porquanto obedeceste à minha voz."
+   ]
+  ],
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "Gen.22.18",
+  "rotulo": "Gênesis 22:18",
+  "lingua": "hebraico",
+  "forma": "וְהִתְבָּרֲכ֣וּ",
+  "transliteracaoForma": "ve./hit.ba.ra.Khu",
+  "glosaInterlinear": "and/ they will bless themselves",
+  "lema": "בָּרַךְ",
+  "transliteracao": "ba.rakh",
+  "strong": "H1288",
+  "strongDef": "to kneel; by implication to bless God (as an act of adoration), and (vice-versa) man (as a benefit); also (by euphemism) to curse (God or the king, as treason)",
+  "strongKjv": "[idiom] abundantly, [idiom] altogether, [idiom] at all, blaspheme, bless, congratulate, curse, [idiom] greatly, [idiom] indeed, kneel (down), praise, salute, [idiom] still, thank.",
+  "derivacao": "a primitive root;",
+  "bdb": "[בָּרַךְ] 329 vb. kneel, bless Qal 1. kneel down 2. bless Niph. bless oneself Pi. 1. bless God, adore with bended knees 2. God blesses 3. men bless men 4. salute, greet, with an invocation of blessing 5. bless, with the antithetical meaning curse from the greeting in departing, saying adieu to, taking leave of; but rather a blessing overdone and so really a curse as in vulgar English as well as in",
+  "abbottSmith": null,
+  "glosa": "to bless",
+  "ocorrencias": 289,
+  "morfologia": {
+   "codigo": "Hc/Vtq3cp",
+   "resumo": "conjunção consecutiva (waw consecutivo) + verbo (Hitpael, perfeito consecutivo (weqatal), 3ª, comum, plural)",
+   "partes": [
+    "Tronco (binyan): Hitpael",
+    "Forma: perfeito consecutivo (weqatal)",
+    "Pessoa: 3ª",
+    "Gênero: comum",
+    "Número: plural"
+   ]
+  },
+  "sentido": "Barak é o verbo de “abençoar”. Strong registra o sentido básico “ajoelhar-se” e daí “bendizer a Deus” (adoração) e “abençoar o homem” (benefício); o BDB dá “ajoelhar-se, abençoar”. Aqui está no tronco reflexivo (hitpael): as nações “se abençoarão” ou “serão abençoadas” na descendência de Abraão — Gill anota as duas leituras, “shall bless themselves” e “account themselves blessed”. É o mesmo verbo da primeira chamada de Abraão (Gn 12:2-3).",
+  "outras": [
+   {
+    "ref": "Gen.12.2",
+    "rotulo": "Gn 12:2",
+    "href": "/estudo/genesis/12?v=2",
+    "texto": "E farei de ti uma grande nação, e te abençoarei, e engrandecerei o teu nome, e tu serás uma bênção."
+   },
+   {
+    "ref": "Gen.12.3",
+    "rotulo": "Gn 12:3",
+    "href": "/estudo/genesis/12?v=3",
+    "texto": "E abençoarei os que te abençoarem, e amaldiçoarei os que te amaldiçoarem; e em ti todas as famílias da terra serão benditas.”"
+   },
+   {
+    "ref": "Psa.72.17",
+    "rotulo": "Sl 72:17",
+    "href": "/estudo/salmos/72?v=17",
+    "texto": "Seu nome permanecerá para sempre; enquanto o sol durar, seu nome será continuado; e [as pessoas ] serão abençoadas nele; todas as nações lhe chamarão bem-aventurado."
+   }
+  ],
+  "href": "/lexico/H1288",
+  "fontes": [
+   "Texto hebraico e morfologia: TAHOT — Tyndale House/STEPBible (CC BY 4.0), do Códice de Leningrado (WLC/OSHB)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Brown-Driver-Briggs (1906)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Cenário",
+    "texto": "Mesopotâmia (Ur, Harã), Canaã (Siquém, Betel, Hebrom, Berseba) e Egito. Os patriarcas eram pastores seminômades que viviam entre cidades-estado cananeias.",
+    "fonte": "Contexto histórico do app — Gênesis, “Cenário”"
+   },
+   {
+    "rotulo": "Propósito",
+    "texto": "Mostrar a origem de todas as coisas em Deus, a queda e a propagação do pecado, e a eleição graciosa de Abraão e de sua descendência como meio de bênção para todas as famílias da terra (Gn 12:3).",
+    "fonte": "Contexto histórico do app — Gênesis, “Propósito”"
+   },
+   {
+    "rotulo": "Episódio: O sacrifício de Isaque (Aqedá)",
+    "texto": "Sacrifícios de crianças eram praticados em culturas vizinhas (cf. 2Rs 3:27), mas o SENHOR interrompe o sacrifício e provê o substituto. O monte Moriá é identificado em 2Cr 3:1 com o lugar do templo de Salomão. Hebreus 11:17-19 vê aqui a fé de Abraão na ressurreição. (Data: c. 2050 a.C. (período patriarcal).)",
+    "fonte": "Contexto histórico do app — episódios notáveis de Gênesis"
+   }
+  ],
+  "epoca": {
+   "nome": "Patriarcas",
+   "resumo": "Abraão, Isaque, Jacó e José (Gn 12–50).",
+   "ano": -1871
+  },
+  "lugares": [
+   "Berseba",
+   "Moriá"
+  ],
+  "href": "/estudo/genesis/22?v=18&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: E. J. Young, An Introduction to the Old Testament (Eerdmans, 1949; ed. rev. 1964); K. A. Kitchen, On the Reliability of the Old Testament (Eerdmans, 2003); J. B. Pritchard (org.), Ancient Near Eastern Texts Relating to the Old Testament (Princeton, 3ª ed. 1969); J. Calvino, “Argumento” introdutório de seus comentários (Calvin Translation Society, 1844–1856); O. P. Robertson, O Cristo dos Pactos (orig. The Christ of the Covenants, 1980))",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Gen.22.15",
+    "rotulo": "Gênesis 22:15",
+    "original": "What God had promised to Abraham before Isaac was born, he now again confirms and ratifies, after Isaac was restored to life, and arose from the altar, -- as if it had been from the sepulcher, -- to achieve a more complete triumph.",
+    "pt": "O que Deus prometera a Abraão antes de Isaque nascer, agora confirma e ratifica outra vez, depois que Isaque foi restituído à vida e se levantou do altar — como se fosse do sepulcro —, para alcançar um triunfo mais completo.",
+    "href": "/estudo/genesis/22?v=15&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Gênesis 22:15 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "João Calvino",
+    "obra": "Comentários (trad. Calvin Translation Society, 1844–1856)",
+    "ref": "Gen.22.15",
+    "rotulo": "Gênesis 22:15",
+    "original": "For if that promise was before gratuitous, which is now ascribed to a reward; it appears that whatever God grants to good works, ought to be received as from grace.",
+    "pt": "Pois, se era gratuita antes a promessa que agora é atribuída a uma recompensa, fica claro que tudo o que Deus concede às boas obras deve ser recebido como vindo da graça.",
+    "href": "/estudo/genesis/22?v=15&aba=comentarios",
+    "fonte": "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Gênesis 22:15 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Matthew Henry",
+    "obra": "Commentary on the Whole Bible (1706–1721)",
+    "ref": "Gen.22.15",
+    "rotulo": "Gênesis 22:15",
+    "original": "Abraham was ready to give up his son for a sacrifice to the honour of God, and, on that occasion, God promised to give his Son a sacrifice for the salvation of man.",
+    "pt": "Abraão estava pronto a entregar o seu filho em sacrifício para a honra de Deus, e, nessa ocasião, Deus prometeu dar o seu Filho em sacrifício para a salvação do homem.",
+    "href": "/estudo/genesis/22?v=15&aba=comentarios",
+    "fonte": "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Gênesis 22:15 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "John Gill",
+    "obra": "Exposition of the Old and New Testaments (1746–1763)",
+    "ref": "Gen.22.18",
+    "rotulo": "Gênesis 22:18",
+    "original": "That is, in his one and principal seed, the Messiah, that should spring from him, Galatians 3:16, in whom all the elect of God, of all nations under the heavens, are blessed with all spiritual blessings",
+    "pt": "Isto é, na sua descendência única e principal, o Messias, que dele brotaria (Gl 3:16), em quem todos os eleitos de Deus, de todas as nações debaixo do céu, são abençoados com todas as bênçãos espirituais",
+    "href": "/estudo/genesis/22?v=18&aba=comentarios",
+    "fonte": "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Gênesis 22:18 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [
+   {
+    "documento": "Segunda Confissão Helvética",
+    "sigla": "2CH",
+    "ano": 1566,
+    "secao": "13.1 — Of the Gospel of Jesus Christ, of the Promises, and of the Spirit and Letter",
+    "pergunta": null,
+    "original": "For they had extraordinary evangelical promises such as these are: \"The seed of the woman shall bruise the serpent's head\" (Gen. 3:15). \"In thy seed shall all the nations of the earth be blessed\" (Gen. 22:18).",
+    "pt": "Pois eles tinham promessas evangélicas extraordinárias, como estas: “A semente da mulher ferirá a cabeça da serpente” (Gn 3:15). “Na tua semente serão benditas todas as nações da terra” (Gn 22:18).",
+    "href": "/confissoes/csh#s-13.1",
+    "fonte": "Segunda Confissão Helvética (1566), 13.1 — cita Gênesis 22:18 como texto-prova; https://www.ccel.org/creeds/helvetic.htm"
+   },
+   {
+    "documento": "Confissão Belga",
+    "sigla": "CB",
+    "ano": 1561,
+    "secao": "Art. 18 — The Incarnation",
+    "pergunta": null,
+    "original": "So then we confess that God fulfilled the promise made to the early fathers and mothers by the mouth of the holy prophets when he sent the only and eternal Son of God into the world at the time appointed.",
+    "pt": "Assim, confessamos que Deus cumpriu a promessa feita aos antigos pais e mães pela boca dos santos profetas quando enviou ao mundo, no tempo determinado, o único e eterno Filho de Deus.",
+    "href": "/confissoes/cb#s-18",
+    "fonte": "Confissão Belga (1561), Art. 18 — cita Gênesis 22:18 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/belgic_confession.pdf"
+   }
+  ],
+  "fontes": [
+   "João Calvino, Comentários (trad. Calvin Translation Society, 1844–1856), sobre Gênesis 22:15 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre Gênesis 22:15 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "John Gill, Exposition of the Old and New Testaments (1746–1763), sobre Gênesis 22:18 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Segunda Confissão Helvética (1566), 13.1 — cita Gênesis 22:18 como texto-prova; https://www.ccel.org/creeds/helvetic.htm",
+   "Confissão Belga (1561), Art. 18 — cita Gênesis 22:18 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/belgic_confession.pdf"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "Abraão desceu do monte com o filho vivo e com uma promessa jurada: “Por mim mesmo jurei” (v. 16). Não havia ninguém maior por quem Deus jurar. Calvino observa que a promessa já fora dada de graça antes de Isaque nascer; o juramento não a transforma em salário, apenas a confirma — e o que Deus concede às obras continua sendo graça. Henry vê o quadro inteiro: Abraão estava pronto a entregar o filho, e ali Deus prometeu entregar o seu Filho. O verbo barak abre a promessa para fora de Israel: “todas as nações da terra”. Pedro (At 3:25) e Paulo (Gl 3:8-9, 16) leem essa descendência como Cristo e a bênção como o evangelho que chegou até nós, gentios. No Advento, celebramos que a promessa feita a um pastor seminômade em Berseba e Moriá alcançou a nossa casa.",
+  "perguntas": [
+   "Há algo que você está segurando com tanta força que se tornou um rival de Deus, como Isaque poderia ter sido para Abraão?",
+   "Como a certeza de que a promessa repousa sobre o juramento de Deus — e não sobre a sua firmeza — muda a sua oração hoje?",
+   "Se você foi abençoado “em Cristo, a descendência”, a quem pode estender essa bênção nesta semana de Advento?"
+  ],
+  "oracao": "Deus de Abraão, tu juraste por ti mesmo porque não há ninguém maior. Obrigado porque a bênção prometida às nações chegou até mim em Jesus, a descendência de Abraão. Livra-me de agarrar os teus dons como se fossem meus, e ensina-me a confiar que tu provês. Faz de mim um canal da tua bênção para os que estão perto e longe. Em nome de Jesus. Amém.",
+  "apoio": [
+   "Gn 22:15-18 (parte 1)",
+   "barak, tronco reflexivo (parte 2)",
+   "episódio da Aqedá e cenário patriarcal (parte 3)",
+   "Calvino, Henry, Gill, Segunda Helvética 13.1 e Confissão Belga 18 (parte 4)",
+   "At 3:25 e Gl 3:8-9, 16 (OpenBible)"
+  ]
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Act.3.25",
+    "rotulo": "At 3:25",
+    "href": "/estudo/atos/3?v=25",
+    "votos": 27,
+    "texto": "Vós sois os filhos dos profetas e do pacto que Deus estabeleceu com nossos pais, dizendo a Abraão: ‘E em tua descendência serão abençoadas todas as famílias da terra’."
+   },
+   {
+    "ref": "Gal.3.16",
+    "rotulo": "Gl 3:16",
+    "href": "/estudo/galatas/3?v=16",
+    "votos": 18,
+    "texto": "Ora, as promessas foram ditas a Abraão e à sua descendência. E não diz: “E às descendências” como que [falando ] de muitos, mas sim como a um: “E à tua descendência”, que é Cristo."
+   },
+   {
+    "ref": "Gal.3.8-9",
+    "rotulo": "Gl 3:8-9",
+    "href": "/estudo/galatas/3?v=8-9",
+    "votos": 12,
+    "texto": "E a Escritura, prevendo que Deus justificaria os gentios pela fé, prenunciou o Evangelho a Abraão, [dizendo ] : Todas nas nações serão abençoadas em ti."
+   },
+   {
+    "ref": "Gen.12.3",
+    "rotulo": "Gn 12:3",
+    "href": "/estudo/genesis/12?v=3",
+    "votos": 18,
+    "texto": "E abençoarei os que te abençoarem, e amaldiçoarei os que te amaldiçoarem; e em ti todas as famílias da terra serão benditas.”"
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": {
+  "titulo": "Promises",
+  "artista": "Maverick City Music (feat. Joe L Barnes e Naomi Raine)",
+  "ano": 2020,
+  "album": "Maverick City Vol. 3 – Part 1",
+  "lingua": "inglês",
+  "url": "https://www.youtube.com/watch?v=q5m09rqOoxE",
+  "plataforma": "YouTube (canal oficial TRIBL)",
+  "tema": "Louvor ao “Deus de Abraão”, o Deus da aliança que cumpre o que promete."
+ }
+}

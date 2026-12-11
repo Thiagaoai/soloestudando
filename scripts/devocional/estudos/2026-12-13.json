@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-13",
+  "serie": "Advento e Natal 2026",
+  "titulo": "Um trono para sempre",
+  "tema": "Davi quis construir uma casa para Deus; Deus promete construir uma casa para Davi, com um descendente cujo trono será eterno.",
+  "leitura": { "ref": "2Sa.7.8-16", "foco": 16 },
+  "palavra": {
+    "idx": 6,
+    "sentido": "Kissê’ é o “trono”, o assento de honra do rei. Strong o deriva de kasah, “cobrir” (um assento coberto, com dossel), e o BDB o define como “assento de honra, trono”. No v. 16 vem com o sufixo “teu” e é ligado duas vezes a ‘ad ‘olam, “até a perpetuidade”: o trono de Davi “será estabelecido para sempre”. A mesma palavra reaparece quando Isaías anuncia o menino que reinará “sobre o trono de Davi” sem fim (Is 9:7) e no Salmo 89.",
+    "outras": ["2Sa.7.13", "Isa.9.7", "Psa.89.36"]
+  },
+  "contexto": { "campos": ["data", "contexto"], "episodio": "A aliança davídica" },
+  "referencias": ["Luk.1.32-33", "Psa.89.36-37", "Isa.9.7", "Heb.1.8"],
+  "tradicao": {
+    "comentarios": [
+      {
+        "id": "matthew-henry",
+        "ref": "2Sa.7.4",
+        "trecho": "But the establishing of his house, and his throne, and his kingdom, for ever (Sa2 7:13, and again, and a third time Sa2 7:16. for ever), can be applied to no other than Christ and his kingdom. David's house and kingdom have long since come to an end; it is only the Messiah's kingdom that is everlasting",
+        "pt": "Mas o estabelecimento da sua casa, do seu trono e do seu reino para sempre (2Sm 7:13, e de novo, e uma terceira vez no v. 16: para sempre) não pode ser aplicado a ninguém senão a Cristo e ao seu reino. A casa e o reino de Davi há muito chegaram ao fim; só o reino do Messias é eterno"
+      },
+      {
+        "id": "matthew-henry",
+        "ref": "2Sa.7.4",
+        "trecho": "Though David came short of making good his purpose to build God a house, yet God did not come short of making good his promise to build him a house.",
+        "pt": "Embora Davi não tenha conseguido cumprir o propósito de construir uma casa para Deus, Deus não deixou de cumprir a promessa de construir-lhe uma casa."
+      },
+      {
+        "id": "geneva",
+        "ref": "2Sa.7.16",
+        "trecho": "(g) This was begun in Solomon, as a figure, but accomplished in Christ.",
+        "pt": "(g) Isto começou em Salomão, como figura, mas se cumpriu em Cristo."
+      },
+      {
+        "id": "jamieson-fausset-brown",
+        "ref": "2Sa.7.13",
+        "trecho": "This declaration referred, in its primary application, to Solomon, and to the temporal kingdom of David's family. But in a larger and sublimer sense, it was meant of David's Son of another nature (Heb 1:8).",
+        "pt": "Esta declaração se referia, em sua aplicação primeira, a Salomão e ao reino temporal da família de Davi. Mas, num sentido mais amplo e sublime, falava do Filho de Davi de outra natureza (Hb 1:8)."
+      }
+    ],
+    "confissoes": [
+      {
+        "doc": "ch",
+        "k": "35",
+        "pt": "P. Que você confessa ao dizer: “foi concebido pelo Espírito Santo, nasceu da virgem Maria”? R. Que o eterno Filho de Deus, que é e continua sendo verdadeiro e eterno Deus, tomou sobre si a verdadeira natureza humana, da carne e do sangue da virgem Maria, pela ação do Espírito Santo. Assim ele é também a verdadeira descendência de Davi, semelhante aos seus irmãos em tudo, mas sem pecado."
+      },
+      {
+        "doc": "cb",
+        "k": "27",
+        "ref": "2Sa.7.16",
+        "trecho": "This church has existed from the beginning of the world and will last until the end, as appears from the fact that Christ is eternal King who cannot be without subjects.",
+        "pt": "Esta igreja existe desde o princípio do mundo e durará até o fim, como se vê pelo fato de que Cristo é Rei eterno, que não pode ficar sem súditos."
+      }
+    ]
+  },
+  "devocional": {
+    "aplicacao": "Davi, já instalado em Jerusalém, quis dar a Deus uma casa de cedro. Deus responde lembrando de onde o tirou — “do curral, de detrás das ovelhas” (v. 8) — e inverte o projeto: é Deus quem fará uma “casa”, uma dinastia, para Davi (v. 11). A palavra do dia, kissê’, aparece amarrada a “para sempre”. Henry nota que a casa de Davi como dinastia terrena acabou; só o reino do Messias é eterno. A nota de Genebra resume: começou em Salomão, como figura, e se cumpriu em Cristo; e Lucas mostra o anjo dizendo a Maria que Deus daria ao seu filho “o trono de Davi, seu pai” (Lc 1:32-33). O Catecismo de Heidelberg confessa que o Filho eterno, tomando a nossa carne, é “a verdadeira descendência de Davi”. Os nossos planos para Deus são sempre menores que os planos de Deus para nós — e o trono que ele prometeu não depende da nossa construção.",
+    "perguntas": [
+      "Que “casa” você tem tentado construir para Deus que talvez precise ser entregue ao que ele mesmo prometeu fazer?",
+      "O que significa, na prática desta semana, viver como súdito de um Rei cujo trono não cai?",
+      "Como a promessa do v. 15 — “não removerei minha misericórdia dele” — consola você quando falha?"
+    ],
+    "oracao": "Senhor dos exércitos, tu tiraste Davi de detrás das ovelhas e lhe prometeste um trono eterno. Obrigado porque Jesus, o Filho de Davi, reina hoje e para sempre. Livra-me de pensar que sou eu quem sustenta a tua obra; ensina-me a descansar na tua promessa e a servir com alegria ao Rei que não perde os seus súditos. Em nome de Jesus. Amém.",
+    "apoio": ["2Sm 7:8-16 (parte 1)", "kissê’ ligado a ‘ad ‘olam (parte 2)", "episódio “A aliança davídica”, data e contexto do reinado (parte 3)", "Henry, Genebra, JFB, Heidelberg 35 e Confissão Belga 27 (parte 4)", "Lc 1:32-33 (OpenBible)"]
+  },
+  "musica": {
+    "titulo": "Hope of the Ages",
+    "artista": "Sovereign Grace Music",
+    "ano": 2020,
+    "album": "Heaven Has Come",
+    "lingua": "inglês",
+    "url": "https://www.youtube.com/watch?v=peXKcSrJN6k",
+    "plataforma": "YouTube (canal oficial Sovereign Grace Music)",
+    "tema": "Hino de Natal que celebra Jesus como a esperança anunciada pelos profetas: descendência de Abraão e verdadeiro Filho de Davi."
+  }
+}

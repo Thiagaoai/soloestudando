@@ -1,0 +1,287 @@
+{
+ "date": "2026-12-13",
+ "serie": "Advento e Natal 2026",
+ "titulo": "Um trono para sempre",
+ "tema": "Davi quis construir uma casa para Deus; Deus promete construir uma casa para Davi, com um descendente cujo trono será eterno.",
+ "minutos": 20,
+ "leitura": {
+  "minutos": 5,
+  "ref": "2Sa.7.8-16",
+  "rotulo": "2 Samuel 7:8-16",
+  "href": "/estudo/2-samuel/7?v=8-16",
+  "capitulo": "/estudo/2-samuel/7",
+  "foco": 16,
+  "texto": [
+   [
+    8,
+    "Agora, pois, assim dirás ao meu servo Davi: Assim diz o SENHOR dos exércitos: Eu te tomei do curral, de detrás das ovelhas, para que fosses líder sobre o meu povo, sobre Israel;"
+   ],
+   [
+    9,
+    "E estive contigo por onde quer que foste, e diante de ti exterminei os todos teus inimigos, e te fiz um nome grande, como o nome dos grandes que há na terra."
+   ],
+   [
+    10,
+    "Além disso, prepararei lugar ao meu povo Israel, e o plantarei, para que habite no seu lugar, e nunca mais seja removido, e nunca mais os perversos o aflijam, como antes,"
+   ],
+   [
+    11,
+    "como desde o dia em que mandei juízes sobre o meu povo Israel; e eu te darei descanso de todos teus inimigos. Também o SENHOR te faz saber, que ele quer fazer de ti uma dinastia."
+   ],
+   [
+    12,
+    "E quando teus dias forem completos, e vieres a descansar com os teus pais, eu establecerei o teu descendente depois de ti, o qual procederá das tuas entranhas, e estabelecerei o seu reino."
+   ],
+   [
+    13,
+    "Ele edificará uma casa ao meu nome, e confirmarei o trono de seu reino para sempre."
+   ],
+   [
+    14,
+    "Eu lhe serei pai, e ele me será filho. E se ele fizer mal, eu o castigarei com vara de homens, e com açoites de filhos de homens;"
+   ],
+   [
+    15,
+    "porém não removerei minha misericórdia dele, como a removi de Saul, a quem tirei de diante de ti."
+   ],
+   [
+    16,
+    "E tua dinastia e teu reino serão firmados para sempre diante de ti; e teu trono será estabelecido para sempre."
+   ]
+  ],
+  "fontes": [
+   "Bíblia Livre (2018), de Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR (eBible.org)"
+  ]
+ },
+ "palavra": {
+  "minutos": 3,
+  "ref": "2Sa.7.16",
+  "rotulo": "2 Samuel 7:16",
+  "lingua": "hebraico",
+  "forma": "כִּֽסְאֲךָ֔",
+  "transliteracaoForma": "kis.'a./Kha",
+  "glosaInterlinear": "throne/ your",
+  "lema": "כִּסֵּא",
+  "transliteracao": "kis.se",
+  "strong": "H3678G",
+  "strongDef": "properly, covered, i.e. a throne (as canopied)",
+  "strongKjv": "seat, stool, throne.",
+  "derivacao": "or כִּסֵּה; from H3680 (כָּסָה);",
+  "bdb": "כִּסֵּא, כִּסֵּה 133 n.m. seat of honour, throne",
+  "abbottSmith": null,
+  "glosa": "throne",
+  "ocorrencias": 114,
+  "morfologia": {
+   "codigo": "HNcmsc/Sp2ms",
+   "resumo": "substantivo (comum, masculino, singular, construto) + sufixo (pronominal, 2ª, masculino, singular)",
+   "partes": [
+    "Tipo: comum",
+    "Gênero: masculino",
+    "Número: singular",
+    "Estado: construto",
+    "Tipo: pronominal",
+    "Pessoa: 2ª",
+    "Gênero: masculino",
+    "Número: singular"
+   ]
+  },
+  "sentido": "Kissê’ é o “trono”, o assento de honra do rei. Strong o deriva de kasah, “cobrir” (um assento coberto, com dossel), e o BDB o define como “assento de honra, trono”. No v. 16 vem com o sufixo “teu” e é ligado duas vezes a ‘ad ‘olam, “até a perpetuidade”: o trono de Davi “será estabelecido para sempre”. A mesma palavra reaparece quando Isaías anuncia o menino que reinará “sobre o trono de Davi” sem fim (Is 9:7) e no Salmo 89.",
+  "outras": [
+   {
+    "ref": "2Sa.7.13",
+    "rotulo": "2Sm 7:13",
+    "href": "/estudo/2-samuel/7?v=13",
+    "texto": "Ele edificará uma casa ao meu nome, e confirmarei o trono de seu reino para sempre."
+   },
+   {
+    "ref": "Isa.9.7",
+    "rotulo": "Is 9:7",
+    "href": "/estudo/isaias/9?v=7",
+    "texto": "À grandeza de [seu ] governo e à paz não haverá fim, sobre o trono de Davi, e sobre seu reino, para o firmar e fortalecer com juízo e justiça desde agora e para sempre; o zelo do SENHOR dos exércitos fará isto."
+   },
+   {
+    "ref": "Psa.89.36",
+    "rotulo": "Sl 89:36",
+    "href": "/estudo/salmos/89?v=36",
+    "texto": "Sua descendência durará para sempre, e o trono dele será como o sol diante de mim."
+   }
+  ],
+  "href": "/lexico/H3678G",
+  "fontes": [
+   "Texto hebraico e morfologia: TAHOT — Tyndale House/STEPBible (CC BY 4.0), do Códice de Leningrado (WLC/OSHB)",
+   "Léxico: Strong (domínio público), glosas TBESH/TBESG — STEPBible (CC BY 4.0), Brown-Driver-Briggs (1906)",
+   "Ocorrências: índice do app sobre o texto original"
+  ]
+ },
+ "contexto": {
+  "minutos": 4,
+  "itens": [
+   {
+    "rotulo": "Data",
+    "texto": "Reinado de Davi, c. 1010–970 a.C.",
+    "fonte": "Contexto histórico do app — 2 Samuel, “Data”"
+   },
+   {
+    "rotulo": "Contexto político e cultural",
+    "texto": "Com o enfraquecimento do Egito e da Assíria, Davi pôde expandir o reino de Dã a Berseba e subjugar filisteus, moabitas, arameus, amonitas e edomitas. A inscrição de Tel Dã (séc. IX a.C.) menciona a “casa de Davi”, confirmando a dinastia.",
+    "fonte": "Contexto histórico do app — 2 Samuel, “Contexto político e cultural”"
+   },
+   {
+    "rotulo": "Episódio: A aliança davídica",
+    "texto": "Davi quer construir uma casa (templo) para Deus; Deus promete construir uma “casa” (dinastia) para Davi, com um descendente cujo trono será eterno. É a base de toda a esperança messiânica (Sl 89; Lc 1:32-33). (Data: c. 1000 a.C..)",
+    "fonte": "Contexto histórico do app — episódios notáveis de 2 Samuel"
+   }
+  ],
+  "epoca": {
+   "nome": "Reino unido",
+   "resumo": "Samuel, Saul, Davi, Salomão.",
+   "ano": -1041
+  },
+  "lugares": [
+   "Egito"
+  ],
+  "href": "/estudo/2-samuel/7?v=16&aba=contexto",
+  "fontes": [
+   "Contexto histórico do app (escrito para o projeto com base em: E. J. Young, An Introduction to the Old Testament (Eerdmans, 1949; ed. rev. 1964); J. Bright, História de Israel (Paulus; orig. A History of Israel, 4ª ed. 2000); O. P. Robertson, O Cristo dos Pactos (orig. The Christ of the Covenants, 1980); Inscrição de Tel Dã (c. 840 a.C.), Museu de Israel)",
+   "Época e lugares do capítulo: cronologia do app e Theographic Bible Metadata (CC BY-SA 4.0); nomes na forma da Bíblia Livre/Almeida"
+  ]
+ },
+ "tradicao": {
+  "minutos": 5,
+  "comentarios": [
+   {
+    "autor": "Matthew Henry",
+    "obra": "Commentary on the Whole Bible (1706–1721)",
+    "ref": "2Sa.7.4",
+    "rotulo": "2 Samuel 7:4",
+    "original": "But the establishing of his house, and his throne, and his kingdom, for ever (Sa2 7:13, and again, and a third time Sa2 7:16. for ever), can be applied to no other than Christ and his kingdom. David's house and kingdom have long since come to an end; it is only the Messiah's kingdom that is everlasting",
+    "pt": "Mas o estabelecimento da sua casa, do seu trono e do seu reino para sempre (2Sm 7:13, e de novo, e uma terceira vez no v. 16: para sempre) não pode ser aplicado a ninguém senão a Cristo e ao seu reino. A casa e o reino de Davi há muito chegaram ao fim; só o reino do Messias é eterno",
+    "href": "/estudo/2-samuel/7?v=4&aba=comentarios",
+    "fonte": "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre 2 Samuel 7:4 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Matthew Henry",
+    "obra": "Commentary on the Whole Bible (1706–1721)",
+    "ref": "2Sa.7.4",
+    "rotulo": "2 Samuel 7:4",
+    "original": "Though David came short of making good his purpose to build God a house, yet God did not come short of making good his promise to build him a house.",
+    "pt": "Embora Davi não tenha conseguido cumprir o propósito de construir uma casa para Deus, Deus não deixou de cumprir a promessa de construir-lhe uma casa.",
+    "href": "/estudo/2-samuel/7?v=4&aba=comentarios",
+    "fonte": "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre 2 Samuel 7:4 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Bíblia de Genebra",
+    "obra": "notas da Geneva Bible (1599)",
+    "ref": "2Sa.7.16",
+    "rotulo": "2 Samuel 7:16",
+    "original": "(g) This was begun in Solomon, as a figure, but accomplished in Christ.",
+    "pt": "(g) Isto começou em Salomão, como figura, mas se cumpriu em Cristo.",
+    "href": "/estudo/2-samuel/7?v=16&aba=comentarios",
+    "fonte": "Bíblia de Genebra, notas da Geneva Bible (1599), sobre 2 Samuel 7:16 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   },
+   {
+    "autor": "Jamieson, Fausset & Brown",
+    "obra": "Commentary Critical and Explanatory (1871)",
+    "ref": "2Sa.7.13",
+    "rotulo": "2 Samuel 7:13",
+    "original": "This declaration referred, in its primary application, to Solomon, and to the temporal kingdom of David's family. But in a larger and sublimer sense, it was meant of David's Son of another nature (Heb 1:8).",
+    "pt": "Esta declaração se referia, em sua aplicação primeira, a Salomão e ao reino temporal da família de Davi. Mas, num sentido mais amplo e sublime, falava do Filho de Davi de outra natureza (Hb 1:8).",
+    "href": "/estudo/2-samuel/7?v=13&aba=comentarios",
+    "fonte": "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre 2 Samuel 7:13 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)"
+   }
+  ],
+  "confissoes": [
+   {
+    "documento": "Catecismo de Heidelberg",
+    "sigla": "CH",
+    "ano": 1563,
+    "secao": "P. 35",
+    "pergunta": "What do you confess when you say: He was conceived by the Holy Spirit, born of the virgin Mary?",
+    "original": "The eternal Son of God, who is and remains true and eternal God,[1] took upon Himself true human nature from the flesh and blood of the virgin Mary,[2] through the working of the Holy Spirit.[3] Thus He is also the true seed of David,[4] and like His brothers in every respect,[5] yet without sin.[6]",
+    "pt": "P. Que você confessa ao dizer: “foi concebido pelo Espírito Santo, nasceu da virgem Maria”? R. Que o eterno Filho de Deus, que é e continua sendo verdadeiro e eterno Deus, tomou sobre si a verdadeira natureza humana, da carne e do sangue da virgem Maria, pela ação do Espírito Santo. Assim ele é também a verdadeira descendência de Davi, semelhante aos seus irmãos em tudo, mas sem pecado.",
+    "href": "/confissoes/ch#s-35",
+    "fonte": "Catecismo de Heidelberg (1563), P. 35 — cita 2 Samuel 7:8-16 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf"
+   },
+   {
+    "documento": "Confissão Belga",
+    "sigla": "CB",
+    "ano": 1561,
+    "secao": "Art. 27 — The Holy Catholic Church",
+    "pergunta": null,
+    "original": "This church has existed from the beginning of the world and will last until the end, as appears from the fact that Christ is eternal King who cannot be without subjects.",
+    "pt": "Esta igreja existe desde o princípio do mundo e durará até o fim, como se vê pelo fato de que Cristo é Rei eterno, que não pode ficar sem súditos.",
+    "href": "/confissoes/cb#s-27",
+    "fonte": "Confissão Belga (1561), Art. 27 — cita 2 Samuel 7:16 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/belgic_confession.pdf"
+   }
+  ],
+  "fontes": [
+   "Matthew Henry, Commentary on the Whole Bible (1706–1721), sobre 2 Samuel 7:4 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Bíblia de Genebra, notas da Geneva Bible (1599), sobre 2 Samuel 7:16 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Jamieson, Fausset & Brown, Commentary Critical and Explanatory (1871), sobre 2 Samuel 7:13 — texto em inglês, domínio público (Free Use Bible API, bible.helloao.org)",
+   "Catecismo de Heidelberg (1563), P. 35 — cita 2 Samuel 7:8-16 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf",
+   "Confissão Belga (1561), Art. 27 — cita 2 Samuel 7:16 como texto-prova; http://apostles-creed.org/wp-content/uploads/2014/07/belgic_confession.pdf"
+  ],
+  "aviso": "Traduções dos trechos: tradução do projeto, revisão pendente."
+ },
+ "devocional": {
+  "minutos": 3,
+  "selo": "texto do projeto, revisão pendente",
+  "aplicacao": "Davi, já instalado em Jerusalém, quis dar a Deus uma casa de cedro. Deus responde lembrando de onde o tirou — “do curral, de detrás das ovelhas” (v. 8) — e inverte o projeto: é Deus quem fará uma “casa”, uma dinastia, para Davi (v. 11). A palavra do dia, kissê’, aparece amarrada a “para sempre”. Henry nota que a casa de Davi como dinastia terrena acabou; só o reino do Messias é eterno. A nota de Genebra resume: começou em Salomão, como figura, e se cumpriu em Cristo; e Lucas mostra o anjo dizendo a Maria que Deus daria ao seu filho “o trono de Davi, seu pai” (Lc 1:32-33). O Catecismo de Heidelberg confessa que o Filho eterno, tomando a nossa carne, é “a verdadeira descendência de Davi”. Os nossos planos para Deus são sempre menores que os planos de Deus para nós — e o trono que ele prometeu não depende da nossa construção.",
+  "perguntas": [
+   "Que “casa” você tem tentado construir para Deus que talvez precise ser entregue ao que ele mesmo prometeu fazer?",
+   "O que significa, na prática desta semana, viver como súdito de um Rei cujo trono não cai?",
+   "Como a promessa do v. 15 — “não removerei minha misericórdia dele” — consola você quando falha?"
+  ],
+  "oracao": "Senhor dos exércitos, tu tiraste Davi de detrás das ovelhas e lhe prometeste um trono eterno. Obrigado porque Jesus, o Filho de Davi, reina hoje e para sempre. Livra-me de pensar que sou eu quem sustenta a tua obra; ensina-me a descansar na tua promessa e a servir com alegria ao Rei que não perde os seus súditos. Em nome de Jesus. Amém.",
+  "apoio": [
+   "2Sm 7:8-16 (parte 1)",
+   "kissê’ ligado a ‘ad ‘olam (parte 2)",
+   "episódio “A aliança davídica”, data e contexto do reinado (parte 3)",
+   "Henry, Genebra, JFB, Heidelberg 35 e Confissão Belga 27 (parte 4)",
+   "Lc 1:32-33 (OpenBible)"
+  ]
+ },
+ "referencias": {
+  "itens": [
+   {
+    "ref": "Luk.1.32-33",
+    "rotulo": "Lc 1:32-33",
+    "href": "/estudo/lucas/1?v=32-33",
+    "votos": 15,
+    "texto": "Ele será grande, e será chamado Filho do Altíssimo; e o Senhor Deus lhe dará o trono de Davi, seu ancestral."
+   },
+   {
+    "ref": "Psa.89.36-37",
+    "rotulo": "Sl 89:36-37",
+    "href": "/estudo/salmos/89?v=36-37",
+    "votos": 14,
+    "texto": "Sua descendência durará para sempre, e o trono dele será como o sol diante de mim."
+   },
+   {
+    "ref": "Isa.9.7",
+    "rotulo": "Is 9:7",
+    "href": "/estudo/isaias/9?v=7",
+    "votos": 9,
+    "texto": "À grandeza de [seu ] governo e à paz não haverá fim, sobre o trono de Davi, e sobre seu reino, para o firmar e fortalecer com juízo e justiça desde agora e para sempre; o zelo do SENHOR dos exércitos fará isto."
+   },
+   {
+    "ref": "Heb.1.8",
+    "rotulo": "Hb 1:8",
+    "href": "/estudo/hebreus/1?v=8",
+    "votos": 5,
+    "texto": "Mas ao Filho [diz ] : Ó Deus, o teu trono é para todo o sempre. Cetro de equidade é o cetro do teu Reino."
+   }
+  ],
+  "fonte": "Referências cruzadas: OpenBible.info (CC BY), a partir do Treasury of Scripture Knowledge"
+ },
+ "musica": {
+  "titulo": "Hope of the Ages",
+  "artista": "Sovereign Grace Music",
+  "ano": 2020,
+  "album": "Heaven Has Come",
+  "lingua": "inglês",
+  "url": "https://www.youtube.com/watch?v=peXKcSrJN6k",
+  "plataforma": "YouTube (canal oficial Sovereign Grace Music)",
+  "tema": "Hino de Natal que celebra Jesus como a esperança anunciada pelos profetas: descendência de Abraão e verdadeiro Filho de Davi."
+ }
+}

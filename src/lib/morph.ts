@@ -123,12 +123,20 @@ const H_NUM: Record<string, string> = { s: "singular", p: "plural", d: "dual" };
 const H_STATE: Record<string, string> = { a: "absoluto", c: "construto", d: "determinado" };
 const H_PERS: Record<string, string> = { "1": "1ª", "2": "2ª", "3": "3ª" };
 
+// pessoa, gênero, número e (depois do número) estado: em "msc" o último "c" é construto, não gênero comum
 function pgn(s: string, parts: MorphPart[], label = "") {
+  let gen = false;
+  let num = false;
   for (const ch of s) {
-    if (H_PERS[ch]) parts.push({ label: `${label}Pessoa`, value: H_PERS[ch] });
-    else if (H_GEN[ch]) parts.push({ label: `${label}Gênero`, value: H_GEN[ch] });
-    else if (H_NUM[ch]) parts.push({ label: `${label}Número`, value: H_NUM[ch] });
-    else if (H_STATE[ch]) parts.push({ label: `${label}Estado`, value: H_STATE[ch] });
+    if (num && H_STATE[ch]) parts.push({ label: `${label}Estado`, value: H_STATE[ch] });
+    else if (H_PERS[ch]) parts.push({ label: `${label}Pessoa`, value: H_PERS[ch] });
+    else if (!gen && H_GEN[ch]) {
+      gen = true;
+      parts.push({ label: `${label}Gênero`, value: H_GEN[ch] });
+    } else if (!num && H_NUM[ch]) {
+      num = true;
+      parts.push({ label: `${label}Número`, value: H_NUM[ch] });
+    } else if (H_STATE[ch]) parts.push({ label: `${label}Estado`, value: H_STATE[ch] });
   }
 }
 

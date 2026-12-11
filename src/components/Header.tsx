@@ -132,6 +132,9 @@ export function Header() {
               {t(n.label)}
             </Link>
           ))}
+          <Link href="/estudo-do-dia" className="rounded px-2.5 py-1.5 text-sm font-medium text-accent hover:bg-accent-soft">
+            Estudo do dia
+          </Link>
           <Link href="/meu-estudo" className="rounded px-2.5 py-1.5 text-sm font-medium text-accent hover:bg-accent-soft">
             Meu estudo
           </Link>

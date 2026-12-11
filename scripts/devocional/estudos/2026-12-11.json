@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-11",
+  "serie": "Advento e Natal 2026",
+  "titulo": "A primeira promessa",
+  "tema": "No mesmo lugar da queda, Deus anuncia a descendência da mulher que ferirá a cabeça da serpente.",
+  "leitura": { "ref": "Gen.3.8-15", "foco": 15 },
+  "palavra": {
+    "idx": 8,
+    "sentido": "Zéra‘ é “semente” no sentido próprio (o que se semeia) e, por extensão, “descendência”, “posteridade”. O léxico de Strong dá “semente; figuradamente, fruto, plantio, posteridade”, e o BDB distingue os sentidos “semente”, “descendência” e “pessoas marcadas por uma qualidade moral”. Como é um substantivo coletivo, pode indicar uma linhagem inteira ou um único descendente; por isso Gill lembra que “semente” às vezes designa uma só pessoa (Gn 4:25), e o mesmo termo volta nas promessas a Abraão (Gn 22:18) e a Davi (2Sm 7:12).",
+    "outras": ["Gen.4.25", "Gen.22.18", "2Sa.7.12"]
+  },
+  "contexto": { "campos": ["contexto", "proposito"], "episodio": "Queda e primeira promessa", "cronologia": false },
+  "referencias": ["Rom.16.20", "Gal.4.4", "Heb.2.14-15", "1Jn.3.8"],
+  "tradicao": {
+    "comentarios": [
+      {
+        "id": "john-calvin",
+        "ref": "Gen.3.15",
+        "trecho": "it became necessary to promise them, in their posterity victory over Satan, through whose wiles they had been ruined. This, then, was the only salutary medicine which could recover the lost, and restore life to the dead.",
+        "pt": "tornou-se necessário prometer-lhes, em sua posteridade, a vitória sobre Satanás, por cujas astúcias tinham sido arruinados. Este era, pois, o único remédio salutar que podia recuperar os perdidos e restituir a vida aos mortos."
+      },
+      {
+        "id": "john-calvin",
+        "ref": "Gen.3.15",
+        "trecho": "But since experience teaches that not all the sons of Adam by far, arise as conquerors of the devil, we must necessarily come to one head, that we may find to whom the victory belongs.",
+        "pt": "Mas, como a experiência ensina que nem de longe todos os filhos de Adão se levantam como vencedores do diabo, necessariamente temos de chegar a uma só cabeça, para achar a quem pertence a vitória."
+      },
+      {
+        "id": "matthew-henry",
+        "ref": "Gen.3.14",
+        "trecho": "Here was the dawning of the gospel day. No sooner was the wound given than the remedy was provided and revealed.",
+        "pt": "Aqui raiou o dia do evangelho. Mal a ferida foi aberta, o remédio já estava providenciado e revelado."
+      },
+      {
+        "id": "geneva",
+        "ref": "Gen.3.15",
+        "trecho": "(q) Satan shall sting Christ and his members, but not overcome them.",
+        "pt": "(q) Satanás picará Cristo e os seus membros, mas não os vencerá."
+      }
+    ],
+    "confissoes": [
+      {
+        "doc": "cfw",
+        "k": "8.6",
+        "trecho": "the virtue, efficacy, and benefits thereof were communicated unto the elect, in all ages successively from the beginning of the world, in and by those promises, types, and sacrifices, wherein he was revealed, and signified to be the seed of the woman which should bruise the serpent's head",
+        "pt": "a virtude, a eficácia e os benefícios [da redenção] foram comunicados aos eleitos em todas as épocas, sucessivamente, desde o princípio do mundo, nas e pelas promessas, tipos e sacrifícios em que ele foi revelado e indicado como a semente da mulher que esmagaria a cabeça da serpente"
+      },
+      {
+        "doc": "cb",
+        "k": "17",
+        "trecho": "And God comforted them, promising to give them his Son, born of a woman, (Gal. 4:4) to crush the head of the serpent, (Gen. 3:15) and to make them blessed.",
+        "pt": "E Deus os consolou, prometendo dar-lhes o seu Filho, nascido de mulher (Gl 4:4), para esmagar a cabeça da serpente (Gn 3:15) e torná-los bem-aventurados."
+      }
+    ]
+  },
+  "devocional": {
+    "aplicacao": "Adão e Eva se escondem; é Deus quem vem e chama: “Onde estás?” (v. 9). Antes de pronunciar a sentença sobre o homem e a mulher, ele declara guerra à serpente e anuncia uma descendência da mulher que lhe ferirá a cabeça (v. 15). Henry chama isso de “o raiar do dia do evangelho”: a ferida e o remédio aparecem no mesmo capítulo. Calvino lê a promessa como vitória dada à posteridade da mulher, mas insiste que ela só se cumpre quando chegamos a “uma só cabeça”; a Confissão Belga diz que Deus prometeu o seu Filho, nascido de mulher, e Paulo escreve que ele veio na plenitude do tempo (Gl 4:4). O Advento começa aqui: a esperança cristã não nasce da nossa coragem, mas da palavra de Deus dita ao inimigo. O calcanhar será ferido — a nota de Genebra fala de Cristo e dos seus membros picados, mas não vencidos —, porém a cabeça da serpente será esmagada.",
+    "perguntas": [
+      "Em que área da sua vida você ainda responde a Deus como Adão, escondendo-se e transferindo a culpa (v. 10-13)?",
+      "O que muda em saber que a promessa foi dita antes de qualquer arrependimento de Adão e Eva, como pura iniciativa de Deus?",
+      "Como a imagem do calcanhar ferido e da cabeça esmagada ajuda você a enfrentar as lutas de hoje sem desespero e sem ilusão?"
+    ],
+    "oracao": "Senhor Deus, tu vieste procurar quem fugia de ti. Obrigado porque, no dia da queda, já anunciaste a vitória da descendência da mulher. Dá-me fé para descansar no teu Filho, nascido de mulher, que destruiu as obras do diabo. Quando eu for ferido no calcanhar, lembra-me de que a cabeça da serpente já foi esmagada. Em nome de Jesus. Amém.",
+    "apoio": ["Gn 3:9-15 (parte 1)", "zéra‘ = descendência coletiva ou individual (parte 2)", "episódio “Queda e primeira promessa” (parte 3)", "Calvino, Henry, Genebra, CFW 8.6 e Confissão Belga 17 (parte 4)", "Gl 4:4 e 1Jo 3:8 (OpenBible)"]
+  },
+  "musica": {
+    "titulo": "We Wait for You",
+    "artista": "Caroline Cobb",
+    "ano": 2020,
+    "album": "A Seed, A Sunrise: Advent to Christmas Songs",
+    "lingua": "inglês",
+    "url": "https://open.spotify.com/track/40v73or918vZsLRcbshb8q",
+    "plataforma": "Spotify",
+    "tema": "Canção de Advento que parte de Gênesis 3 — o paraíso fechado — e espera a luz prometida que vem pela cruz e pela ressurreição."
+  }
+}
