@@ -158,6 +158,23 @@ const GROUPS: { title: string; items: Src[] }[] = [
     ],
   },
   {
+    title: "Imagens e música",
+    items: [
+      {
+        name: "Rembrandt van Rijn, Velha lendo, provavelmente a profetisa Ana (1631)",
+        what: "Pintura da página inicial. Rijksmuseum, Amsterdã (SK-A-3066), via Wikimedia Commons.",
+        license: "Domínio público",
+        url: "https://commons.wikimedia.org/wiki/File:Oude_lezende_vrouw,_waarschijnlijk_de_profetes_Hanna_Rijksmuseum_SK-A-3066.jpeg",
+      },
+      {
+        name: "Música do dia",
+        what: "Vídeos oficiais dos artistas no YouTube (player sem cookies), conferidos pelo oEmbed; só carregam quando a pessoa aperta Play. A letra não é reproduzida.",
+        license: "Direitos dos artistas; incorporação oficial do YouTube",
+        url: "https://www.youtube.com/t/terms",
+      },
+    ],
+  },
+  {
     title: "Biblioteca reformada",
     items: [
       {

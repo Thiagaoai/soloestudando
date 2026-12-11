@@ -26,8 +26,8 @@ Digite uma passagem — `João 3:16`, `Rm 8:28-30`, `Gn 22`, `1 Co 13.4-7`, `Joh
   para o lugar no app; sugestões de pergunta próprias de cada passagem; modos "Explique simples" e "Aprofundar (grego e hebraico)"; copiar e
   compartilhar a resposta; conversas salvas no aparelho e, com login, na conta (tabela `knox_conversations`, ver `supabase/schema.sql`).
 - **Música do dia** em todos os estudos do dia, com o player oficial incorporado (YouTube sem cookies), conferida pelo oEmbed.
-- **Imagens**: as ilustrações são SVG (`scripts/build-ilustracoes.mjs`, `scripts/build-mascote.mjs`); os lugares onde entram imagens
-  geradas (heróis da home e capas das séries do Estudo do dia) estão em `src/lib/images.ts`, com o prompt de cada uma.
+- **Imagens**: só obras reais de domínio público, com a fonte registrada em `src/lib/images.ts` (hoje: Rembrandt, *Velha lendo*, 1631,
+  Rijksmuseum, via Wikimedia Commons). Nada gerado por IA; o Knox é só um nome com um monograma tipográfico.
 - **Planos de leitura**, devocional diário (Spurgeon, Manhã e Noite), **destaques** coloridos, **notas** (navegador ou Supabase), **busca** em Bíblia/confissões/biblioteca e **exportação do estudo em PDF**.
 - Modo claro/escuro, layout para celular.
 

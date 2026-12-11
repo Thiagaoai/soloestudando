@@ -71,7 +71,7 @@ function Meaning({ m, n, u, onDomain }: { m: Meaning; n: number; u: Record<strin
         {n > 0 && <b className="text-accent">{n}.</b>}
         {m.c && <span className="rounded bg-accent-soft px-1 text-[11px] text-accent">L-N {m.c}</span>}
         {m.d.map((d) => (
-          <button key={d.c} onClick={() => onDomain(d.c, d.n)} className="rounded-full border border-line px-2 py-0.5 text-[11px] text-muted hover:border-accent hover:text-accent">
+          <button key={d.c} onClick={() => onDomain(d.c, d.n)} className="rounded-md border border-line px-2 py-0.5 text-[11px] text-muted hover:border-accent hover:text-accent">
             {d.n}
           </button>
         ))}

@@ -61,7 +61,7 @@ export function PassageSearch({ compact = false, autoFocus = false }: { compact?
       />
       {error && <p className="absolute left-0 top-full z-40 mt-1 rounded bg-accent px-2 py-1 text-xs text-bg">{error}</p>}
       {focused && !error && suggestions.length > 0 && (
-        <ul className="absolute left-0 right-0 top-full z-40 mt-1 overflow-hidden rounded-lg border border-line bg-panel shadow-lg">
+        <ul className="absolute left-0 right-0 top-full z-40 mt-1 overflow-hidden rounded-lg border border-line bg-panel">
           {suggestions.map((s) => (
             <li key={s.href}>
               <button

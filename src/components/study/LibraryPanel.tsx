@@ -66,7 +66,7 @@ export function LibraryPanel({ bookId, chapter, vStart, vEnd }: { bookId: string
                 <b>{a.name}</b> <span className="text-xs text-muted">({a.life})</span>
                 {ws.map((x) => (
                   <div key={x.title} className="text-xs">
-                    📖 <i>{x.title}</i> — {x.ref}
+                    <i>{x.title}</i> — {x.ref}
                   </div>
                 ))}
                 {a.passageLink && (

@@ -38,7 +38,7 @@ export function Pronounce({ text, translit, lang }: { text: string; translit: st
       aria-label={t("listen")}
       title={t("listen")}
     >
-      🔊
+      
     </span>
   );
 }
@@ -58,7 +58,7 @@ export function LogosLexButtons({ lemma, lang }: { lemma: string; lang: "he" | "
     <div className="flex flex-wrap items-center gap-1 text-xs">
       <span className="text-muted">{t("openInLogos")}:</span>
       {res.map(([id, label]) => (
-        <a key={id} href={logosHeadword(id, lemma)} target="_blank" rel="noreferrer" className="rounded-full border border-line px-2 py-0.5 hover:bg-accent-soft hover:text-accent">
+        <a key={id} href={logosHeadword(id, lemma)} target="_blank" rel="noreferrer" className="rounded-md border border-line px-2 py-0.5 hover:bg-accent-soft hover:text-accent">
           {label} ↗
         </a>
       ))}

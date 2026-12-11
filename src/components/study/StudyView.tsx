@@ -293,7 +293,7 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
         <VSync onChange={setVParam} onTab={onTabParam} onWord={setWParam} />
       </Suspense>
       {/* cabeçalho da passagem */}
-      <div className="mb-3 flex flex-wrap items-center gap-2">
+      <div className="mb-5 flex flex-wrap items-center gap-2 border-b border-line pb-3">
         {prev ? (
           <Link href={passageHref(prev)} className="rounded border border-line px-2.5 py-1 text-sm hover:bg-accent-soft" title={formatPassage(prev)} aria-label={t("prevChapter")}>
             ‹ <span className="hidden sm:inline">{formatPassage(prev, true)}</span>
@@ -301,7 +301,7 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
         ) : (
           <span />
         )}
-        <h1 className="font-serif text-2xl font-semibold">
+        <h1 className="font-serif text-3xl font-semibold tracking-tight">
           <Link href={`/livros/${book.slug}`} className="hover:text-accent">
             {bookName(book, uiLang)}
           </Link>{" "}
@@ -527,7 +527,7 @@ export function StudyView({ bookId, chapter, initialText }: { bookId: string; ch
         {/* painel do versículo: folha de baixo no celular, painel lateral no computador */}
         {open && (
           <aside
-            className="fixed inset-x-0 bottom-0 z-40 h-[60vh] overflow-hidden rounded-t-2xl border-t border-line shadow-[0_-8px_30px_rgba(0,0,0,0.18)] lg:sticky lg:inset-auto lg:top-[60px] lg:z-auto lg:h-[calc(100vh-72px)] lg:rounded-xl lg:border lg:shadow-none print-full"
+            className="fixed inset-x-0 bottom-0 z-40 h-[60vh] overflow-hidden rounded-t-2xl border-t border-line lg:sticky lg:inset-auto lg:top-[60px] lg:z-auto lg:h-[calc(100vh-72px)] lg:rounded-xl lg:border lg:shadow-none print-full"
             aria-label="Estudo do versículo"
           >
             <VersePanel

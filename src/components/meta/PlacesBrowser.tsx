@@ -105,7 +105,7 @@ export function PlaceDetail({ id }: { id: string }) {
           <h2 className="mb-2 font-serif text-xl font-semibold">Pessoas que nasceram ou morreram aqui</h2>
           <div className="flex flex-wrap gap-1">
             {people.map((x) => (
-              <Link key={x.id} href={`/pessoas/${x.id}`} className="rounded-full border border-line px-2 py-0.5 text-sm hover:border-accent">
+              <Link key={x.id} href={`/pessoas/${x.id}`} className="rounded-md border border-line px-2 py-0.5 text-sm hover:border-accent">
                 {ptName(x.n)}
               </Link>
             ))}

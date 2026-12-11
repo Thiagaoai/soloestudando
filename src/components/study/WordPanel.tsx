@@ -167,10 +167,10 @@ export function LexiconEntry({ strong, onStrong, bookId, chapter }: { strong: st
         </p>
         {e.pt && (
           <div className="mt-1.5 flex items-center gap-1 text-xs">
-            <button onClick={() => setInPt(true)} className={`rounded-full border px-2 py-0.5 ${inPt ? "border-accent bg-accent-soft text-accent" : "border-line text-muted"}`}>
+            <button onClick={() => setInPt(true)} className={`rounded-md border px-2 py-0.5 ${inPt ? "border-accent bg-accent-soft text-accent" : "border-line text-muted"}`}>
               Português <span className="opacity-70">(tradução automática)</span>
             </button>
-            <button onClick={() => setInPt(false)} className={`rounded-full border px-2 py-0.5 ${!inPt ? "border-accent bg-accent-soft text-accent" : "border-line text-muted"}`}>
+            <button onClick={() => setInPt(false)} className={`rounded-md border px-2 py-0.5 ${!inPt ? "border-accent bg-accent-soft text-accent" : "border-line text-muted"}`}>
               Original (inglês)
             </button>
           </div>
@@ -271,13 +271,13 @@ function NameLinks({ bookId, chapter, name }: { bookId: string; chapter: number;
     <div className="mt-1 flex flex-wrap items-center gap-1 text-xs">
       <span className="text-muted">Quem/onde é:</span>
       {hits.pe.map((p) => (
-        <Link key={p.id} href={`/pessoas/${p.id}`} className="rounded-full border border-gold bg-hl/40 px-2 py-0.5 hover:border-accent">
-          👤 {ptName(p.n)} · {p.v.length} vv.
+        <Link key={p.id} href={`/pessoas/${p.id}`} className="rounded-md border border-gold bg-hl/40 px-2 py-0.5 hover:border-accent">
+          {ptName(p.n)} · {p.v.length} vv.
         </Link>
       ))}
       {hits.pl.map((p) => (
-        <Link key={p.id} href={`/lugares/${p.id}`} className="rounded-full border border-gold bg-hl/40 px-2 py-0.5 hover:border-accent">
-          📍 {ptName(p.n)} · {ptPlaceType(p.t)}
+        <Link key={p.id} href={`/lugares/${p.id}`} className="rounded-md border border-gold bg-hl/40 px-2 py-0.5 hover:border-accent">
+          {ptName(p.n)} · {ptPlaceType(p.t)}
         </Link>
       ))}
     </div>
@@ -397,7 +397,7 @@ function StrongChip({ code, onStrong }: { code: string; onStrong: (s: string) =>
     getLex(code).then((d) => setX(d?.entry || null));
   }, [code]);
   return (
-    <button onClick={() => onStrong(code)} className="mb-1 mr-1 inline-flex items-baseline gap-1 rounded-full border border-line px-2 py-0.5 hover:border-accent">
+    <button onClick={() => onStrong(code)} className="mb-1 mr-1 inline-flex items-baseline gap-1 rounded-md border border-line px-2 py-0.5 hover:border-accent">
       <span className={code.startsWith("H") ? "hebrew !text-sm !leading-none" : "greek !text-sm !leading-none"}>{x?.l || ""}</span>
       <span>{x?.g || code}</span>
       <span className="font-mono text-[10px] text-muted">{code}</span>

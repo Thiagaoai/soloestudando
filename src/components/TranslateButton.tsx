@@ -54,7 +54,7 @@ export function TranslateButton({ text, source }: { text: string; source?: strin
     );
   return (
     <div className="mt-1 text-xs">
-      <button onClick={run} disabled={state.status === "loading"} className="rounded-full border border-line px-2.5 py-0.5 text-muted hover:bg-accent-soft hover:text-accent disabled:opacity-60">
+      <button onClick={run} disabled={state.status === "loading"} className="rounded-md border border-line px-2.5 py-0.5 text-muted hover:bg-accent-soft hover:text-accent disabled:opacity-60">
         {state.status === "loading" ? "Traduzindo…" : "Traduzir para português"}
       </button>
       {state.status === "error" && <span className="ml-2 text-muted">{state.msg}</span>}

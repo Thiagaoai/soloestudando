@@ -49,7 +49,7 @@ function ConversationList({ list, current, onPick }: { list: Conversation[]; cur
             </Link>
             <button
               onClick={() => confirm("Apagar esta conversa?") && deleteConversation(c.id)}
-              className="mr-1 mt-1.5 rounded-full p-1 text-muted opacity-60 hover:bg-accent-soft hover:text-accent group-hover:opacity-100"
+              className="mr-1 mt-1.5 rounded-md p-1 text-muted opacity-60 hover:bg-accent-soft hover:text-accent group-hover:opacity-100"
               aria-label={`Apagar a conversa “${c.title}”`}
             >
               <IconClose className="h-3.5 w-3.5" />
@@ -98,17 +98,17 @@ export function AssistantPage() {
     <div className="grid gap-5 lg:grid-cols-[1fr_17rem]">
       <div className="min-w-0 space-y-4">
         <div className="flex items-center gap-3">
-          <KnoxAvatar mood="saudacao" size={72} animate />
+          <KnoxAvatar mood="saudacao" size={48} />
           <div className="min-w-0 flex-1">
-            <h1 className="font-serif text-3xl font-extrabold leading-tight tracking-tight">Knox</h1>
+            <h1 className="font-serif text-3xl font-semibold leading-tight tracking-tight">Knox</h1>
             <p className="text-sm text-muted">Seu assistente de estudo (IA). Responde só com o material do app e mostra a fonte de cada afirmação.</p>
           </div>
-          <button onClick={() => setShowList(!showList)} className="flex shrink-0 items-center gap-1.5 rounded-full border border-line px-3 py-1.5 text-sm lg:hidden" aria-expanded={showList}>
+          <button onClick={() => setShowList(!showList)} className="flex shrink-0 items-center gap-1.5 rounded-md border border-line px-3 py-1.5 text-sm lg:hidden" aria-expanded={showList}>
             <IconHistory className="h-4 w-4" /> Conversas{convs.length ? ` (${convs.length})` : ""}
           </button>
         </div>
         {showList && (
-          <div className="rise rounded-2xl border border-line bg-panel p-3 lg:hidden">
+          <div className="rise rounded-lg border border-line bg-panel p-3 lg:hidden">
             <ConversationList list={convs} current={conv?.id} onPick={() => setShowList(false)} />
           </div>
         )}
@@ -120,7 +120,7 @@ export function AssistantPage() {
             setErr("");
             router.push(`/assistente?ref=${encodeURIComponent(formatPassage(r.passage))}`);
           }}
-          className="flex flex-wrap items-center gap-2 rounded-2xl border border-line bg-panel px-3 py-2"
+          className="flex flex-wrap items-center gap-2 rounded-lg border border-line bg-panel px-3 py-2"
         >
           <label htmlFor="knox-passagem" className="text-xs font-semibold uppercase tracking-wide text-muted">
             Passagem
@@ -132,7 +132,7 @@ export function AssistantPage() {
           </Link>
           {err && <p className="w-full text-xs text-gold">{err}</p>}
         </form>
-        <div className="rounded-2xl border border-line bg-panel p-3 sm:p-4">
+        <div className="rounded-lg border border-line bg-panel p-3 sm:p-4">
           <AssistantPanel
             key={conv?.id || `${formatPassage(passage)}|${q}`}
             bookId={passage.book.id}
@@ -149,8 +149,8 @@ export function AssistantPage() {
         </p>
       </div>
       <aside className="hidden lg:block">
-        <div className="sticky top-20 rounded-2xl border border-line bg-panel p-3">
-          <h2 className="mb-2 flex items-center gap-1.5 px-1 font-serif text-lg font-extrabold tracking-tight">
+        <div className="sticky top-20 rounded-lg border border-line bg-panel p-3">
+          <h2 className="mb-2 flex items-center gap-1.5 px-1 font-serif text-lg font-semibold tracking-tight">
             <IconHistory className="h-4 w-4 text-accent" /> Suas conversas
           </h2>
           <ConversationList list={convs} current={conv?.id} onPick={() => {}} />

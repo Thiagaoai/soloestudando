@@ -6,11 +6,9 @@ import { useEffect, useState } from "react";
 import { BOOK_BY_ID } from "@/lib/books";
 import { useHistory } from "@/lib/history";
 import { useT } from "@/lib/i18n";
-import { IconBook, IconBookmark, IconClose, IconMore, IconDownload, IconSunrise, IconHome } from "./Icons";
+import { IconAsk, IconBook, IconBookmark, IconClose, IconMore, IconDownload, IconSunrise, IconHome } from "./Icons";
 import { LangSelect, useTheme } from "./Header";
-import { KnoxAvatar } from "./Brand";
 
-const KnoxIcon = ({ className = "" }: { className?: string }) => <KnoxAvatar mood="saudacao" size={24} ring={false} className={className} />;
 
 const MORE = [
   { href: "/busca", label: "Buscar", sub: "Bíblia, confissões e biblioteca" },
@@ -37,7 +35,7 @@ export function BottomNav() {
     { key: "inicio", href: "/", label: "Início", Icon: IconHome, active: path === "/" },
     { key: "ler", href: readHref, label: "Ler", Icon: IconBook, active: (path.startsWith("/estudo/") || path === "/estudo") || path.startsWith("/livros") },
     { key: "dia", href: "/estudo-do-dia", label: "Estudo do dia", Icon: IconSunrise, active: path.startsWith("/estudo-do-dia") },
-    { key: "assistente", href: "/assistente", label: "Knox", Icon: KnoxIcon, active: path.startsWith("/assistente") },
+    { key: "assistente", href: "/assistente", label: "Knox", Icon: IconAsk, active: path.startsWith("/assistente") },
     { key: "meu", href: "/meu-estudo", label: "Meu estudo", Icon: IconBookmark, active: path.startsWith("/meu-estudo") || path.startsWith("/notas") || path.startsWith("/entrar") },
   ];
   return (
@@ -70,13 +68,13 @@ function MoreSheet({ onClose }: { onClose: () => void }) {
   return (
     <div className="no-print fixed inset-0 z-50 xl:hidden" role="dialog" aria-label="Mais">
       <button className="absolute inset-0 bg-black/40" onClick={onClose} aria-label="Fechar" />
-      <div className="absolute inset-x-0 bottom-0 max-h-[85vh] overflow-y-auto rounded-t-2xl bg-panel px-4 pb-[calc(1rem+env(safe-area-inset-bottom))] pt-3 shadow-2xl">
+      <div className="absolute inset-x-0 bottom-0 max-h-[85vh] overflow-y-auto rounded-t-2xl bg-panel px-4 pb-[calc(1rem+env(safe-area-inset-bottom))] pt-3">
         <div className="mb-2 flex items-center">
           <span className="mx-auto h-1.5 w-10 rounded-full bg-line" />
         </div>
         <div className="mb-2 flex items-center justify-between">
           <h2 className="font-serif text-xl font-semibold">Mais</h2>
-          <button onClick={onClose} className="rounded-full p-1.5 text-muted hover:bg-accent-soft" aria-label="Fechar">
+          <button onClick={onClose} className="rounded-md p-1.5 text-muted hover:bg-accent-soft" aria-label="Fechar">
             <IconClose className="h-5 w-5" />
           </button>
         </div>

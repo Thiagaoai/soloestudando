@@ -125,7 +125,7 @@ export function VersePanel(p: Props) {
               setTab(t.id);
               if (t.id === "original") setSelWord(null);
             }}
-            className={`shrink-0 rounded-full px-3 py-1 text-sm ${tab === t.id ? "bg-accent text-bg" : "text-muted hover:bg-accent-soft"}`}
+            className={`shrink-0 rounded-md px-3 py-1 text-sm ${tab === t.id ? "bg-accent text-bg" : "text-muted hover:bg-accent-soft"}`}
           >
             {t.label}
           </button>

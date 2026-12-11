@@ -42,7 +42,7 @@ export function MyStudy({ initial = "notas" }: { initial?: Tab }) {
             role="tab"
             aria-selected={tab === t.id}
             onClick={() => go(t.id)}
-            className={`rounded-lg py-2 text-sm ${tab === t.id ? "bg-panel font-semibold text-accent shadow-sm" : "text-muted"}`}
+            className={`rounded-lg py-2 text-sm ${tab === t.id ? "bg-panel font-semibold text-accent" : "text-muted"}`}
           >
             {t.label}
           </button>

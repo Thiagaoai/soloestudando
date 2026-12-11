@@ -92,7 +92,7 @@ export default function Biblioteca() {
               <p className="text-xs text-muted">{a.about}</p>
               <ul className="mt-1 space-y-0.5 text-xs">
                 {a.works.map((w) => (
-                  <li key={w.title}>📖 <i>{w.title}</i> — {w.ref}</li>
+                  <li key={w.title}><i>{w.title}</i> — {w.ref}</li>
                 ))}
               </ul>
               {a.site && (

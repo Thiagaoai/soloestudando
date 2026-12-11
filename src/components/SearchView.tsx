@@ -75,7 +75,7 @@ export function SearchView() {
       </form>
       <div className="flex flex-wrap items-center gap-1 text-sm">
         {SCOPES.map((s) => (
-          <button key={s.id} onClick={() => go({ scope: s.id })} className={`rounded-full border px-3 py-1 ${scope === s.id ? "border-accent bg-accent text-bg" : "border-line"}`}>
+          <button key={s.id} onClick={() => go({ scope: s.id })} className={`rounded-md border px-3 py-1 ${scope === s.id ? "border-accent bg-accent text-bg" : "border-line"}`}>
             {tr(s.label)}
           </button>
         ))}

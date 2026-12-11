@@ -34,11 +34,11 @@ export function MusicPlayer({ url, titulo, artista }: { url: string; titulo: str
             {yt ? (
               <img src={`https://i.ytimg.com/vi/${yt}/hqdefault.jpg`} alt="" loading="lazy" className="h-full w-full object-cover" />
             ) : (
-              <span className="block h-full w-full bg-gradient-to-br from-navy to-[#3a2232]" />
+              <span className="block h-full w-full bg-navy" />
             )}
-            <span className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-black/10" />
+            <span className="absolute inset-0 bg-black/45" />
             <span className="absolute inset-0 grid place-items-center">
-              <span className="flex items-center gap-2 rounded-full bg-white/95 px-5 py-3 font-semibold text-ember shadow-lg transition group-hover:scale-105">
+              <span className="flex items-center gap-2 rounded-md bg-white/95 px-5 py-3 font-semibold text-[#c8461e] transition group-hover:scale-105">
                 <span className="text-lg leading-none">▶</span> Play
               </span>
             </span>

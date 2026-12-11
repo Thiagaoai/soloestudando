@@ -84,7 +84,7 @@ export function CommentaryPanel({ bookId, chapter, vStart, vEnd }: { bookId: str
           <button
             key={c.id}
             onClick={() => setSel(c.id)}
-            className={`rounded-full border px-2.5 py-0.5 text-xs ${sel === c.id ? "border-accent bg-accent text-bg" : "border-line text-muted hover:bg-accent-soft"}`}
+            className={`rounded-md border px-2.5 py-0.5 text-xs ${sel === c.id ? "border-accent bg-accent text-bg" : "border-line text-muted hover:bg-accent-soft"}`}
           >
             {c.author.split(" (")[0].replace("C. F. Keil", "Keil").replace(" e F. Delitzsch", "-Delitzsch").replace("Exilados ingleses em Genebra", "Genebra").replace(/R\. Jamieson.*/, "JFB")}
           </button>

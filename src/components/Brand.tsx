@@ -8,7 +8,7 @@ export function Logo({ size = 32, word = true, className = "" }: { size?: number
       <img src={`/brand/logo-${LOGO}.svg`} alt="" width={size} height={size} className="shrink-0 rounded-[22%]" />
       {word && (
         <span className="font-serif text-[1.15rem] leading-none tracking-tight text-ink">
-          <b className="font-extrabold">Solo</b> <span className="font-normal">Estudando</span>
+          <b className="font-semibold">Solo</b> <span className="font-normal">Estudando</span>
         </span>
       )}
     </span>
@@ -16,11 +16,14 @@ export function Logo({ size = 32, word = true, className = "" }: { size?: number
 }
 
 export type KnoxMood = "saudacao" | "pensando" | "respondendo" | "celebrando" | "explicando";
-/** Avatar do Knox. `animate` dá vida de leve ao mascote (respeita "reduzir movimento" do sistema). */
+
+/**
+ * Knox: só um nome com um monograma tipográfico discreto (sem mascote).
+ * `mood` e `animate` ficam por compatibilidade; enquanto o Knox escreve, o monograma pulsa de leve.
+ */
 export function KnoxAvatar({
   mood = "saudacao",
   size = 40,
-  ring = true,
   animate = false,
   className = "",
 }: {
@@ -31,13 +34,15 @@ export function KnoxAvatar({
   className?: string;
 }) {
   return (
-    <img
-      src={`/brand/knox-${mood}${size <= 44 ? "-rosto" : ""}.svg`}
-      alt="Knox"
-      width={size}
-      height={size}
-      style={{ width: size, height: size }}
-      className={`shrink-0 self-start rounded-full bg-[#fff6e8] ${ring ? "ring-2 ring-ember/70" : ""} ${animate ? `knox-anim knox-${mood}` : ""} ${className}`}
-    />
+    <span
+      role="img"
+      aria-label="Knox"
+      style={{ width: size, height: size, fontSize: Math.round(size * 0.5) }}
+      className={`inline-grid shrink-0 select-none place-items-center self-start rounded-md border border-accent/60 font-reading font-semibold leading-none text-accent ${
+        animate && (mood === "pensando" || mood === "respondendo") ? "animate-pulse" : ""
+      } ${className}`}
+    >
+      K
+    </span>
   );
 }

@@ -34,7 +34,7 @@ export function PwaRegister() {
     location.reload();
   };
   return (
-    <div role="status" className="no-print fixed inset-x-3 top-3 z-50 mx-auto flex max-w-md items-center gap-3 rounded-xl border border-accent/40 bg-panel p-3 text-sm shadow-lg">
+    <div role="status" className="no-print fixed inset-x-3 top-3 z-50 mx-auto flex max-w-md items-center gap-3 rounded-xl border border-accent/40 bg-panel p-3 text-sm">
       <span className="flex-1">Nova versão do app disponível.</span>
       <button onClick={update} className="rounded-lg bg-accent px-3 py-1.5 font-medium text-bg">
         Atualizar

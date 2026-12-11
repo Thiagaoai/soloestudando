@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Literata, Bricolage_Grotesque, Noto_Serif, Noto_Serif_Hebrew } from "next/font/google";
+import { Inter, Literata, Noto_Serif, Noto_Serif_Hebrew } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -11,7 +11,6 @@ import { fontSizeScript, langScript } from "@/lib/early";
 
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
 const reading = Literata({ variable: "--font-reading", subsets: ["latin"] });
-const display = Bricolage_Grotesque({ variable: "--font-display", subsets: ["latin"], weight: ["400", "600", "800"] });
 const greek = Noto_Serif({ variable: "--font-greek", subsets: ["greek", "greek-ext", "latin"], weight: ["400", "600"], preload: false });
 const hebrew = Noto_Serif_Hebrew({ variable: "--font-hebrew", subsets: ["hebrew"], weight: ["400", "600"], preload: false });
 
@@ -30,8 +29,8 @@ export const viewport: Viewport = {
   initialScale: 1,
   viewportFit: "cover",
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#fbf7f2" },
-    { media: "(prefers-color-scheme: dark)", color: "#0f1420" },
+    { media: "(prefers-color-scheme: light)", color: "#faf8f4" },
+    { media: "(prefers-color-scheme: dark)", color: "#141413" },
   ],
 };
 
@@ -42,7 +41,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html
       lang="pt-BR"
       suppressHydrationWarning
-      className={`${inter.variable} ${reading.variable} ${display.variable} ${greek.variable} ${hebrew.variable} h-full antialiased`}
+      className={`${inter.variable} ${reading.variable} ${greek.variable} ${hebrew.variable} h-full antialiased`}
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript + fontSizeScript + langScript }} />

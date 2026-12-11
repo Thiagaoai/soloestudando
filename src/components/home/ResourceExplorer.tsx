@@ -192,10 +192,10 @@ function WordPreview() {
         ))}
       </div>
       {sel && (
-        <div className="mt-3 rounded-2xl border border-line bg-bg/70 p-4">
+        <div className="mt-3 rounded-lg border border-line bg-bg/70 p-4">
           <p>
             <b className="greek !text-2xl">{lex?.l || strip(sel.text)}</b> <i className="text-muted">{lex?.t || sel.translit}</i>{" "}
-            <span className="ml-1 rounded-full bg-accent-soft px-2 py-0.5 text-xs text-accent">{sel.strong}</span>
+            <span className="ml-1 rounded-md bg-accent-soft px-2 py-0.5 text-xs text-accent">{sel.strong}</span>
           </p>
           <p className="mt-1 text-sm">
             <b>Aqui:</b> {strip(sel.text)} = {parseGreekMorph(sel.morph).summary || sel.morph} · “{sel.pt || sel.gloss}”
@@ -268,7 +268,7 @@ function ReformedPreview() {
   return (
     <div>
       <p className="text-sm text-muted">Do Estudo do dia ({d.leitura.rotulo}). Toque em “outro” para ouvir mais um autor.</p>
-      <figure key={i} className="rise mt-3 rounded-2xl border-l-4 border-gold bg-bg/70 p-4">
+      <figure key={i} className="rise mt-3 rounded-lg border-l-4 border-gold bg-bg/70 p-4">
         <blockquote className="font-reading !text-base leading-relaxed">“{c.pt}”</blockquote>
         <figcaption className="mt-2 text-sm font-semibold">
           {c.autor},{" "}
@@ -279,7 +279,7 @@ function ReformedPreview() {
       </figure>
       <div className="mt-2 flex gap-2">
         {cs.length > 1 && (
-          <button onClick={() => setI(i + 1)} className="rounded-full border border-line px-3 py-1 text-sm hover:border-accent">
+          <button onClick={() => setI(i + 1)} className="rounded-md border border-line px-3 py-1 text-sm hover:border-accent">
             Outro ↻
           </button>
         )}
@@ -329,14 +329,14 @@ function ConfPreview() {
           <button
             key={x.id}
             onClick={() => setSel(i)}
-            className={`rounded-full border px-3 py-1 text-sm ${i === sel ? "border-accent bg-accent-soft text-accent" : "border-line hover:border-accent"}`}
+            className={`rounded-md border px-3 py-1 text-sm ${i === sel ? "border-accent bg-accent-soft text-accent" : "border-line hover:border-accent"}`}
           >
             {x.title.replace(/ \(.*\)$/, "")}
           </button>
         ))}
       </div>
       {it && (
-        <figure key={it.id} className="rise mt-3 rounded-2xl bg-bg/70 p-4 text-sm">
+        <figure key={it.id} className="rise mt-3 rounded-lg bg-bg/70 p-4 text-sm">
           <figcaption className="font-semibold">
             {it.title} · {it.label} <span className="font-normal text-muted">(original em inglês)</span>
           </figcaption>
@@ -517,64 +517,57 @@ function LibPreview() {
   );
 }
 
+/** Índice discreto dos recursos: uma lista de nomes; tocar abre a prévia viva logo abaixo (tocar de novo fecha). */
 export function ResourceExplorer({ rom }: { rom: RomContext }) {
-  const [sel, setSel] = useState("palavras");
-  const r = RESOURCES.find((x) => x.id === sel)!;
-  const preview =
-    sel === "original" ? (
+  const [sel, setSel] = useState<string | null>(null);
+  const preview = (id: string) =>
+    id === "original" ? (
       <OriginalPreview />
-    ) : sel === "palavras" ? (
+    ) : id === "palavras" ? (
       <WordPreview />
-    ) : sel === "contexto" ? (
+    ) : id === "contexto" ? (
       <ContextPreview rom={rom} />
-    ) : sel === "reformada" ? (
+    ) : id === "reformada" ? (
       <ReformedPreview />
-    ) : sel === "confissoes" ? (
+    ) : id === "confissoes" ? (
       <ConfPreview />
-    ) : sel === "referencias" ? (
+    ) : id === "referencias" ? (
       <XrefPreview />
-    ) : sel === "lxx" ? (
+    ) : id === "lxx" ? (
       <LxxPreview />
-    ) : sel === "mapas" ? (
+    ) : id === "mapas" ? (
       <MapPreview />
     ) : (
       <LibPreview />
     );
   return (
-    <section aria-labelledby="experimente" className="mt-12">
-      <h2 id="experimente" className="font-serif text-2xl font-extrabold tracking-tight">
-        Experimente agora
+    <section aria-labelledby="recursos" className="scroll-mt-20">
+      <h2 id="recursos" className="text-sm font-semibold uppercase tracking-[0.16em] text-muted">
+        Recursos
       </h2>
-      <p className="mt-1 text-sm text-muted">Escolha um recurso e mexa na prévia — tudo aqui vem do próprio app.</p>
-      <div className="mt-4 grid gap-4 lg:grid-cols-[17rem_1fr]">
-        <div role="tablist" aria-label="Recursos" className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 lg:mx-0 lg:flex-col lg:overflow-visible lg:px-0">
-          {RESOURCES.map((x) => (
-            <button
-              key={x.id}
-              role="tab"
-              aria-selected={x.id === sel}
-              onClick={() => setSel(x.id)}
-              className={`flex shrink-0 items-center gap-3 rounded-2xl border px-3 py-2 text-left transition lg:py-2.5 ${
-                x.id === sel ? "border-accent bg-accent-soft text-accent shadow-sm" : "border-line bg-panel hover:border-accent"
-              }`}
-            >
-              <x.Icon className="h-5 w-5 shrink-0" />
-              <span>
-                <span className="block whitespace-nowrap text-sm font-semibold lg:whitespace-normal">{x.t}</span>
-                <span className="hidden text-xs text-muted lg:block">{x.d}</span>
-              </span>
-            </button>
-          ))}
-        </div>
-        <div role="tabpanel" aria-label={r.t} className="min-w-0 rounded-3xl border border-line bg-panel p-4 shadow-sm sm:p-6">
-          <h3 className="mb-2 flex items-center gap-2 font-serif text-xl font-extrabold tracking-tight">
-            <r.Icon className="h-5 w-5 text-accent" /> {r.t}
-          </h3>
-          <div key={sel} className="rise">
-            {preview}
-          </div>
-        </div>
-      </div>
+      <ul className="mt-3 divide-y divide-line border-y border-line">
+        {RESOURCES.map((x) => {
+          const open = sel === x.id;
+          return (
+            <li key={x.id}>
+              <button
+                onClick={() => setSel(open ? null : x.id)}
+                aria-expanded={open}
+                aria-controls={`prev-${x.id}`}
+                className={`flex w-full items-baseline justify-between gap-4 py-3.5 text-left text-lg ${open ? "text-accent" : "hover:text-accent"}`}
+              >
+                <span className="font-serif font-semibold tracking-tight">{x.t}</span>
+                <span className="hidden shrink-0 text-sm text-muted sm:inline">{open ? "fechar" : x.d}</span>
+              </button>
+              {open && (
+                <div id={`prev-${x.id}`} className="rise pb-6">
+                  {preview(x.id)}
+                </div>
+              )}
+            </li>
+          );
+        })}
+      </ul>
     </section>
   );
 }

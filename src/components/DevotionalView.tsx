@@ -2,20 +2,18 @@
 import Link from "next/link";
 import { IconMusic } from "./Icons";
 import { MusicPlayer } from "./MusicPlayer";
-import { Illustration } from "./Illustration";
-import { seriesImage } from "@/lib/images";
-import { KnoxAvatar } from "./Brand";
 import { ReviewBadge } from "./ReviewBadge";
 import { DoneButton, DoneChip, ReadProgress } from "./DevotionalClient";
-import { DEV_INDEX, fmtDate, fmtShort, type Devocional } from "@/lib/devocional-data";
+import { DEV_INDEX, fmtDate, fmtShort, shortDate, type Devocional } from "@/lib/devocional-data";
 
 function Part({ n, title, min, id, children }: { n: number; title: string; min: number; id: string; children: React.ReactNode }) {
   return (
-    <section id={id} className="scroll-mt-16 rounded-2xl border border-line bg-panel p-4 shadow-sm sm:p-6">
-      <header className="mb-3 flex items-center gap-3">
-        <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-ember font-serif text-base font-extrabold text-white">{n}</span>
-        <h2 className="flex-1 font-serif text-xl font-extrabold leading-tight tracking-tight">{title}</h2>
-        <span className="shrink-0 rounded-full border border-line px-2 py-0.5 text-xs text-muted">{min} min</span>
+    <section id={id} className="scroll-mt-16 border-t border-line pt-6">
+      <header className="mb-4">
+        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-accent">
+          Parte {n} <span className="font-normal normal-case tracking-normal text-muted">· {min} min</span>
+        </p>
+        <h2 className="mt-1 font-serif text-2xl font-semibold leading-tight tracking-tight">{title}</h2>
       </header>
       {children}
     </section>
@@ -47,8 +45,8 @@ function MoreLink({ href, children }: { href: string; children: React.ReactNode 
 function MusicBlock({ d }: { d: Devocional }) {
   const m = d.musica;
   return (
-    <section id="musica" className="scroll-mt-16 rounded-2xl border border-gold/50 bg-panel p-4 shadow-sm sm:p-6">
-      <h2 className="flex items-center gap-2 font-serif text-xl font-extrabold tracking-tight">
+    <section id="musica" className="scroll-mt-16 rounded-lg bg-panel p-4 ring-1 ring-line sm:p-6">
+      <h2 className="flex items-center gap-2 font-serif text-xl font-semibold tracking-tight">
         <IconMusic className="h-5 w-5 text-gold" /> Música do dia
       </h2>
       {m ? (
@@ -92,7 +90,7 @@ function MusicBlock({ d }: { d: Devocional }) {
             rel="noopener noreferrer"
             className="mt-3 inline-flex items-center gap-2 rounded-xl border border-accent px-4 py-2 text-sm font-semibold text-accent hover:bg-accent-soft"
           >
-            🔎 Buscar no YouTube: “louvor {d.titulo}”
+            Buscar no YouTube: “louvor {d.titulo}”
           </a>
         </>
       )}
@@ -117,29 +115,27 @@ export function DevotionalView({ d }: { d: Devocional }) {
   return (
     <main className="mx-auto max-w-2xl px-4 pb-10 pt-5 sm:pt-8">
       <ReadProgress />
-      {/* capa: ilustração da série (lugar pronto para a imagem gerada, ver src/lib/images.ts) */}
-      <div className="relative overflow-hidden rounded-3xl bg-navy p-5 pt-28 text-[#fbf7f2] shadow-[0_10px_30px_rgba(22,34,58,0.25)] sm:p-7 sm:pt-36">
-        <Illustration k={seriesImage(d.serie)} decorative className="absolute inset-0 h-full w-full" />
-        <span className="absolute inset-0 bg-gradient-to-t from-[#0b111d] via-[#0b111d]/80 to-[#0b111d]/10" aria-hidden />
-        <div className="relative">
-          <div className="flex flex-wrap items-center gap-2 text-xs uppercase tracking-[0.18em] opacity-90">
-            <span>Estudo do dia</span>
+      {/* capa: só tipografia */}
+      <div className="pt-4">
+        <div>
+          <p className="text-sm font-semibold uppercase tracking-[0.16em] text-accent">
+            Estudo do dia <span className="font-normal normal-case tracking-normal text-muted">· <span aria-hidden>{shortDate(d.date)}</span><span className="sr-only">{fmtDate(d.date)}</span></span>
+          </p>
+          <h1 className="mt-2 font-serif text-4xl font-semibold leading-[1.05] tracking-tight sm:text-5xl">{d.titulo}</h1>
+          <p className="mt-3 text-[17px] leading-relaxed text-muted">{d.tema}</p>
+          <p className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-muted">
+            <span>{d.leitura.rotulo}</span>
+            <span aria-hidden>·</span>
+            <span>{d.minutos} min</span>
             <span aria-hidden>·</span>
             <span>{d.serie}</span>
-          </div>
-          <p className="mt-3 text-sm opacity-90">{fmtDate(d.date)}</p>
-          <h1 className="mt-1 font-serif text-3xl font-semibold leading-tight sm:text-4xl">{d.titulo}</h1>
-          <p className="mt-2 text-[15px] leading-relaxed opacity-95">{d.tema}</p>
-          <div className="mt-4 flex flex-wrap items-center gap-2 text-sm">
-            <span className="rounded-full bg-white/15 px-3 py-1">{d.leitura.rotulo}</span>
-            <span className="rounded-full bg-white/15 px-3 py-1">≈ {d.minutos} min</span>
             <DoneChip date={d.date} />
-          </div>
+          </p>
         </div>
       </div>
 
       {d.ligacao && (
-        <section className="mt-4 rounded-2xl border border-gold/60 bg-panel p-4 shadow-sm">
+        <section className="mt-8 border-l-2 border-accent pl-4">
           <p className="text-xs font-semibold uppercase tracking-[0.15em] text-gold">A ligação de hoje</p>
           <h2 className="mt-1 font-serif text-lg font-semibold">{d.ligacao.titulo}</h2>
           <p className="mt-1 leading-relaxed">{d.ligacao.frase}</p>
@@ -172,7 +168,7 @@ export function DevotionalView({ d }: { d: Devocional }) {
             <li key={p.id}>
               <a
                 href={`#${p.id}`}
-                className="flex items-center gap-1.5 whitespace-nowrap rounded-full border border-line bg-panel px-3 py-1.5 hover:border-accent"
+                className="flex items-center gap-1.5 whitespace-nowrap px-1 py-1 text-muted hover:text-accent"
               >
                 <b className="text-accent">{k + 1}</b> {p.t} <span className="text-xs text-muted">{p.m}′</span>
               </a>
@@ -181,10 +177,10 @@ export function DevotionalView({ d }: { d: Devocional }) {
         </ol>
       </nav>
 
-      <div className="mt-4 space-y-4">
+      <div className="mt-8 space-y-10">
         {/* 1. leitura */}
         <Part n={1} id="leitura" title={`Leitura: ${d.leitura.rotulo}`} min={d.leitura.minutos}>
-          <div className="font-serif text-[17px] leading-relaxed">
+          <div className="font-reading text-[1.1rem] leading-[1.8]">
             {d.leitura.texto.map(([v, t]) => (
               <p key={v} className={`mb-2 ${v === d.leitura.foco ? "rounded-md bg-hl/70 px-1.5 py-0.5" : ""}`}>
                 <sup className="mr-1 font-sans text-xs font-semibold text-accent">{v}</sup>
@@ -305,13 +301,13 @@ export function DevotionalView({ d }: { d: Devocional }) {
           {(d.contexto.epoca || d.contexto.lugares.length > 0) && (
             <div className="mt-4 flex flex-wrap gap-2 text-sm">
               {d.contexto.epoca && (
-                <span className="rounded-full border border-line px-3 py-1">
+                <span className="rounded-md border border-line px-3 py-1">
                   Época: <b>{d.contexto.epoca.nome}</b> <span className="text-muted">— {d.contexto.epoca.resumo}</span>
                 </span>
               )}
               {d.contexto.lugares.map((l) => (
-                <span key={l} className="rounded-full bg-accent-soft px-3 py-1">
-                  📍 {l}
+                <span key={l} className="rounded-md bg-accent-soft px-3 py-1">
+                  {l}
                 </span>
               ))}
             </div>
@@ -395,7 +391,7 @@ export function DevotionalView({ d }: { d: Devocional }) {
         <MusicBlock d={d} />
 
         {d.referencias && (
-          <section className="rounded-2xl border border-line bg-panel p-4 sm:p-6">
+          <section className="rounded-lg border border-line bg-panel p-4 sm:p-6">
             <h2 className="font-serif text-lg font-semibold">Para ir além: referências cruzadas</h2>
             <ul className="mt-2 space-y-2 text-sm">
               {d.referencias.itens.map((x) => (
@@ -415,17 +411,11 @@ export function DevotionalView({ d }: { d: Devocional }) {
           </section>
         )}
 
-        <Link
-          href={`/assistente?ref=${encodeURIComponent(d.leitura.rotulo)}`}
-          className="flex items-center gap-3 rounded-2xl border-2 border-accent/40 bg-panel p-4 hover:border-accent"
-        >
-          <KnoxAvatar mood="pensando" size={56} />
-          <span className="flex-1">
-            <span className="block font-serif text-lg font-extrabold tracking-tight">Tirar dúvida com o Knox</span>
-            <span className="block text-sm text-muted">Pergunte sobre {d.leitura.rotulo}: original, contexto, comentários e confissões.</span>
-          </span>
-          <span aria-hidden>→</span>
-        </Link>
+        <p className="text-[15px]">
+          <Link href={`/assistente?ref=${encodeURIComponent(d.leitura.rotulo)}`} className="font-semibold text-accent hover:underline">
+            Tirar uma dúvida sobre {d.leitura.rotulo} com o Knox →
+          </Link>
+        </p>
         <DoneButton date={d.date} dates={dates} />
 
         <nav className="flex items-stretch justify-between gap-2 text-sm">

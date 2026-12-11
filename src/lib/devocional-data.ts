@@ -50,3 +50,10 @@ export function fmtShort(d: string) {
   const [, m, day] = d.split("-").map(Number);
   return `${day} ${MESES[m - 1].slice(0, 3)}`;
 }
+
+const DIAS_CURTOS = ["domingo", "segunda", "terça", "quarta", "quinta", "sexta", "sábado"];
+/** "2026-12-11" -> "sexta, 11 dez" */
+export function shortDate(d: string) {
+  const [y, m, day] = d.split("-").map(Number);
+  return `${DIAS_CURTOS[new Date(Date.UTC(y, m - 1, day)).getUTCDay()]}, ${day} ${MESES[m - 1].slice(0, 3)}`;
+}

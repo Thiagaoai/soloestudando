@@ -96,7 +96,7 @@ export function PersonDetail({ id }: { id: string }) {
         <Tree label="Pais" people={parents} />
         <div className="my-2 flex flex-wrap items-center gap-2">
           <span className="w-24 shrink-0 text-xs uppercase text-muted">Pessoa</span>
-          <span className="rounded-full bg-accent px-3 py-1 text-sm font-semibold text-bg">{ptName(p.n)}</span>
+          <span className="rounded-md bg-accent px-3 py-1 text-sm font-semibold text-bg">{ptName(p.n)}</span>
           {P(p.pt).length > 0 && <span className="text-xs text-muted">casado(a) com</span>}
           {P(p.pt).map((x) => (
             <Chip key={x.id} p={x} />
@@ -155,7 +155,7 @@ function Tree({ label, people }: { label: string; people: Person[] }) {
 
 function Chip({ p }: { p: Person }) {
   return (
-    <Link href={`/pessoas/${p.id}`} className={`rounded-full border px-2.5 py-0.5 text-sm hover:border-accent ${p.g === "F" ? "border-[#c58aa0]" : "border-line"}`}>
+    <Link href={`/pessoas/${p.id}`} className={`rounded-md border px-2.5 py-0.5 text-sm hover:border-accent ${p.g === "F" ? "border-[#c58aa0]" : "border-line"}`}>
       {ptName(p.n)}
     </Link>
   );

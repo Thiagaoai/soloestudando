@@ -77,22 +77,22 @@ export function InstallBanner() {
     } catch {}
   };
   return (
-    <div className="no-print fixed inset-x-3 bottom-[calc(4.25rem+env(safe-area-inset-bottom))] z-30 mx-auto flex max-w-lg items-center gap-3 rounded-2xl border border-line bg-panel p-3 shadow-lg xl:bottom-4">
+    <div className="no-print fixed inset-x-3 bottom-[calc(4.25rem+env(safe-area-inset-bottom))] z-30 mx-auto flex max-w-lg items-center gap-3 rounded-lg border border-line bg-panel p-3 xl:bottom-4">
       <img src="/icons/icon-192.png" alt="" className="h-11 w-11 rounded-xl" />
       <div className="min-w-0 flex-1 text-sm">
         <p className="font-semibold">Instalar o Solo Estudando</p>
         <p className="text-xs text-muted">Abre em tela cheia, direto da tela inicial, e funciona offline.</p>
       </div>
       {canPrompt ? (
-        <button onClick={async () => (await prompt()) && close()} className="shrink-0 rounded-full bg-accent px-3 py-1.5 text-sm font-medium text-bg">
+        <button onClick={async () => (await prompt()) && close()} className="shrink-0 rounded-md bg-accent px-3 py-1.5 text-sm font-medium text-bg">
           Instalar
         </button>
       ) : (
-        <Link href="/instalar" className="shrink-0 rounded-full bg-accent px-3 py-1.5 text-sm font-medium text-bg">
+        <Link href="/instalar" className="shrink-0 rounded-md bg-accent px-3 py-1.5 text-sm font-medium text-bg">
           Como instalar
         </Link>
       )}
-      <button onClick={close} aria-label="Agora não" className="shrink-0 rounded-full p-1 text-muted">
+      <button onClick={close} aria-label="Agora não" className="shrink-0 rounded-md p-1 text-muted">
         <IconClose className="h-4 w-4" />
       </button>
     </div>

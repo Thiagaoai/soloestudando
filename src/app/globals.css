@@ -3,31 +3,31 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  /* Solo Estudando · design system: tinta azul-marinho, brasa (laranja queimado) e papel quente */
-  --bg: #fbf7f2;
+  /* Solo Estudando · papel claro, tinta escura e um único destaque contido (vermelho de óxido) */
+  --bg: #faf8f4;
   --panel: #ffffff;
-  --ink: #16202e;
-  --muted: #5d6878;
-  --line: #e6e1d8;
-  --accent: #c8461e; /* brasa (contraste AA sobre o papel) */
-  --accent-soft: #fbe7dd;
-  --gold: #b7790f;
-  --hl: #ffe9b8;
-  --navy: #16223a;
-  --ember: #e2552b;
+  --ink: #1c1d21;
+  --muted: #5f6167;
+  --line: #e3dfd7;
+  --accent: #8b3a1f; /* contraste ≥ 7:1 sobre o papel */
+  --accent-soft: #f2e7e1;
+  --gold: #7a5a1e;
+  --hl: #f6ecc8;
+  --navy: #1c1d21;
+  --ember: #8b3a1f;
 }
 .dark {
-  --bg: #0f1420;
-  --panel: #161d2b;
-  --ink: #e9edf3;
-  --muted: #9aa6b8;
-  --line: #253045;
-  --accent: #ff8a5c;
-  --accent-soft: #2b2020;
-  --gold: #e8b65a;
-  --hl: #4a3a12;
-  --navy: #0b101a;
-  --ember: #ff8a5c;
+  --bg: #141413;
+  --panel: #1b1b1a;
+  --ink: #e8e4dc;
+  --muted: #a19d95;
+  --line: #2e2d2a;
+  --accent: #d9957a;
+  --accent-soft: #2a211d;
+  --gold: #cbb07a;
+  --hl: #3d3420;
+  --navy: #0e0e0d;
+  --ember: #d9957a;
 }
 
 @theme inline {
@@ -41,8 +41,8 @@
   --color-gold: var(--gold);
   --color-hl: var(--hl);
   --font-sans: var(--font-inter), system-ui, sans-serif;
-  /* títulos: Bricolage Grotesque (font-serif mantém o nome da classe usada no app); leitura: Literata */
-  --font-serif: var(--font-display), system-ui, sans-serif;
+  /* títulos e interface: Inter (font-serif mantém o nome da classe usada no app); texto bíblico: Literata */
+  --font-serif: var(--font-inter), system-ui, sans-serif;
   --color-navy: var(--navy);
   --color-ember: var(--ember);
   --font-greek: var(--font-greek), "SBL Greek", "Gentium Plus", serif;
@@ -137,21 +137,17 @@ body {
   zoom: var(--fs, 1);
 }
 
-/* Knox: animação leve do mascote (flutua; acena; pensa inclinando; fala com pulinhos; comemora) */
-@keyframes knox-float { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(-4px) } }
-@keyframes knox-wave { 0%, 60%, 100% { transform: rotate(0) } 70% { transform: rotate(-6deg) } 80% { transform: rotate(5deg) } 90% { transform: rotate(-3deg) } }
-@keyframes knox-think { 0%, 100% { transform: rotate(0) translateY(0) } 50% { transform: rotate(-5deg) translateY(-2px) } }
-@keyframes knox-talk { 0%, 100% { transform: translateY(0) scale(1) } 25% { transform: translateY(-2px) scale(1.02) } 50% { transform: translateY(0) scale(1) } 75% { transform: translateY(-1px) scale(1.01) } }
-@keyframes knox-pop { 0% { transform: scale(.85) rotate(-6deg) } 55% { transform: scale(1.08) rotate(4deg) } 100% { transform: scale(1) rotate(0) } }
-.knox-anim { transform-origin: 50% 90%; }
-.knox-anim.knox-saudacao { animation: knox-wave 4.5s ease-in-out infinite, knox-float 3.5s ease-in-out infinite; }
-.knox-anim.knox-pensando { animation: knox-think 1.8s ease-in-out infinite; }
-.knox-anim.knox-respondendo { animation: knox-talk 0.9s ease-in-out infinite; }
-.knox-anim.knox-explicando { animation: knox-float 3s ease-in-out infinite; }
-.knox-anim.knox-celebrando { animation: knox-pop 0.6s ease-out 1, knox-float 3s ease-in-out 0.6s infinite; }
-@media (prefers-reduced-motion: reduce) { .knox-anim { animation: none !important; } }
-
 /* home: entrada suave dos blocos */
 @keyframes rise { from { opacity: 0; transform: translateY(8px) } to { opacity: 1; transform: none } }
 .rise { animation: rise .45s ease-out both; }
 @media (prefers-reduced-motion: reduce) { .rise { animation: none; } }
+
+/* foco visível para quem navega pelo teclado */
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+[role="tab"]:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 6px;
+}

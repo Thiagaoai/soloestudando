@@ -20,7 +20,7 @@ export function TimelineBar({ year, range }: { year?: number; range?: [number, n
           <div key={e.id} className="flex-1 border-r border-white/40 last:border-r-0" style={{ background: e.cor }} title={`${e.nome} (${fmtYear(e.de)} – ${fmtYear(e.ate)})`} />
         ))}
         {y !== undefined && (
-          <div className="absolute top-0 h-full w-0.5 bg-black shadow-[0_0_0_2px_white]" style={{ left: `${pos(y)}%` }} title={fmtYear(y)} />
+          <div className="absolute top-0 h-full w-0.5 bg-black" style={{ left: `${pos(y)}%` }} title={fmtYear(y)} />
         )}
       </div>
       <div className="mt-0.5 flex text-[9px] leading-tight text-muted">

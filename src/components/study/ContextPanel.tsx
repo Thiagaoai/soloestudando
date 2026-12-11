@@ -51,7 +51,7 @@ export function BookContextView({ bookId }: { bookId: string }) {
         <h3 className="text-[11px] font-semibold uppercase tracking-wide text-muted">Lugares-chave</h3>
         <div className="mt-1 flex flex-wrap gap-1">
           {c.lugares.map((l) => (
-            <span key={l} className="rounded-full bg-accent-soft px-2 py-0.5 text-xs">
+            <span key={l} className="rounded-md bg-accent-soft px-2 py-0.5 text-xs">
               {l}
             </span>
           ))}

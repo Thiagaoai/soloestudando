@@ -83,7 +83,7 @@ export function MapPanel({ bookId, chapter, vStart, vEnd }: { bookId: string; ch
               <Link
                 key={p.id}
                 href={`/pessoas/${p.id}`}
-                className={`rounded-full border px-2 py-0.5 text-xs hover:border-accent ${here.length ? "border-gold bg-hl/40" : "border-line"}`}
+                className={`rounded-md border px-2 py-0.5 text-xs hover:border-accent ${here.length ? "border-gold bg-hl/40" : "border-line"}`}
                 title={`${p.v.length} versículos`}
               >
                 {ptName(p.n)}

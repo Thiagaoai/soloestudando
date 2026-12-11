@@ -256,7 +256,7 @@ export function AssistantPanel({
         updated_at: new Date().toISOString(),
       });
     } catch (e) {
-      setMsgs([...withQ, { role: "assistant", content: `⚠️ ${(e as Error).message}` }]);
+      setMsgs([...withQ, { role: "assistant", content: `Erro: ${(e as Error).message}` }]);
     } finally {
       setBusy(false);
     }
@@ -351,7 +351,7 @@ export function AssistantPanel({
       if (h) {
         flush();
         out.push(
-          <h4 key={i} className="mb-1 mt-4 font-serif text-[1.05rem] font-extrabold tracking-tight text-ink first:mt-0">
+          <h4 key={i} className="mb-1 mt-4 font-serif text-[1.05rem] font-semibold tracking-tight text-ink first:mt-0">
             {inline(h[1].replace(/\*\*/g, ""), `h${i}`)}
           </h4>,
         );
@@ -389,7 +389,7 @@ export function AssistantPanel({
             aria-checked={mode === m.id}
             title={m.d}
             onClick={() => setMode(m.id)}
-            className={`rounded-full border px-3 py-1 text-xs font-medium transition ${mode === m.id ? "border-accent bg-accent text-bg" : "border-line text-muted hover:border-accent hover:text-accent"}`}
+            className={`rounded-md border px-3 py-1 text-xs font-medium transition ${mode === m.id ? "border-accent bg-accent text-bg" : "border-line text-muted hover:border-accent hover:text-accent"}`}
           >
             {m.t}
           </button>
@@ -399,8 +399,8 @@ export function AssistantPanel({
       {msgs.length === 0 && (
         <div className="rise space-y-3">
           <div className="flex items-end gap-2">
-            <KnoxAvatar mood="saudacao" size={56} animate />
-            <p className="rounded-2xl rounded-bl-sm bg-accent-soft/70 px-3 py-2">
+            <KnoxAvatar mood="saudacao" size={36} />
+            <p className="rounded-lg rounded-bl-sm bg-accent-soft/70 px-3 py-2">
               Olá! Vamos estudar <b>{passage}</b>? Escolha uma pergunta ou escreva a sua. Respondo só com o material do app e mostro de onde veio cada coisa.
             </p>
           </div>
@@ -418,7 +418,7 @@ export function AssistantPanel({
       <div className="space-y-4">
         {msgs.map((m, i) =>
           m.role === "user" ? (
-            <div key={i} className="ml-8 rounded-2xl rounded-tr-sm bg-accent-soft p-3">
+            <div key={i} className="ml-8 rounded-lg rounded-tr-sm bg-accent-soft p-3">
               {m.content}
             </div>
           ) : (
@@ -430,10 +430,10 @@ export function AssistantPanel({
                 className="mt-1"
               />
               <div className="min-w-0 flex-1">
-                <div className="rounded-2xl rounded-tl-sm border border-line bg-panel px-3.5 py-2.5 font-reading !text-[0.95rem] leading-relaxed">
+                <div className="rounded-lg rounded-tl-sm border border-line bg-panel px-3.5 py-2.5 font-reading !text-[0.95rem] leading-relaxed">
                   {m.content ? md(m.content) : <span className="font-sans text-muted">Knox está lendo o material…</span>}
                 </div>
-                {m.content && !m.content.startsWith("⚠️") && !(busy && i === last) && (
+                {m.content && !m.content.startsWith("Erro:") && !(busy && i === last) && (
                   <>
                     {(() => {
                       const ids = citeIds(m.content.match(/\[S\d+(?:\s*,\s*S\d+)*\]/g)?.join(" ") || "").filter((id) => srcById.has(id));
@@ -461,10 +461,10 @@ export function AssistantPanel({
                       ) : null;
                     })()}
                     <div className="mt-1.5 flex gap-1.5">
-                      <button onClick={() => copy(i)} className="inline-flex items-center gap-1 rounded-full border border-line px-2.5 py-1 text-xs text-muted hover:border-accent hover:text-accent">
+                      <button onClick={() => copy(i)} className="inline-flex items-center gap-1 rounded-md border border-line px-2.5 py-1 text-xs text-muted hover:border-accent hover:text-accent">
                         {copied === i ? <IconCheck className="h-3.5 w-3.5" /> : <IconCopy className="h-3.5 w-3.5" />} {copied === i ? "Copiado" : "Copiar"}
                       </button>
-                      <button onClick={() => share(i)} className="inline-flex items-center gap-1 rounded-full border border-line px-2.5 py-1 text-xs text-muted hover:border-accent hover:text-accent">
+                      <button onClick={() => share(i)} className="inline-flex items-center gap-1 rounded-md border border-line px-2.5 py-1 text-xs text-muted hover:border-accent hover:text-accent">
                         <IconShare className="h-3.5 w-3.5" /> Compartilhar
                       </button>
                     </div>
@@ -483,7 +483,7 @@ export function AssistantPanel({
             .filter((s) => !msgs.some((m) => m.content === s))
             .slice(0, 3)
             .map((s) => (
-              <button key={s} onClick={() => ask(s)} className="rounded-full border border-line px-2.5 py-1 text-left text-xs hover:border-accent hover:text-accent">
+              <button key={s} onClick={() => ask(s)} className="rounded-md border border-line px-2.5 py-1 text-left text-xs hover:border-accent hover:text-accent">
                 {s}
               </button>
             ))}

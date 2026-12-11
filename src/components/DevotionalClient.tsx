@@ -15,7 +15,7 @@ export function DoneButton({ date, dates }: { date: string; dates: string[] }) {
   const isDone = done.includes(dayNum(date));
   const s = today ? streak(done, dates, today) : 0;
   return (
-    <div className="rounded-2xl border border-line bg-panel p-4 text-center shadow-sm">
+    <div className="rounded-lg border border-line bg-panel p-4 text-center">
       <button
         disabled={busy}
         onClick={async () => {
@@ -34,7 +34,7 @@ export function DoneButton({ date, dates }: { date: string; dates: string[] }) {
       <p className="mt-3 text-sm text-muted">
         {s > 0 ? (
           <>
-            🔥 Sequência: <b className="text-ink">{s} {s === 1 ? "dia" : "dias"}</b>
+            Sequência: <b className="text-ink">{s} {s === 1 ? "dia" : "dias"}</b>
           </>
         ) : (
           "Conclua o estudo para começar sua sequência."
@@ -56,7 +56,7 @@ export function DoneChip({ date }: { date: string }) {
   const done = useDone();
   if (!done.includes(dayNum(date))) return null;
   return (
-    <span className="inline-flex items-center gap-1 rounded-full bg-accent-soft px-2 py-0.5 text-xs font-semibold text-accent">
+    <span className="inline-flex items-center gap-1 rounded-md bg-accent-soft px-2 py-0.5 text-xs font-semibold text-accent">
       <IconCheck className="h-3.5 w-3.5" /> concluído
     </span>
   );
@@ -73,7 +73,7 @@ export function ListMark({ date }: { date: string }) {
         <IconCheck className="h-4 w-4" />
       </span>
     );
-  if (today === date) return <span className="rounded-full bg-gold/20 px-2 py-0.5 text-xs font-semibold text-gold">hoje</span>;
+  if (today === date) return <span className="rounded-md bg-gold/20 px-2 py-0.5 text-xs font-semibold text-gold">hoje</span>;
   return <span className="h-7 w-7 rounded-full border-2 border-line" aria-hidden />;
 }
 
@@ -83,29 +83,10 @@ export function ListSummary({ dates }: { dates: string[] }) {
   useEffect(() => setToday(todayNY()), []);
   const n = dates.filter((d) => done.includes(dayNum(d))).length;
   const s = today ? streak(done, dates, today) : 0;
-  const hasToday = dates.includes(today);
   return (
-    <div className="grid grid-cols-3 gap-2 text-center">
-      <Stat label="concluídos" value={`${n}/${dates.length}`} />
-      <Stat label={s === 1 ? "dia seguido" : "dias seguidos"} value={`🔥 ${s}`} />
-      {hasToday ? (
-        <Link href={`/estudo-do-dia/${today}`} className="rounded-xl bg-accent p-3 text-bg">
-          <span className="block text-lg font-semibold">Hoje</span>
-          <span className="block text-xs opacity-90">abrir estudo</span>
-        </Link>
-      ) : (
-        <Stat label="próximo" value={dates.find((d) => d > today)?.slice(5).split("-").reverse().join("/") || "—"} />
-      )}
-    </div>
-  );
-}
-
-function Stat({ label, value }: { label: string; value: string }) {
-  return (
-    <div className="rounded-xl border border-line bg-panel p-3">
-      <span className="block text-lg font-semibold">{value}</span>
-      <span className="block text-xs text-muted">{label}</span>
-    </div>
+    <p className="text-sm text-muted">
+      <b className="text-ink">{n}</b> de {dates.length} concluídos · <b className="text-ink">{s}</b> {s === 1 ? "dia seguido" : "dias seguidos"}
+    </p>
   );
 }
 
