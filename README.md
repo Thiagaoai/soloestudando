@@ -1,6 +1,6 @@
 # Solo Estudando
 
-Esta branch reúne o site em Next.js e o [aplicativo nativo Expo](mobile/README.md) para iOS e Android. Para testar no celular ou preparar um envio, consulte o [guia de instalação e distribuição](docs/publicacao/LOJAS.md) e a [ficha das lojas com textos e artes](docs/publicacao/FICHA.md). O [APK de teste](https://github.com/Thiagaoai/soloestudando/releases/tag/v1.0.0-beta.1) está nos anexos da versão beta.
+Esta branch reúne o site em Next.js e o [aplicativo nativo Expo](mobile/README.md) para iOS e Android. Para testar no celular ou preparar um envio, consulte o [guia de instalação e distribuição](docs/publicacao/LOJAS.md) e a [ficha das lojas com textos e artes](docs/publicacao/FICHA.md). O [APK de teste](https://github.com/Thiagaoai/soloestudando/releases/tag/v1.0.0-beta.2) está nos anexos da versão beta.
 
 App de estudo bíblico nas línguas originais, em português: o que o texto original diz, o que as palavras significam, o que aconteceu na
 história e como a tradição reformada o lê.
@@ -28,7 +28,7 @@ Digite uma passagem — `João 3:16`, `Rm 8:28-30`, `Gn 22`, `1 Co 13.4-7`, `Joh
   para o lugar no app; sugestões de pergunta próprias de cada passagem; modos "Explique simples" e "Aprofundar (grego e hebraico)"; copiar e
   compartilhar a resposta; conversas salvas no aparelho e, com login, na conta (tabela `knox_conversations`, ver `supabase/schema.sql`).
 - **Música do dia** em todos os estudos do dia, com o player oficial incorporado (YouTube sem cookies), conferida pelo oEmbed.
-- Knox tem um rosto fictício original, com quatro expressões para acolher, ler, refletir e responder. A pintura de Rembrandt no índice de recursos e as ilustrações do assistente têm sua origem registrada em `/fontes`.
+- Knox é um personagem fictício. Ao receber uma pergunta, ele abre a Bíblia, baixa o olhar e acompanha as páginas. Quando a resposta começa, ele volta a olhar para você. A animação é silenciosa e respeita a preferência de reduzir movimento. A pintura de Rembrandt no índice de recursos e as ilustrações do assistente têm sua origem registrada em `/fontes`.
 - **Planos de leitura**, devocional diário (Spurgeon, Manhã e Noite), **destaques** coloridos, **notas** (navegador ou Supabase), **busca** em Bíblia/confissões/biblioteca e **exportação do estudo em PDF**.
 - Modo claro/escuro, layout para celular.
 

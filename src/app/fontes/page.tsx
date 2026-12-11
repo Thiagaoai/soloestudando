@@ -164,7 +164,7 @@ const GROUPS: { title: string; items: Src[] }[] = [
       {
         id: "retrato-knox",
         name: "Knox, personagem do Solo Estudando",
-        what: "Companheiro de estudo fictício, com vestuário inspirado no período da Reforma. As quatro ilustrações criadas com IA mostram Knox acolhendo, lendo, refletindo e conversando.",
+        what: "Companheiro de estudo fictício, com vestuário inspirado no período da Reforma. O desenho e as poses de Knox foram criados com IA. A animação foi montada a partir de seis poses do personagem abrindo a Bíblia e baixando o olhar para ler.",
         license: "Arte criada para o Solo Estudando",
         url: "/assistente",
       },

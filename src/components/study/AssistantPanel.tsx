@@ -6,6 +6,7 @@ import { getCommentary, getConfDoc, getConfIdx, getLex, getOrig, getText, getXre
 import { BOOK_CONTEXT, episodesFor } from "@/data/context";
 import { toWords } from "@/lib/words";
 import { KnoxAvatar } from "@/components/Brand";
+import { KnoxReadingAvatar } from "./KnoxReadingAvatar";
 import { KnoxConsent } from "@/components/KnoxConsent";
 import { ReportAnswer } from "@/components/ReportAnswer";
 import { IconCopy, IconShare, IconCheck } from "@/components/Icons";
@@ -174,6 +175,7 @@ export function AssistantPanel({
   const [q, setQ] = useState("");
   const [pendingQuestion, setPendingQuestion] = useState("");
   const [phase, setPhase] = useState<"pronto" | "lendo" | "pensando">("pronto");
+  const [currentAnswer, setCurrentAnswer] = useState<number | null>(null);
   const busy = phase !== "pronto";
   const [mode, setMode] = useState<KnoxMode>(conversation?.mode || "normal");
   const [sources, setSources] = useState<Source[] | null>(null);
@@ -190,7 +192,9 @@ export function AssistantPanel({
     passageSuggestions(bookId, chapter, vStart, vEnd).then(setSugs).catch(() => setSugs([]));
   }, [bookId, chapter, vStart, vEnd]);
   useEffect(() => {
-    if (msgs.length) end.current?.scrollIntoView({ block: "end", behavior: "smooth" });
+    if (!msgs.length) return;
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    end.current?.scrollIntoView({ block: "end", behavior: reducedMotion ? "instant" : "smooth" });
   }, [msgs.length]);
   // pergunta vinda da home ou do Estudo do dia: envia uma vez, assim que o assistente estiver ativo
   const asked = useRef("");
@@ -219,6 +223,7 @@ export function AssistantPanel({
     setQ("");
     const history = msgs;
     const withQ: Msg[] = [...history, { role: "user", content: question }];
+    setCurrentAnswer(withQ.length);
     setMsgs([...withQ, { role: "assistant", content: "" }]);
     let acc = "";
     try {
@@ -242,6 +247,7 @@ export function AssistantPanel({
         acc += dec.decode(value, { stream: true });
         setMsgs([...withQ, { role: "assistant", content: acc }]);
       }
+      if (!acc.trim()) throw new Error("A resposta veio vazia. Tente novamente.");
       // guarda a conversa (aparelho e, com login, a conta)
       if (!convId.current) convId.current = newId();
       saveConversation({
@@ -398,9 +404,18 @@ export function AssistantPanel({
             </div>
           ) : (
             <div key={i} className="flex gap-2">
-              <KnoxAvatar expressao={!m.content && phase !== "pronto" ? phase : "respondendo"} className="mt-1 self-start" />
+              {i === currentAnswer && busy && !m.content ? (
+                <KnoxReadingAvatar preparing={phase === "pensando"} />
+              ) : (
+                <KnoxAvatar
+                  expressao="respondendo"
+                  size={i === currentAnswer ? 80 : 40}
+                  className={`mt-1 self-start ${i === currentAnswer && !m.content.startsWith("Erro:") ? "rounded-lg! knox-fala" : ""}`}
+                />
+              )}
               <div className="min-w-0 flex-1">
                 <div className="text-[0.975rem] leading-relaxed">
+                  {i === currentAnswer && busy && m.content && <span role="status" className="sr-only">Knox está respondendo.</span>}
                   {m.content ? md(m.content) : <span role="status" className="font-sans text-muted">{phase === "lendo" ? "Knox está lendo as fontes…" : "Knox está preparando a resposta…"}</span>}
                 </div>
                 {m.content && !m.content.startsWith("Erro:") && !(busy && i === last) && (

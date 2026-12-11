@@ -149,6 +149,15 @@ textarea::placeholder {
 .rise { animation: rise .45s ease-out both; }
 @media (prefers-reduced-motion: reduce) { .rise { animation: none; } }
 
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes knox-fala {
+    0% { transform: translateY(2px) rotate(-2deg); }
+    55% { transform: translateY(-1px) rotate(1deg); }
+    100% { transform: none; }
+  }
+  .knox-fala { animation: knox-fala 360ms ease-out; }
+}
+
 /* foco visível para quem navega pelo teclado */
 a:focus-visible,
 button:focus-visible,

@@ -28,7 +28,7 @@ Reúna suas anotações, destaques e planos em Meu estudo. A leitura pode começ
 
 ## Notas da versão beta
 
-Primeira versão de teste para a equipe com leitura bíblica, estudo do dia, notas e Knox. As citações de Calvino abrem o comentário no versículo correspondente. O novo Knox é um personagem desenhado, com quatro expressões que acompanham a conversa.
+Nesta beta, Knox segura a Bíblia fechada, abre o livro e acompanha as páginas enquanto prepara a resposta. A animação é silenciosa e respeita a preferência de reduzir movimento do aparelho. As citações de Calvino abrem o comentário no versículo correspondente.
 
 ## Material gráfico
 
@@ -39,7 +39,7 @@ Primeira versão de teste para a equipe com leitura bíblica, estudo do dia, not
 | Ícone Apple 1024 × 1024 | [Ícone fonte do app](../../mobile/assets/images/icon.png) |
 | Telas nativas Android em formato vertical | [Capturas para a Play Store](../../mobile/docs/prints/google-play/) |
 | Telas nativas iPhone e iPad | O workflow [iOS · Simulador](https://github.com/Thiagaoai/soloestudando/actions/workflows/ios-simulador.yml) gera as capturas no diretório `capturas/` do artefato da execução. Confira tamanho, idioma e conteúdo antes de enviar à Apple. |
-| Guia do personagem | [As quatro expressões de Knox](arte/knox-expressoes.webp) |
+| Guia do personagem | [As quatro expressões de Knox](arte/knox-expressoes.webp) · [Abertura da Bíblia](../../public/images/knox-abrindo.webp) · [Leitura em movimento](../../public/images/knox-leitura-loop.webp) |
 
 O rosto do Knox foi criado com a ferramenta integrada de geração de imagens, usando a referência visual fornecida pelo autor do projeto. A direção de arte foi um boneco 3D de animação, adulto e acolhedor, inspirado nos estudiosos escoceses do século XVI, com gorro verde, barba ruiva, gola clara e o mesmo rosto em quatro poses. Da esquerda para a direita e de cima para baixo: saudação, leitura das fontes, reflexão e resposta. Os quatro recortes do app estão em `mobile/assets/images/`.
 
@@ -60,3 +60,13 @@ Use a tabela como base para preencher **App Privacy** e **Data safety** conforme
 **Orientação para os revisores.** Abra Hoje → Estudar. Abra Bíblia, escolha João 3 e toque no versículo 16. Em Knox, faça uma pergunta, leia o consentimento e examine as fontes de uma resposta. A ação Denunciar resposta abre a confirmação do envio à equipe. Meu estudo permite trabalhar localmente e entrar por link mágico. Para revisar a parte sincronizada, forneça à loja um acesso de revisão que ela consiga usar, com os detalhes nos campos privados do console. Não publique credenciais no Git.
 
 **Preenchimento pelo titular.** Use a identidade jurídica, o endereço e o telefone reais do titular quando solicitados. Responda aos questionários de público, faixa etária, conteúdo gerado por IA e criptografia segundo a versão enviada. A ilustração do personagem não define o público-alvo. O responsável pela publicação deve confirmar os direitos de distribuição de traduções, bibliotecas e mídias conforme as licenças listadas em Fontes.
+
+<details>
+<summary>Prompt final usado para gerar as expressões do Knox</summary>
+
+Ferramenta integrada ImageGen. A imagem enviada por Thiago orientou o estilo do desenho.
+
+```text
+Use the supplied picture ONLY as style reference: a charming, unmistakably CARTOON 3D animated figure, carved/simplified locks of hair and beard, sculpted cheeks and nose, friendly large eyes, matte clay-like stylized skin, lively squash-and-stretch expressions and luminous warm movie lighting. Create a DIFFERENT original figure for the Solo Estudando app: KNOX, a kind Scottish scholar inspired by John Knox of the 1500s. Scottish dark-teal flat bonnet with a soft sloping crown, thick expressive chestnut eyebrows, big rounded nose, warm pecan eyes, chestnut/auburn beard that tapers to a generous point on his chest with a subtle streak of gray, a warm cream folded collar, muted slate-green doublet or robe, friendly adult in his 40s. A distinctive clean animated silhouette and stylized proportions, oversized head, never photoreal, NO realistic human skin, NO painterly portrait. He must look instantly like a handsome lovable animated friend in this reference's visual language, not like Jesus: no headband, tunic or biblical desert clothing. He should be as clearly a CARTOON as the reference. Produce one SQUARE 2x2 grid expression sheet, 4 full-bleed square tiles without borders, no words/labels. The SAME Knox character and teal Scottish cap, beard, face and clothing in all four panels, consistently scaled for circle avatars. Every cell independently shows his complete cap with some headroom, full face and shoulders. Flat pale warm ivory backdrop, soft diffuse fill with gentle warm directional light, no scenery, no letters, religious symbols, UI or decorative additions. Top left: looking at the viewer with an open, delighted, welcoming smile. Top right: leaning down reading a book visible in the bottom of the square, thoughtful and curious. Bottom left: looking up to the side with hand on beard and one raised eyebrow, visibly thinking. Bottom right: facing viewer with open mouth explaining happily, one hand making an inviting storytelling gesture. Be expressive, playful, convincingly 3D cartoon with appealing shape language. Arrange four cells as exact quadrants with the centers at quarter points. No element crosses the center of the square.
+```
+</details>
